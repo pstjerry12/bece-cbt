@@ -1,0 +1,13 @@
+questions/*.pipe
+questions/batch_*.pipe
+questions/*.txt
+questions/temp*.txt
+questions/merge_hausa.ps1
+temp*
+questions/temp*
+examready_page.html
+node_modules/
+.next/
+out/
+dist/
+.env*
