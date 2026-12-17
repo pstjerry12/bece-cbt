@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BECE English Quiz</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --error: #dc2626;
+      --error-bg: #fee2e2;
+      --radius: 12px;
+      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0f172a;
+        --card-bg: #1e293b;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --border: #334155;
+        --primary: #3b82f6;
+        --primary-hover: #60a5fa;
+        --success: #22c55e;
+        --success-bg: #14532d;
+        --error: #ef4444;
+        --error-bg: #7f1d1d;
+        --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+      --primary: #3b82f6;
+      --primary-hover: #60a5fa;
+      --success: #22c55e;
+      --success-bg: #14532d;
+      --error: #ef4444;
+      --error-bg: #7f1d1d;
+      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 24px 16px;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 680px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .title-group h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .title-group p {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .stats-badge {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.875rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .badge {
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .badge-easy { background: #dcfce7; color: #15803d; }
+    .badge-medium { background: #fef3c7; color: #b45309; }
+    .badge-hard { background: #fee2e2; color: #b91c1c; }
+
+    .question-text {
+      font-size: 1.125rem;
+      line-height: 1.5;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 14px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      text-align: left;
+      transition: all 0.15s ease;
+      width: 100%;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background-color: rgba(37, 99, 235, 0.04);
+    }
+
+    .option-letter {
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--bg);
+      font-weight: 600;
+      font-size: 0.875rem;
+      flex-shrink: 0;
+    }
+
+    .option-btn.correct {
+      background-color: var(--success-bg) !important;
+      border-color: var(--success) !important;
+      color: var(--success) !important;
+      font-weight: 600;
+    }
+
+    .option-btn.wrong {
+      background-color: var(--error-bg) !important;
+      border-color: var(--error) !important;
+      color: var(--error) !important;
+    }
+
+    .feedback-box {
+      margin-top: 20px;
+      padding: 16px;
+      border-radius: 8px;
+      font-size: 0.925rem;
+      line-height: 1.5;
+      display: none;
+    }
+
+    .feedback-box.visible {
+      display: block;
+    }
+
+    .feedback-box.is-correct {
+      background-color: var(--success-bg);
+      border: 1px solid var(--success);
+      color: var(--text);
+    }
+
+    .feedback-box.is-wrong {
+      background-color: var(--error-bg);
+      border: 1px solid var(--error);
+      color: var(--text);
+    }
+
+    .feedback-title {
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+      gap: 12px;
+    }
+
+    .nav-btn {
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      color: var(--text);
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.15s ease;
+    }
+
+    .nav-btn:hover:not(:disabled) {
+      background: var(--bg);
+    }
+
+    .nav-btn.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .nav-btn.primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .progress-bar-container {
+      width: 100%;
+      height: 6px;
+      background: var(--border);
+      border-radius: 9999px;
+      overflow: hidden;
+      margin-bottom: 6px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: var(--primary);
+      width: 0%;
+      transition: width 0.2s ease;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-group">
+        <h1>BECE English Practice</h1>
+        <p>JSS3 / Junior WAEC CBT Preparation</p>
+      </div>
+      <div class="stats-badge" id="scoreBadge">Score: 0 / 0</div>
+    </header>
+
+    <div>
+      <div class="progress-bar-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted);">
+        <span id="questionCounter">Question 1 of 50</span>
+        <span id="topicIndicator">Lexis and Structure</span>
+      </div>
+    </div>
+
+    <main class="card">
+      <div class="meta-row">
+        <span>BECE English</span>
+        <span id="diffBadge" class="badge badge-medium">Medium</span>
+      </div>
+
+      <div class="question-text" id="questionText">Loading question...</div>
+
+      <div class="options" id="optionsContainer">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div class="feedback-box" id="feedbackBox">
+        <div class="feedback-title" id="feedbackTitle"></div>
+        <div id="feedbackText"></div>
+      </div>
+
+      <div class="nav-row">
+        <button class="nav-btn" id="prevBtn" onclick="prevQuestion()">Previous</button>
+        <button class="nav-btn primary" id="nextBtn" onclick="nextQuestion()">Next</button>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const questions = [
+      {
+        no: 1,
+        topic: "Lexis and Structure",
+        question: "Neither Zainab nor her sisters ___ attending the prize-giving ceremony today.",
+        A: "is", B: "are", C: "was", D: "has",
+        answer: "B",
+        explanation: "When subjects are joined by 'neither... nor', the verb agrees with the closer subject ('sisters', which is plural).",
+        difficulty: "Medium"
+      },
+      {
+        no: 2,
+        topic: "Lexis and Structure",
+        question: "Mr. Okafor divided the basket of fresh mangoes ___ the three children.",
+        A: "between", B: "among", C: "inside", D: "with",
+        answer: "B",
+        explanation: "'Among' is used when sharing or distributing items to more than two persons or objects.",
+        difficulty: "Easy"
+      },
+      {
+        no: 3,
+        topic: "Lexis and Structure",
+        question: "The principal delivered a very brief address before the school assembly began. What is the synonym of 'brief'?",
+        A: "concise", B: "lengthy", C: "loud", D: "formal",
+        answer: "A",
+        explanation: "'Concise' means giving a lot of information clearly and in a few words, which is synonymous with 'brief'.",
+        difficulty: "Easy"
+      },
+      {
+        no: 4,
+        topic: "Lexis and Structure",
+        question: "Although the journey to the village was arduous, the students enjoyed every moment. What is the antonym of 'arduous'?",
+        A: "difficult", B: "exhausting", C: "effortless", D: "dangerous",
+        answer: "C",
+        explanation: "'Arduous' means requiring strenuous effort, so its direct opposite (antonym) is 'effortless'.",
+        difficulty: "Medium"
+      },
+      {
+        no: 5,
+        topic: "Lexis and Structure",
+        question: "By the time the rain started, the football team ___ their practice match.",
+        A: "finished", B: "finishes", C: "has finished", D: "had finished",
+        answer: "D",
+        explanation: "The past perfect tense ('had finished') is used for an action completed before another past event ('started').",
+        difficulty: "Medium"
+      },
+      {
+        no: 6,
+        topic: "Lexis and Structure",
+        question: "Amina works very hard at the commercial bank, ___?",
+        A: "doesn't she", B: "isn't she", C: "don't she", D: "won't she",
+        answer: "A",
+        explanation: "A positive statement in the present simple tense takes a negative tag using the auxiliary verb 'does' ('doesn't she').",
+        difficulty: "Easy"
+      },
+      {
+        no: 7,
+        topic: "Lexis and Structure",
+        question: "If Chidi had studied his revision notes thoroughly, he ___ the examination easily.",
+        A: "will pass", B: "would pass", C: "would have passed", D: "had passed",
+        answer: "C",
+        explanation: "The third conditional structure requires 'had + past participle' in the condition and 'would have + past participle' in the main clause.",
+        difficulty: "Hard"
+      },
+      {
+        no: 8,
+        topic: "Lexis and Structure",
+        question: "The female teacher ___ bag was found in the library has been informed.",
+        A: "who", B: "whom", C: "whose", D: "which",
+        answer: "C",
+        explanation: "'Whose' is the possessive relative pronoun used to indicate ownership.",
+        difficulty: "Medium"
+      },
+      {
+        no: 9,
+        topic: "Lexis and Structure",
+        question: "Out of all the three candidates in the debate, Emeka gave the ___ performance.",
+        A: "good", B: "better", C: "best", D: "most good",
+        answer: "C",
+        explanation: "When comparing more than two items or persons, the superlative degree ('best') is required.",
+        difficulty: "Easy"
+      },
+      {
+        no: 10,
+        topic: "Lexis and Structure",
+        question: "Uncle Tunde bought ___ honorable award for his dedicated service to the community.",
+        A: "a", B: "an", C: "the", D: "some",
+        answer: "B",
+        explanation: "The indefinite article 'an' is used before words beginning with a silent 'h' sound like 'honorable'.",
+        difficulty: "Medium"
+      },
+      {
+        no: 11,
+        topic: "Grammar and Tenses",
+        question: "\"I will visit Lagos tomorrow,\" Musa said. In indirect speech, this becomes: Musa said that he ___ Lagos the next day.",
+        A: "will visit", B: "visited", C: "is visiting", D: "would visit",
+        answer: "D",
+        explanation: "In indirect speech, the modal verb 'will' changes to 'would' when reporting past statements.",
+        difficulty: "Medium"
+      },
+      {
+        no: 12,
+        topic: "Grammar and Tenses",
+        question: "The carpenter built a sturdy wooden bench. In passive voice: A sturdy wooden bench ___ by the carpenter.",
+        A: "was built", B: "is built", C: "built", D: "has been built",
+        answer: "A",
+        explanation: "The simple past active verb 'built' converts to 'was built' in the passive voice.",
+        difficulty: "Easy"
+      },
+      {
+        no: 13,
+        topic: "Grammar and Tenses",
+        question: "It was ___ who organized the end-of-term cultural party for the JSS3 class.",
+        A: "him", B: "he", C: "his", D: "himself",
+        answer: "B",
+        explanation: "A subject pronoun ('he') follows the linking verb 'was' when performing the predicate nominative role.",
+        difficulty: "Hard"
+      },
+      {
+        no: 14,
+        topic: "Grammar and Tenses",
+        question: "The butcher placed three sharp ___ on the wooden counter.",
+        A: "knifes", B: "knives'", C: "knifess", D: "knives",
+        answer: "D",
+        explanation: "Most nouns ending in '-f' or '-fe' form their plural by changing the ending to '-ves'.",
+        difficulty: "Easy"
+      },
+      {
+        no: 15,
+        topic: "Grammar and Tenses",
+        question: "The prefect spoke ___ during the morning assembly so that everyone could hear clearly.",
+        A: "loud", B: "loudest", C: "loudly", D: "loudful",
+        answer: "C",
+        explanation: "The adverb 'loudly' modifies the verb 'spoke' to explain how the action was performed.",
+        difficulty: "Medium"
+      },
+      {
+        no: 16,
+        topic: "Grammar and Tenses",
+        question: "Which of the following sentences contains a transitive verb?",
+        A: "The baby slept soundly in the crib.",
+        B: "The sun rose early this morning.",
+        C: "Birds fly in the blue sky.",
+        D: "She bought a new English dictionary.",
+        answer: "D",
+        explanation: "A transitive verb requires a direct object ('a new English dictionary' receives the action of 'bought').",
+        difficulty: "Hard"
+      },
+      {
+        no: 17,
+        topic: "Grammar and Tenses",
+        question: "Kemi enjoys ___ storybooks whenever she finishes her household chores.",
+        A: "reading", B: "to read", C: "read", D: "to be reading",
+        answer: "A",
+        explanation: "The verb 'enjoy' is followed by a gerund ('reading') rather than an infinitive verb form.",
+        difficulty: "Medium"
+      },
+      {
+        no: 18,
+        topic: "Grammar and Tenses",
+        question: "___ by the sudden loud noise, the guard dog barked fiercely.",
+        A: "Startle", B: "Startling", C: "Startled", D: "Having startle",
+        answer: "C",
+        explanation: "The past participle 'startled' correctly acts as an adjective describing the guard dog.",
+        difficulty: "Hard"
+      },
+      {
+        no: 19,
+        topic: "Grammar and Tenses",
+        question: "You ___ pay attention in class if you want to pass the BECE examination.",
+        A: "must", B: "might", C: "could", D: "would",
+        answer: "A",
+        explanation: "The modal auxiliary verb 'must' expresses strong obligation and necessity.",
+        difficulty: "Easy"
+      },
+      {
+        no: 20,
+        topic: "Grammar and Tenses",
+        question: "Halima was very tired, ___ she stayed up late to complete her homework assignment.",
+        A: "so", B: "yet", C: "because", D: "unless",
+        answer: "B",
+        explanation: "The coordinating conjunction 'yet' expresses a contrast between two independent clauses.",
+        difficulty: "Easy"
+      },
+      {
+        no: 21,
+        topic: "Figures of Speech & Literary Terms",
+        question: "\"The runner was as fast as a cheetah on the field.\" What figure of speech is used here?",
+        A: "Metaphor", B: "Simile", C: "Personification", D: "Hyperbole",
+        answer: "B",
+        explanation: "A simile explicitly compares two different things using the words 'as' or 'like'.",
+        difficulty: "Easy"
+      },
+      {
+        no: 22,
+        topic: "Figures of Speech & Literary Terms",
+        question: "\"Kafayat's voice is velvet.\" This sentence is an example of a ___.",
+        A: "Metaphor", B: "Simile", C: "Oxymoron", D: "Euphemism",
+        answer: "A",
+        explanation: "A metaphor states a direct comparison between two unlike things without using 'like' or 'as'.",
+        difficulty: "Easy"
+      },
+      {
+        no: 23,
+        topic: "Figures of Speech & Literary Terms",
+        question: "\"The wind whispered softly through the palm trees.\" This literary device is known as ___.",
+        A: "Alliteration", B: "Personification", C: "Irony", D: "Synecdoche",
+        answer: "B",
+        explanation: "Personification gives human qualities or actions ('whispered') to non-human elements ('the wind').",
+        difficulty: "Easy"
+      },
+      {
+        no: 24,
+        topic: "Figures of Speech & Literary Terms",
+        question: "\"I have told you a thousand times to keep your desk neat!\" This statement contains a ___.",
+        A: "Metaphor", B: "Simile", C: "Paradox", D: "Hyperbole",
+        answer: "D",
+        explanation: "Hyperbole is an intentional exaggeration used for emphasis or effect.",
+        difficulty: "Easy"
+      },
+      {
+        no: 25,
+        topic: "Figures of Speech & Literary Terms",
+        question: "\"Peter picked a peck of pickled peppers.\" The repetition of the initial consonant sound 'p' is called ___.",
+        A: "Alliteration", B: "Assonance", C: "Rhyme", D: "Onomatopoeia",
+        answer: "A",
+        explanation: "Alliteration is the repetition of the same initial consonant sound in consecutive or neighboring words.",
+        difficulty: "Easy"
+      },
+      {
+        no: 26,
+        topic: "Figures of Speech & Literary Terms",
+        question: "The heavy wooden door closed with a loud \"slam\". The word \"slam\" is an example of ___.",
+        A: "Irony", B: "Metaphor", C: "Onomatopoeia", D: "Euphemism",
+        answer: "C",
+        explanation: "Onomatopoeia refers to words that imitate the natural sound associated with the object or action.",
+        difficulty: "Easy"
+      },
+      {
+        no: 27,
+        topic: "Figures of Speech & Literary Terms",
+        question: "A fire station burning down completely to the ground is a classic example of ___.",
+        A: "Dramatic irony", B: "Situational irony", C: "Verbal irony", D: "Paradox",
+        answer: "B",
+        explanation: "Situational irony occurs when the actual outcome of an event is contrary to what was logically expected.",
+        difficulty: "Hard"
+      },
+      {
+        no: 28,
+        topic: "Figures of Speech & Literary Terms",
+        question: "A conversation between two or more characters in a play is called a ___.",
+        A: "Monologue", B: "Soliloquy", C: "Dialogue", D: "Prologue",
+        answer: "C",
+        explanation: "A dialogue is a spoken verbal exchange between two or more characters in a theatrical performance.",
+        difficulty: "Easy"
+      },
+      {
+        no: 29,
+        topic: "Figures of Speech & Literary Terms",
+        question: "A poem consisting of exactly fourteen lines with a strict rhyme scheme is known as a ___.",
+        A: "Ballad", B: "Elegy", C: "Ode", D: "Sonnet",
+        answer: "D",
+        explanation: "A sonnet is a traditional 14-line poetic form written in a specific meter and rhyming pattern.",
+        difficulty: "Medium"
+      },
+      {
+        no: 30,
+        topic: "Figures of Speech & Literary Terms",
+        question: "The main character who drives the action in a story or novel is called the ___.",
+        A: "Protagonist", B: "Antagonist", C: "Narrator", D: "Foil",
+        answer: "A",
+        explanation: "The protagonist is the central character around whom the story revolves.",
+        difficulty: "Easy"
+      },
+      {
+        no: 31,
+        topic: "Punctuation and Mechanics",
+        question: "Identify the correctly punctuated sentence expressing possession.",
+        A: "The boy's football's were kept in the store room.",
+        B: "The boys footballs were kept in the store room.",
+        C: "The boys's footballs were kept in the store room.",
+        D: "The boys' footballs were kept in the store room.",
+        answer: "D",
+        explanation: "Plural nouns ending in 's' take an apostrophe after the 's' ('boys'') to show joint possession.",
+        difficulty: "Medium"
+      },
+      {
+        no: 32,
+        topic: "Punctuation and Mechanics",
+        question: "Which sentence uses capital letters correctly?",
+        A: "We will visit lake chad during the holiday in december.",
+        B: "We will visit Lake Chad during the holiday in December.",
+        C: "We will visit Lake chad during the holiday in december.",
+        D: "We will visit lake Chad during the Holiday in December.",
+        answer: "B",
+        explanation: "Geographical landmarks ('Lake Chad') and months of the year ('December') are proper nouns requiring initial capital letters.",
+        difficulty: "Easy"
+      },
+      {
+        no: 33,
+        topic: "Punctuation and Mechanics",
+        question: "Which sentence is correctly punctuated for direct speech?",
+        A: "\"Where are you going?\" asked the vice principal.",
+        B: "\"Where are you going\"? asked the vice principal.",
+        C: "\"Where are you going asked the vice principal.\"",
+        D: "Where are you going? \"asked the vice principal.\"",
+        answer: "A",
+        explanation: "Question marks and commas belong inside the closing quotation marks during direct speech.",
+        difficulty: "Medium"
+      },
+      {
+        no: 34,
+        topic: "Punctuation and Mechanics",
+        question: "Choose the correctly punctuated sentence listing items.",
+        A: "She bought Yams, Cassava, Rice, and Beans.",
+        B: "She bought yams; cassava; rice and beans.",
+        C: "She bought yams, cassava, rice and beans.",
+        D: "She bought, yams cassava rice and beans.",
+        answer: "C",
+        explanation: "Commas are used to separate items in a simple series, with lower-case letters for common nouns.",
+        difficulty: "Easy"
+      },
+      {
+        no: 35,
+        topic: "Punctuation and Mechanics",
+        question: "Select the correctly hyphenated compound adjective in the sentence below.",
+        A: "It was a well-known story across Nigeria.",
+        B: "It was a well known-story across Nigeria.",
+        C: "It was a well-known-story across Nigeria.",
+        D: "It was a well known story-across Nigeria.",
+        answer: "A",
+        explanation: "A compound adjective preceding a noun ('well-known story') should be connected with a hyphen.",
+        difficulty: "Medium"
+      },
+      {
+        no: 36,
+        topic: "Punctuation and Mechanics",
+        question: "Choose the sentence that uses a semicolon correctly to connect independent clauses.",
+        A: "I had a long day; and I completed my school project.",
+        B: "I had; a long day however I completed my school project.",
+        C: "I had a long day however; I completed my school project.",
+        D: "I had a long day; however, I completed my school project.",
+        answer: "D",
+        explanation: "A semicolon separates two independent clauses when joined by a conjunctive adverb like 'however'.",
+        difficulty: "Hard"
+      },
+      {
+        no: 37,
+        topic: "Punctuation and Mechanics",
+        question: "Select the correct spelling of the word meaning 'to receive or approve'.",
+        A: "Accept", B: "Except", C: "Axcept", D: "Accept",
+        answer: "A",
+        explanation: "'Accept' is spelled A-C-C-E-P-T and means to receive something willingly.",
+        difficulty: "Easy"
+      },
+      {
+        no: 38,
+        topic: "Punctuation and Mechanics",
+        question: "The school principal praised the prefects for ___ excellent leadership during the inter-house sports.",
+        A: "there", B: "their", C: "they're", D: "there's",
+        answer: "B",
+        explanation: "'Their' is the possessive determiner indicating that the leadership belongs to the prefects.",
+        difficulty: "Medium"
+      },
+      {
+        no: 39,
+        topic: "Punctuation and Mechanics",
+        question: "Which of the following words is spelled correctly?",
+        A: "Embarass", B: "Embaras", C: "Embarrass", D: "Embarrasss",
+        answer: "C",
+        explanation: "The correct spelling of the word contains double 'r' and double 's' ('Embarrass').",
+        difficulty: "Medium"
+      },
+      {
+        no: 40,
+        topic: "Punctuation and Mechanics",
+        question: "Which sentence correctly uses an exclamation mark to show strong emotion?",
+        A: "What a beautiful! cultural performance that was.",
+        B: "What! a beautiful cultural performance that was.",
+        C: "What a beautiful cultural performance! that was.",
+        D: "What a beautiful cultural performance that was!",
+        answer: "D",
+        explanation: "An exclamation mark is placed at the end of an exclamatory sentence expressing strong admiration.",
+        difficulty: "Easy"
+      },
+      {
+        no: 41,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "To \"burn the midnight oil\" means to ___.",
+        A: "waste expensive lamp fuel",
+        B: "study late into the night",
+        C: "cause an accidental fire",
+        D: "wake up early in the morning",
+        answer: "B",
+        explanation: "The idiom 'burn the midnight oil' means to work or study late into the night.",
+        difficulty: "Easy"
+      },
+      {
+        no: 42,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "When someone says \"hit the nail on the head\", they mean to ___.",
+        A: "cause a painful injury",
+        B: "build a wooden structure",
+        C: "describe something exactly right",
+        D: "make a serious mistake",
+        answer: "C",
+        explanation: "'Hit the nail on the head' means to state or identify something with complete accuracy.",
+        difficulty: "Medium"
+      },
+      {
+        no: 43,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "To \"turn a deaf ear\" to advice means to ___.",
+        A: "listen carefully",
+        B: "ignore intentionally",
+        C: "suffer from ear pain",
+        D: "speak quietly",
+        answer: "B",
+        explanation: "To 'turn a deaf ear' means to deliberately refuse to listen to or obey advice.",
+        difficulty: "Easy"
+      },
+      {
+        no: 44,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "The magistrate ruled that the evidence presented in court was inadmissible. What does \"inadmissible\" mean?",
+        A: "Easily understood",
+        B: "Highly important",
+        C: "Completely truthful",
+        D: "Not accepted as valid",
+        answer: "D",
+        explanation: "'Inadmissible' means not valid or not allowed to be accepted in court proceedings.",
+        difficulty: "Hard"
+      },
+      {
+        no: 45,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "The firemen managed to put ___ the fierce market fire after two hours of hard work.",
+        A: "off", B: "out", C: "down", D: "away",
+        answer: "B",
+        explanation: "The phrasal verb 'put out' means to extinguish a fire or flame.",
+        difficulty: "Easy"
+      },
+      {
+        no: 46,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "Please do not call ___ the meeting until everyone has arrived at the venue.",
+        A: "off", B: "away", C: "out", D: "back",
+        answer: "A",
+        explanation: "The phrasal verb 'call off' means to cancel a planned event or meeting.",
+        difficulty: "Easy"
+      },
+      {
+        no: 47,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "The governor commended the nurse for her selfless commitment to public health. The word \"commended\" means ___.",
+        A: "criticized", B: "ignored", C: "praised", D: "punished",
+        answer: "C",
+        explanation: "'Commended' means expressing official praise or approval for someone's efforts.",
+        difficulty: "Medium"
+      },
+      {
+        no: 48,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "The soil in the northern region is extremely fertile during the rainy season. What is the opposite of \"fertile\"?",
+        A: "Rich", B: "Moist", C: "Green", D: "Barren",
+        answer: "D",
+        explanation: "'Barren' means land or soil that is unable to produce vegetation, which is the antonym of 'fertile'.",
+        difficulty: "Medium"
+      },
+      {
+        no: 49,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "The farmer placed a heavy ___ around the horse's head to guide it to the stable.",
+        A: "bridal", B: "brightle", C: "briddle", D: "bridle",
+        answer: "D",
+        explanation: "A 'bridle' is headgear used to control a horse, whereas 'bridal' relates to a bride or wedding.",
+        difficulty: "Hard"
+      },
+      {
+        no: 50,
+        topic: "Vocabulary & Idiomatic Expressions",
+        question: "Doctor is to Hospital as Teacher is to ___.",
+        A: "Library", B: "Office", C: "School", D: "Student",
+        answer: "C",
+        explanation: "This analogy identifies a professional and their primary workplace (Doctor works in a Hospital, Teacher works in a School).",
+        difficulty: "Easy"
+      }
+    ];
+
+    let currentIndex = 0;
+    const userAnswers = {}; // index: selectedKey
+
+    function renderQuestion() {
+      const q = questions[currentIndex];
+      document.getElementById('questionCounter').innerText = `Question ${currentIndex + 1} of ${questions.length}`;
+      document.getElementById('topicIndicator').innerText = q.topic;
+      document.getElementById('questionText').innerText = q.question;
+
+      const diffBadge = document.getElementById('diffBadge');
+      diffBadge.innerText = q.difficulty;
+      diffBadge.className = `badge badge-${q.difficulty.toLowerCase()}`;
+
+      document.getElementById('progressBar').style.width = `${((currentIndex + 1) / questions.length) * 100}%`;
+
+      const optionsContainer = document.getElementById('optionsContainer');
+      optionsContainer.innerHTML = '';
+
+      const letters = ['A', 'B', 'C', 'D'];
+      const hasAnswered = userAnswers[currentIndex] !== undefined;
+      const selected = userAnswers[currentIndex];
+
+      letters.forEach(letter => {
+        const btn = document.createElement('button');
+        btn.className = 'option-btn';
+        btn.disabled = hasAnswered;
+
+        if (hasAnswered) {
+          if (letter === q.answer) {
+            btn.classList.add('correct');
+          } else if (letter === selected) {
+            btn.classList.add('wrong');
+          }
+        }
+
+        btn.innerHTML = `<span class="option-letter">${letter}</span> <span>${q[letter]}</span>`;
+        btn.onclick = () => selectOption(letter);
+        optionsContainer.appendChild(btn);
+      });
+
+      const feedbackBox = document.getElementById('feedbackBox');
+      if (hasAnswered) {
+        feedbackBox.classList.add('visible');
+        const isCorrect = selected === q.answer;
+        feedbackBox.className = `feedback-box visible ${isCorrect ? 'is-correct' : 'is-wrong'}`;
+        document.getElementById('feedbackTitle').innerText = isCorrect ? 'Correct!' : `Incorrect (Correct answer: ${q.answer})`;
+        document.getElementById('feedbackText').innerText = q.explanation;
+      } else {
+        feedbackBox.classList.remove('visible');
+      }
+
+      document.getElementById('prevBtn').disabled = currentIndex === 0;
+      const nextBtn = document.getElementById('nextBtn');
+      if (currentIndex === questions.length - 1) {
+        nextBtn.innerText = 'Finish';
+      } else {
+        nextBtn.innerText = 'Next';
+      }
+
+      updateScore();
+    }
+
+    function selectOption(letter) {
+      userAnswers[currentIndex] = letter;
+      renderQuestion();
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentIndex < questions.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      }
+    }
+
+    function updateScore() {
+      let score = 0;
+      let answeredCount = 0;
+      for (let i in userAnswers) {
+        answeredCount++;
+        if (userAnswers[i] === questions[i].answer) {
+          score++;
+        }
+      }
+      document.getElementById('scoreBadge').innerText = `Score: ${score} / ${answeredCount}`;
+    }
+
+    renderQuestion();
+  </script>
+</body>
+</html>

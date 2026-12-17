@@ -1,0 +1,100 @@
+JSS3|Mathematics|Algebra|Evaluate the next term in the pattern 1, 4, 9, 16.|20|27|36|25|D|These are square numbers, so next is 5 squared.|Easy
+JSS3|Mathematics|Algebra|Evaluate the next term in the pattern 1, 2, 4, 8.|16|12|14|32|A|Each term doubles.|Easy
+JSS3|Mathematics|Algebra|Evaluate the next term in the pattern 10, 20, 30.|35|40|45|50|B|Each term adds 10.|Easy
+JSS3|Mathematics|Algebra|Evaluate the value of a when 2a = 10.|4|8|5|2|C|Divide both sides by 2.|Easy
+JSS3|Mathematics|Algebra|Evaluate the value of x in 2(x + 3) = 10.|4|1|5|2|D|x + 3 = 5, so x = 2.|Easy
+JSS3|Mathematics|Algebra|Evaluate the value of 3a - 1 when a = 4.|11|12|9|10|A|3 x 4 = 12, then 12 - 1 = 11.|Easy
+JSS3|Mathematics|Algebra|Evaluate the value of 15 - 2b when b = 4.|11|7|5|9|B|2 x 4 = 8, then 15 - 8 = 7.|Easy
+JSS3|Mathematics|Algebra|Evaluate the value of a in 5a + 10 = 25.|4|5|3|2|C|5a = 15, so a = 3.|Easy
+JSS3|Mathematics|Algebra|Evaluate the simplified form of a + a + a.|a cubed|a + 3|9a|3a|D|Three a's added make 3a.|Easy
+JSS3|Mathematics|Algebra|Evaluate the next term in the pattern 100, 90, 80, 70.|60|65|50|80|A|Each term subtracts 10.|Easy
+JSS3|Mathematics|Algebra|Evaluate the value of 2 cubed + x when x = 2.|8|10|4|12|B|2 cubed is 8, then 8 + 2 = 10.|Easy
+JSS3|Mathematics|Algebra|Evaluate the value of x in x - 8 = 5.|3|10|13|15|C|Add 8 to 5.|Easy
+JSS3|Mathematics|Algebra|Evaluate the value of x in 9x = 45.|6|9|4|5|D|45 / 9 = 5.|Easy
+JSS3|Mathematics|Algebra|Evaluate the value of x in 2x + 4 = 14.|5|4|10|7|A|2x = 10, so x = 5.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in x + 5 = 12?|6|7|8|17|B|Subtract 5 from both sides: 12 - 5 = 7.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in 3x = 21?|6|3|7|14|C|Divide both sides by 3: 21 / 3 = 7.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in x / 4 = 6?|2|10|30|24|D|Multiply both sides by 4: 6 x 4 = 24.|Easy
+JSS3|Mathematics|Algebra|Which option gives the simplified form of 2a + 3a?|5a|6a|5a squared|6|A|Add the like terms: 2 + 3 = 5, so 5a.|Easy
+JSS3|Mathematics|Algebra|Which option gives the expansion of (x + 2)(x + 3)?|x squared + 6x + 5|x squared + 5x + 6|x squared + 5x + 5|2x squared + 6x + 6|B|FOIL: x times x, x times 3, 2 times x, 2 times 3, then combine 3x + 2x.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of 2x squared when x = 3?|12|36|18|15|C|Square first: 3 squared is 9, then 2 x 9 = 18.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in 5x - 2 = 13?|2|5|4|3|D|Add 2 to get 5x = 15, then divide by 5.|Easy
+JSS3|Mathematics|Algebra|Which option gives the next term in the pattern 2, 4, 6, 8?|10|9|11|12|A|Each term adds 2.|Easy
+JSS3|Mathematics|Algebra|Which option gives the next term in the pattern 1, 3, 9, 27?|36|81|54|72|B|Each term is multiplied by 3.|Easy
+JSS3|Mathematics|Algebra|Which option gives the common difference of 3, 7, 11, 15?|3|5|4|6|C|Each term is 4 more than the previous one.|Easy
+JSS3|Mathematics|Algebra|Which option gives the common ratio of 4, 12, 36?|2|8|4|3|D|Each term is multiplied by 3.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of y in y - 4 = 9?|13|5|8|15|A|Add 4 to both sides: 9 + 4 = 13.|Easy
+JSS3|Mathematics|Algebra|Which option gives the expanded form of 4(x + 1)?|4x + 1|4x + 4|5x + 4|4x + 5|B|Distribute the 4 across both terms.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in 2x + 1 = 9?|5|8|4|3|C|Subtract 1: 2x = 8, then divide by 2.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in x / 2 = 10?|5|15|12|20|D|Multiply both sides by 2: 10 x 2 = 20.|Easy
+JSS3|Mathematics|Algebra|Which option gives the next term in the pattern 5, 10, 15?|20|18|25|12|A|Each term adds 5.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x when 4x = x + 9?|9|3|12|4|B|Bring x across: 3x = 9, so x = 3.|Easy
+JSS3|Mathematics|Algebra|Which option gives the simplified form of (x + 3) - (x - 3)?|x + 6|0|6|3|C|x cancels, leaving 3 + 3 = 6.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of a squared + b when a = 2 and b = 3?|9|13|6|7|D|2 squared is 4, then 4 + 3 = 7.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of 2(x - 3) when x = 5?|4|8|14|2|A|5 - 3 = 2, then 2 x 2 = 4.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in 7 = x + 4?|11|3|4|2|B|Subtract 4 from 7.|Easy
+JSS3|Mathematics|Algebra|Which option gives the first term of the pattern 3n?|0|1|3|6|C|Substitute n = 1: 3 x 1 = 3.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in 100 - x = 75?|20|35|75|25|D|x = 100 - 75 = 25.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in 6x = 30?|5|6|4|10|A|30 / 6 = 5.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in x + x = 10?|10|5|20|4|B|2x = 10, so x = 5.|Easy
+JSS3|Mathematics|Algebra|Which option gives the simplified form of 3x + 2x - x?|5x|6x|4x|3x|C|3 + 2 - 1 = 4, so 4x.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x squared when x = 4?|8|64|12|16|D|4 x 4 = 16.|Easy
+JSS3|Mathematics|Algebra|Which option gives the next term in the pattern 1, 4, 9, 16?|25|20|27|36|A|These are square numbers, so next is 5 squared.|Easy
+JSS3|Mathematics|Algebra|Which option gives the next term in the pattern 1, 2, 4, 8?|12|16|14|32|B|Each term doubles.|Easy
+JSS3|Mathematics|Algebra|Which option gives the next term in the pattern 10, 20, 30?|35|45|40|50|C|Each term adds 10.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of a when 2a = 10?|4|8|2|5|D|Divide both sides by 2.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in 2(x + 3) = 10?|2|4|1|5|A|x + 3 = 5, so x = 2.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of 3a - 1 when a = 4?|12|11|9|10|B|3 x 4 = 12, then 12 - 1 = 11.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of 15 - 2b when b = 4?|11|5|7|9|C|2 x 4 = 8, then 15 - 8 = 7.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of a in 5a + 10 = 25?|4|5|2|3|D|5a = 15, so a = 3.|Easy
+JSS3|Mathematics|Algebra|Which option gives the simplified form of a + a + a?|3a|a cubed|a + 3|9a|A|Three a's added make 3a.|Easy
+JSS3|Mathematics|Algebra|Which option gives the next term in the pattern 100, 90, 80, 70?|65|60|50|80|B|Each term subtracts 10.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of 2 cubed + x when x = 2?|8|4|10|12|C|2 cubed is 8, then 8 + 2 = 10.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in x - 8 = 5?|3|10|15|13|D|Add 8 to 5.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in 9x = 45?|5|6|9|4|A|45 / 9 = 5.|Easy
+JSS3|Mathematics|Algebra|Which option gives the value of x in 2x + 4 = 14?|4|5|10|7|B|2x = 10, so x = 5.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in x + 5 = 12.|6|8|7|17|C|Subtract 5 from both sides: 12 - 5 = 7.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in 3x = 21.|6|3|14|7|D|Divide both sides by 3: 21 / 3 = 7.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in x / 4 = 6.|24|2|10|30|A|Multiply both sides by 4: 6 x 4 = 24.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the simplified form of 2a + 3a.|6a|5a|5a squared|6|B|Add the like terms: 2 + 3 = 5, so 5a.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the expansion of (x + 2)(x + 3).|x squared + 6x + 5|x squared + 5x + 5|x squared + 5x + 6|2x squared + 6x + 6|C|FOIL: x times x, x times 3, 2 times x, 2 times 3, then combine 3x + 2x.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the value of 2x squared when x = 3.|12|36|15|18|D|Square first: 3 squared is 9, then 2 x 9 = 18.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in 5x - 2 = 13.|3|2|5|4|A|Add 2 to get 5x = 15, then divide by 5.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the next term in the pattern 2, 4, 6, 8.|9|10|11|12|B|Each term adds 2.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the next term in the pattern 1, 3, 9, 27.|36|54|81|72|C|Each term is multiplied by 3.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the common difference of 3, 7, 11, 15.|3|5|6|4|D|Each term is 4 more than the previous one.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the common ratio of 4, 12, 36.|3|2|8|4|A|Each term is multiplied by 3.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the value of y in y - 4 = 9.|5|13|8|15|B|Add 4 to both sides: 9 + 4 = 13.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the expanded form of 4(x + 1).|4x + 1|5x + 4|4x + 4|4x + 5|C|Distribute the 4 across both terms.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in 2x + 1 = 9.|5|8|3|4|D|Subtract 1: 2x = 8, then divide by 2.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in x / 2 = 10.|20|5|15|12|A|Multiply both sides by 2: 10 x 2 = 20.|Easy
+JSS3|Mathematics|Algebra|Select the correct value of the next term in the pattern 5, 10, 15.|18|20|25|12|B|Each term adds 5.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of x when 4x = x + 9.|9|12|3|4|C|Bring x across: 3x = 9, so x = 3.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the simplified form of (x + 3) - (x - 3).|x + 6|0|3|6|D|x cancels, leaving 3 + 3 = 6.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of a squared + b when a = 2 and b = 3.|7|9|13|6|A|2 squared is 4, then 4 + 3 = 7.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of 2(x - 3) when x = 5.|8|4|14|2|B|5 - 3 = 2, then 2 x 2 = 4.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in 7 = x + 4.|11|4|3|2|C|Subtract 4 from 7.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the first term of the pattern 3n.|0|1|6|3|D|Substitute n = 1: 3 x 1 = 3.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in 100 - x = 75.|25|20|35|75|A|x = 100 - 75 = 25.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in 6x = 30.|6|5|4|10|B|30 / 6 = 5.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in x + x = 10.|10|20|5|4|C|2x = 10, so x = 5.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the simplified form of 3x + 2x - x.|5x|6x|3x|4x|D|3 + 2 - 1 = 4, so 4x.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of x squared when x = 4.|16|8|64|12|A|4 x 4 = 16.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the next term in the pattern 1, 4, 9, 16.|20|25|27|36|B|These are square numbers, so next is 5 squared.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the next term in the pattern 1, 2, 4, 8.|12|14|16|32|C|Each term doubles.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the next term in the pattern 10, 20, 30.|35|45|50|40|D|Each term adds 10.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of a when 2a = 10.|5|4|8|2|A|Divide both sides by 2.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in 2(x + 3) = 10.|4|2|1|5|B|x + 3 = 5, so x = 2.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of 3a - 1 when a = 4.|12|9|11|10|C|3 x 4 = 12, then 12 - 1 = 11.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of 15 - 2b when b = 4.|11|5|9|7|D|2 x 4 = 8, then 15 - 8 = 7.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the value of a in 5a + 10 = 25.|3|4|5|2|A|5a = 15, so a = 3.|Medium
+JSS3|Mathematics|Algebra|Select the correct value of the simplified form of a + a + a.|a cubed|3a|a + 3|9a|B|Three a's added make 3a.|Hard
+JSS3|Mathematics|Algebra|Select the correct value of the next term in the pattern 100, 90, 80, 70.|65|50|60|80|C|Each term subtracts 10.|Hard
+JSS3|Mathematics|Algebra|Select the correct value of the value of 2 cubed + x when x = 2.|8|4|12|10|D|2 cubed is 8, then 8 + 2 = 10.|Hard
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in x - 8 = 5.|13|3|10|15|A|Add 8 to 5.|Hard
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in 9x = 45.|6|5|9|4|B|45 / 9 = 5.|Hard
+JSS3|Mathematics|Algebra|Select the correct value of the value of x in 2x + 4 = 14.|4|10|5|7|C|2x = 10, so x = 5.|Hard
+JSS3|Mathematics|Algebra|Pick the right answer for the value of x in x + 5 = 12.|6|8|17|7|D|Subtract 5 from both sides: 12 - 5 = 7.|Hard
+JSS3|Mathematics|Algebra|Pick the right answer for the value of x in 3x = 21.|7|6|3|14|A|Divide both sides by 3: 21 / 3 = 7.|Hard
+JSS3|Mathematics|Algebra|Pick the right answer for the value of x in x / 4 = 6.|2|24|10|30|B|Multiply both sides by 4: 6 x 4 = 24.|Hard
+JSS3|Mathematics|Algebra|Pick the right answer for the simplified form of 2a + 3a.|6a|5a squared|5a|6|C|Add the like terms: 2 + 3 = 5, so 5a.|Hard

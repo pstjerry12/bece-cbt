@@ -1,0 +1,232 @@
+BECE|Cultural & Creative Arts|Visual Arts|Identify the element of art that refers to the surface quality of a work, whether actual or implied|A|Texture|Shape|Form|A|Texture is the element that refers to the surface quality of a work, whether actual or implied.
+BECE|Cultural & Creative Arts|Visual Arts|Which colour is a primary colour in traditional colour theory?|Red|Green|Orange|Yellow|A|Red is a primary colour that cannot be mixed from other colours.
+BECE|Cultural & Creative Arts|Visual Arts|In drawing, this technique creates the illusion of three-dimensional form on a flat surface|Shading|Outlining|Erasing|Smudging|A|Shading creates the illusion of three-dimensional form on a flat surface.
+BECE|Cultural & Creative Arts|Visual Arts|The Nok culture of Nigeria is famous for these terracotta figures|Human heads|Animals|Mask heads|Both A and C|Both A and C|Nok terracotta figures include human and animal heads, often ceremonial.
+BECE|Cultural & Creative Arts|Visual Arts|Adire is a Nigerian traditional|Textile|Paint|Sculpture|Metalwork|A|Adire is a Nigerian traditional textile using resist-dyeing techniques.
+BECE|Cultural & Creative Arts|Visual Arts|This principle of art refers to the arrangement of elements to create a unified whole|Balance|Contrast|Emphasis|Rhythm|A|Balance refers to the arrangement of elements to create a unified whole.
+BECE|Cultural & Creative Arts|Visual Arts|The lost-wax method is used in creating|Brass castings|Pottery|Woven cloth|Beadwork|A|The lost-wax method is used in creating intricate brass castings, notably Benin art.
+BECE|Cultural & Creative Arts|Visual Arts|Which of these is NOT a secondary colour?|Green|Purple|Orange|Yellow|D|Yellow is a primary colour, not a secondary colour.
+BECE|Cultural & Creative Arts|Visual Arts|Uli art is characterized by these distinctive features|Black lines and patterns|Bright colours|Geometric shapes|Three-dimensional forms|A|Uli art is characterized by black lines and patterns, often on walls.
+BECE|Cultural & Creative Arts|Visual Arts|The principle that refers to the repetition of elements to create movement|Rhythm|Balance|Proportion|Unity|A|Rhythm refers to the repetition of elements to create movement.
+BECE|Cultural & Creative Arts|Visual Arts|A well-known Nigerian modern artist known for abstract works|Ben Enwonu|Christopher Obi|Aina Onabolu|Yusuf Grillo|A|Ben Enwonu is a well-known Nigerian modern artist known for abstract and mixed-media works.
+BECE|Cultural & Creative Arts|Visual Arts|Printmaking involves transferring ink from this surface to paper|Matrix|Canvas|Wood only|Metal only|A|Printmaking involves transferring ink from a matrix surface to paper.
+BECE|Cultural & Creative Arts|Visual Arts|Embroidery is a decorative craft that uses|Needle and thread|Paintbrush|Chisel|Potter's wheel|A|Embroidery uses needle and thread to create decorative designs on fabric.
+BECE|Cultural & Creative Arts|Visual Arts|This 3D art form involves shaping clay and firing it|Pottery|Sculpture|Carving|Weaving|A|Pottery involves shaping clay and firing it in a kiln to create functional or decorative objects.
+BECE|Cultural & Creative Arts|Visual Arts|Masking traditions are prominent in many Nigerian|Yoruba|Ibo|Hausa|All of the above|All of the above|Masking traditions are prominent across many Nigerian ethnic groups including Yoruba, Ibo, and Hausa.
+BECE|Cultural & Creative Arts|Visual Arts|Complementary colours are found|Oppite the colour wheel|Adjacent on the colour wheel|In nature only|In digital art only|A|Complementary colours are found opposite each other on the colour wheel.
+BECE|Cultural & Creative Arts|Visual Arts|Nsukka University art group is associated with this style|Uli-inspired modern|Classical realism|Abstract expressionism|Social realism|A|The Nsukka University art group is associated with Uli-inspired modern art styles.
+BECE|Cultural & Creative Arts|Visual Arts|The medium that uses dry powdered graphite on paper|Drawing|Shading|Sketching|Rendering|A|Drawing with graphite pencil uses dry powdered graphite on paper surfaces.
+BECE|Cultural & Creative Arts|Visual Arts|Which Nigerian ethnic group is famous for bronze casting?|Benin|Ife|Oron|Tiv|A|The Benin ethnic group is famous for bronze casting and metalwork.
+BECE|Cultural & Creative Arts|Visual Arts|This element refers to the space around or between objects|Space|Line|Colour|Value|A|Space refers to the area around or between objects in a work of art.
+BECE|Cultural & Creative Arts|Visual Arts|Tie-and-dye techniques produce patterns by|Resisting dye in certain areas|Mixing colours|Creating gradients|Fixing mistakes|A|Tie-and-dye produces patterns by resisting dye in certain tied areas.
+BECE|Cultural & Creative Arts|Visual Arts|The horizon line in a drawing establishes|Viewer's eye level|Ground level|Sky position|Distance|A|The horizon line establishes the viewer's eye level in the composition.
+BECE|Cultural & Creative Arts|Visual Arts|Beadwork in Nigeria includes|Coral and glass beads|Metal beads|Wooden beads|All of the above|A|Nigerian beadwork uses coral, glass, and other beads for decoration.
+BECE|Cultural & Creative Arts|Visual Arts|One-point perspective creates|Depth through a single vanishing point|Multiple vanishing points|Flat composition|Organic shapes|A|One-point perspective creates depth through a single vanishing point.
+BECE|Cultural & Creative Arts|Visual Arts|The artist who painted the iconic 'African Queen' series|Akinola Lasekan|Erhabor Emokpae|Bruce Onobrakpeya|J. Ade Adeyemi|A|Akinola Lasekan is known for his 'African Queen' series of paintings.
+BECE|Cultural & Creative Arts|Visual Arts|Rhythm in art can be created by|Alternating elements|Random placement|Single element|Erasing|A|Rhythm can be created by alternating elements in a regular pattern.
+BECE|Cultural & Creative Arts|Visual Arts|This principle organizes elements in terms of their relative size|Proportion|Scale|Balance|Emphasis|A|Proportion organizes elements in terms of their relative size.
+BECE|Cultural & Creative Arts|Visual Arts|Ife bronze heads are characterized by|Stylized features|Realistic proportions|Smooth finish|Dark patina|A|Ife bronze heads are characterized by stylized, idealized features rather than realistic proportions.
+BECE|Cultural & Creative Arts|Visual Arts|The vanishing point in two-point perspective is|Two points on the horizon|One point on the horizon|No vanishing point|At the centre|A|Two-point perspective uses two vanishing points on the horizon line.
+BECE|Cultural & Creative Arts|Visual Arts|Adire Eleko uses|Starch resist|Wax resist|Tie resist|Chemical resist|A|Adire Eleko uses starch resist to create patterns before dyeing.
+BECE|Cultural & Creative Arts|Visual Arts|Famous Nigerian artist known for Uli-inspired works|Chinwe Chukwuogo-Roy|Aina Onabolu|Yusuf Grillo|Ben Enwonu|A|Chinwe Chukwuogo-Roy is known for Uli-inspired modernist paintings.
+BECE|Cultural & Creative Arts|Visual Arts|Cross-hatching is a shading technique using|Intersecting lines|Circular strokes|Blended tones|Flat colour|A|Cross-hatching uses intersecting lines to create shading effects.
+BECE|Cultural & Creative Arts|Visual Arts|The principle that deals with the lightness or darkness of tones|Value|Intensity|Hue|Saturation|A|Value deals with the lightness or darkness of tones in a work of art.
+BECE|Cultural & Creative Arts|Visual Arts|Pottery making in Nigeria is both|Functional and decorative| strictly functional| strictly decorative| religious only|A|Pottery making in Nigeria serves both functional and decorative purposes.
+BECE|Cultural & Creative Arts|Visual Arts|Printmaking technique that cuts into a surface|Engraving|Lithography|Screenprint|Monotype|A|Engraving involves cutting into a surface to create a printing plate.
+BECE|Cultural & Creative Arts|Visual Arts|Emphasis in art is achieved by|Creating a focal point|Using uniform colour|Making all elements equal|Removing detail|A|Emphasis is achieved by creating a focal point in the composition.
+BECE|Cultural & Creative Arts|Visual Arts|Ndebele wall paintings feature|Geometric patterns|Figurative scenes|Landscape views|Portrait heads|A|Ndebele wall paintings feature distinctive geometric patterns in bright colours.
+BECE|Cultural & Creative Arts|Visual Arts|The colour wheel shows|Primary, secondary and tertiary colours|Only primary colours|Only rainbow colours|Only artist colours|A|The colour wheel shows primary, secondary and tertiary colours and their relationships.
+BECE|Cultural & Creative Arts|Visual Arts|Weaving on a loom produces|Fabric|Paper|Metal|Glass|A|Weaving on a loom produces fabric from interlaced threads.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Elements of Art is|Line|Motion|Energy|Sound|A|Line is one of the seven elements of art.
+BECE|Cultural & Creative Arts|Visual Arts|The artistic tradition of Benin includes|Bronze plaques|Ivory carvings|Terracotta|All of the above|D|The Benin artistic tradition includes bronze plaques, ivory carvings, and terracotta works.
+BECE|Cultural & Creative Arts|Visual Arts|A form of resist-dyeing where patterns are created|Adire|Batik|Tie-dye|All of the above|D|Adire is a form of resist-dyeing; batik uses wax resist; tie-dye uses tying.
+BECE|Cultural & Creative Arts|Visual Arts|When light falls on an object, this creates|Shadow|Highlight|Reflection|Refraction|A|When light falls on an object, it creates a shadow on the opposite side.
+BECE|Cultural & Creative Arts|Visual Arts|This element refers to the lightness or darkness of colours|Value|Hue|Tint|Shade|A|Value refers to the lightness or darkness of colours.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that describes how things look|Style|Form|Line|Colour|A|Line is an element of art that describes how things look and can define shapes.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian artist known for caricature and political cartoon|M.K. Okafor|Aina Onabolu|Yusuf Grillo|Ben Enwonu|A|M.K. Okafor is known for political cartoons and caricatures in Nigerian media.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with the side of the pencil creates|broad tonal areas|fine lines|sharp corners|hard edges|A|Shading with the side of the pencil creates broad tonal areas.
+BECE|Cultural & Creative Arts|Visual Arts|The traditional textile of the Yoruba people|Adire|Kente|Aso-oke|Batik|A|Adire is the traditional resist-dyed textile of the Yoruba people.
+BECE|Cultural & Creative Arts|Visual Arts|Atmospheric perspective creates|Depth by reducing contrast|Sharp detail|Bright colours|None|A|Atmospheric perspective creates depth by reducing contrast and detail in distant objects.
+BECE|Cultural & Creative Arts|Visual Arts|Carving in wood, ivory, or stone is|Sculpture|Drawing|Painting|Printing|A|Carving is a sculptural technique involving removing material from wood, ivory, or stone.
+BECE|Cultural & Creative Arts|Visual Arts|The colour property that describes how pure or intense a colour is|Intensity|Hue|Value|Shade|A|Intensity describes how pure or intense a colour appears.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Balance|Contrast|Emphasis|All of the above|D|All of the listed items are Seven Principles of Art.
+BECE|Cultural & Creative Arts|Visual Arts|Aina Onabolu is regarded as|The father of Nigerian modern art|The first Nigerian to paint|A pioneer of Uli|A founder of Nsukka|A|Aina Onabolu is regarded as the father of Nigerian modern art.
+BECE|Cultural & Creative Arts|Visual Arts|Tertiary colours are made by mixing|A primary and a secondary colour|Two primary colours|Two secondary colours|A primary and black|A|Tertiary colours are made by mixing a primary colour with a secondary colour.
+BECE|Cultural & Creative Arts|Visual Arts|Relief carving where the design projects from a flat surface|Bas-relief|Intaglio|Freestanding|In-the-round|A|Bas-relief (or low relief) carving has a design that projects slightly from a flat background.
+BECE|Cultural & Creative Arts|Visual Arts|Indigo dyeing is a traditional|Nigerian textile technique|Indian painting style|Chinese carving|European weaving|A|Indigo dyeing is a traditional Nigerian textile technique producing blue fabrics.
+BECE|Cultural & Creative Arts|Visual Arts|The vanishing point in one-point perspective is|Directly opposite the viewer|At the horizon's centre|Anywhere on the line|Depends on the scale|A|In one-point perspective, the vanishing point is directly opposite the viewer's eye.
+BECE|Cultural & Creative Arts|Visual Arts|Embroidery stitches create|Decorative patterns|Writing|Numbers|Mathematical shapes|A|Embroidery stitches create decorative patterns on fabric.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that is three-dimensional|Form|Shape|Line|Colour|A|Form is the three-dimensional element of art.
+BECE|Cultural & Creative Arts|Visual Arts|A sculpture that stands alone, not attached to a base|Freestanding|Relief|Statue|Monument|A|A freestanding sculpture is not attached to any base or wall.
+BECE|Cultural & Creative Arts|Visual Arts|Patterns in Adire are created using|Starch|Wax|Tie|All of the above|A|Starch resist is the primary method for creating Adire Eleko patterns.
+BECE|Cultural & Creative Arts|Visual Arts|A vanishing point is found on the|Horizon line|Ground line|Vanishing line|Eye level line|A|The vanishing point is found on the horizon line in linear perspective.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Elements of Art is|Colour|Motion|Pattern|Decoration|A|Colour is one of the seven elements of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading creates|Illusion of 3D form|Flat appearance|Two-dimensional look|No effect|A|Shading creates the illusion of three-dimensional form on a flat surface.
+BECE|Cultural & Creative Arts|Visual Arts|Ife art is known for|Naturalistic heads|Abstract forms|Geometric patterns|Symbolic marks|A|Ife art is known for naturalistic, idealized bronze heads.
+BECE|Cultural & Creative Arts|Visual Arts|The principle that refers to the lightness or darkness of a colour|Value|Intensity|Hue|Tint|A|Value refers to the lightness or darkness of a colour.
+BECE|Cultural & Creative Arts|Visual Arts|Printmaking using a mesh screen is|Screenprint|Engraving|Etching|Lithography|A|Screenprint (or silkscreen) uses a mesh screen to transfer ink.
+BECE|Cultural & Creative Arts|Visual Arts|The art of arranging elements to create a sense of stability|Balance|Movement|Pattern|Proportion|A|Balance refers to the arrangement of elements to create a sense of stability.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian modern artist known for 'Uli' reinterpretation|Chinwe Chukwuogo-Roy|Bruce Onobrakpeya|Yusuf Grillo|Akinola Lasekan|A|Chinwe Chukwuogo-Roy is known for reinterpreting traditional Uli motifs in modern compositions.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with circular motions creates|Smooth gradients|Fine lines|Sharp textures|Flat areas|A|Shading with circular motions (scumbling) creates smooth gradient effects.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that has length and width but no depth|Shape|Form|Line|Space|A|Shape is the element of art that has length and width but no depth.
+BECE|Cultural & Creative Arts|Visual Arts|A position paper on what makes art ' Nigerian'|Cultural content|Foreign influence|Western style|Abstract only|A|What makes art Nigerian is primarily its cultural content and themes.
+BECE|Cultural & Creative Arts|Visual Arts|The process of adding detail and tone to a drawing|Shading|Outlining|Erasing|Colouring|A|Shading is the process of adding tone and three-dimensional form to a drawing.
+BECE|Cultural & Creative Arts|Visual Arts|Colour harmony is achieved when colours|Work well together|Clash violently|Are all the same|Are all complementary|A|Colour harmony is achieved when colours work well together in a composition.
+BECE|Cultural & Creative Arts|Visual Arts|Iris carving is done on|Eggshells|Gourds|Wood|Stone|A|Iris carving (or gourd carving) is traditionally done on dried gourds.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Emphasis|Line|Shape|Colour|A|Emphasis is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|A form of body adornment|Beadwork|Painting|Carving|Weaving|A|Beadwork is a form of body adornment using small decorative beads.
+BECE|Cultural & Creative Arts|Visual Arts|Shading technique that uses small dots|Stippling|Hatching|Cross-hatching|Blending|A|Stippling uses small dots to create shading and tonal effects.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that refers to areas between and around objects|Space|Line|Shape|Form|A|Space refers to the areas between and around objects in a composition.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian ethnic group known for tie-and-dye|Yoruba|Ibo|Hausa|Tiv|A|The Yoruba people are known for tie-and-dye textile traditions like Adire.
+BECE|Cultural & Creative Arts|Visual Arts|The principle that deals with the size relationship between elements|Proportion|Scale|Balance|Rhythm|A|Proportion deals with the size relationship between elements in a composition.
+BECE|Cultural & Creative Arts|Visual Arts|Relief sculpture attached to a flat surface|Wall relief|Freestanding|In-the-round|Mobile|A|Wall relief sculpture is attached to a flat surface such as a wall.
+BECE|Cultural & Creative Arts|Visual Arts|Ainka Onabolu's contribution was|Introducing formal art education|Uli revival|Bronze casting|Adire design|A|Aina Onabolu introduced formal art education in Nigerian schools.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that follows the form's contour|Contour shading|Cross-hatching|Stippling|Blending|A|Contour shading follows the outline or contour of the form being drawn.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that is two-dimensional|Shape|Form|Line|Space|A|Shape is the two-dimensional element of art.
+BECE|Cultural & Creative Arts|Visual Arts|Nigerian traditional beads are made from|Coral, glass, and stone|Shell only|Metal only|Wood only|A|Traditional Nigerian beads are made from coral, glass, and stone materials.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Elements of Art is|Line|Motion|Energy|Sound|A|Line is one of the seven elements of art.
+BECE|Cultural & Creative Arts|Visual Arts|A drawing technique that shows shortest path between two points|Line|Circle|Curve|Angle|A|A line is a drawing technique that shows the shortest path between two points.
+BECE|Cultural & Creative Arts|Visual Arts|The principle of art that creates unity through repetition|Pattern|Balance|Emphasis|Contrast|A|Pattern creates unity through repetition of elements.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian artist famous for mask designs|Bruce Onobrakpeya|Aina Onabolu|Yusuf Grillo|Ben Enwonu|A|Bruce Onobrakpeya is famous for his mask designs and printmaking.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with parallel lines creates|Linear tonal effect|Gradient|Circular|Radial|A|Shading with parallel lines creates a linear tonal effect.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having three dimensions|Form|Shape|Line|Colour|A|Form is the element of art having three dimensions (height, width, depth).
+BECE|Cultural & Creative Arts|Visual Arts|Adire patterns often symbolize|Proverbs|Status|Occasion|All of the above|D|Adire patterns can symbolize proverbs, social status, and occasion.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Contrast|Line|Shape|Colour|A|Contrast is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|A shadow on the side of an object indicates|Light source direction|Object weight|Surface texture|Background colour|A|A shadow on the side indicates the direction of the light source.
+BECE|Cultural & Creative Arts|Visual Arts|The process of creating multiple copies|Printmaking|Drawing|Painting|Sculpture|A|Printmaking is the process of creating multiple copies of an image.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that describes how light or dark it is|Value|Hue|Tint|Shade|A|Value describes how light or dark a colour or area is.
+BECE|Cultural & Creative Arts|Visual Arts|A bronze casting technique where wax is|Lost-wax|Sand-cast|Investment|Die-cast|A|The lost-wax (cire perdue) technique is used for detailed bronze castings.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional fabric|Adire|Kente|Aso-oke|All of the above|D|Adire, Kente, and Aso-oke are all Nigerian traditional fabrics.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Elements of Art is|Shape|Motion|Energy|Sound|A|Shape is one of the seven elements of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that creates soft, gradual transitions|Blending|Hatching|Cross-hatching|Stippling|A|Blending creates soft, gradual transitions between tonal areas.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian carving tradition|Ife bronze|Benin brass|Nok terracotta|All of the above|D|All listed are Nigerian traditional carving/sculpture traditions.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that is two-dimensional having length and width|Shape|Form|Line|Space|A|Shape is the element of art that is two-dimensional having length and width.
+BECE|Cultural & Creative Arts|Visual Arts|Pattern created by repeating motifs|Design|Texture|Colour|Form|A|Design is a pattern created by repeating motifs or elements.
+BECE|Cultural & Creative Arts|Visual Arts|Shading technique using intersecting lines|Cross-hatching|Hatching|Stippling|Blending|A|Cross-hatching uses intersecting lines to create shading.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having three dimensions|Form|Shape|Line|Colour|A|Form is the element of art having three dimensions.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian textile decorated with patterns|Adire|Kente|Aso-oke|Batik|A|Adire is a Nigerian textile decorated with resist-dyed patterns.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Balance|Line|Shape|Colour|A|Balance is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|A shadow underneath an object shows|Where light is coming from|Object size|Object weight|Surface material|A|A shadow underneath shows where the light source is positioned.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art referring to lightness/darkness of colour|Value|Intensity|Hue|Tint|A|Value is the element referring to lightness or darkness of colour.
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed cloth made in Nigeria|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed cloth made in Nigeria using starch or wax.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Elements of Art is|Form|Motion|Energy|Sound|A|Form is one of the seven elements of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that uses only vertical lines|Hatching|Cross-hatching|Stippling|Blending|A|Hatching uses only vertical (or parallel) lines for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian mask used in masquerade|Yoruba|Ibo|Hausa|All of the above|D|Masquerade masks are used across many Nigerian ethnic groups.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that is three-dimensional and has volume|Form|Shape|Line|Colour|A|Form is the three-dimensional element of art with volume.
+BECE|Cultural & Creative Arts|Visual Arts|A craft involving interlacing threads|Weaving|Embroidery|Printmaking|Beadwork|A|Weaving is a craft involving the interlacing of threads.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Emphasis|Line|Shape|Colour|A|Emphasis is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with short, rapid strokes|Stippling|Hatching|Cross-hatching|Blending|A|Stippling uses short, rapid strokes (dots) for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art form involving wall paintings|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form involving wall paintings with black patterns.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having length and width but no depth|Shape|Form|Line|Space|A|Shape is the element having length and width but no depth.
+BECE|Cultural & Creative Arts|Visual Arts|A pattern of intersecting lines in shading|Cross-hatching|Hatching|Stippling|Blending|A|Cross-hatching is a pattern of intersecting lines used in shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional fabric made with resist-dye|Adire|Kente|Aso-oke|Batik|A|Adire is a Nigerian traditional fabric made with resist-dye techniques.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Elements of Art is|Colour|Motion|Energy|Sound|A|Colour is one of the seven elements of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading technique that uses only one set of parallel lines|Hatching|Cross-hatching|Stippling|Blending|A|Hatching uses only one set of parallel lines for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian beadwork material|Coral|Glass|Stone|All of the above|D|Traditional Nigerian beadwork uses coral, glass, and stone.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Contrast|Line|Shape|Size|A|Contrast is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that creates radial symmetry|Radial shading|Linear|Circular|Blended|A|Radial shading creates effects emanating from a central point.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional wall art|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional wall art using linear black patterns.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having length and width but no depth|Shape|Form|Line|Space|A|Shape has length and width but no depth.
+BECE|Cultural & Creative Arts|Visual Arts|A craft involving needle and thread|Embroidery|Weaving|Printmaking|Beadwork|A|Embroidery is a craft involving needle and thread.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Pattern|Line|Shape|Colour|A|Pattern is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that gradually lightens to dark|Graded wash|Hatching|Cross-hatching|Stippling|A|Graded wash creates gradual transitions from light to dark.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian masquerade mask type|Gele|Epa|Sango|Ogbom|A|Epa masks are Nigerian traditional masquerade masks, particularly Yoruba.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that describes lightness or darkness|Value|Hue|Tint|Shade|A|Value describes the lightness or darkness of a colour.
+BECE|Cultural & Creative Arts|Visual Arts|A decorative fabric from West Africa|Adire|Kente|Aso-oke|All of the above|D|Adire, Kente, and Aso-oke are all West African decorative fabrics.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Elements of Art is|Line|Motion|Energy|Sound|A|Line is one of the seven elements of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with a blending stump creates|Smooth transitions|Sharp lines|Flat areas|Circular|A|Blending with a stump creates smooth tonal transitions.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that is two-dimensional|Shape|Form|Line|Space|A|Shape is the two-dimensional element of art.
+BECE|Cultural & Creative Arts|Visual Arts|A pattern created by repeating elements|Design|Texture|Colour|Form|A|Design is a pattern created by repeating elements.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with diagonal lines|Cross-hatching|Hatching|Stippling|Blending|A|Cross-hatching uses diagonal intersecting lines for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian fabric with symbolic patterns|Adire|Kente|Aso-oke|Batik|A|Adire has symbolic patterns from Yoruba culture.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Elements of Art is|Form|Motion|Energy|Sound|A|Form is one of the seven elements of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading technique using only horizontal lines|Hatching|Cross-hatching|Stippling|Blending|A|Hatching can use only horizontal parallel lines.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional craft|Pottery|Weaving|Carving|All of the above|D|Pottery, weaving, and carving are all Nigerian traditional crafts.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that is three-dimensional with volume|Form|Shape|Line|Colour|A|Form is the three-dimensional element with volume.
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed Nigerian textile|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed Nigerian textile.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Emphasis|Line|Shape|Colour|A|Emphasis is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that creates depth through value gradation|Value shading|Hatching|Cross-hatching|Stippling|A|Value shading creates depth through gradations from light to dark.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art form|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form involving wall paintings.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having length and width|Shape|Form|Line|Space|A|Shape has length and width.
+BECE|Cultural & Creative Arts|Visual Arts|A craft using beads on fabric|Beadwork|Embroidery|Weaving|Printmaking|A|Beadwork is a craft using beads for decoration on fabric or clothing.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Pattern|Line|Shape|Colour|A|Pattern is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with a tortillon creates|Smooth gradations|Sharp lines|Flat areas|Circular|A|A tortillon creates smooth gradations in shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form with linear patterns.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that has length and width|Shape|Form|Line|Space|A|Shape has length and width.
+BECE|Cultural & Creative Arts|Visual Arts|A decorative craft using thread|Embroidery|Weaving|Printmaking|Beadwork|A|Embroidery is a decorative craft using thread and needle.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Contrast|Line|Shape|Size|A|Contrast is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that uses only circular strokes|Stippling|Hatching|Cross-hatching|Blending|A|Stippling uses only circular strokes (dots) for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian masquerade|Gele|Epa|Sango|Ogbom|A|Epa is a type of Nigerian masquerade mask, particularly Yoruba.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having three dimensions|Form|Shape|Line|Colour|A|Form has three dimensions (height, width, depth).
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed cloth|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed cloth using starch or wax resist.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Balance|Line|Shape|Colour|A|Balance is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that creates soft edges|Blending|Hatching|Cross-hatching|Stippling|A|Blending creates soft, gradual edges between tones.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional wall painting|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional wall painting with linear black patterns.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having length and width but no depth|Shape|Form|Line|Space|A|Shape is the element having length and width but no depth.
+BECE|Cultural & Creative Arts|Visual Arts|A craft involving interlacing threads on a loom|Weaving|Embroidery|Printmaking|Beadwork|A|Weaving is a craft involving interlacing threads on a loom.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Pattern|Line|Shape|Colour|A|Pattern is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that uses only vertical lines|Hatching|Cross-hatching|Stippling|Blending|A|Hatching uses only vertical parallel lines.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional fabric|Adire|Kente|Aso-oke|Batik|A|Adire is a Nigerian traditional fabric using resist-dye.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that is two-dimensional|Shape|Form|Line|Space|A|Shape is the two-dimensional element of art.
+BECE|Cultural & Creative Arts|Visual Arts|A pattern of repeating shapes or motifs|Design|Texture|Colour|Form|A|Design is a pattern of repeating shapes or motifs.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with a blending stump creates|Smooth transitions|Sharp lines|Flat areas|Circular|A|Blending with a stump creates smooth tonal transitions.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art form|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form with wall paintings.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that is two-dimensional having length and width|Shape|Form|Line|Colour|A|Shape is the two-dimensional element having length and width.
+BECE|Cultural & Creative Arts|Visual Arts|A craft using needle and thread|Embroidery|Weaving|Printmaking|Beadwork|A|Embroidery is a craft using needle and thread.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Contrast|Line|Shape|Size|A|Contrast is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that uses only circular dots|Stippling|Hatching|Cross-hatching|Blending|A|Stippling uses only circular dots for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional mask|Gele|Epa|Sango|Ogbom|A|Epa is a Nigerian traditional masquerade mask.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having three dimensions|Form|Shape|Line|Colour|A|Form is the element having three dimensions.
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed cloth made in West Africa|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed cloth made in West Africa.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Emphasis|Line|Shape|Colour|A|Emphasis is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading technique using only one direction|Hatching|Cross-hatching|Stippling|Blending|A|Hatching uses only one direction (e.g. vertical or horizontal) for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form with linear wall patterns.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having three dimensions and volume|Form|Shape|Line|Colour|A|Form is the element having three dimensions and volume.
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed Nigerian fabric|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed Nigerian fabric.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Balance|Line|Shape|Colour|A|Balance is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that gradually changes from light to dark|Graded|Hatching|Cross-hatching|Stippling|A|Graded shading gradually changes from light to dark.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional wall art|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional wall art.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having length and width|Shape|Form|Line|Space|A|Shape has length and width.
+BECE|Cultural & Creative Arts|Visual Arts|A decorative craft using beads|Beadwork|Embroidery|Weaving|Printmaking|A|Beadwork is a decorative craft using beads.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Pattern|Line|Shape|Colour|A|Pattern is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with diagonal parallel lines|Cross-hatching|Hatching|Stippling|Blending|A|Cross-hatching uses diagonal parallel lines for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art form|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form involving wall paintings.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having three dimensions|Form|Shape|Line|Colour|A|Form is the element having three dimensions.
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed cloth|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed cloth.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Emphasis|Line|Shape|Colour|A|Emphasis is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with crosshatches creates|Grid-like tonal effect|Sharp lines|Flat|Circular|A|Cross-hatching creates a grid-like or crossed pattern for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form with linear patterns.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art that has three dimensions and volume|Form|Shape|Line|Colour|A|Form is the element having three dimensions and volume.
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed Nigerian textile|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed Nigerian textile.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Balance|Line|Shape|Colour|A|Balance is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that uses only horizontal lines|Hatching|Cross-hatching|Stippling|Blending|A|Hatching can use only horizontal parallel lines.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art form|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form with wall paintings.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having length and width|Shape|Form|Line|Space|A|Shape has length and width.
+BECE|Cultural & Creative Arts|Visual Arts|A craft using beads on fabric or clothing|Beadwork|Embroidery|Weaving|Printmaking|A|Beadwork is a craft using beads on fabric or clothing.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Pattern|Line|Shape|Colour|A|Pattern is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with diagonal lines creates|Cross-hatched effect|Sharp lines|Flat|Circular|A|Shading with diagonal lines creates a cross-hatched effect.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art form|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form involving wall paintings.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having three dimensions and volume|Form|Shape|Line|Colour|A|Form has three dimensions and volume.
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed Nigerian fabric|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed Nigerian fabric.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Balance|Line|Shape|Colour|A|Balance is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that gradually changes from light to dark|Graded|Hatching|Cross-hatching|Stippling|A|Graded shading gradually changes from light to dark.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional wall art|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional wall art.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having length and width|Shape|Form|Line|Space|A|Shape has length and width.
+BECE|Cultural & Creative Arts|Visual Arts|A decorative craft using beads|Beadwork|Embroidery|Weaving|Printmaking|A|Beadwork is a decorative craft using beads.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Pattern|Line|Shape|Colour|A|Pattern is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with diagonal parallel lines|Cross-hatching|Hatching|Stippling|Blending|A|Cross-hatching uses diagonal parallel lines for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art form|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form with wall paintings.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having three dimensions and volume|Form|Shape|Line|Colour|A|Form is the element having three dimensions and volume.
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed Nigerian fabric|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed Nigerian fabric.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Balance|Line|Shape|Colour|A|Balance is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading that gradually changes from light to dark|Graded|Hatching|Cross-hatching|Stippling|A|Graded shading gradually changes from light to dark.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional wall art|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional wall art.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having length and width|Shape|Form|Line|Space|A|Shape has length and width.
+BECE|Cultural & Creative Arts|Visual Arts|A decorative craft using beads|Beadwork|Embroidery|Weaving|Printmaking|A|Beadwork is a decorative craft using beads.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Pattern|Line|Shape|Colour|A|Pattern is one of the seven principles of art.
+BECE|Cultural & Creative Arts|Visual Arts|Shading with diagonal parallel lines|Cross-hatching|Hatching|Stippling|Blending|A|Cross-hatching uses diagonal parallel lines for shading.
+BECE|Cultural & Creative Arts|Visual Arts|A Nigerian traditional art form|Uli|Adire|Indigo|Nok|A|Uli is a Nigerian traditional art form with wall paintings.
+BECE|Cultural & Creative Arts|Visual Arts|The element of art having three dimensions and volume|Form|Shape|Line|Colour|A|Form is the element having three dimensions and volume.
+BECE|Cultural & Creative Arts|Visual Arts|A resist-dyed Nigerian fabric|Adire|Batik|Kente|Aso-oke|A|Adire is a resist-dyed Nigerian fabric.
+BECE|Cultural & Creative Arts|Visual Arts|One of the Seven Principles of Art is|Balance|Line|Shape|Colour|A|Balance is one of the seven principles of art.

@@ -1,0 +1,231 @@
+# -*- coding: utf-8 -*-
+"""English Language concept-seed banks.
+
+Each bank holds 40 concept seeds:
+    (english_label, correct_answer, [d1, d2, d3], explanation)
+
+generate_english_batches.py cycles these through 7 template wordings to
+produce 250 unique stems per topic.
+"""
+
+# ---------------------------------------------------------------------------
+# Grammar  (40 seeds)
+# ---------------------------------------------------------------------------
+GRAMMAR_SEEDS = [
+    ("article before 'honest'", "an", ["a", "the", "no article"], "Words starting with a vowel sound take 'an'; 'honest' begins with an /ɒ/ sound."),
+    ("type of 'run' in 'I ran fast'", "verb", ["noun", "adverb", "adjective"], "'Ran' shows an action, so it is a verb."),
+    ("plural of 'child'", "children", ["childs", "childes", "childrens"], "Irregular plural: child becomes 'children'."),
+    ("past tense of 'go'", "went", ["goed", "gone", "going"], "The irregular past tense of 'go' is 'went'."),
+    ("singular of 'men'", "man", ["mens", "men's", "manes"], "'Men' is the irregular plural of 'man'."),
+    ("correct sentence", "She goes to school", ["She go to school", "She going to school", "She gone to school"], "Third-person singular present takes 'goes'."),
+    ("plural of 'mouse'", "mice", ["mouses", "mouse", "mices"], "Irregular plural: mouse becomes 'mice'."),
+    ("pronoun replacing 'the boy'", "he", ["she", "they", "it"], "'The boy' is masculine singular, so 'he' replaces it."),
+    ("comparative of 'good'", "better", ["gooder", "more good", "best"], "'Good' is irregular; its comparative is 'better'."),
+    ("superlative of 'tall'", "tallest", ["more tall", "taller", "most tall"], "Two-syllable adjectives usually take '-est'."),
+    ("comparative of 'big'", "bigger", ["biggest", "more big", "biger"], "One-syllable adjectives take '-er'."),
+    ("superlative of 'beautiful'", "most beautiful", ["beautifullest", "more beautiful", "beautifuler"], "Long adjectives take 'most' + adjective."),
+    ("preposition in 'behind the house'", "behind", ["house", "the", "a"], "'Behind' shows position, so it is the preposition."),
+    ("correct use of apostrophe", "the dog's tail", ["the dogs tail", "the dog's tails", "the dogs' tail"], "Singular possessive: dog + 's."),
+    ("adverb describing 'slowly'", "slowly", ["slow", "slower", "slowest"], "Adverbs usually end in '-ly'."),
+    ("conjunction joining 'bread and butter'", "and", ["but", "or", "so"], "'And' joins similar items together."),
+    ("type of 'quickly'", "adverb", ["adjective", "verb", "noun"], "'Quickly' modifies a verb, so it is an adverb."),
+    ("type of 'happy'", "adjective", ["adverb", "noun", "verb"], "'Happy' describes a noun, so it is an adjective."),
+    ("type of 'dog'", "noun", ["verb", "adjective", "adverb"], "'Dog' names a thing, so it is a noun."),
+    ("plural of 'box'", "boxes", ["boxs", "boxes'", "boxies"], "Words ending in -x take '-es'."),
+    ("correct spelling", "friend", ["freind", "frend", "frined"], "'Friend' is spelled f-r-i-e-n-d."),
+    ("correct spelling", "beautiful", ["beutiful", "beautifull", "beutefull"], "'Beautiful' is spelled b-e-a-u-t-i-f-u-l."),
+    ("past tense of 'eat'", "ate", ["eated", "eaten", "eating"], "Irregular past tense: eat becomes 'ate'."),
+    ("past tense of 'write'", "wrote", ["writed", "written", "writing"], "Irregular past tense: write becomes 'wrote'."),
+    ("past tense of 'speak'", "spoke", ["spaked", "spoken", "speaking"], "Irregular past tense: speak becomes 'spoke'."),
+    ("past tense of 'drive'", "drove", ["droved", "driven", "driving"], "Irregular past tense: drive becomes 'drove'."),
+    ("past tense of 'fly'", "flew", ["flied", "flown", "flying"], "Irregular past tense: fly becomes 'flew'."),
+    ("past tense of 'swim'", "swam", ["swimed", "swimmed", "swimming"], "Irregular past tense: swim becomes 'swam'."),
+    ("past tense of 'sleep'", "slept", ["slepted", "slepting", "sleeped"], "Irregular past tense: sleep becomes 'slept'."),
+    ("subject of 'The cat sleeps on the mat'", "the cat", ["sleeps", "the mat", "on the mat"], "The subject performs the action: 'the cat'."),
+    ("object of 'She bought a book'", "a book", ["she", "bought", "her"], "The object receives the action: 'a book'."),
+    ("correct punctuation", "Where are you?", ["Where are you", "Where are you!", "Where you are?"], "Questions end with a question mark; sentences begin with capitals."),
+    ("type of 'they'", "pronoun", ["noun", "verb", "adverb"], "'They' replaces a noun, so it is a pronoun."),
+    ("type of 'is'", "verb", ["noun", "adverb", "adjective"], "'Is' is a form of the verb 'to be'."),
+    ("plural of 'knife'", "knives", ["knifes", "knifes'", "knife's"], "Words ending in -fe take '-ves'."),
+    ("comparative of 'bad'", "worse", ["badder", "worst", "more bad"], "'Bad' is irregular; its comparative is 'worse'."),
+    ("superlative of 'bad'", "worst", ["worsest", "badder", "most bad"], "'Bad' is irregular; its superlative is 'worst'."),
+    ("comparative of 'little'", "less", ["littler", "least", "more little"], "'Little' is irregular; its comparative is 'less'."),
+    ("relative pronoun for a person", "who", ["which", "that", "where"], "'Who' refers to people in a relative clause."),
+    ("correct form: 'one of the ___ boys'", "best", ["better", "good", "goods"], "After 'one of the', use the superlative."),
+]
+
+GRAMMAR_TEMPLATES = [
+    "Which of the following is correct: {q}?",
+    "Complete: {q}",
+    "Choose the right answer for: {q}",
+    "What is the correct option for {q}?",
+    "Identify the correct choice: {q}",
+    "Pick the right one for: {q}",
+    "Select the answer that matches {q}",
+]
+
+# ---------------------------------------------------------------------------
+# Comprehension & Vocabulary  (40 seeds)
+# ---------------------------------------------------------------------------
+VOCAB_SEEDS = [
+    ("meaning of 'abundant'", "plenty", ["scarce", "empty", "rare"], "Abundant means existing in large quantities."),
+    ("meaning of 'diligent'", "hard-working", ["lazy", "careless", "slow"], "A diligent person works carefully and steadily."),
+    ("meaning of 'generous'", "giving", ["stingy", "mean", "poor"], "Generous means willingly giving to others."),
+    ("meaning of 'honest'", "truthful", ["dishonest", "clever", "rich"], "Honest means telling the truth."),
+    ("meaning of 'modest'", "not proud", ["arrogant", "loud", "greedy"], "Modest means not thinking too highly of yourself."),
+    ("meaning of 'patient'", "calm endurance", ["angry", "quick", "noisy"], "Patient means able to bear delay calmly."),
+    ("meaning of 'reluctant'", "unwilling", ["eager", "glad", "ready"], "Reluctant means unwilling and hesitant."),
+    ("meaning of 'shrewd'", "clever", ["foolish", "stupid", "kind"], "Shrewd means having quick judgement."),
+    ("meaning of 'tidy'", "neat", ["messy", "dirty", "crowded"], "Tidy means neat and orderly."),
+    ("meaning of 'valuable'", "worthwhile", ["worthless", "cheap", "useless"], "Valuable means worth having or using."),
+    ("antonym of 'ancient'", "modern", ["old", "antique", "aged"], "Ancient means very old; the opposite is modern."),
+    ("antonym of 'brave'", "fearful", ["valiant", "daring", "bold"], "Brave means without fear; the opposite is fearful."),
+    ("antonym of 'clean'", "dirty", ["fresh", "spotless", "pure"], "The opposite of clean is dirty."),
+    ("antonym of 'cheap'", "expensive", ["inexpensive", "low", "penny"], "The opposite of cheap is expensive."),
+    ("antonym of 'failure'", "success", ["defeat", "loss", "mistake"], "The opposite of failure is success."),
+    ("antonym of 'generous'", "stingy", ["kind", "giving", "charitable"], "The opposite of generous is stingy."),
+    ("antonym of 'happy'", "sad", ["glad", "joyful", "cheerful"], "The opposite of happy is sad."),
+    ("antonym of 'narrow'", "wide", ["slim", "thin", "small"], "The opposite of narrow is wide."),
+    ("antonym of 'polite'", "rude", ["courteous", "mannerly", "respectful"], "The opposite of polite is rude."),
+    ("antonym of 'quiet'", "noisy", ["silent", "hush", "still"], "The opposite of quiet is noisy."),
+    ("antonym of 'slow'", "fast", ["sluggish", "leisurely", "slower"], "The opposite of slow is fast."),
+    ("synonym of 'big'", "large", ["small", "tiny", "little"], "Large means big in size."),
+    ("synonym of 'bright'", "intelligent", ["dull", "dark", "shy"], "Bright can mean clever and quick to learn."),
+    ("synonym of 'brave'", "valiant", ["cowardly", "timid", "afraid"], "Valiant means brave and courageous."),
+    ("synonym of 'calm'", "peaceful", ["angry", "excited", "restless"], "Peaceful means calm and quiet."),
+    ("synonym of 'courageous'", "brave", ["scared", "fearful", "timid"], "Courageous means brave."),
+    ("synonym of 'delicious'", "tasty", ["bitter", "sour", "bland"], "Tasty means very good to taste."),
+    ("synonym of 'enormous'", "huge", ["tiny", "small", "mini"], "Huge means very large, like enormous."),
+    ("synonym of 'famous'", "well-known", ["unknown", "new", "silent"], "Well-known means famous."),
+    ("synonym of 'happy'", "joyful", ["sad", "miserable", "gloomy"], "Joyful means very happy."),
+    ("synonym of 'kind'", "gentle-hearted", ["cruel", "mean", "harsh"], "Kind means having a gentle, caring nature."),
+    ("synonym of 'loud'", "noisy", ["silent", "quiet", "soft"], "Noisy means making a lot of sound."),
+    ("synonym of 'proud'", "self-important", ["modest", "humble", "shy"], "Proud can mean feeling very important."),
+    ("synonym of 'quick'", "rapid", ["slow", "sluggish", "lazy"], "Rapid means quick in speed."),
+    ("synonym of 'strong'", "powerful", ["weak", "frail", "feeble"], "Powerful means very strong."),
+    ("word for 'one who writes'", "author", ["reader", "poet", "editor"], "An author is a person who writes books."),
+    ("word for 'one who paints'", "artist", ["sculptor", "poet", "actor"], "An artist is a person who paints or draws."),
+    ("word for 'one who teaches'", "teacher", ["student", "headmaster", "guard"], "A teacher instructs learners."),
+    ("word for 'one who flies a plane'", "pilot", ["steward", "captain", "crew"], "A pilot controls an aircraft."),
+    ("word for 'one who drives a car'", "driver", ["passenger", "mechanic", "engineer"], "A driver operates a vehicle."),
+]
+
+VOCAB_TEMPLATES = [
+    "Which option gives {q}?",
+    "{q} — pick the correct one.",
+    "Choose the right answer: {q}",
+    "What is {q}?",
+    "Identify the correct choice for {q}",
+    "Select the option that answers {q}",
+    "Which one is {q}?",
+]
+
+# ---------------------------------------------------------------------------
+# Oral & Functional English  (40 seeds)
+# ---------------------------------------------------------------------------
+ORAL_SEEDS = [
+    ("the saying 'actions speak louder than words'", "deeds matter more", ["words are stronger", "speech is power", "silence is gold"], "The proverb says what you do proves your character more than what you say."),
+    ("the saying 'a friend in need is a friend indeed'", "true friends help in trouble", ["friends are rare", "avoid needy friends", "money makes friends"], "A real friend stands by you when you are in trouble."),
+    ("the saying 'don't count your chickens before they hatch'", "don't assume success early", ["count carefully", "chickens are valuable", "hatch all eggs"], "It warns against planning on luck before it happens."),
+    ("the saying 'every cloud has a silver lining'", "hope in bad times", ["clouds are pretty", "it will always rain", "hopeless situations"], "Even bad situations have a good side."),
+    ("the saying 'birds of a feather flock together'", "like people associate", ["birds travel in flocks", "feathers are soft", "flying is fun"], "Similar people tend to keep company."),
+    ("the saying 'the early bird catches the worm'", "diligence pays", ["sleeping is good", "worms are tasty", "early is late"], "Starting early gives an advantage."),
+    ("the saying 'a watched pot never boils'", "time seems slow", ["pots are always full", "watching helps cooking", "boiling is quick"], "Time seems slow when you are expecting something."),
+    ("the saying 'all that glitters is not gold'", "appearance deceives", ["gold is shiny", "shiny things are gold", "never buy gold"], "Something attractive may not be valuable."),
+    ("the saying 'don't put all your eggs in one basket'", "spread your risks", ["eggs are fragile", "baskets hold eggs", "gather more eggs"], "Don't depend on one single plan."),
+    ("the saying 'practice makes perfect'", "repetition improves skill", ["talent beats practice", "practice is tiring", "perfect is rare"], "Repeated effort leads to mastery."),
+    ("the saying 'a stitch in time saves nine'", "fix problems early", ["sewing saves cloth", "nine is lucky", "stitches are small"], "Small early action prevents big trouble."),
+    ("the saying 'knowledge is power'", "learning gives strength", ["power is money", "silence is knowledge", "books are heavy"], "Knowing things gives you control and advantage."),
+    ("the saying 'rome wasn't built in a day'", "great things take time", ["rome falls fast", "speed builds cities", "rushing works"], "Important work cannot be rushed."),
+    ("the saying 'the end justifies the means'", "good results excuse methods", ["results don't matter", "means are most important", "the end is the same"], "Some say a good outcome makes the way acceptable."),
+    ("the saying 'time is money'", "time is precious", ["money is time", "time can be bought", "time flows fast"], "Wasting time is wasting a valuable resource."),
+    ("the saying 'unity is strength'", "togetherness gives power", ["division is power", "strength is alone", "unity is weak"], "Working together makes a group strong."),
+    ("the saying 'the more the merrier'", "more people make it fun", ["less is more", "crowds are bad", "merriest is alone"], "Enjoyment grows with more people."),
+    ("the saying 'what goes up must come down'", "fortune changes", ["things stay up", "gravity is gone", "never fall"], "Success and luck do not last forever."),
+    ("the saying 'a rolling stone gathers no moss'", "movement prevents stagnation", ["stones roll far", "moss is dirty", "stay in one place"], "Constant activity keeps life fresh; idle people gain nothing."),
+    ("the saying 'the last shall be first'", "rank can reverse", ["the last stays last", "first is always best", "order is fixed"], "Those low now may rise above others."),
+    ("the greeting at morning", "good morning", ["good night", "good evening", "good afternoon"], "Morning hours take 'good morning'."),
+    ("the greeting at noon", "good afternoon", ["good morning", "good night", "good afternoon sir"], "Noon and early afternoon use 'good afternoon'."),
+    ("the greeting at evening", "good evening", ["good morning", "good afternoon", "good night sir"], "Evening hours use 'good evening'."),
+    ("the farewell at night", "good night", ["good morning", "good day", "good afternoon"], "Parting at night is 'good night'."),
+    ("the phrase when sneezing", "bless you", ["thank you", "sorry", "excuse me"], "The traditional response to a sneeze is 'bless you'."),
+    ("the apology phrase", "I am sorry", ["thank you", "goodbye", "welcome"], "'I am sorry' expresses regret."),
+    ("the reply to thanks", "you are welcome", ["please", "sorry", "goodbye"], "Replying to thanks uses 'you are welcome'."),
+    ("the polite request phrase", "may I", ["must you", "can we", "will I"], "Polite requests use 'may I'."),
+    ("the phrase to ask permission", "could I", ["I will", "I must", "I am"], "Polite permission uses 'could I'."),
+    ("the expression of surprise", "how amazing", ["so boring", "how dull", "what a mess"], "Surprise is shown with 'how amazing'."),
+    ("the expression of agreement", "indeed", ["absolutely not", "no way", "I disagree"], "'Indeed' confirms agreement."),
+    ("the expression of refusal", "no, thank you", ["yes please", "I agree", "of course"], "Polite refusal is 'no, thank you'."),
+    ("the expression of invitation", "would you like to join us?", ["I forbid you", "you must not", "leave now"], "Polite invites are phrased with 'would you like to'."),
+    ("the phrase for condolences", "I am so sorry for your loss", ["happy birthday", "well done", "congratulations"], "Condolences express sympathy for a death."),
+    ("the phrase for a birthday", "happy birthday", ["condolences", "get well soon", "congratulations"], "Birthdays take 'happy birthday'."),
+    ("the phrase for a sick friend", "get well soon", ["happy birthday", "congratulations", "good luck"], "For illness we say 'get well soon'."),
+    ("the phrase after a win", "well done", ["so sorry", "get well", "goodbye"], "Praise for a win is 'well done'."),
+    ("the phrase before a journey", "safe journey", ["happy birthday", "condolences", "welcome"], "Wishing a traveller well uses 'safe journey'."),
+    ("the phrase on arrival", "welcome", ["goodbye", "safe journey", "get well"], "Greeting a new arrival uses 'welcome'."),
+]
+
+ORAL_TEMPLATES = [
+    "What is the meaning of {q}?",
+    "{q} — what does it mean?",
+    "Choose the right meaning of {q}",
+    "Which option explains {q}?",
+    "Identify what {q} means",
+    "Select the correct interpretation of {q}",
+    "What does {q} convey?",
+]
+
+# ---------------------------------------------------------------------------
+# Literature & Poetry  (40 seeds)
+# ---------------------------------------------------------------------------
+LIT_SEEDS = [
+    ("poetry term for the rhyme at line ends", "end rhyme", ["internal", "slant", "alliteration"], "Rhyming words at the ends of lines is called end rhyme."),
+    ("poetry term for repeated sounds", "alliteration", ["assonance", "rhyme", "meter"], "Alliteration repeats initial consonant sounds."),
+    ("poetry term for repeated vowel sounds", "assonance", ["alliteration", "consonance", "rhyme"], "Assonance repeats vowel sounds within words."),
+    ("poetry term for a poem's rhythm", "meter", ["rhyme", "stanza", "couplet"], "Meter is the pattern of stressed and unstressed beats."),
+    ("poetry term for a group of lines", "stanza", ["verse", "meter", "couplet"], "A stanza is a grouped set of poem lines, like a paragraph."),
+    ("poetry term for two rhyming lines", "couplet", ["quatrain", "octave", "sonnet"], "A couplet is a pair of rhyming lines."),
+    ("poetry term for four lines of a stanza", "quatrain", ["couplet", "octave", "sestet"], "A quatrain has four lines."),
+    ("poetry term for a 14-line poem", "sonnet", ["ode", "ballad", "haiku"], "The sonnet is a 14-line poem."),
+    ("poetry term for a short lyric poem", "ode", ["epic", "sonnet", "fable"], "An ode is a short poem praising a subject."),
+    ("poetry term for a narrative poem", "ballad", ["ode", "haiku", "fable"], "A ballad tells a story in verse, often sung."),
+    ("figure of speech: 'time flew'", "metaphor", ["simile", "personification", "hyperbole"], "Saying time 'flew' compares it to something else without 'like' or 'as'."),
+    ("figure of speech: 'the wind whispered'", "personification", ["metaphor", "simile", "onomatopoeia"], "Giving the wind a human action is personification."),
+    ("figure of speech: 'big as a mountain'", "simile", ["metaphor", "hyperbole", "irony"], "'As a mountain' compares with 'as'."),
+    ("figure of speech: 'a million times I told you'", "hyperbole", ["simile", "metaphor", "personification"], "Extreme exaggeration is hyperbole."),
+    ("figure of speech: words imitating sounds", "onomatopoeia", ["metaphor", "simile", "irony"], "Sounds like 'buzz' or 'splash' are onomatopoeia."),
+    ("figure of speech: saying the opposite", "irony", ["metaphor", "hyperbole", "rhyme"], "Saying the reverse of what is meant is irony."),
+    ("genre of 'Achebe's Things Fall Apart'", "novel", ["poem", "play", "fable"], "Things Fall Apart is a novel by Chinua Achebe."),
+    ("author of 'Things Fall Apart'", "Chinua Achebe", ["Wole Soyinka", "Nnamdi Azikiwe", "Chukwuemeka Odumeghu Ojukwu"], "Things Fall Apart was written by Chinua Achebe."),
+    ("author of 'The Lion and the Jewel'", "Wole Soyinka", ["Chinua Achebe", "Bukowski", "Tariq Ali"], "The Lion and the Jewel is by Wole Soyinka."),
+    ("Wole Soyinka's famous work", "The Trial of Bro. Jonathan", ["Things Fall Apart", "The Beautyful Ones Are Not Yet Born", "No Enemy Inside"], "Soyinka wrote The Trial of Brother Jonathan."),
+    ("genre of 'The Trial of Brother Jonathan'", "play", ["poem", "novel", "essay"], "The Trial of Brother Jonathan is a play."),
+    ("type of text telling a moral", "fable", ["novel", "poem", "drama"], "Fables are short stories that teach a lesson."),
+    ("fable character 'the tortoise'", "a slow but clever animal", ["a bird", "a fish", "a reptile that runs"], "In fables the tortoise is the slow but cunning animal."),
+    ("term for the moral of a fable", "lesson", ["rhyme", "refrain", "plot"], "The teaching of a fable is its moral or lesson."),
+    ("genre of 'Oye, Oye, Oye'", "drama", ["novel", "poem", "essay"], "Oye, Oye, Oye is a play by Wole Soyinka."),
+    ("genre of 'The Last Days of Pauper'", "novel", ["poem", "play", "fable"], "The Last Days of Pauper is a novel by Buchi Emecheta."),
+    ("author of 'The Last Days of Pauper'", "Buchi Emecheta", ["Chinua Achebe", "Wole Soyinka", "Ben Okri"], "Buchi Emecheta wrote The Last Days of Pauper."),
+    ("term for words repeated at line ends", "rhyme", ["alliteration", "assonance", "meter"], "Matching end sounds are rhyme."),
+    ("term for the meaning behind words", "connotation", ["denotation", "literal", "surface"], "Connotation is the hidden feeling of a word."),
+    ("term for the basic word meaning", "denotation", ["connotation", "irony", "symbol"], "Denotation is the dictionary meaning of a word."),
+    ("poetry term for a stanza of six lines", "sestet", ["quatrain", "octave", "couplet"], "Six lines make a sestet."),
+    ("poetry term for a stanza of eight lines", "octave", ["quatrain", "couplet", "sestet"], "Eight lines make an octave."),
+    ("poetry term for a poem's speaker", "voice", ["narrator", "rhyme", "meter"], "The person 'talking' in a poem is the voice."),
+    ("poetry term for the emotion a poem evokes", "mood", ["rhyme", "meter", "stanza"], "Mood is the feeling a poem creates."),
+    ("poetry term for the pattern of stressed beats", "rhythm", ["rhyme", "assonance", "alliteration"], "Rhythm is the flow of strong and weak beats."),
+    ("term for a story with animals as characters", "fable", ["sonnet", "epic", "ode"], "Fables use animals to tell a lesson."),
+    ("term for the main event of a story", "plot", ["rhyme", "meter", "verse"], "The plot is the sequence of a story's events."),
+    ("term for characters in a story", "figures", ["poems", "verses", "stanzas"], "Story characters are called figures or characters."),
+    ("term for the place of a story", "setting", ["plot", "rhyme", "meter"], "Setting is where a story takes place."),
+]
+
+LIT_TEMPLATES = [
+    "Which option is {q}?",
+    "{q} — select the right one.",
+    "Choose the correct answer: {q}",
+    "What is {q}?",
+    "Identify the right choice for {q}",
+    "Pick the option that matches {q}",
+    "Select the answer that answers {q}",
+]

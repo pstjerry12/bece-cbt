@@ -1,0 +1,100 @@
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'Friday'.|Alhamis|Jumma'a|Asabar|Lahadi|B|Friday = Jumma'a.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'Saturday'.|Jumma'a|Alhamis|Asabar|Lahadi|C|Saturday = Asabar.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'Sunday'.|Jumma'a|Litinin|Talata|Lahadi|D|Sunday = Lahadi.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'today'.|yau|jiya|gobe|mako|A|Today is 'yau'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'yesterday'.|yau|jiya|gobe|mako|B|Yesterday is 'jiya'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'tomorrow'.|yau|jiya|gobe|mako|C|Tomorrow is 'gobe'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'week'.|yau|jiya|wata|mako|D|Week is 'mako'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'month'.|wata|mako|shekara|rana|A|Month is 'wata'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'year'.|wata|shekara|mako|rana|B|Year is 'shekara'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'morning'.|rana|yamma|safe|dare|C|Morning is 'safe'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'afternoon'.|safe|yamma|dare|rana|D|Afternoon is 'rana'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'evening'.|yamma|safe|rana|dare|A|Evening is 'yamma'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'night'.|safe|dare|rana|yamma|B|Night is 'dare'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'now'.|jiya|gobe|yanzu|yau|C|Now is 'yanzu'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'hour'.|minita|rana|dare|sa'a|D|Hour is 'sa'a'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'minute'.|minita|sa'a|rana|dare|A|Minute is 'minita'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'day'.|dare|rana|wata|shekara|B|Day is 'rana'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'sunrise'.|fadara|dare|hualshiyar rana|iska|C|Sunrise.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'sunset'.|hualshiyar rana|dare|safe|faduwar rana|D|Sunset.|Easy
+JSS3|Hausa|Numbers, Days & Time|Select the Hausa equivalent of 'time'.|lokaci|rana|dare|sa'a|A|Time is 'lokaci'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'one' is which of these?|biyu|daya|uku|hudu|B|One is 'daya' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'two' is which of these?|daya|uku|biyu|hudu|C|Two is 'biyu' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'three' is which of these?|daya|biyu|hudu|uku|D|Three is 'uku' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'four' is which of these?|hudu|uku|biyu|biyar|A|Four is 'hudu' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'five' is which of these?|hudu|biyar|shida|goma|B|Five is 'biyar' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'six' is which of these?|biyar|bakwai|shida|goma|C|Six is 'shida' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'seven' is which of these?|shida|takwas|goma|bakwai|D|Seven is 'bakwai' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'eight' is which of these?|takwas|bakwai|tara|goma|A|Eight is 'takwas' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'nine' is which of these?|takwas|tara|goma|bakwai|B|Nine is 'tara' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'ten' is which of these?|tara|bakwai|goma|ashirin|C|Ten is 'goma' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'eleven' is which of these?|goma sha biyu|goma sha uku|ashirin|goma sha daya|D|11 = 10 and 1.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'twelve' is which of these?|goma sha biyu|goma sha daya|goma sha uku|ashirin|A|12 = 10 and 2.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'twenty' is which of these?|goma|ashirin|talatin|arba'in|B|Twenty is 'ashirin'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'thirty' is which of these?|ashirin|arba'in|talatin|hamsin|C|Thirty is 'talatin'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'forty' is which of these?|talatin|hamsin|sittin|arba'in|D|Forty is 'arba'in'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'fifty' is which of these?|hamsin|arba'in|sittin|sab'in|A|Fifty is 'hamsin'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'Monday' is which of these?|Talata|Litinin|Laraba|Alhamis|B|Monday = Litinin.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'Tuesday' is which of these?|Litinin|Laraba|Talata|Alhamis|C|Tuesday = Talata.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'Wednesday' is which of these?|Talata|Litinin|Alhamis|Laraba|D|Wednesday = Laraba.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'Thursday' is which of these?|Alhamis|Laraba|Talata|Jumma'a|A|Thursday = Alhamis.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'Friday' is which of these?|Alhamis|Jumma'a|Asabar|Lahadi|B|Friday = Jumma'a.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'Saturday' is which of these?|Jumma'a|Alhamis|Asabar|Lahadi|C|Saturday = Asabar.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'Sunday' is which of these?|Jumma'a|Litinin|Talata|Lahadi|D|Sunday = Lahadi.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'today' is which of these?|yau|jiya|gobe|mako|A|Today is 'yau'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'yesterday' is which of these?|yau|jiya|gobe|mako|B|Yesterday is 'jiya'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'tomorrow' is which of these?|yau|jiya|gobe|mako|C|Tomorrow is 'gobe'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'week' is which of these?|yau|jiya|wata|mako|D|Week is 'mako'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'month' is which of these?|wata|mako|shekara|rana|A|Month is 'wata'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'year' is which of these?|wata|shekara|mako|rana|B|Year is 'shekara'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'morning' is which of these?|rana|yamma|safe|dare|C|Morning is 'safe'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'afternoon' is which of these?|safe|yamma|dare|rana|D|Afternoon is 'rana'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'evening' is which of these?|yamma|safe|rana|dare|A|Evening is 'yamma'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'night' is which of these?|safe|dare|rana|yamma|B|Night is 'dare'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'now' is which of these?|jiya|gobe|yanzu|yau|C|Now is 'yanzu'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'hour' is which of these?|minita|rana|dare|sa'a|D|Hour is 'sa'a'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'minute' is which of these?|minita|sa'a|rana|dare|A|Minute is 'minita'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'day' is which of these?|dare|rana|wata|shekara|B|Day is 'rana'.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'sunrise' is which of these?|fadara|dare|hualshiyar rana|iska|C|Sunrise.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'sunset' is which of these?|hualshiyar rana|dare|safe|faduwar rana|D|Sunset.|Easy
+JSS3|Hausa|Numbers, Days & Time|In Hausa, 'time' is which of these?|lokaci|rana|dare|sa'a|A|Time is 'lokaci'.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'one'.|biyu|daya|uku|hudu|B|One is 'daya' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'two'.|daya|uku|biyu|hudu|C|Two is 'biyu' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'three'.|daya|biyu|hudu|uku|D|Three is 'uku' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'four'.|hudu|uku|biyu|biyar|A|Four is 'hudu' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'five'.|hudu|biyar|shida|goma|B|Five is 'biyar' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'six'.|biyar|bakwai|shida|goma|C|Six is 'shida' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'seven'.|shida|takwas|goma|bakwai|D|Seven is 'bakwai' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'eight'.|takwas|bakwai|tara|goma|A|Eight is 'takwas' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'nine'.|takwas|tara|goma|bakwai|B|Nine is 'tara' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'ten'.|tara|bakwai|goma|ashirin|C|Ten is 'goma' in Hausa.|Easy
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'eleven'.|goma sha biyu|goma sha uku|ashirin|goma sha daya|D|11 = 10 and 1.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'twelve'.|goma sha biyu|goma sha daya|goma sha uku|ashirin|A|12 = 10 and 2.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'twenty'.|goma|ashirin|talatin|arba'in|B|Twenty is 'ashirin'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'thirty'.|ashirin|arba'in|talatin|hamsin|C|Thirty is 'talatin'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'forty'.|talatin|hamsin|sittin|arba'in|D|Forty is 'arba'in'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'fifty'.|hamsin|arba'in|sittin|sab'in|A|Fifty is 'hamsin'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'Monday'.|Talata|Litinin|Laraba|Alhamis|B|Monday = Litinin.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'Tuesday'.|Litinin|Laraba|Talata|Alhamis|C|Tuesday = Talata.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'Wednesday'.|Talata|Litinin|Alhamis|Laraba|D|Wednesday = Laraba.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'Thursday'.|Alhamis|Laraba|Talata|Jumma'a|A|Thursday = Alhamis.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'Friday'.|Alhamis|Jumma'a|Asabar|Lahadi|B|Friday = Jumma'a.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'Saturday'.|Jumma'a|Alhamis|Asabar|Lahadi|C|Saturday = Asabar.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'Sunday'.|Jumma'a|Litinin|Talata|Lahadi|D|Sunday = Lahadi.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'today'.|yau|jiya|gobe|mako|A|Today is 'yau'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'yesterday'.|yau|jiya|gobe|mako|B|Yesterday is 'jiya'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'tomorrow'.|yau|jiya|gobe|mako|C|Tomorrow is 'gobe'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'week'.|yau|jiya|wata|mako|D|Week is 'mako'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'month'.|wata|mako|shekara|rana|A|Month is 'wata'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'year'.|wata|shekara|mako|rana|B|Year is 'shekara'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'morning'.|rana|yamma|safe|dare|C|Morning is 'safe'.|Medium
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'afternoon'.|safe|yamma|dare|rana|D|Afternoon is 'rana'.|Hard
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'evening'.|yamma|safe|rana|dare|A|Evening is 'yamma'.|Hard
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'night'.|safe|dare|rana|yamma|B|Night is 'dare'.|Hard
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'now'.|jiya|gobe|yanzu|yau|C|Now is 'yanzu'.|Hard
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'hour'.|minita|rana|dare|sa'a|D|Hour is 'sa'a'.|Hard
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'minute'.|minita|sa'a|rana|dare|A|Minute is 'minita'.|Hard
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'day'.|dare|rana|wata|shekara|B|Day is 'rana'.|Hard
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'sunrise'.|fadara|dare|hualshiyar rana|iska|C|Sunrise.|Hard
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'sunset'.|hualshiyar rana|dare|safe|faduwar rana|D|Sunset.|Hard
+JSS3|Hausa|Numbers, Days & Time|Pick the Hausa word for 'time'.|lokaci|rana|dare|sa'a|A|Time is 'lokaci'.|Hard
