@@ -1,13 +1,19 @@
-questions/*.pipe
+﻿questions/*.pipe
 questions/batch_*.pipe
 questions/*.txt
 questions/temp*.txt
 questions/merge_hausa.ps1
 temp*
-questions/temp*
 examready_page.html
 node_modules/
 .next/
 out/
 dist/
 .env*
+
+# Play Console screenshots
+shot1.jpg
+shot2.jpg
+shot3.jpg
+*.jpg
+*.png
