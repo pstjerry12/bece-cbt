@@ -17,3 +17,12 @@ shot2.jpg
 shot3.jpg
 *.jpg
 *.png
+
+# Android signing secrets — never commit
+android/key.properties
+*.keystore
+*.jks
+
+# Flutter machine-local & generated build artifacts
+flutter_examready/local.properties
+flutter_examready/android/build/
