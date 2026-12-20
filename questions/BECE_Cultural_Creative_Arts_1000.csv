@@ -405,12 +405,12 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 404,JSS3,Cultural & Creative Arts,Visual Arts,Which element of art refers to the surface quality of a material,Space,Value,Colour,Texture,D,Texture can be actual or visual,Easy
 405,JSS3,Cultural & Creative Arts,Visual Arts,The element of art that creates the illusion of depth is,Line,Shape,Space,Form,C,Space involves positive and negative areas,Easy
 406,JSS3,Cultural & Creative Arts,Visual Arts,A principle of art that arrangements of elements to create stability,Balance,Contrast,Harmony,Rhythm,A,Balance distributes visual weight evenly,Easy
-407,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that makes parts differ to create interest,Balance,Contrast,Harmony,Rhythm,A,Contrast uses opposite elements,Easy
-408,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that combines elements to create a pleasing whole,Balance,Contrast,Harmony,Rhythm,A,Harmony creates unity through similarity,Easy
-409,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that repeats elements to create movement,Contrast,Harmony,Balance,Rhythm,C,Rhythm organizes art through repetition,Easy
-410,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that compares size of elements,Contrast,Balance,Harmony,Proportion,B,Proportion relates parts to whole,Easy
-411,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that highlights a specific area,Contrast,Balance,Emphasis,Unity,B,Emphasis creates a focal point,Easy
-412,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that connects all parts of an artwork,Contrast,Harmony,Unity,Balance,D,Unity makes an artwork feel complete,Medium
+407,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that makes parts differ to create interest,Balance,Contrast,Harmony,Rhythm,B,Contrast uses opposite elements,Easy
+408,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that combines elements to create a pleasing whole,Balance,Contrast,Harmony,Rhythm,C,Harmony creates unity through similarity,Easy
+409,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that repeats elements to create movement,Contrast,Harmony,Balance,Rhythm,D,Rhythm organizes art through repetition,Easy
+410,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that compares size of elements,Contrast,Balance,Harmony,Proportion,D,Proportion relates parts to whole,Easy
+411,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that highlights a specific area,Contrast,Balance,Emphasis,Unity,C,Emphasis creates a focal point,Easy
+412,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that connects all parts of an artwork,Contrast,Harmony,Unity,Balance,C,Unity makes an artwork feel complete,Medium
 413,JSS3,Cultural & Creative Arts,Visual Arts,Primary colours cannot be mixed from other colours,Green Orange Purple,Red Yellow Blue,Secondary colours,Tertiary colours,B,Primary colours are red yellow blue,Medium
 414,JSS3,Cultural & Creative Arts,Visual Arts,Green orange and purple are examples of,Secondary colours,Primary colours,Tertiary colours,Complementary colours,A,Secondary colours are made by mixing two primaries,Medium
 415,JSS3,Cultural & Creative Arts,Visual Arts,Tertiary colours are made by mixing a primary and a secondary colour,Tertiary,Secondary,Primary,Complementary,A,Tertiary colours have three components,Medium
@@ -423,24 +423,24 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 422,JSS3,Cultural & Creative Arts,Visual Arts,Colours opposite each other on the colour wheel,Analogous,Complementary,Primary,Secondary,B,Complementary colours create strong contrast,Hard
 423,JSS3,Cultural & Creative Arts,Visual Arts,Colours side by side on the colour wheel,Analogous,Complementary,Primary,Secondary,A,Analogous colours share a common hue,Hard
 424,JSS3,Cultural & Creative Arts,Visual Arts,Red and green are this type of colour scheme,Complementary,Analogous,Primary,Tertiary,A,Red and green are complementary colours,Hard
-425,JSS3,Cultural & Creative Arts,Visual Arts,Blue and orange are this type of colour scheme,Complementary,Primary,Tertiary,Analogous,D,Blue and orange are complementary colours,Hard
-426,JSS3,Cultural & Creative Arts,Visual Arts,Yellow and purple are this type of colour scheme,Complementary,Analogous,Primary,Tertiary,C,Yellow and purple are complementary colours,Hard
-427,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool used for sketching and shading,Pencil,Charcoal,Crayon,Oil pastel,C,Pencil is most common for sketching,Easy
-428,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool that creates dark bold lines,Crayon,Charcoal,Pencil,Oil pastel,C,Charcoal creates dark expressive lines,Easy
+425,JSS3,Cultural & Creative Arts,Visual Arts,Blue and orange are this type of colour scheme,Complementary,Primary,Tertiary,Analogous,A,Blue and orange are complementary colours,Hard
+426,JSS3,Cultural & Creative Arts,Visual Arts,Yellow and purple are this type of colour scheme,Complementary,Analogous,Primary,Tertiary,A,Yellow and purple are complementary colours,Hard
+427,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool used for sketching and shading,Pencil,Charcoal,Crayon,Oil pastel,A,Pencil is most common for sketching,Easy
+428,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool that creates dark bold lines,Crayon,Charcoal,Pencil,Oil pastel,B,Charcoal creates dark expressive lines,Easy
 429,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool used for smudging and blending,Crayon,Charcoal,Pencil,Oil pastel,B,Charcoal is good for blending tones,Easy
 430,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool that adds colour in wax-based form,Crayon,Pencil,Charcoal,Oil pastel,D,Oil pastel adds rich colour in wax form,Easy
-431,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using water-based pigments,Pencil,Charcoal,Crayon,Water colour,C,Water colour is transparent and fluid,Easy
-432,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using plastic-based pigments,Crayon,Charcoal,Acrylic,Pencil,D,Acrylic is opaque and versatile,Easy
-433,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool made from pigment and binder,Crayon,Charcoal,Pencil,Ink,B,Ink creates permanent marks,Easy
+431,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using water-based pigments,Pencil,Charcoal,Crayon,Water colour,D,Water colour is transparent and fluid,Easy
+432,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using plastic-based pigments,Crayon,Charcoal,Acrylic,Pencil,C,Acrylic is opaque and versatile,Easy
+433,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool made from pigment and binder,Crayon,Charcoal,Pencil,Ink,D,Ink creates permanent marks,Easy
 434,JSS3,Cultural & Creative Arts,Visual Arts,Liquid pigment used for writing and drawing,Crayon,Pencil,Ink,Charcoal,C,Ink can be black or coloured,Easy
 435,JSS3,Cultural & Creative Arts,Visual Arts,Traditional Nigerian textile made with resist-dyeing technique,Indigo,Adire,Batik,tie-dye,B,Adire is Yoruba traditional fabric,Easy
 436,JSS3,Cultural & Creative Arts,Visual Arts,Natural dye produced from indigo plant,Adire,Indigo,Batik,tie-dye,B,Indigo gives deep blue colour,Easy
 437,JSS3,Cultural & Creative Arts,Visual Arts,A wax-resistant dyeing technique,Adire,Batik,Indigo,tie-dye,B,Batik uses wax to resist dye,Easy
 438,JSS3,Cultural & Creative Arts,Visual Arts,A stitching technique to create patterns on fabric,tie-dye,Adire,Indigo,Batik,A,Tie-dye uses folding and tying,Easy
 439,JSS3,Cultural & Creative Arts,Visual Arts,Decorative beads used for adornment,Weaving,Beadwork,Embroidery,Carving,B,Beadwork decorates clothing and objects,Easy
-440,JSS3,Cultural & Creative Arts,Visual Arts,Beads made from animal shells and bones,Beadwork,Embroidery,Carving,Weaving,D,Traditional beadwork uses natural materials,Easy
-441,JSS3,Cultural & Creative Arts,Visual Arts,Beads arranged in geometric patterns,Embroidery,Beadwork,Weaving,Carving,A,Beadwork can form pictures and designs,Easy
-442,JSS3,Cultural & Creative Arts,Visual Arts,Beads used in masquerade regalia,Carving,Beadwork,Weaving,Embroidery,A,Beadwork decorates mask costumes,Easy
+440,JSS3,Cultural & Creative Arts,Visual Arts,Beads made from animal shells and bones,Beadwork,Embroidery,Carving,Weaving,A,Traditional beadwork uses natural materials,Easy
+441,JSS3,Cultural & Creative Arts,Visual Arts,Beads arranged in geometric patterns,Embroidery,Beadwork,Weaving,Carving,B,Beadwork can form pictures and designs,Easy
+442,JSS3,Cultural & Creative Arts,Visual Arts,Beads used in masquerade regalia,Carving,Beadwork,Weaving,Embroidery,B,Beadwork decorates mask costumes,Easy
 443,JSS3,Cultural & Creative Arts,Visual Arts,Worn during traditional ceremonies and performances,Pottery,Basketry,Masquerade mask,Sculpture,C,Masquerade masks represent spirits and ancestors,Easy
 444,JSS3,Cultural & Creative Arts,Visual Arts,Masquerade masks often have exaggerated features,Masquerade mask,Basketry,Sculpture,Pottery,D,Exaggerated features convey meaning,Easy
 445,JSS3,Cultural & Creative Arts,Visual Arts,Masquerade masks are carved from wood,Masquerade mask,Pottery,Sculpture,Basketry,D,Wood is common material for masks,Easy
@@ -449,13 +449,13 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 448,JSS3,Cultural & Creative Arts,Visual Arts,Ceramic ware used for serving food,Ceramics,Pottery,Basketry,Sculpture,A,Ceramics includes decorative pieces,Easy
 449,JSS3,Cultural & Creative Arts,Visual Arts,Pottery decorated with incised patterns,Basketry,Pottery,Ceramics,Sculpture,A,Incised patterns carve into wet clay,Easy
 450,JSS3,Cultural & Creative Arts,Visual Arts,Pottery fired in open kiln,Pottery,Sculpture,Ceramics,Basketry,B,Open firing creates unique surface effects,Easy
-451,JSS3,Cultural & Creative Arts,Visual Arts,Woven container made from straw or grass,Ceramics,Basketry,Sculpture,Pottery,D,Basketry weaves plant materials,Easy
-452,JSS3,Cultural & Creative Arts,Visual Arts,Basket with geometric woven pattern,Ceramics,Pottery,Basketry,Sculpture,A,Basketry creates functional containers,Easy
+451,JSS3,Cultural & Creative Arts,Visual Arts,Woven container made from straw or grass,Ceramics,Basketry,Sculpture,Pottery,B,Basketry weaves plant materials,Easy
+452,JSS3,Cultural & Creative Arts,Visual Arts,Basket with geometric woven pattern,Ceramics,Pottery,Basketry,Sculpture,C,Basketry creates functional containers,Easy
 453,JSS3,Cultural & Creative Arts,Visual Arts,Basket used for carrying markets,Pottery,Basketry,Ceramics,Sculpture,B,Market baskets are woven strong,Easy
 454,JSS3,Cultural & Creative Arts,Visual Arts,Basketry made from raffia palm strands,Pottery,Ceramics,Basketry,Sculpture,D,Raffia palm is common material,Easy
 455,JSS3,Cultural & Creative Arts,Visual Arts,Creating three-dimensional forms from wood and stone,Pottery,Basketry,Carving,Sculpture,C,Carving removes material to form shape,Easy
-456,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture carved from ivory,Carving,Basketry,Sculpture,Pottery,D,Ivory carving requires skill and patience,Easy
-457,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture in the round is viewed from all sides,Carving,Basketry,Pottery,Sculpture,B,Sculpture in the round is 360 degrees,Easy
+456,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture carved from ivory,Carving,Basketry,Sculpture,Pottery,A,Ivory carving requires skill and patience,Easy
+457,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture in the round is viewed from all sides,Carving,Basketry,Pottery,Sculpture,D,Sculpture in the round is 360 degrees,Easy
 458,JSS3,Cultural & Creative Arts,Visual Arts,Relief sculpture attached to a flat surface,Sculpture,Carving,Pottery,Basketry,A,Relief projects from a background,Easy
 459,JSS3,Cultural & Creative Arts,Visual Arts,Large-scale painting on wall surface,Sculpture,Printing,Mural,Collage,C,Murals decorate public walls and buildings,Easy
 460,JSS3,Cultural & Creative Arts,Visual Arts,Mural depicting historical events,Mural,Printing,Collage,Sculpture,D,Historical murals teach community history,Easy
@@ -583,7 +583,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 582,JSS3,Cultural & Creative Arts,Visual Arts,Using almost no water with a brush,Wet painting,Underpainting,Drybrush,Staining,C,Drybrush leaves a scratchy texture,Medium
 583,JSS3,Cultural & Creative Arts,Visual Arts,The layer of paint placed before the main picture,Underpainting,Varnish,Glaze,Seal,A,Underpainting sets the base tones,Medium
 584,JSS3,Cultural & Creative Arts,Visual Arts,The technique of applying paint with a wide flat tool,Stippling,Crosshatching,Scumbling,Hatching,C,Scumbling blends with soft layers,Medium
-585,JSS3,Cultural & Creative Arts,Visual Arts,A screen printing method that pushes ink through a mesh,Screen,Sieve,Sponge,Cotton,B,Screen printing uses a fabric mesh,Hard
+585,JSS3,Cultural & Creative Arts,Visual Arts,A screen printing method that pushes ink through a mesh,Screen,Sieve,Sponge,Cotton,A,Screen printing uses a fabric mesh,Hard
 586,JSS3,Cultural & Creative Arts,Visual Arts,The Nigerian sculptor famous for the head called Ozo,Ben Enwonwu,Yusuf Grillo,Aloma Kwesede,Bruce Onobrakpeya,A,Ozo is Ben Enwonwu's famous head,Hard
 587,JSS3,Cultural & Creative Arts,Visual Arts,The Nigerian printmaker known for religious art,Bruce Onobrakpeya,Ben Enwonwu,Adebayo,Kwesede,A,Onobrakpeya makes many religious prints,Hard
 588,JSS3,Cultural & Creative Arts,Visual Arts,The Nigerian potter famous for large ceramic works,Enwonwu,Aloma Kwesede,Onobrakpeya,Grillo,B,Kwesede makes large ceramic art,Hard

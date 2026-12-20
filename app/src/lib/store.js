@@ -107,13 +107,12 @@ export function getSatisfaction(subjectSlug, questionId) {
 
 export function recordMockResult(subjectSlug, scorePct, details) {
   const s = getState();
-  s.bestMock = {
-    scorePct: Math.round(scorePct * 100) / 100,
-    date: new Date().toISOString(),
-    details,
-  };
+  const rounded = Math.round(scorePct * 100) / 100;
+  if (!s.bestMock || rounded >= s.bestMock.scorePct) {
+    s.bestMock = { scorePct: rounded, date: new Date().toISOString(), details };
+  }
   s.mockHistory = s.mockHistory || [];
-  s.mockHistory.push({ date: new Date().toISOString(), scorePct: s.bestMock.scorePct });
+  s.mockHistory.push({ date: new Date().toISOString(), scorePct: rounded });
   if (s.mockHistory.length > 20) s.mockHistory.shift();
   s.quizzes = (s.quizzes || 0) + 1;
   save();
