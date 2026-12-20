@@ -30,12 +30,25 @@ def main(path, news):
             p = line.split('|')
             assert len(p) == 8, f'{f}:{ln} has {len(p)} fields'
             code, lv, q, ok, w1, w2, w3, ex = p
-            assert code in TOPICS and lv in LVL, f'{f}:{ln} bad code'
+            code = TOPICS.get(code, code)  # math uses A/N/G/D codes; others give the full topic name
+            assert lv in LVL, f'{f}:{ln} bad difficulty {lv}'
             assert len({ok, w1, w2, w3}) == 4, f'{f}:{ln} duplicate options'
-            new.append((TOPICS[code], LVL[lv], q, ok, [w1, w2, w3], ex))
+            new.append((code, LVL[lv], q, ok, [w1, w2, w3], ex))
+    known = {r[3] for r in body}
+    for n in new:
+        if n[0] not in known:
+            print('WARNING: new topic name not in this subject:', n[0])
     existing = {r[4].strip().lower() for r in body}
     new = [n for n in new if n[2].strip().lower() not in existing]
-    need = collections.Counter(n[1] for n in new)
+    newc = collections.Counter(n[1] for n in new)
+    cur = collections.Counter(r[11] for r in body)
+    # retire enough rows per level that the subject ends at 700 Easy / 200 Medium / 100 Hard
+    target = {'Easy': 700, 'Medium': 200, 'Hard': 100}
+    need = collections.Counter()
+    for lv in target:
+        need[lv] = cur[lv] + newc[lv] - target[lv]
+        assert need[lv] >= 0, f'{lv}: too few existing rows to reach {target[lv]} after adding {newc[lv]}'
+    assert sum(need.values()) == len(new), 'new question count must keep the subject at 1000'
     # rank rows by how repeated their stem is (non-first members of big groups first)
     groups = collections.defaultdict(list)
     for i, r in enumerate(body):
@@ -61,11 +74,10 @@ def main(path, news):
             print(f'WARNING: only {len(pool)} repeated {lv} rows for {n} new questions')
         retire[lv] = pool[:n]
     used = collections.defaultdict(int)
-    for q in new:
+    # slots may be of a different level than the new question; the level is rewritten
+    slots = [i for lv in target for i in retire[lv][:need[lv]]]
+    for q, slot in zip(new, slots):
         lv = q[1]
-        slot = retire[lv][used[lv]] if used[lv] < len(retire[lv]) else None
-        if slot is None:
-            continue
         used[lv] += 1
         topic, _, text, ok, wrong, ex = q
         pos = zlib.crc32(text.encode('utf-8')) % 4
@@ -77,7 +89,7 @@ def main(path, news):
         r[9] = 'ABCD'[pos]
         r[10], r[11] = ex, lv
     csv.writer(open(path, 'w', encoding='utf-8', newline='')).writerows([header] + body)
-    print('replaced', dict(used), 'of', dict(need))
+    print('added', dict(newc), 'retired', dict(need))
 
 if __name__ == '__main__':
     main(sys.argv[1], sys.argv[2:])
