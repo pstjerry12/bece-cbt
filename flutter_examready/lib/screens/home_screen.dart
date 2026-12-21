@@ -4,6 +4,7 @@ import 'learn_screen.dart';
 import 'exam_screen.dart';
 import 'drill_screen.dart';
 import 'progress_screen.dart';
+import 'privacy_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -27,6 +28,16 @@ class _HomeScreenState extends State<HomeScreen> {
         title: const Text('ExamReady: Junior Waec CBT'),
         backgroundColor: Color(0xFF0D9488),
         foregroundColor: Colors.white,
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.privacy_tip_outlined),
+            tooltip: 'Privacy policy',
+            onPressed: () => Navigator.push(
+              context,
+              MaterialPageRoute(builder: (_) => const PrivacyScreen()),
+            ),
+          ),
+        ],
       ),
       body: SingleChildScrollView(
         child: Padding(
