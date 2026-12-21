@@ -69,12 +69,12 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 68,JSS3,Mathematics,Numbers & Computation,Find the value of 5 x 5 x 5.,105,150,125,225,C,5 cubed is 125.,Easy
 69,JSS3,Mathematics,Numbers & Computation,Find the square of 7.,42,49,56,21,B,7 x 7 = 49.,Easy
 70,JSS3,Mathematics,Numbers & Computation,Find the number of digits in 10000.,4,6,10,5,D,Ten thousand has five digits: 1 and four zeros.,Easy
-71,JSS3,Mathematics,Numbers & Computation,Find the sum of 3/5 and 1/5.,2/5,1,4/5,4/10,C,Same denominators: add the tops to get 4/5.,Medium
+71,JSS3,Mathematics,Geometry & Measurement,The bearing of North-East is,135°,045°,225°,315°,B,North-East is halfway between north and east.,Medium
 72,JSS3,Mathematics,Numbers & Computation,Find two thirds of 9.,4,6,5,7,B,"9 / 3 = 3, then 3 x 2 = 6.",Medium
 73,JSS3,Mathematics,Numbers & Computation,Find the Roman numeral IX.,8,40,9,4,C,I before X means 10 - 1 = 9.,Medium
 74,JSS3,Mathematics,Numbers & Computation,Find the Roman numeral XLII.,42,38,48,52,A,"XL is 40 and II is 2, so 42.",Medium
 75,JSS3,Mathematics,Numbers & Computation,Find 760 written in standard form.,76 x 10 to the power 1,0.76 x 10 to the power 3,7.6 x 10 to the power 2,7.6 x 10 to the power 3,C,Move the decimal two places to get 7.6 x 100.,Medium
-76,JSS3,Mathematics,Numbers & Computation,Find the square of 9.,72,99,76,81,D,9 x 9 = 81.,Medium
+76,JSS3,Mathematics,Geometry & Measurement,The bearing of South-West is,135°,315°,045°,225°,D,South-West is halfway between south (180°) and west (270°).,Medium
 77,JSS3,Mathematics,Numbers & Computation,Find the cube root of 64.,3,6,4,8,C,4 x 4 x 4 = 64.,Medium
 78,JSS3,Mathematics,Numbers & Computation,Find the value of 12 plus 8 times 3.,60,30,36,44,C,"Multiply first: 8 x 3 = 24, then 12 + 24 = 36.",Medium
 79,JSS3,Mathematics,Numbers & Computation,Find the result of 144 divided by 12.,10,12,14,24,B,12 x 12 = 144.,Medium
@@ -95,10 +95,10 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 94,JSS3,Mathematics,Numbers & Computation,Determine the classification of the number 17.,a composite,an even,a prime,a square,C,Seventeen has only the factors 1 and 17.,Hard
 95,JSS3,Mathematics,Numbers & Computation,Determine 24 written in standard form.,2.4 x 10 to the power 2,4.2 x 10 to the power 1,24 x 10 to the power 0,2.4 x 10 to the power 1,D,"24 = 2.4 x 10, one step down.",Hard
 96,JSS3,Mathematics,Numbers & Computation,Determine the value of 10 squared.,20,100,50,1000,B,10 x 10 = 100.,Hard
-97,JSS3,Mathematics,Numbers & Computation,Determine the value of 2 cubed.,4,6,8,12,C,2 x 2 x 2 = 8.,Hard
+97,JSS3,Mathematics,"Data, Statistics & Probability",A bag has 4 red and 6 blue balls. Two are drawn without replacement. The probability both are red is,4/25,2/5,2/15,1/5,C,4/10 × 3/9 = 12/90 = 2/15.,Hard
 98,JSS3,Mathematics,Numbers & Computation,Determine the sum of 0.6 and 0.25.,0.8,0.85,0.851,0.75,B,Align the decimal points: 0.60 + 0.25 = 0.85.,Hard
 99,JSS3,Mathematics,Numbers & Computation,Determine the result of 1 minus 0.48.,0.48,0.52,0.58,0.42,B,1.00 - 0.48 = 0.52.,Hard
-100,JSS3,Mathematics,Numbers & Computation,Determine 3/8 as a decimal.,0.357,0.425,0.375,0.370,C,3 divided by 8 is 0.375.,Hard
+100,JSS3,Mathematics,Algebra,"y varies directly as x², and y = 18 when x = 3. When x = 5, y is",50,30,90,25,A,"k = 18/9 = 2, so y = 2 × 25 = 50.",Hard
 101,JSS3,Mathematics,Numbers & Computation,Determine 25% of 40.,12,15,25,10,D,A quarter of 40 is 10.,Easy
 102,JSS3,Mathematics,Numbers & Computation,Determine 30% of 90.,26,27,29,36,B,30% of 90 = 3/10 x 90 = 27.,Easy
 103,JSS3,Mathematics,Numbers & Computation,Determine the selling price after a 20% discount on 50 naira.,38,40,30,35,B,"20% of 50 is 10, so 50 - 10 = 40.",Easy
@@ -169,36 +169,36 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 168,JSS3,Mathematics,Numbers & Computation,Which option equals the result of 48 divided by 6?,6,8,7,9,B,48 / 6 = 8.,Easy
 169,JSS3,Mathematics,Numbers & Computation,Which option equals 3.456 rounded to 2 decimal places?,3.46,3.45,3.47,3.5,A,The third decimal 6 rounds 3.456 up to 3.46.,Easy
 170,JSS3,Mathematics,Numbers & Computation,Which option equals 3/4 as a decimal?,0.34,0.75,0.43,0.74,B,3 divided by 4 is 0.75.,Easy
-171,JSS3,Mathematics,Numbers & Computation,Which option equals 15% written as a fraction?,15/2,3/4,3/20,15/10,C,"15% = 15/100, which simplifies to 3/20.",Medium
-172,JSS3,Mathematics,Numbers & Computation,Which option equals the number of factors of 12?,4,5,6,7,C,"The factors of 12 are 1, 2, 3, 4, 6, 12, so there are 6.",Medium
-173,JSS3,Mathematics,Numbers & Computation,Which option equals the smallest prime number?,1,3,2,4,C,Two is the smallest and only even prime number.,Medium
-174,JSS3,Mathematics,Numbers & Computation,Which option equals the classification of the number 17?,a composite,an even,a square,a prime,D,Seventeen has only the factors 1 and 17.,Medium
-175,JSS3,Mathematics,Numbers & Computation,Which option equals 24 written in standard form?,2.4 x 10 to the power 2,2.4 x 10 to the power 1,4.2 x 10 to the power 1,24 x 10 to the power 0,B,"24 = 2.4 x 10, one step down.",Medium
-176,JSS3,Mathematics,Numbers & Computation,Which option equals the value of 10 squared?,20,100,50,1000,B,10 x 10 = 100.,Medium
-177,JSS3,Mathematics,Numbers & Computation,Which option equals the value of 2 cubed?,4,6,8,12,C,2 x 2 x 2 = 8.,Medium
-178,JSS3,Mathematics,Numbers & Computation,Which option equals the sum of 0.6 and 0.25?,0.8,0.85,0.851,0.75,B,Align the decimal points: 0.60 + 0.25 = 0.85.,Medium
-179,JSS3,Mathematics,Numbers & Computation,Which option equals the result of 1 minus 0.48?,0.48,0.58,0.42,0.52,D,1.00 - 0.48 = 0.52.,Medium
-180,JSS3,Mathematics,Numbers & Computation,Which option equals 3/8 as a decimal?,0.357,0.375,0.425,0.370,B,3 divided by 8 is 0.375.,Medium
-181,JSS3,Mathematics,Numbers & Computation,Which option equals 25% of 40?,12,15,25,10,D,A quarter of 40 is 10.,Medium
-182,JSS3,Mathematics,Numbers & Computation,Which option equals 30% of 90?,26,27,29,36,B,30% of 90 = 3/10 x 90 = 27.,Medium
-183,JSS3,Mathematics,Numbers & Computation,Which option equals the selling price after a 20% discount on 50 naira?,38,40,30,35,B,"20% of 50 is 10, so 50 - 10 = 40.",Medium
-184,JSS3,Mathematics,Numbers & Computation,Which option equals the value of 2 squared plus 3 squared?,25,11,13,24,C,4 + 9 = 13.,Medium
-185,JSS3,Mathematics,Numbers & Computation,Which option equals the result of 100 minus 37?,67,63,53,73,B,100 - 37 = 63.,Medium
+171,JSS3,Mathematics,"Data, Statistics & Probability","The mean of 4, 6, 8, 10, 12 is",7,10,40,8,D,"The sum is 40, and 40 ÷ 5 = 8.",Medium
+172,JSS3,Mathematics,"Data, Statistics & Probability","The mode of 2, 3, 3, 4, 5, 3, 6 is",4,3,6,2,B,3 appears most often.,Medium
+173,JSS3,Mathematics,"Data, Statistics & Probability",A die is rolled. The probability of an even number is,1/3,1/2,1/6,2/3,B,"2, 4, 6 are 3 of the 6 outcomes.",Medium
+174,JSS3,Mathematics,"Data, Statistics & Probability",A bag has 3 red and 2 blue balls. The probability of picking red is,2/5,3/5,3/2,1/3,B,3 red out of 5 balls.,Medium
+175,JSS3,Mathematics,"Data, Statistics & Probability",The probability of rolling a 7 on a normal die is,1/6,1,7/6,0,D,A 7 is impossible on a die.,Medium
+176,JSS3,Mathematics,"Data, Statistics & Probability",Two coins are tossed. The probability of two heads is,1/4,1/2,1/3,1,A,"Only 1 of the 4 outcomes (HH, HT, TH, TT).",Medium
+177,JSS3,Mathematics,"Data, Statistics & Probability","A table shows x = 1, 2, 3 with frequencies 2, 3, 5. The total frequency is",6,10,3,30,B,2 + 3 + 5 = 10.,Medium
+178,JSS3,Mathematics,"Data, Statistics & Probability","For x = 1, 2, 3 with frequencies 2, 3, 5, the mean is",2,2.3,3,23,B,(2 + 6 + 15) ÷ 10 = 2.3.,Medium
+179,JSS3,Mathematics,"Data, Statistics & Probability",The mean of 5 numbers is 8. Their total is,13,40,8,5,B,8 × 5 = 40.,Medium
+180,JSS3,Mathematics,Geometry & Measurement,"A triangle with sides 3, 4 and 5 cm is enlarged by a scale factor of 2. The longest side becomes",8 cm,10 cm,6 cm,7 cm,B,5 × 2 = 10.,Medium
+181,JSS3,Mathematics,Numbers & Computation,4.678 rounded to 2 decimal places is,4.67,4.7,4.60,4.68,D,"The third decimal place is 8, so round up.",Medium
+182,JSS3,Mathematics,Numbers & Computation,"5,468 rounded to the nearest hundred is","5,500","5,400","5,470","5,000",A,"The tens digit is 6, so round up.",Medium
+183,JSS3,Mathematics,"Data, Statistics & Probability","If the probability that an event happens is 0.3, the probability it does not happen is",0.3,0.7,0.03,1.3,B,1 - 0.3 = 0.7.,Medium
+184,JSS3,Mathematics,"Data, Statistics & Probability",The probabilities of all possible outcomes add up to,0,1,100,1/2,B,"Something must happen, so the total is 1.",Medium
+185,JSS3,Mathematics,"Data, Statistics & Probability",A cumulative frequency is,a running total of frequencies,the largest frequency,the class width,the mean,A,Each value adds the previous frequencies.,Medium
 186,JSS3,Mathematics,Numbers & Computation,Which option equals the product of 14 and 12?,168,148,188,178,A,14 x 12 = 168.,Medium
-187,JSS3,Mathematics,Numbers & Computation,Which option equals the result of 81 divided by 9?,8,9,11,7,B,9 x 9 = 81.,Medium
+187,JSS3,Mathematics,Geometry & Measurement,The bearing of B from A is 040°. The bearing of A from B is,220°,140°,320°,040°,A,Add 180° to 040°.,Medium
 188,JSS3,Mathematics,Numbers & Computation,Which option equals the value of 5 x 5 x 5?,125,105,150,225,A,5 cubed is 125.,Medium
 189,JSS3,Mathematics,Numbers & Computation,Which option equals the square of 7?,42,49,56,21,B,7 x 7 = 49.,Medium
 190,JSS3,Mathematics,Numbers & Computation,Which option equals the number of digits in 10000?,4,6,5,10,C,Ten thousand has five digits: 1 and four zeros.,Medium
-191,JSS3,Mathematics,Numbers & Computation,Which option equals the sum of 3/5 and 1/5?,4/5,2/5,1,4/10,A,Same denominators: add the tops to get 4/5.,Hard
-192,JSS3,Mathematics,Numbers & Computation,Which option equals two thirds of 9?,4,6,5,7,B,"9 / 3 = 3, then 3 x 2 = 6.",Hard
-193,JSS3,Mathematics,Numbers & Computation,Which option equals the Roman numeral IX?,8,40,4,9,D,I before X means 10 - 1 = 9.,Hard
-194,JSS3,Mathematics,Numbers & Computation,Which option equals the Roman numeral XLII?,38,48,42,52,C,"XL is 40 and II is 2, so 42.",Hard
-195,JSS3,Mathematics,Numbers & Computation,Which option equals 760 written in standard form?,76 x 10 to the power 1,7.6 x 10 to the power 2,0.76 x 10 to the power 3,7.6 x 10 to the power 3,B,Move the decimal two places to get 7.6 x 100.,Hard
-196,JSS3,Mathematics,Numbers & Computation,Which option equals the square of 9?,72,99,76,81,D,9 x 9 = 81.,Hard
-197,JSS3,Mathematics,Numbers & Computation,Which option equals the cube root of 64?,3,6,8,4,D,4 x 4 x 4 = 64.,Hard
-198,JSS3,Mathematics,Numbers & Computation,Which option equals the value of 12 plus 8 times 3?,36,60,30,44,A,"Multiply first: 8 x 3 = 24, then 12 + 24 = 36.",Hard
-199,JSS3,Mathematics,Numbers & Computation,Which option equals the result of 144 divided by 12?,10,14,12,24,C,12 x 12 = 144.,Hard
-200,JSS3,Mathematics,Numbers & Computation,Which option equals the value of 120 divided by 10?,12,10,14,24,A,120 / 10 = 12.,Hard
+191,JSS3,Mathematics,Algebra,"y varies inversely as x², and y = 4 when x = 3. The constant k is",12,9,7,36,D,k = yx² = 4 × 9 = 36.,Hard
+192,JSS3,Mathematics,Geometry & Measurement,The scale factor between two similar triangles is 3. The ratio of their areas is,1 : 3,1 : 9,1 : 6,1 : 27,B,Area ratio is the square of the scale factor.,Hard
+193,JSS3,Mathematics,Geometry & Measurement,Two similar shapes have sides in the ratio 2 : 3. The smaller has area 20 cm². The larger has area,30 cm²,45 cm²,60 cm²,40 cm²,B,"Area ratio 4 : 9, so 20 × 9/4 = 45.",Hard
+194,JSS3,Mathematics,Geometry & Measurement,A 2 m stick casts a 3 m shadow. A tree casting a 12 m shadow is,8 m tall,18 m tall,6 m tall,9 m tall,A,"2/3 = h/12, so h = 8.",Hard
+195,JSS3,Mathematics,Geometry & Measurement,"If the linear scale factor of two similar solids is 2, the ratio of their volumes is",1 : 4,1 : 2,1 : 8,1 : 6,C,Volume ratio is the cube of the scale factor.,Hard
+196,JSS3,Mathematics,Algebra,"z varies directly as x and inversely as y. If z = 6 when x = 3 and y = 2, then k is",9,1,4,36,C,"z = kx/y gives 6 = 3k/2, so k = 4.",Hard
+197,JSS3,Mathematics,Geometry & Measurement,The locus of points equidistant from two intersecting lines is,the perpendicular bisector,a circle,a parallel line,the angle bisectors,D,The bisector of the angle between the lines is equidistant from both.,Hard
+198,JSS3,Mathematics,Geometry & Measurement,To construct 30° with compasses you first construct,90° and bisect it,45° and double it,60° and bisect it,120° and double it,C,Half of 60° is 30°.,Hard
+199,JSS3,Mathematics,Geometry & Measurement,"The gradient of the line through (1, 2) and (3, 8) is",3,6,1/3,2,A,(8 - 2) ÷ (3 - 1) = 3.,Hard
+200,JSS3,Mathematics,Geometry & Measurement,"The equation of the line with gradient 2 passing through (0, -1) is",y = 2x - 1,y = -x + 2,y = 2x + 1,y = x - 2,A,y = mx + c with m = 2 and c = -1.,Hard
 201,JSS3,Mathematics,Numbers & Computation,Select the correct value of the prime factors of 84.,2 x 3 x 4 x 2,2 x 4 x 11,4 x 3 x 7,2 x 2 x 3 x 7,D,84 = 2 x 42 = 2 x 2 x 21 = 2 x 2 x 3 x 7.,Easy
 202,JSS3,Mathematics,Numbers & Computation,Select the correct value of the HCF of 12 and 18.,6,4,8,12,A,"The common factors of 12 and 18 are 1, 2, 3, 6; the highest is 6.",Easy
 203,JSS3,Mathematics,Numbers & Computation,Select the correct value of the LCM of 4 and 6.,12,8,18,24,A,The first multiple both 4 and 6 share is 12.,Easy
@@ -215,20 +215,20 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 214,JSS3,Mathematics,Numbers & Computation,Select the correct value of the classification of the number 17.,a prime,a composite,an even,a square,A,Seventeen has only the factors 1 and 17.,Easy
 215,JSS3,Mathematics,Numbers & Computation,Select the correct value of 24 written in standard form.,2.4 x 10 to the power 1,2.4 x 10 to the power 2,4.2 x 10 to the power 1,24 x 10 to the power 0,A,"24 = 2.4 x 10, one step down.",Easy
 216,JSS3,Mathematics,Numbers & Computation,Select the correct value of the value of 10 squared.,20,100,50,1000,B,10 x 10 = 100.,Easy
-217,JSS3,Mathematics,Numbers & Computation,Select the correct value of the value of 2 cubed.,4,6,12,8,D,2 x 2 x 2 = 8.,Easy
+217,JSS3,Mathematics,Algebra,Solve x + 7 = 12,x = 19,x = -5,x = 7/12,x = 5,D,Subtract 7 from both sides: x = 12 - 7 = 5.,Easy
 218,JSS3,Mathematics,Numbers & Computation,Select the correct value of the sum of 0.6 and 0.25.,0.8,0.85,0.851,0.75,B,Align the decimal points: 0.60 + 0.25 = 0.85.,Easy
 219,JSS3,Mathematics,Numbers & Computation,Select the correct value of the result of 1 minus 0.48.,0.48,0.58,0.52,0.42,C,1.00 - 0.48 = 0.52.,Easy
 220,JSS3,Mathematics,Numbers & Computation,Select the correct value of 3/8 as a decimal.,0.375,0.357,0.425,0.370,A,3 divided by 8 is 0.375.,Easy
 221,JSS3,Mathematics,Numbers & Computation,Select the correct value of 25% of 40.,10,12,15,25,A,A quarter of 40 is 10.,Easy
 222,JSS3,Mathematics,Numbers & Computation,Select the correct value of 30% of 90.,26,29,27,36,C,30% of 90 = 3/10 x 90 = 27.,Easy
 223,JSS3,Mathematics,Numbers & Computation,Select the correct value of the selling price after a 20% discount on 50 naira.,38,30,40,35,C,"20% of 50 is 10, so 50 - 10 = 40.",Easy
-224,JSS3,Mathematics,Numbers & Computation,Select the correct value of the value of 2 squared plus 3 squared.,25,11,13,24,C,4 + 9 = 13.,Easy
+224,JSS3,Mathematics,Algebra,Solve 3x = 18,x = 15,x = 21,x = 6,x = 54,C,Divide both sides by 3: x = 18 ÷ 3 = 6.,Easy
 225,JSS3,Mathematics,Numbers & Computation,Select the correct value of the result of 100 minus 37.,63,67,53,73,A,100 - 37 = 63.,Easy
 226,JSS3,Mathematics,Numbers & Computation,Select the correct value of the product of 14 and 12.,148,188,178,168,D,14 x 12 = 168.,Easy
 227,JSS3,Mathematics,Numbers & Computation,Select the correct value of the result of 81 divided by 9.,9,8,11,7,A,9 x 9 = 81.,Easy
-228,JSS3,Mathematics,Numbers & Computation,Select the correct value of the value of 5 x 5 x 5.,105,150,225,125,D,5 cubed is 125.,Easy
+228,JSS3,Mathematics,Algebra,Solve x - 4 = 9,x = 13,x = 5,x = -5,x = 36,A,Add 4 to both sides: x = 9 + 4 = 13.,Easy
 229,JSS3,Mathematics,Numbers & Computation,Select the correct value of the square of 7.,42,56,21,49,D,7 x 7 = 49.,Easy
-230,JSS3,Mathematics,Numbers & Computation,Select the correct value of the number of digits in 10000.,4,6,10,5,D,Ten thousand has five digits: 1 and four zeros.,Easy
+230,JSS3,Mathematics,Algebra,Solve x - 1 < 4,x < 3,x > 5,x < 5,x > 3,C,Add 1 to both sides.,Easy
 231,JSS3,Mathematics,Numbers & Computation,Select the correct value of the sum of 3/5 and 1/5.,2/5,1,4/10,4/5,D,Same denominators: add the tops to get 4/5.,Easy
 232,JSS3,Mathematics,Numbers & Computation,Select the correct value of two thirds of 9.,4,5,7,6,D,"9 / 3 = 3, then 3 x 2 = 6.",Easy
 233,JSS3,Mathematics,Numbers & Computation,Select the correct value of the Roman numeral IX.,8,40,9,4,C,I before X means 10 - 1 = 9.,Easy
@@ -236,9 +236,9 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 235,JSS3,Mathematics,Numbers & Computation,Select the correct value of 760 written in standard form.,7.6 x 10 to the power 2,76 x 10 to the power 1,0.76 x 10 to the power 3,7.6 x 10 to the power 3,A,Move the decimal two places to get 7.6 x 100.,Easy
 236,JSS3,Mathematics,Numbers & Computation,Select the correct value of the square of 9.,72,81,99,76,B,9 x 9 = 81.,Easy
 237,JSS3,Mathematics,Numbers & Computation,Select the correct value of the cube root of 64.,3,4,6,8,B,4 x 4 x 4 = 64.,Easy
-238,JSS3,Mathematics,Numbers & Computation,Select the correct value of the value of 12 plus 8 times 3.,60,36,30,44,B,"Multiply first: 8 x 3 = 24, then 12 + 24 = 36.",Easy
+238,JSS3,Mathematics,Algebra,Solve x/2 = 8,x = 4,x = 16,x = 6,x = 10,B,Multiply both sides by 2: x = 8 × 2 = 16.,Easy
 239,JSS3,Mathematics,Numbers & Computation,Select the correct value of the result of 144 divided by 12.,12,10,14,24,A,12 x 12 = 144.,Easy
-240,JSS3,Mathematics,Numbers & Computation,Select the correct value of the value of 120 divided by 10.,10,12,14,24,B,120 / 10 = 12.,Easy
+240,JSS3,Mathematics,Algebra,Solve 2x + 3 = 11,x = 7,x = 4,x = 14,x = 8,B,"2x = 11 - 3 = 8, so x = 4.",Easy
 241,JSS3,Mathematics,Numbers & Computation,Pick the right answer for the prime factors of 84.,2 x 3 x 4 x 2,2 x 4 x 11,4 x 3 x 7,2 x 2 x 3 x 7,D,84 = 2 x 42 = 2 x 2 x 21 = 2 x 2 x 3 x 7.,Easy
 242,JSS3,Mathematics,Numbers & Computation,Pick the right answer for the HCF of 12 and 18.,6,4,8,12,A,"The common factors of 12 and 18 are 1, 2, 3, 6; the highest is 6.",Easy
 243,JSS3,Mathematics,Numbers & Computation,Pick the right answer for the LCM of 4 and 6.,8,18,24,12,D,The first multiple both 4 and 6 share is 12.,Easy
@@ -257,14 +257,14 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 256,JSS3,Mathematics,Algebra,What is the value of 2x squared when x = 3?,12,36,15,18,D,"Square first: 3 squared is 9, then 2 x 9 = 18.",Easy
 257,JSS3,Mathematics,Algebra,What is the value of x in 5x - 2 = 13?,3,2,5,4,A,"Add 2 to get 5x = 15, then divide by 5.",Easy
 258,JSS3,Mathematics,Algebra,"What is the next term in the pattern 2, 4, 6, 8?",10,9,11,12,A,Each term adds 2.,Easy
-259,JSS3,Mathematics,Algebra,"What is the next term in the pattern 1, 3, 9, 27?",36,54,72,81,D,Each term is multiplied by 3.,Easy
+259,JSS3,Mathematics,Numbers & Computation,10% of ₦500 is,₦5,₦100,₦10,₦50,D,500 ÷ 10 = 50.,Easy
 260,JSS3,Mathematics,Algebra,"What is the common difference of 3, 7, 11, 15?",3,4,5,6,B,Each term is 4 more than the previous one.,Easy
 261,JSS3,Mathematics,Algebra,"What is the common ratio of 4, 12, 36?",2,8,3,4,C,Each term is multiplied by 3.,Easy
 262,JSS3,Mathematics,Algebra,What is the value of y in y - 4 = 9?,5,8,13,15,C,Add 4 to both sides: 9 + 4 = 13.,Easy
 263,JSS3,Mathematics,Algebra,What is the expanded form of 4(x + 1)?,4x + 1,4x + 4,5x + 4,4x + 5,B,Distribute the 4 across both terms.,Easy
 264,JSS3,Mathematics,Algebra,What is the value of x in 2x + 1 = 9?,5,8,4,3,C,"Subtract 1: 2x = 8, then divide by 2.",Easy
 265,JSS3,Mathematics,Algebra,What is the value of x in x / 2 = 10?,20,5,15,12,A,Multiply both sides by 2: 10 x 2 = 20.,Easy
-266,JSS3,Mathematics,Algebra,"What is the next term in the pattern 5, 10, 15?",18,25,20,12,C,Each term adds 5.,Easy
+266,JSS3,Mathematics,Numbers & Computation,25% written as a fraction is,1/5,1/4,2/5,1/2,B,25/100 = 1/4.,Easy
 267,JSS3,Mathematics,Algebra,What is the value of x when 4x = x + 9?,3,9,12,4,A,"Bring x across: 3x = 9, so x = 3.",Easy
 268,JSS3,Mathematics,Algebra,What is the simplified form of (x + 3) - (x - 3)?,6,x + 6,0,3,A,"x cancels, leaving 3 + 3 = 6.",Easy
 269,JSS3,Mathematics,Algebra,What is the value of a squared + b when a = 2 and b = 3?,9,13,6,7,D,"2 squared is 4, then 4 + 3 = 7.",Easy
@@ -272,40 +272,40 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 271,JSS3,Mathematics,Algebra,What is the value of x in 7 = x + 4?,11,4,2,3,D,Subtract 4 from 7.,Medium
 272,JSS3,Mathematics,Algebra,What is the first term of the pattern 3n?,3,0,1,6,A,Substitute n = 1: 3 x 1 = 3.,Medium
 273,JSS3,Mathematics,Algebra,What is the value of x in 100 - x = 75?,20,25,35,75,B,x = 100 - 75 = 25.,Medium
-274,JSS3,Mathematics,Algebra,What is the value of x in 6x = 30?,6,4,10,5,D,30 / 6 = 5.,Medium
+274,JSS3,Mathematics,Algebra,Make r the subject of A = πr²,r = √(A/π),r = A/π,r = √(Aπ),r = π√A,A,"Divide by π, then take the square root.",Medium
 275,JSS3,Mathematics,Algebra,What is the value of x in x + x = 10?,10,20,4,5,D,"2x = 10, so x = 5.",Medium
 276,JSS3,Mathematics,Algebra,What is the simplified form of 3x + 2x - x?,4x,5x,6x,3x,A,"3 + 2 - 1 = 4, so 4x.",Medium
 277,JSS3,Mathematics,Algebra,What is the value of x squared when x = 4?,8,64,16,12,C,4 x 4 = 16.,Medium
-278,JSS3,Mathematics,Algebra,"What is the next term in the pattern 1, 4, 9, 16?",20,27,25,36,C,"These are square numbers, so next is 5 squared.",Medium
-279,JSS3,Mathematics,Algebra,"What is the next term in the pattern 1, 2, 4, 8?",12,14,16,32,C,Each term doubles.,Medium
-280,JSS3,Mathematics,Algebra,"What is the next term in the pattern 10, 20, 30?",40,35,45,50,A,Each term adds 10.,Medium
+278,JSS3,Mathematics,Algebra,"On a number line, x ≤ 4 is shown with",an open circle at 4 and a line to the left,a closed circle at 4 and a line to the right,a closed circle at 4 and a line to the left,an open circle at 4 and a line to the right,C,≤ includes 4 (closed circle) and means smaller values.,Medium
+279,JSS3,Mathematics,Algebra,Factorize x² + 5x + 6,(x + 1)(x + 6),(x + 2)(x + 3),(x - 2)(x - 3),(x + 5)(x + 1),B,2 × 3 = 6 and 2 + 3 = 5.,Medium
+280,JSS3,Mathematics,Algebra,Factorize x² - 9,(x - 3)²,(x + 3)²,(x - 3)(x + 3),(x - 9)(x + 1),C,Difference of two squares.,Medium
 281,JSS3,Mathematics,Algebra,What is the value of a when 2a = 10?,5,4,8,2,A,Divide both sides by 2.,Medium
 282,JSS3,Mathematics,Algebra,What is the value of x in 2(x + 3) = 10?,4,1,5,2,D,"x + 3 = 5, so x = 2.",Medium
 283,JSS3,Mathematics,Algebra,What is the value of 3a - 1 when a = 4?,11,12,9,10,A,"3 x 4 = 12, then 12 - 1 = 11.",Medium
 284,JSS3,Mathematics,Algebra,What is the value of 15 - 2b when b = 4?,11,5,7,9,C,"2 x 4 = 8, then 15 - 8 = 7.",Medium
 285,JSS3,Mathematics,Algebra,What is the value of a in 5a + 10 = 25?,4,5,3,2,C,"5a = 15, so a = 3.",Medium
 286,JSS3,Mathematics,Algebra,What is the simplified form of a + a + a?,a cubed,a + 3,9a,3a,D,Three a's added make 3a.,Medium
-287,JSS3,Mathematics,Algebra,"What is the next term in the pattern 100, 90, 80, 70?",65,60,50,80,B,Each term subtracts 10.,Medium
+287,JSS3,Mathematics,Algebra,Factorize x² - 5x + 6,(x + 2)(x + 3),(x - 1)(x - 6),(x - 2)(x - 3),(x - 5)(x - 1),C,-2 × -3 = 6 and -2 + -3 = -5.,Medium
 288,JSS3,Mathematics,Algebra,What is the value of 2 cubed + x when x = 2?,8,10,4,12,B,"2 cubed is 8, then 8 + 2 = 10.",Medium
-289,JSS3,Mathematics,Algebra,What is the value of x in x - 8 = 5?,3,10,15,13,D,Add 8 to 5.,Medium
-290,JSS3,Mathematics,Algebra,What is the value of x in 9x = 45?,6,9,4,5,D,45 / 9 = 5.,Medium
-291,JSS3,Mathematics,Algebra,What is the value of x in 2x + 4 = 14?,5,4,10,7,A,"2x = 10, so x = 5.",Hard
+289,JSS3,Mathematics,Algebra,"4 workers finish a job in 6 days. At the same rate, 8 workers will finish it in",3 days,12 days,4 days,2 days,A,More workers means fewer days: 4 × 6 = 8 × 3.,Medium
+290,JSS3,Mathematics,Algebra,"y varies directly as x, and y = 12 when x = 3. The constant k is",36,4,9,1/4,B,k = y/x = 12/3 = 4.,Medium
+291,JSS3,Mathematics,Algebra,"If 4x - y = 7 and 2x + y = 5, then y is",3,2,1,-1,C,"Adding gives 6x = 12, x = 2, so y = 1.",Hard
 292,JSS3,Mathematics,Algebra,Find the value of x in x + 5 = 12.,6,8,7,17,C,Subtract 5 from both sides: 12 - 5 = 7.,Hard
 293,JSS3,Mathematics,Algebra,Find the value of x in 3x = 21.,6,3,14,7,D,Divide both sides by 3: 21 / 3 = 7.,Hard
-294,JSS3,Mathematics,Algebra,Find the value of x in x / 4 = 6.,2,10,30,24,D,Multiply both sides by 4: 6 x 4 = 24.,Hard
+294,JSS3,Mathematics,Algebra,The number of integers that satisfy 2 ≤ 3x - 1 < 11 is,4,2,5,3,D,"3 ≤ 3x < 12 gives 1 ≤ x < 4, so x = 1, 2, 3.",Hard
 295,JSS3,Mathematics,Algebra,Find the simplified form of 2a + 3a.,6a,5a squared,5a,6,C,"Add the like terms: 2 + 3 = 5, so 5a.",Hard
 296,JSS3,Mathematics,Algebra,Find the expansion of (x + 2)(x + 3).,x squared + 6x + 5,x squared + 5x + 6,x squared + 5x + 5,2x squared + 6x + 6,B,"FOIL: x times x, x times 3, 2 times x, 2 times 3, then combine 3x + 2x.",Hard
 297,JSS3,Mathematics,Algebra,Find the value of 2x squared when x = 3.,12,36,15,18,D,"Square first: 3 squared is 9, then 2 x 9 = 18.",Hard
-298,JSS3,Mathematics,Algebra,Find the value of x in 5x - 2 = 13.,2,3,5,4,B,"Add 2 to get 5x = 15, then divide by 5.",Hard
+298,JSS3,Mathematics,Algebra,"A boy has 20 coins made up of ₦5 and ₦10 coins, worth ₦155 in all. The number of ₦10 coins is",9,10,11,12,C,"x + y = 20 and 5x + 10y = 155 give 5y = 55, so y = 11.",Hard
 299,JSS3,Mathematics,Algebra,"Find the next term in the pattern 2, 4, 6, 8.",9,10,11,12,B,Each term adds 2.,Hard
-300,JSS3,Mathematics,Algebra,"Find the next term in the pattern 1, 3, 9, 27.",36,81,54,72,B,Each term is multiplied by 3.,Hard
+300,JSS3,Mathematics,Algebra,"If 2x + 3y = 13 and 3x - y = 3, then x is",2,3,1,4,A,"y = 3x - 3, so 2x + 9x - 9 = 13, 11x = 22, x = 2.",Hard
 301,JSS3,Mathematics,Algebra,"Find the common difference of 3, 7, 11, 15.",3,5,6,4,D,Each term is 4 more than the previous one.,Easy
 302,JSS3,Mathematics,Algebra,"Find the common ratio of 4, 12, 36.",2,8,4,3,D,Each term is multiplied by 3.,Easy
 303,JSS3,Mathematics,Algebra,Find the value of y in y - 4 = 9.,5,8,15,13,D,Add 4 to both sides: 9 + 4 = 13.,Easy
 304,JSS3,Mathematics,Algebra,Find the expanded form of 4(x + 1).,4x + 4,4x + 1,5x + 4,4x + 5,A,Distribute the 4 across both terms.,Easy
 305,JSS3,Mathematics,Algebra,Find the value of x in 2x + 1 = 9.,4,5,8,3,A,"Subtract 1: 2x = 8, then divide by 2.",Easy
 306,JSS3,Mathematics,Algebra,Find the value of x in x / 2 = 10.,5,15,20,12,C,Multiply both sides by 2: 10 x 2 = 20.,Easy
-307,JSS3,Mathematics,Algebra,"Find the next term in the pattern 5, 10, 15.",18,20,25,12,B,Each term adds 5.,Easy
+307,JSS3,Mathematics,Numbers & Computation,3/5 written as a percentage is,60%,35%,30%,53%,A,3/5 = 60/100.,Easy
 308,JSS3,Mathematics,Algebra,Find the value of x when 4x = x + 9.,9,12,3,4,C,"Bring x across: 3x = 9, so x = 3.",Easy
 309,JSS3,Mathematics,Algebra,Find the simplified form of (x + 3) - (x - 3).,x + 6,0,6,3,C,"x cancels, leaving 3 + 3 = 6.",Easy
 310,JSS3,Mathematics,Algebra,Find the value of a squared + b when a = 2 and b = 3.,7,9,13,6,A,"2 squared is 4, then 4 + 3 = 7.",Easy
@@ -317,16 +317,16 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 316,JSS3,Mathematics,Algebra,Find the value of x in x + x = 10.,10,5,20,4,B,"2x = 10, so x = 5.",Easy
 317,JSS3,Mathematics,Algebra,Find the simplified form of 3x + 2x - x.,4x,5x,6x,3x,A,"3 + 2 - 1 = 4, so 4x.",Easy
 318,JSS3,Mathematics,Algebra,Find the value of x squared when x = 4.,8,16,64,12,B,4 x 4 = 16.,Easy
-319,JSS3,Mathematics,Algebra,"Find the next term in the pattern 1, 4, 9, 16.",25,20,27,36,A,"These are square numbers, so next is 5 squared.",Easy
-320,JSS3,Mathematics,Algebra,"Find the next term in the pattern 1, 2, 4, 8.",12,14,32,16,D,Each term doubles.,Easy
-321,JSS3,Mathematics,Algebra,"Find the next term in the pattern 10, 20, 30.",35,40,45,50,B,Each term adds 10.,Easy
+319,JSS3,Mathematics,Numbers & Computation,The formula for simple interest is,P + R + T,PRT/100,PR/T,P/RT,B,Interest = principal × rate × time ÷ 100.,Easy
+320,JSS3,Mathematics,Geometry & Measurement,A bearing is measured from,"east, clockwise","north, anticlockwise","north, clockwise","south, clockwise",C,Bearings are measured clockwise from north.,Easy
+321,JSS3,Mathematics,Geometry & Measurement,The bearing of due East is,000°,090°,180°,270°,B,East is a quarter turn clockwise from north.,Easy
 322,JSS3,Mathematics,Algebra,Find the value of a when 2a = 10.,4,5,8,2,B,Divide both sides by 2.,Easy
 323,JSS3,Mathematics,Algebra,Find the value of x in 2(x + 3) = 10.,4,2,1,5,B,"x + 3 = 5, so x = 2.",Easy
 324,JSS3,Mathematics,Algebra,Find the value of 3a - 1 when a = 4.,12,9,11,10,C,"3 x 4 = 12, then 12 - 1 = 11.",Easy
 325,JSS3,Mathematics,Algebra,Find the value of 15 - 2b when b = 4.,7,11,5,9,A,"2 x 4 = 8, then 15 - 8 = 7.",Easy
 326,JSS3,Mathematics,Algebra,Find the value of a in 5a + 10 = 25.,3,4,5,2,A,"5a = 15, so a = 3.",Easy
 327,JSS3,Mathematics,Algebra,Find the simplified form of a + a + a.,a cubed,a + 3,3a,9a,C,Three a's added make 3a.,Easy
-328,JSS3,Mathematics,Algebra,"Find the next term in the pattern 100, 90, 80, 70.",65,50,60,80,C,Each term subtracts 10.,Easy
+328,JSS3,Mathematics,Geometry & Measurement,The bearing of due South is,090°,180°,270°,360°,B,South is a half turn from north.,Easy
 329,JSS3,Mathematics,Algebra,Find the value of 2 cubed + x when x = 2.,8,4,12,10,D,"2 cubed is 8, then 8 + 2 = 10.",Easy
 330,JSS3,Mathematics,Algebra,Find the value of x in x - 8 = 5.,3,10,13,15,C,Add 8 to 5.,Easy
 331,JSS3,Mathematics,Algebra,Find the value of x in 9x = 45.,6,5,9,4,B,45 / 9 = 5.,Easy
@@ -339,14 +339,14 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 338,JSS3,Mathematics,Algebra,Determine the value of 2x squared when x = 3.,12,18,36,15,B,"Square first: 3 squared is 9, then 2 x 9 = 18.",Easy
 339,JSS3,Mathematics,Algebra,Determine the value of x in 5x - 2 = 13.,2,5,4,3,D,"Add 2 to get 5x = 15, then divide by 5.",Easy
 340,JSS3,Mathematics,Algebra,"Determine the next term in the pattern 2, 4, 6, 8.",9,10,11,12,B,Each term adds 2.,Easy
-341,JSS3,Mathematics,Algebra,"Determine the next term in the pattern 1, 3, 9, 27.",36,81,54,72,B,Each term is multiplied by 3.,Easy
+341,JSS3,Mathematics,Geometry & Measurement,The bearing of due West is,270°,090°,180°,000°,A,West is three quarter turns from north.,Easy
 342,JSS3,Mathematics,Algebra,"Determine the common difference of 3, 7, 11, 15.",3,5,4,6,C,Each term is 4 more than the previous one.,Easy
 343,JSS3,Mathematics,Algebra,"Determine the common ratio of 4, 12, 36.",2,3,8,4,B,Each term is multiplied by 3.,Easy
 344,JSS3,Mathematics,Algebra,Determine the value of y in y - 4 = 9.,5,8,15,13,D,Add 4 to both sides: 9 + 4 = 13.,Easy
 345,JSS3,Mathematics,Algebra,Determine the expanded form of 4(x + 1).,4x + 1,5x + 4,4x + 4,4x + 5,C,Distribute the 4 across both terms.,Easy
 346,JSS3,Mathematics,Algebra,Determine the value of x in 2x + 1 = 9.,5,8,3,4,D,"Subtract 1: 2x = 8, then divide by 2.",Easy
 347,JSS3,Mathematics,Algebra,Determine the value of x in x / 2 = 10.,5,20,15,12,B,Multiply both sides by 2: 10 x 2 = 20.,Easy
-348,JSS3,Mathematics,Algebra,"Determine the next term in the pattern 5, 10, 15.",18,20,25,12,B,Each term adds 5.,Easy
+348,JSS3,Mathematics,Geometry & Measurement,Similar shapes have the same,size but different shape,shape but different size,area,perimeter,B,Similar shapes are enlargements of each other.,Easy
 349,JSS3,Mathematics,Algebra,Determine the value of x when 4x = x + 9.,3,9,12,4,A,"Bring x across: 3x = 9, so x = 3.",Easy
 350,JSS3,Mathematics,Algebra,Determine the simplified form of (x + 3) - (x - 3).,x + 6,0,6,3,C,"x cancels, leaving 3 + 3 = 6.",Easy
 351,JSS3,Mathematics,Algebra,Determine the value of a squared + b when a = 2 and b = 3.,7,9,13,6,A,"2 squared is 4, then 4 + 3 = 7.",Easy
@@ -358,57 +358,57 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 357,JSS3,Mathematics,Algebra,Determine the value of x in x + x = 10.,10,20,5,4,C,"2x = 10, so x = 5.",Easy
 358,JSS3,Mathematics,Algebra,Determine the simplified form of 3x + 2x - x.,5x,6x,4x,3x,C,"3 + 2 - 1 = 4, so 4x.",Easy
 359,JSS3,Mathematics,Algebra,Determine the value of x squared when x = 4.,8,64,12,16,D,4 x 4 = 16.,Easy
-360,JSS3,Mathematics,Algebra,"Determine the next term in the pattern 1, 4, 9, 16.",25,20,27,36,A,"These are square numbers, so next is 5 squared.",Easy
-361,JSS3,Mathematics,Algebra,"Determine the next term in the pattern 1, 2, 4, 8.",12,14,32,16,D,Each term doubles.,Easy
-362,JSS3,Mathematics,Algebra,"Determine the next term in the pattern 10, 20, 30.",35,40,45,50,B,Each term adds 10.,Easy
+360,JSS3,Mathematics,Geometry & Measurement,A side of 2 cm is enlarged to 4 cm. The scale factor is,4,2,8,1/2,B,4 ÷ 2 = 2.,Easy
+361,JSS3,Mathematics,Geometry & Measurement,An instrument used to draw circles is,a protractor,a pair of compasses,a set square,a ruler,B,Compasses draw circles and arcs.,Easy
+362,JSS3,Mathematics,Geometry & Measurement,A protractor is used to,draw circles,measure mass,measure angles,cut paper,C,Protractors measure and draw angles.,Easy
 363,JSS3,Mathematics,Algebra,Determine the value of a when 2a = 10.,4,5,8,2,B,Divide both sides by 2.,Easy
 364,JSS3,Mathematics,Algebra,Determine the value of x in 2(x + 3) = 10.,4,1,5,2,D,"x + 3 = 5, so x = 2.",Easy
 365,JSS3,Mathematics,Algebra,Determine the value of 3a - 1 when a = 4.,11,12,9,10,A,"3 x 4 = 12, then 12 - 1 = 11.",Easy
 366,JSS3,Mathematics,Algebra,Determine the value of 15 - 2b when b = 4.,11,5,7,9,C,"2 x 4 = 8, then 15 - 8 = 7.",Easy
 367,JSS3,Mathematics,Algebra,Determine the value of a in 5a + 10 = 25.,4,5,3,2,C,"5a = 15, so a = 3.",Easy
 368,JSS3,Mathematics,Algebra,Determine the simplified form of a + a + a.,a cubed,3a,a + 3,9a,B,Three a's added make 3a.,Easy
-369,JSS3,Mathematics,Algebra,"Determine the next term in the pattern 100, 90, 80, 70.",65,50,60,80,C,Each term subtracts 10.,Easy
+369,JSS3,Mathematics,Geometry & Measurement,To bisect an angle is to,double it,divide it into two equal parts,measure it,make it 90°,B,Bisect means cut into two equal halves.,Easy
 370,JSS3,Mathematics,Algebra,Determine the value of 2 cubed + x when x = 2.,8,4,10,12,C,"2 cubed is 8, then 8 + 2 = 10.",Easy
-371,JSS3,Mathematics,Algebra,Determine the value of x in x - 8 = 5.,3,10,13,15,C,Add 8 to 5.,Medium
-372,JSS3,Mathematics,Algebra,Determine the value of x in 9x = 45.,5,6,9,4,A,45 / 9 = 5.,Medium
-373,JSS3,Mathematics,Algebra,Determine the value of x in 2x + 4 = 14.,4,10,7,5,D,"2x = 10, so x = 5.",Medium
+371,JSS3,Mathematics,Numbers & Computation,(-5) × (-3) equals,15,-15,-8,8,A,Two negatives multiply to give a positive.,Medium
+372,JSS3,Mathematics,Algebra,"y varies directly as x, and y = 10 when x = 2. When x = 7, y is",14,70,20,35,D,"k = 5, so y = 5 × 7 = 35.",Medium
+373,JSS3,Mathematics,Algebra,"y varies inversely as x, and y = 6 when x = 2. The constant k is",12,3,8,4,A,k = xy = 12.,Medium
 374,JSS3,Mathematics,Algebra,Evaluate the value of x in x + 5 = 12.,6,8,7,17,C,Subtract 5 from both sides: 12 - 5 = 7.,Medium
 375,JSS3,Mathematics,Algebra,Evaluate the value of x in 3x = 21.,6,3,14,7,D,Divide both sides by 3: 21 / 3 = 7.,Medium
-376,JSS3,Mathematics,Algebra,Evaluate the value of x in x / 4 = 6.,24,2,10,30,A,Multiply both sides by 4: 6 x 4 = 24.,Medium
+376,JSS3,Mathematics,Numbers & Computation,-2 - (-7) equals,5,-9,9,-5,A,Subtracting a negative is the same as adding: -2 + 7 = 5.,Medium
 377,JSS3,Mathematics,Algebra,Evaluate the simplified form of 2a + 3a.,6a,5a squared,5a,6,C,"Add the like terms: 2 + 3 = 5, so 5a.",Medium
 378,JSS3,Mathematics,Algebra,Evaluate the expansion of (x + 2)(x + 3).,x squared + 5x + 6,x squared + 6x + 5,x squared + 5x + 5,2x squared + 6x + 6,A,"FOIL: x times x, x times 3, 2 times x, 2 times 3, then combine 3x + 2x.",Medium
 379,JSS3,Mathematics,Algebra,Evaluate the value of 2x squared when x = 3.,12,18,36,15,B,"Square first: 3 squared is 9, then 2 x 9 = 18.",Medium
-380,JSS3,Mathematics,Algebra,Evaluate the value of x in 5x - 2 = 13.,2,3,5,4,B,"Add 2 to get 5x = 15, then divide by 5.",Medium
+380,JSS3,Mathematics,Algebra,"y varies inversely as x, and y = 6 when x = 2. When x = 4, y is",12,1.5,24,3,D,"k = 12, so y = 12/4 = 3.",Medium
 381,JSS3,Mathematics,Algebra,"Evaluate the next term in the pattern 2, 4, 6, 8.",9,10,11,12,B,Each term adds 2.,Medium
-382,JSS3,Mathematics,Algebra,"Evaluate the next term in the pattern 1, 3, 9, 27.",36,81,54,72,B,Each term is multiplied by 3.,Medium
+382,JSS3,Mathematics,Algebra,Factorize x² + 7x + 12,(x + 2)(x + 6),(x + 1)(x + 12),(x - 3)(x - 4),(x + 3)(x + 4),D,3 × 4 = 12 and 3 + 4 = 7.,Medium
 383,JSS3,Mathematics,Algebra,"Evaluate the common difference of 3, 7, 11, 15.",3,5,6,4,D,Each term is 4 more than the previous one.,Medium
 384,JSS3,Mathematics,Algebra,"Evaluate the common ratio of 4, 12, 36.",2,8,4,3,D,Each term is multiplied by 3.,Medium
 385,JSS3,Mathematics,Algebra,Evaluate the value of y in y - 4 = 9.,13,5,8,15,A,Add 4 to both sides: 9 + 4 = 13.,Medium
 386,JSS3,Mathematics,Algebra,Evaluate the expanded form of 4(x + 1).,4x + 4,4x + 1,5x + 4,4x + 5,A,Distribute the 4 across both terms.,Medium
-387,JSS3,Mathematics,Algebra,Evaluate the value of x in 2x + 1 = 9.,4,5,8,3,A,"Subtract 1: 2x = 8, then divide by 2.",Medium
-388,JSS3,Mathematics,Algebra,Evaluate the value of x in x / 2 = 10.,5,15,20,12,C,Multiply both sides by 2: 10 x 2 = 20.,Medium
-389,JSS3,Mathematics,Algebra,"Evaluate the next term in the pattern 5, 10, 15.",20,18,25,12,A,Each term adds 5.,Medium
+387,JSS3,Mathematics,Algebra,"The cost of books varies directly as the number bought. If 5 books cost ₦1,500, 8 books cost","₦1,800","₦3,000","₦2,000","₦2,400",D,"One book costs ₦300, so 8 cost ₦2,400.",Medium
+388,JSS3,Mathematics,Numbers & Computation,The temperature is -4°C and it rises by 9°C. The new temperature is,-13°C,13°C,5°C,-5°C,C,-4 + 9 = 5.,Medium
+389,JSS3,Mathematics,Algebra,Factorize completely 2x² + 4x,2x(x + 4),2(x + 2),2x(x + 2),x(x + 2),C,2x is the highest common factor.,Medium
 390,JSS3,Mathematics,Algebra,Evaluate the value of x when 4x = x + 9.,9,12,3,4,C,"Bring x across: 3x = 9, so x = 3.",Medium
 391,JSS3,Mathematics,Algebra,Evaluate the simplified form of (x + 3) - (x - 3).,x + 6,0,6,3,C,"x cancels, leaving 3 + 3 = 6.",Hard
-392,JSS3,Mathematics,Algebra,Evaluate the value of a squared + b when a = 2 and b = 3.,9,7,13,6,B,"2 squared is 4, then 4 + 3 = 7.",Hard
-393,JSS3,Mathematics,Algebra,Evaluate the value of 2(x - 3) when x = 5.,4,8,14,2,A,"5 - 3 = 2, then 2 x 2 = 4.",Hard
+392,JSS3,Mathematics,"Data, Statistics & Probability",A coin is tossed 3 times. The probability of at least one head is,7/8,1/8,3/8,1/2,A,1 - probability of three tails = 1 - 1/8.,Hard
+393,JSS3,Mathematics,"Data, Statistics & Probability",15% of a pie chart is shown by an angle of,15°,36°,90°,54°,D,0.15 × 360 = 54.,Hard
 394,JSS3,Mathematics,Algebra,Evaluate the value of x in 7 = x + 4.,11,3,4,2,B,Subtract 4 from 7.,Hard
 395,JSS3,Mathematics,Algebra,Evaluate the first term of the pattern 3n.,3,0,1,6,A,Substitute n = 1: 3 x 1 = 3.,Hard
 396,JSS3,Mathematics,Algebra,Evaluate the value of x in 100 - x = 75.,20,35,75,25,D,x = 100 - 75 = 25.,Hard
-397,JSS3,Mathematics,Algebra,Evaluate the value of x in 6x = 30.,6,5,4,10,B,30 / 6 = 5.,Hard
+397,JSS3,Mathematics,Algebra,Solve 3(x - 2) ≤ 2x + 1,x ≤ 7,x ≤ 5,x ≥ 7,x ≤ -5,A,"3x - 6 ≤ 2x + 1, so x ≤ 7.",Hard
 398,JSS3,Mathematics,Algebra,Evaluate the value of x in x + x = 10.,10,5,20,4,B,"2x = 10, so x = 5.",Hard
 399,JSS3,Mathematics,Algebra,Evaluate the simplified form of 3x + 2x - x.,5x,6x,4x,3x,C,"3 + 2 - 1 = 4, so 4x.",Hard
 400,JSS3,Mathematics,Algebra,Evaluate the value of x squared when x = 4.,16,8,64,12,A,4 x 4 = 16.,Hard
-401,JSS3,Mathematics,Algebra,"Evaluate the next term in the pattern 1, 4, 9, 16.",25,20,27,36,A,"These are square numbers, so next is 5 squared.",Easy
-402,JSS3,Mathematics,Algebra,"Evaluate the next term in the pattern 1, 2, 4, 8.",12,14,32,16,D,Each term doubles.,Easy
-403,JSS3,Mathematics,Algebra,"Evaluate the next term in the pattern 10, 20, 30.",35,40,45,50,B,Each term adds 10.,Easy
+401,JSS3,Mathematics,Geometry & Measurement,The perpendicular bisector of a line cuts it,at 45° at one end,at right angles at its midpoint,parallel to it,at any point,B,It meets the line at 90° through the middle.,Easy
+402,JSS3,Mathematics,Geometry & Measurement,"In the point (3, 2), the x-coordinate is",3,2,5,1,A,The first number is the x-coordinate.,Easy
+403,JSS3,Mathematics,Geometry & Measurement,The origin has coordinates,"(1, 1)","(0, 1)","(1, 0)","(0, 0)",D,The axes cross at the origin.,Easy
 404,JSS3,Mathematics,Algebra,Evaluate the value of a when 2a = 10.,4,8,5,2,C,Divide both sides by 2.,Easy
 405,JSS3,Mathematics,Algebra,Evaluate the value of x in 2(x + 3) = 10.,2,4,1,5,A,"x + 3 = 5, so x = 2.",Easy
 406,JSS3,Mathematics,Algebra,Evaluate the value of 3a - 1 when a = 4.,12,9,11,10,C,"3 x 4 = 12, then 12 - 1 = 11.",Easy
 407,JSS3,Mathematics,Algebra,Evaluate the value of 15 - 2b when b = 4.,11,7,5,9,B,"2 x 4 = 8, then 15 - 8 = 7.",Easy
 408,JSS3,Mathematics,Algebra,Evaluate the value of a in 5a + 10 = 25.,3,4,5,2,A,"5a = 15, so a = 3.",Easy
 409,JSS3,Mathematics,Algebra,Evaluate the simplified form of a + a + a.,a cubed,a + 3,9a,3a,D,Three a's added make 3a.,Easy
-410,JSS3,Mathematics,Algebra,"Evaluate the next term in the pattern 100, 90, 80, 70.",65,60,50,80,B,Each term subtracts 10.,Easy
+410,JSS3,Mathematics,Geometry & Measurement,"The point (-2, 3) lies in the",first quadrant,third quadrant,fourth quadrant,second quadrant,D,Negative x and positive y gives the second quadrant.,Easy
 411,JSS3,Mathematics,Algebra,Evaluate the value of 2 cubed + x when x = 2.,8,10,4,12,B,"2 cubed is 8, then 8 + 2 = 10.",Easy
 412,JSS3,Mathematics,Algebra,Evaluate the value of x in x - 8 = 5.,3,13,10,15,B,Add 8 to 5.,Easy
 413,JSS3,Mathematics,Algebra,Evaluate the value of x in 9x = 45.,6,5,9,4,B,45 / 9 = 5.,Easy
@@ -421,14 +421,14 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 420,JSS3,Mathematics,Algebra,Which option gives the value of 2x squared when x = 3?,18,12,36,15,A,"Square first: 3 squared is 9, then 2 x 9 = 18.",Easy
 421,JSS3,Mathematics,Algebra,Which option gives the value of x in 5x - 2 = 13?,3,2,5,4,A,"Add 2 to get 5x = 15, then divide by 5.",Easy
 422,JSS3,Mathematics,Algebra,"Which option gives the next term in the pattern 2, 4, 6, 8?",9,11,12,10,D,Each term adds 2.,Easy
-423,JSS3,Mathematics,Algebra,"Which option gives the next term in the pattern 1, 3, 9, 27?",36,54,72,81,D,Each term is multiplied by 3.,Easy
+423,JSS3,Mathematics,Geometry & Measurement,A point on the x-axis is,"(0, 4)","(4, 4)","(-4, 4)","(4, 0)",D,Points on the x-axis have y = 0.,Easy
 424,JSS3,Mathematics,Algebra,"Which option gives the common difference of 3, 7, 11, 15?",3,5,4,6,C,Each term is 4 more than the previous one.,Easy
 425,JSS3,Mathematics,Algebra,"Which option gives the common ratio of 4, 12, 36?",2,8,3,4,C,Each term is multiplied by 3.,Easy
 426,JSS3,Mathematics,Algebra,Which option gives the value of y in y - 4 = 9?,5,13,8,15,B,Add 4 to both sides: 9 + 4 = 13.,Easy
 427,JSS3,Mathematics,Algebra,Which option gives the expanded form of 4(x + 1)?,4x + 1,4x + 4,5x + 4,4x + 5,B,Distribute the 4 across both terms.,Easy
 428,JSS3,Mathematics,Algebra,Which option gives the value of x in 2x + 1 = 9?,5,8,4,3,C,"Subtract 1: 2x = 8, then divide by 2.",Easy
 429,JSS3,Mathematics,Algebra,Which option gives the value of x in x / 2 = 10?,20,5,15,12,A,Multiply both sides by 2: 10 x 2 = 20.,Easy
-430,JSS3,Mathematics,Algebra,"Which option gives the next term in the pattern 5, 10, 15?",18,25,12,20,D,Each term adds 5.,Easy
+430,JSS3,Mathematics,"Data, Statistics & Probability","The range of 3, 8, 5, 12 is",12,4,9,28,C,12 - 3 = 9.,Easy
 431,JSS3,Mathematics,Algebra,Which option gives the value of x when 4x = x + 9?,3,9,12,4,A,"Bring x across: 3x = 9, so x = 3.",Easy
 432,JSS3,Mathematics,Algebra,Which option gives the simplified form of (x + 3) - (x - 3)?,6,x + 6,0,3,A,"x cancels, leaving 3 + 3 = 6.",Easy
 433,JSS3,Mathematics,Algebra,Which option gives the value of a squared + b when a = 2 and b = 3?,9,7,13,6,B,"2 squared is 4, then 4 + 3 = 7.",Easy
@@ -440,65 +440,65 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 439,JSS3,Mathematics,Algebra,Which option gives the value of x in x + x = 10?,10,20,4,5,D,"2x = 10, so x = 5.",Easy
 440,JSS3,Mathematics,Algebra,Which option gives the simplified form of 3x + 2x - x?,5x,6x,3x,4x,D,"3 + 2 - 1 = 4, so 4x.",Easy
 441,JSS3,Mathematics,Algebra,Which option gives the value of x squared when x = 4?,16,8,64,12,A,4 x 4 = 16.,Easy
-442,JSS3,Mathematics,Algebra,"Which option gives the next term in the pattern 1, 4, 9, 16?",20,27,25,36,C,"These are square numbers, so next is 5 squared.",Easy
-443,JSS3,Mathematics,Algebra,"Which option gives the next term in the pattern 1, 2, 4, 8?",12,16,14,32,B,Each term doubles.,Easy
-444,JSS3,Mathematics,Algebra,"Which option gives the next term in the pattern 10, 20, 30?",35,45,50,40,D,Each term adds 10.,Easy
+442,JSS3,Mathematics,"Data, Statistics & Probability","The median of 3, 5, 7 is",5,3,7,15,A,The middle value is 5.,Easy
+443,JSS3,Mathematics,"Data, Statistics & Probability",The total angle at the centre of a pie chart is,180°,90°,360°,100°,C,A full circle is 360°.,Easy
+444,JSS3,Mathematics,"Data, Statistics & Probability",The probability of getting a head when a coin is tossed is,1,0,2,1/2,D,There are two equally likely outcomes.,Easy
 445,JSS3,Mathematics,Algebra,Which option gives the value of a when 2a = 10?,4,8,2,5,D,Divide both sides by 2.,Easy
 446,JSS3,Mathematics,Algebra,Which option gives the value of x in 2(x + 3) = 10?,4,1,2,5,C,"x + 3 = 5, so x = 2.",Easy
 447,JSS3,Mathematics,Algebra,Which option gives the value of 3a - 1 when a = 4?,11,12,9,10,A,"3 x 4 = 12, then 12 - 1 = 11.",Easy
 448,JSS3,Mathematics,Algebra,Which option gives the value of 15 - 2b when b = 4?,11,5,9,7,D,"2 x 4 = 8, then 15 - 8 = 7.",Easy
 449,JSS3,Mathematics,Algebra,Which option gives the value of a in 5a + 10 = 25?,4,5,3,2,C,"5a = 15, so a = 3.",Easy
 450,JSS3,Mathematics,Algebra,Which option gives the simplified form of a + a + a?,a cubed,a + 3,9a,3a,D,Three a's added make 3a.,Easy
-451,JSS3,Mathematics,Algebra,"Which option gives the next term in the pattern 100, 90, 80, 70?",65,50,60,80,C,Each term subtracts 10.,Easy
+451,JSS3,Mathematics,"Data, Statistics & Probability",The probability of an impossible event is,1,0,1/2,-1,B,An impossible event never happens.,Easy
 452,JSS3,Mathematics,Algebra,Which option gives the value of 2 cubed + x when x = 2?,8,10,4,12,B,"2 cubed is 8, then 8 + 2 = 10.",Easy
 453,JSS3,Mathematics,Algebra,Which option gives the value of x in x - 8 = 5?,13,3,10,15,A,Add 8 to 5.,Easy
 454,JSS3,Mathematics,Algebra,Which option gives the value of x in 9x = 45?,6,9,4,5,D,45 / 9 = 5.,Easy
 455,JSS3,Mathematics,Algebra,Which option gives the value of x in 2x + 4 = 14?,5,4,10,7,A,"2x = 10, so x = 5.",Easy
-456,JSS3,Mathematics,Algebra,Select the correct value of the value of x in x + 5 = 12.,7,6,8,17,A,Subtract 5 from both sides: 12 - 5 = 7.,Easy
-457,JSS3,Mathematics,Algebra,Select the correct value of the value of x in 3x = 21.,6,7,3,14,B,Divide both sides by 3: 21 / 3 = 7.,Easy
-458,JSS3,Mathematics,Algebra,Select the correct value of the value of x in x / 4 = 6.,24,2,10,30,A,Multiply both sides by 4: 6 x 4 = 24.,Easy
+456,JSS3,Mathematics,Algebra,"If 2x = 10, the value of x + 1 is",5,11,4,6,D,"x = 5, so x + 1 = 6.",Easy
+457,JSS3,Mathematics,Algebra,Solve x/4 + 1 = 3,x = 8,x = 2,x = 12,x = 16,A,"x/4 = 2, so x = 8.",Easy
+458,JSS3,Mathematics,Algebra,"If x + y = 7 and x - y = 1, then x is",3,6,4,8,C,"Adding gives 2x = 8, so x = 4.",Easy
 459,JSS3,Mathematics,Algebra,Select the correct value of the simplified form of 2a + 3a.,6a,5a,5a squared,6,B,"Add the like terms: 2 + 3 = 5, so 5a.",Easy
 460,JSS3,Mathematics,Algebra,Select the correct value of the expansion of (x + 2)(x + 3).,x squared + 5x + 6,x squared + 6x + 5,x squared + 5x + 5,2x squared + 6x + 6,A,"FOIL: x times x, x times 3, 2 times x, 2 times 3, then combine 3x + 2x.",Easy
-461,JSS3,Mathematics,Algebra,Select the correct value of the value of 2x squared when x = 3.,12,18,36,15,B,"Square first: 3 squared is 9, then 2 x 9 = 18.",Easy
-462,JSS3,Mathematics,Algebra,Select the correct value of the value of x in 5x - 2 = 13.,2,3,5,4,B,"Add 2 to get 5x = 15, then divide by 5.",Easy
+461,JSS3,Mathematics,Algebra,"If x + y = 10 and x = 4, then y is",14,6,4,40,B,y = 10 - 4 = 6.,Easy
+462,JSS3,Mathematics,Algebra,"If x + y = 12 and y = 5, then x is",17,5,7,60,C,x = 12 - 5 = 7.,Easy
 463,JSS3,Mathematics,Algebra,"Select the correct value of the next term in the pattern 2, 4, 6, 8.",9,10,11,12,B,Each term adds 2.,Easy
 464,JSS3,Mathematics,Algebra,"Select the correct value of the next term in the pattern 1, 3, 9, 27.",36,54,72,81,D,Each term is multiplied by 3.,Easy
 465,JSS3,Mathematics,Algebra,"Select the correct value of the common difference of 3, 7, 11, 15.",3,5,6,4,D,Each term is 4 more than the previous one.,Easy
 466,JSS3,Mathematics,Algebra,"Select the correct value of the common ratio of 4, 12, 36.",2,8,4,3,D,Each term is multiplied by 3.,Easy
-467,JSS3,Mathematics,Algebra,Select the correct value of the value of y in y - 4 = 9.,13,5,8,15,A,Add 4 to both sides: 9 + 4 = 13.,Easy
+467,JSS3,Mathematics,Algebra,Simultaneous equations are,equations with only one letter,two or more equations solved together,expressions with no unknowns,inequalities with no signs,B,"They share the same unknowns, which must satisfy all the equations at once.",Easy
 468,JSS3,Mathematics,Algebra,Select the correct value of the expanded form of 4(x + 1).,4x + 4,4x + 1,5x + 4,4x + 5,A,Distribute the 4 across both terms.,Easy
-469,JSS3,Mathematics,Algebra,Select the correct value of the value of x in 2x + 1 = 9.,5,8,4,3,C,"Subtract 1: 2x = 8, then divide by 2.",Easy
-470,JSS3,Mathematics,Algebra,Select the correct value of the value of x in x / 2 = 10.,20,5,15,12,A,Multiply both sides by 2: 10 x 2 = 20.,Easy
-471,JSS3,Mathematics,Algebra,"Select the correct value of the next term in the pattern 5, 10, 15.",18,20,25,12,B,Each term adds 5.,Medium
-472,JSS3,Mathematics,Algebra,Select the correct value of the value of x when 4x = x + 9.,9,3,12,4,B,"Bring x across: 3x = 9, so x = 3.",Medium
-473,JSS3,Mathematics,Algebra,Select the correct value of the simplified form of (x + 3) - (x - 3).,6,x + 6,0,3,A,"x cancels, leaving 3 + 3 = 6.",Medium
-474,JSS3,Mathematics,Algebra,Select the correct value of the value of a squared + b when a = 2 and b = 3.,9,13,6,7,D,"2 squared is 4, then 4 + 3 = 7.",Medium
-475,JSS3,Mathematics,Algebra,Select the correct value of the value of 2(x - 3) when x = 5.,8,4,14,2,B,"5 - 3 = 2, then 2 x 2 = 4.",Medium
-476,JSS3,Mathematics,Algebra,Select the correct value of the value of x in 7 = x + 4.,11,3,4,2,B,Subtract 4 from 7.,Medium
-477,JSS3,Mathematics,Algebra,Select the correct value of the first term of the pattern 3n.,0,3,1,6,B,Substitute n = 1: 3 x 1 = 3.,Medium
-478,JSS3,Mathematics,Algebra,Select the correct value of the value of x in 100 - x = 75.,25,20,35,75,A,x = 100 - 75 = 25.,Medium
-479,JSS3,Mathematics,Algebra,Select the correct value of the value of x in 6x = 30.,6,4,10,5,D,30 / 6 = 5.,Medium
-480,JSS3,Mathematics,Algebra,Select the correct value of the value of x in x + x = 10.,10,20,4,5,D,"2x = 10, so x = 5.",Medium
-481,JSS3,Mathematics,Algebra,Select the correct value of the simplified form of 3x + 2x - x.,5x,6x,4x,3x,C,"3 + 2 - 1 = 4, so 4x.",Medium
-482,JSS3,Mathematics,Algebra,Select the correct value of the value of x squared when x = 4.,16,8,64,12,A,4 x 4 = 16.,Medium
-483,JSS3,Mathematics,Algebra,"Select the correct value of the next term in the pattern 1, 4, 9, 16.",20,27,25,36,C,"These are square numbers, so next is 5 squared.",Medium
-484,JSS3,Mathematics,Algebra,"Select the correct value of the next term in the pattern 1, 2, 4, 8.",12,14,32,16,D,Each term doubles.,Medium
-485,JSS3,Mathematics,Algebra,"Select the correct value of the next term in the pattern 10, 20, 30.",35,40,45,50,B,Each term adds 10.,Medium
-486,JSS3,Mathematics,Algebra,Select the correct value of the value of a when 2a = 10.,4,8,5,2,C,Divide both sides by 2.,Medium
-487,JSS3,Mathematics,Algebra,Select the correct value of the value of x in 2(x + 3) = 10.,2,4,1,5,A,"x + 3 = 5, so x = 2.",Medium
-488,JSS3,Mathematics,Algebra,Select the correct value of the value of 3a - 1 when a = 4.,12,11,9,10,B,"3 x 4 = 12, then 12 - 1 = 11.",Medium
-489,JSS3,Mathematics,Algebra,Select the correct value of the value of 15 - 2b when b = 4.,11,7,5,9,B,"2 x 4 = 8, then 15 - 8 = 7.",Medium
-490,JSS3,Mathematics,Algebra,Select the correct value of the value of a in 5a + 10 = 25.,4,5,2,3,D,"5a = 15, so a = 3.",Medium
-491,JSS3,Mathematics,Algebra,Select the correct value of the simplified form of a + a + a.,a cubed,a + 3,3a,9a,C,Three a's added make 3a.,Hard
-492,JSS3,Mathematics,Algebra,"Select the correct value of the next term in the pattern 100, 90, 80, 70.",65,50,60,80,C,Each term subtracts 10.,Hard
-493,JSS3,Mathematics,Algebra,Select the correct value of the value of 2 cubed + x when x = 2.,10,8,4,12,A,"2 cubed is 8, then 8 + 2 = 10.",Hard
-494,JSS3,Mathematics,Algebra,Select the correct value of the value of x in x - 8 = 5.,3,13,10,15,B,Add 8 to 5.,Hard
-495,JSS3,Mathematics,Algebra,Select the correct value of the value of x in 9x = 45.,6,9,4,5,D,45 / 9 = 5.,Hard
-496,JSS3,Mathematics,Algebra,Select the correct value of the value of x in 2x + 4 = 14.,4,5,10,7,B,"2x = 10, so x = 5.",Hard
-497,JSS3,Mathematics,Algebra,Pick the right answer for the value of x in x + 5 = 12.,6,7,8,17,B,Subtract 5 from both sides: 12 - 5 = 7.,Hard
-498,JSS3,Mathematics,Algebra,Pick the right answer for the value of x in 3x = 21.,6,3,14,7,D,Divide both sides by 3: 21 / 3 = 7.,Hard
-499,JSS3,Mathematics,Algebra,Pick the right answer for the value of x in x / 4 = 6.,2,10,30,24,D,Multiply both sides by 4: 6 x 4 = 24.,Hard
-500,JSS3,Mathematics,Algebra,Pick the right answer for the simplified form of 2a + 3a.,5a,6a,5a squared,6,A,"Add the like terms: 2 + 3 = 5, so 5a.",Hard
+469,JSS3,Mathematics,Algebra,x > 3 means x is,less than 3,greater than 3,equal to 3,at most 3,B,The sign > means greater than.,Easy
+470,JSS3,Mathematics,Algebra,Solve x + 2 > 5,x > 3,x > 7,x < 3,x < 7,A,Subtract 2 from both sides.,Easy
+471,JSS3,Mathematics,Algebra,Solve x² - 4 = 0,x = 2 or x = -2,x = 4 or x = -4,x = 2 only,x = 4 only,A,(x - 2)(x + 2) = 0.,Medium
+472,JSS3,Mathematics,Algebra,Solve 5x - 7 = 3x + 9,x = 1,x = 16,x = 4,x = 8,D,"Collect terms: 2x = 16, so x = 8.",Medium
+473,JSS3,Mathematics,Numbers & Computation,A submarine is at -120 m and rises 45 m. Its new position is,-165 m,75 m,165 m,-75 m,D,-120 + 45 = -75.,Medium
+474,JSS3,Mathematics,Algebra,Solve 3(x + 2) = 21,x = 7,x = 5,x = 9,x = 3,B,"x + 2 = 7, so x = 5.",Medium
+475,JSS3,Mathematics,Algebra,Solve 4x - 5 = 2x + 7,x = 6,x = 1,x = 12,x = 3,A,"2x = 12, so x = 6.",Medium
+476,JSS3,Mathematics,Algebra,Solve (x + 3)/2 = 5,x = 2,x = 13,x = 8,x = 7,D,"x + 3 = 10, so x = 7.",Medium
+477,JSS3,Mathematics,Geometry & Measurement,Corresponding angles of similar triangles are,doubled,complementary,equal,supplementary,C,Similar triangles have equal angles.,Medium
+478,JSS3,Mathematics,Algebra,Solve 7 - 2x = 1,x = 4,x = -3,x = 6,x = 3,D,"-2x = -6, so x = 3.",Medium
+479,JSS3,Mathematics,Algebra,A number is doubled and 5 is added to give 17. The number is,11,12,6,7,C,"2n + 5 = 17, so 2n = 12 and n = 6.",Medium
+480,JSS3,Mathematics,Algebra,Five times a number minus 4 gives 21. The number is,5,4,17,9,A,"5n = 25, so n = 5.",Medium
+481,JSS3,Mathematics,Numbers & Computation,3 - 8 + 2 equals,3,-7,7,-3,D,"3 - 8 = -5, then -5 + 2 = -3.",Medium
+482,JSS3,Mathematics,Algebra,The sum of three consecutive whole numbers is 33. The smallest is,11,12,9,10,D,"3n + 3 = 33, so n = 10.",Medium
+483,JSS3,Mathematics,Algebra,Solve (x - 3)(x + 2) = 0,x = -3 or x = 2,x = 3 or x = 2,x = 3 or x = -2,x = -3 or x = -2,C,Each bracket equal to zero gives a root.,Medium
+484,JSS3,Mathematics,Algebra,Make t the subject of v = u + at,t = (v - u)/a,t = (v + u)/a,t = a(v - u),t = v - u - a,A,"Subtract u, then divide by a.",Medium
+485,JSS3,Mathematics,Algebra,Make l the subject of P = 2(l + w),l = P/2 - w,l = P - w,l = P/2 + w,l = 2P - w,A,"Divide by 2, then subtract w.",Medium
+486,JSS3,Mathematics,Algebra,Solve 2(x - 1) = x + 4,x = 2,x = 3,x = -2,x = 6,D,"2x - 2 = x + 4, so x = 6.",Medium
+487,JSS3,Mathematics,Algebra,Solve 0.5x = 7,x = 14,x = 3.5,x = 7.5,x = 12,A,Divide by 0.5: x = 14.,Medium
+488,JSS3,Mathematics,Algebra,"If x + y = 9 and x - y = 3, then y is",6,3,12,9,B,"Adding gives 2x = 12, x = 6, so y = 3.",Medium
+489,JSS3,Mathematics,Algebra,"If 2x + y = 11 and x - y = 1, then x is",4,3,5,10,A,"Adding gives 3x = 12, so x = 4.",Medium
+490,JSS3,Mathematics,Algebra,"If 3x + 2y = 12 and x = 2, then y is",6,2,9,3,D,"6 + 2y = 12, so y = 3.",Medium
+491,JSS3,Mathematics,Algebra,Solve (x + 1)/2 > (x - 2)/3,x > -7,x > 7,x < -7,x > -1,A,3(x + 1) > 2(x - 2) gives x > -7.,Hard
+492,JSS3,Mathematics,Algebra,"If 3x + 4y = 10 and 5x - 4y = 6, then x is",1,4,3,2,D,"Adding gives 8x = 16, so x = 2.",Hard
+493,JSS3,Mathematics,Algebra,Solve (2x - 1)/3 = (x + 4)/2,x = 2,x = 10,x = 14,x = 7,C,"Cross-multiply: 4x - 2 = 3x + 12, so x = 14.",Hard
+494,JSS3,Mathematics,Algebra,Solve x/3 + x/2 = 10,x = 12,x = 6,x = 5,x = 60,A,"Common denominator 6: 5x/6 = 10, so x = 12.",Hard
+495,JSS3,Mathematics,Algebra,The perimeter of a rectangle is 36 cm and its length is twice its width. The width is,6 cm,12 cm,9 cm,18 cm,A,"2(2w + w) = 36, so 6w = 36 and w = 6.",Hard
+496,JSS3,Mathematics,Algebra,Ade is 4 years older than Bola. In 5 years the sum of their ages will be 38. Bola's present age is,14,12,16,10,B,"B + (B + 4) + 10 = 38, so 2B = 24 and B = 12.",Hard
+497,JSS3,Mathematics,Geometry & Measurement,The lines y = x + 1 and y = 3 - x meet at,"(2, 1)","(1, 3)","(1, 2)","(0, 1)",C,"x + 1 = 3 - x gives x = 1, then y = 2.",Hard
+498,JSS3,Mathematics,Algebra,Solve x² = 3x,x = 3 only,x = 0 only,x = 0 or x = -3,x = 0 or x = 3,D,"x² - 3x = 0, so x(x - 3) = 0.",Hard
+499,JSS3,Mathematics,Algebra,Factorize 9x² - 16,(3x - 4)²,(9x - 4)(x + 4),(3x - 4)(3x + 4),(3x - 16)(3x + 1),C,Difference of two squares: (3x)² - 4².,Hard
+500,JSS3,Mathematics,Geometry & Measurement,"The midpoint of A(-2, 3) and B(4, -1) is","(2, 2)","(3, 1)","(1, 1)","(1, 2)",C,(-2 + 4)/2 = 1 and (3 - 1)/2 = 1.,Hard
 501,JSS3,Mathematics,Geometry & Measurement,What is the sum of the interior angles of a triangle?,90 degrees,360 degrees,180 degrees,270 degrees,C,Interior angles of any triangle add to 180 degrees.,Easy
 502,JSS3,Mathematics,Geometry & Measurement,What is the sum of the interior angles of a quadrilateral?,180 degrees,360 degrees,540 degrees,270 degrees,B,A quadrilateral's interior angles add to 360 degrees.,Easy
 503,JSS3,Mathematics,Geometry & Measurement,What is the number of sides of a pentagon?,4,6,7,5,D,Pentagon comes from the Greek for five.,Easy
@@ -574,18 +574,18 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 573,JSS3,Mathematics,Geometry & Measurement,Find the property of the sides of a rhombus.,they differ in length,all four are equal in length,they are curved,only two are equal,B,All four sides of a rhombus are the same length.,Medium
 574,JSS3,Mathematics,Geometry & Measurement,Find the measure of each angle of an equilateral triangle.,90 degrees,60 degrees,45 degrees,75 degrees,B,180 divided equally by 3 is 60.,Medium
 575,JSS3,Mathematics,Geometry & Measurement,Find the measure of each angle of a square.,45 degrees,90 degrees,60 degrees,120 degrees,B,A square has four right angles.,Medium
-576,JSS3,Mathematics,Geometry & Measurement,Find the sum of the interior angles of a pentagon.,720 degrees,360 degrees,540 degrees,900 degrees,C,(5 - 2) x 180 = 540.,Medium
-577,JSS3,Mathematics,Geometry & Measurement,Find the sum of the interior angles of a hexagon.,540 degrees,900 degrees,360 degrees,720 degrees,D,(6 - 2) x 180 = 720.,Medium
+576,JSS3,Mathematics,Numbers & Computation,(-4)² equals,-16,8,16,-8,C,A negative number squared is positive.,Medium
+577,JSS3,Mathematics,Numbers & Computation,"Arranged from smallest to largest, -3, 2, -7, 0 become","2, 0, -3, -7","-7, -3, 0, 2","-3, -7, 0, 2","0, 2, -3, -7",B,-7 is the smallest and 2 the largest.,Medium
 578,JSS3,Mathematics,Geometry & Measurement,Find the sum of the exterior angles of any polygon.,180 degrees,360 degrees,90 degrees,720 degrees,B,A full turn around the polygon is 360 degrees.,Medium
 579,JSS3,Mathematics,Geometry & Measurement,Find the number of sides of a polygon whose interior angles add to 540 degrees.,4,5,6,7,B,540 / 180 + 2 = 5 sides.,Medium
-580,JSS3,Mathematics,Geometry & Measurement,Find the area of a triangle with base 8 and height 5.,40,20,13,10,B,Area = half x base x height = 0.5 x 8 x 5 = 20.,Medium
+580,JSS3,Mathematics,Geometry & Measurement,A 4 cm by 6 cm rectangle is similar to a rectangle 8 cm wide. Its length is,10 cm,12 cm,16 cm,14 cm,B,"The scale factor is 2, so 6 × 2 = 12.",Medium
 581,JSS3,Mathematics,Geometry & Measurement,Determine the sum of the interior angles of a triangle.,90 degrees,180 degrees,360 degrees,270 degrees,B,Interior angles of any triangle add to 180 degrees.,Medium
-582,JSS3,Mathematics,Geometry & Measurement,Determine the sum of the interior angles of a quadrilateral.,180 degrees,540 degrees,360 degrees,270 degrees,C,A quadrilateral's interior angles add to 360 degrees.,Medium
+582,JSS3,Mathematics,Numbers & Computation,"The simple interest on ₦2,000 for 3 years at 5% per year is",₦30,₦300,"₦3,000",₦100,B,2000 × 5 × 3 ÷ 100 = 300.,Medium
 583,JSS3,Mathematics,Geometry & Measurement,Determine the number of sides of a pentagon.,4,6,5,7,C,Pentagon comes from the Greek for five.,Medium
 584,JSS3,Mathematics,Geometry & Measurement,Determine the number of sides of a hexagon.,5,6,8,7,B,Hexagon has six sides.,Medium
 585,JSS3,Mathematics,Geometry & Measurement,Determine the name of an angle measuring 90 degrees.,an acute angle,a right angle,an obtuse angle,a straight angle,B,A right angle is 90 degrees.,Medium
-586,JSS3,Mathematics,Geometry & Measurement,Determine the name of an angle measuring 180 degrees.,a right angle,a straight angle,a full angle,an acute angle,B,A straight angle measures 180 degrees.,Medium
-587,JSS3,Mathematics,Geometry & Measurement,Determine the name of an angle measuring 360 degrees.,a full angle,a straight angle,a reflex angle,a right angle,A,A full turn is 360 degrees.,Medium
+586,JSS3,Mathematics,Numbers & Computation,"4,500,000 in standard form is",45 × 10⁵,4.5 × 10⁶,4.5 × 10⁵,0.45 × 10⁷,B,Standard form has one non-zero digit before the point.,Medium
+587,JSS3,Mathematics,Numbers & Computation,0.0032 in standard form is,3.2 × 10³,32 × 10⁻⁴,0.32 × 10⁻²,3.2 × 10⁻³,D,"Move the point 3 places right, so the power is -3.",Medium
 588,JSS3,Mathematics,Geometry & Measurement,Determine the type of angle measuring 45 degrees.,an obtuse angle,a right angle,an acute angle,a reflex angle,C,Angles under 90 degrees are acute.,Medium
 589,JSS3,Mathematics,Geometry & Measurement,Determine the type of angle over 90 degrees but under 180 degrees.,an acute angle,an obtuse angle,a right angle,a straight angle,B,Obtuse angles sit between 90 and 180 degrees.,Medium
 590,JSS3,Mathematics,Geometry & Measurement,Determine the circumference of a circle with radius 5.,10 pi,5 pi,20 pi,25 pi,A,Circumference = 2 pi r = 2 pi x 5 = 10 pi.,Medium
@@ -669,43 +669,43 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 668,JSS3,Mathematics,Geometry & Measurement,Which option gives the type of angle measuring 45 degrees?,an acute angle,an obtuse angle,a right angle,a reflex angle,A,Angles under 90 degrees are acute.,Easy
 669,JSS3,Mathematics,Geometry & Measurement,Which option gives the type of angle over 90 degrees but under 180 degrees?,an acute angle,a right angle,a straight angle,an obtuse angle,D,Obtuse angles sit between 90 and 180 degrees.,Easy
 670,JSS3,Mathematics,Geometry & Measurement,Which option gives the circumference of a circle with radius 5?,10 pi,5 pi,20 pi,25 pi,A,Circumference = 2 pi r = 2 pi x 5 = 10 pi.,Easy
-671,JSS3,Mathematics,Geometry & Measurement,Which option gives the area of a circle with radius 7 using pi = 22/7?,154,147,161,44,A,Area = pi r squared = 22/7 x 49 = 154.,Medium
-672,JSS3,Mathematics,Geometry & Measurement,Which option gives the area of a rectangle 5 by 8?,40,13,26,30,A,Area = length x width = 5 x 8 = 40.,Medium
-673,JSS3,Mathematics,Geometry & Measurement,Which option gives the perimeter of a square with side 6?,12,36,18,24,D,Perimeter = 4 sides = 4 x 6 = 24.,Medium
-674,JSS3,Mathematics,Geometry & Measurement,Which option gives the perimeter of a rectangle 4 by 7?,11,22,28,32,B,2 x (4 + 7) = 2 x 11 = 22.,Medium
-675,JSS3,Mathematics,Geometry & Measurement,Which option gives the volume of a cube with side 3?,9,27,18,36,B,Volume = side cubed = 3 x 3 x 3 = 27.,Medium
-676,JSS3,Mathematics,Geometry & Measurement,Which option gives the volume of a box 2 by 3 by 4?,9,24,12,36,B,Volume = 2 x 3 x 4 = 24.,Medium
-677,JSS3,Mathematics,Geometry & Measurement,Which option gives the area of a triangle with base 10 and height 6?,60,30,16,35,B,Area = half x base x height = 0.5 x 10 x 6 = 30.,Medium
-678,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of vertices of a cube?,6,12,4,8,D,A cube has eight corners.,Medium
-679,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of faces of a cube?,4,8,12,6,D,A cube has six square faces.,Medium
-680,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of edges of a cube?,6,12,8,10,B,A cube has twelve edges.,Medium
-681,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of faces of a triangular pyramid?,3,5,4,6,C,Four triangular faces: one base and three sides.,Medium
-682,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of faces of a cylinder?,2,4,3,5,C,Two circular ends and one curved surface.,Medium
+671,JSS3,Mathematics,Geometry & Measurement,The locus of points at a fixed distance from a point is,a straight line,a circle,a square,an angle,B,All such points lie on a circle.,Medium
+672,JSS3,Mathematics,Geometry & Measurement,The locus of points equidistant from two fixed points is,the perpendicular bisector of the line joining them,a circle,an angle bisector,a parallel line,A,Every point on it is the same distance from both points.,Medium
+673,JSS3,Mathematics,Geometry & Measurement,"The gradient of the line through (0, 0) and (2, 6) is",3,1/3,2,6,A,6 ÷ 2 = 3.,Medium
+674,JSS3,Mathematics,Geometry & Measurement,The gradient of the line y = 4x + 1 is,4,1,5,1/4,A,"In y = mx + c, the gradient is m.",Medium
+675,JSS3,Mathematics,Geometry & Measurement,The y-intercept of y = 2x - 3 is,2,3,-2,-3,D,"The intercept is c, the constant term.",Medium
+676,JSS3,Mathematics,Geometry & Measurement,"The midpoint of (2, 4) and (6, 8) is","(8, 12)","(4, 6)","(3, 5)","(2, 2)",B,Average the x values and the y values.,Medium
+677,JSS3,Mathematics,Geometry & Measurement,Which point lies on the line y = 2x + 1?,"(1, 2)","(2, 3)","(3, 1)","(1, 3)",D,"When x = 1, y = 2(1) + 1 = 3.",Medium
+678,JSS3,Mathematics,Geometry & Measurement,"The distance between (0, 0) and (3, 4) is",5,7,25,12,A,√(3² + 4²) = 5.,Medium
+679,JSS3,Mathematics,Geometry & Measurement,The x-intercept of y = x - 5 is,-5,1,5,0,C,"Set y = 0, then x = 5.",Medium
+680,JSS3,Mathematics,Geometry & Measurement,A line parallel to the x-axis has gradient,1,-1,undefined,0,D,A horizontal line does not rise.,Medium
+681,JSS3,Mathematics,Numbers & Computation,2³ × 2⁴ equals,2¹²,2⁷,4⁷,2¹,B,"When multiplying, add the powers.",Medium
+682,JSS3,Mathematics,Numbers & Computation,5⁰ equals,0,5,50,1,D,Any non-zero number to the power 0 is 1.,Medium
 683,JSS3,Mathematics,Geometry & Measurement,Which option gives a quarter of a full turn in degrees?,45 degrees,90 degrees,135 degrees,180 degrees,B,360 divided by 4 is 90.,Medium
 684,JSS3,Mathematics,Geometry & Measurement,Which option gives 30 degrees expressed in radians?,pi over 6,pi over 3,pi over 4,pi over 12,A,"30 is one twelfth of 360, and pi is half a turn, so pi/6.",Medium
-685,JSS3,Mathematics,Geometry & Measurement,Which option gives the angle supplementary to 40 degrees?,50 degrees,100 degrees,140 degrees,150 degrees,C,"Supplementary angles add to 180, so 180 - 40 = 140.",Medium
-686,JSS3,Mathematics,Geometry & Measurement,Which option gives the angle complementary to 35 degrees?,45 degrees,55 degrees,65 degrees,145 degrees,B,"Complementary angles add to 90, so 90 - 35 = 55.",Medium
-687,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of lines of symmetry of an equilateral triangle?,1,2,3,4,C,Each vertex to the midpoint of the opposite side.,Medium
-688,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of lines of symmetry of a square?,2,3,6,4,D,Two diagonals and two midlines.,Medium
-689,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of lines of symmetry of a rectangle?,2,1,4,0,A,One vertical and one horizontal midline.,Medium
-690,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of lines of symmetry of a circle?,1,2,infinite,4,C,Every line through the centre is a line of symmetry.,Medium
-691,JSS3,Mathematics,Geometry & Measurement,Which option gives the relationship of opposite angles in a parallelogram?,they add to 180 degrees,they are right,they are equal,they are always acute,C,Opposite angles of a parallelogram are equal.,Hard
-692,JSS3,Mathematics,Geometry & Measurement,Which option gives the relationship of opposite sides in a rhombus?,they are parallel,they are perpendicular,they are curved,they are unequal,A,A rhombus is a special parallelogram with parallel sides.,Hard
-693,JSS3,Mathematics,Geometry & Measurement,Which option gives the property of the sides of a rhombus?,they differ in length,they are curved,only two are equal,all four are equal in length,D,All four sides of a rhombus are the same length.,Hard
-694,JSS3,Mathematics,Geometry & Measurement,Which option gives the measure of each angle of an equilateral triangle?,90 degrees,45 degrees,75 degrees,60 degrees,D,180 divided equally by 3 is 60.,Hard
-695,JSS3,Mathematics,Geometry & Measurement,Which option gives the measure of each angle of a square?,90 degrees,45 degrees,60 degrees,120 degrees,A,A square has four right angles.,Hard
-696,JSS3,Mathematics,Geometry & Measurement,Which option gives the sum of the interior angles of a pentagon?,720 degrees,360 degrees,540 degrees,900 degrees,C,(5 - 2) x 180 = 540.,Hard
-697,JSS3,Mathematics,Geometry & Measurement,Which option gives the sum of the interior angles of a hexagon?,540 degrees,900 degrees,720 degrees,360 degrees,C,(6 - 2) x 180 = 720.,Hard
-698,JSS3,Mathematics,Geometry & Measurement,Which option gives the sum of the exterior angles of any polygon?,360 degrees,180 degrees,90 degrees,720 degrees,A,A full turn around the polygon is 360 degrees.,Hard
-699,JSS3,Mathematics,Geometry & Measurement,Which option gives the number of sides of a polygon whose interior angles add to 540 degrees?,5,4,6,7,A,540 / 180 + 2 = 5 sides.,Hard
-700,JSS3,Mathematics,Geometry & Measurement,Which option gives the area of a triangle with base 8 and height 5?,20,40,13,10,A,Area = half x base x height = 0.5 x 8 x 5 = 20.,Hard
+685,JSS3,Mathematics,"Data, Statistics & Probability","In a pie chart, 90° represents what fraction of the whole?",1/2,1/4,1/3,1/8,B,90/360 = 1/4.,Medium
+686,JSS3,Mathematics,"Data, Statistics & Probability",30 out of 120 pupils like Mathematics. The angle in a pie chart is,30°,120°,90°,60°,C,30/120 × 360 = 90.,Medium
+687,JSS3,Mathematics,"Data, Statistics & Probability","The median of 2, 9, 4, 7, 5, 8 is",5,7,5.5,6,D,"Sorted: 2, 4, 5, 7, 8, 9. Middle two are 5 and 7, so the median is 6.",Medium
+688,JSS3,Mathematics,Numbers & Computation,₦800 increased by 15% becomes,₦815,₦120,₦680,₦920,D,"15% of 800 is 120, and 800 + 120 = 920.",Medium
+689,JSS3,Mathematics,Numbers & Computation,600 decreased by 20% becomes,120,580,720,480,D,"20% of 600 is 120, and 600 - 120 = 480.",Medium
+690,JSS3,Mathematics,Numbers & Computation,"A trader sells an item for ₦1,200 and makes a profit of 20% on the cost. The cost price was","₦1,000",₦960,"₦1,440","₦1,400",A,"Selling price is 120% of cost, so cost = 1200 ÷ 1.2 = 1000.",Medium
+691,JSS3,Mathematics,Numbers & Computation,The value of 8^(2/3) is,2,4,16,6,B,"The cube root of 8 is 2, and 2² = 4.",Hard
+692,JSS3,Mathematics,Numbers & Computation,(-6) × 2 ÷ (-3) equals,-4,36,4,-36,C,-12 ÷ -3 = 4.,Hard
+693,JSS3,Mathematics,Geometry & Measurement,A man walks 10 km due north and then 10 km due east. His final bearing from the start is,135°,090°,315°,045°,D,He is exactly north-east of the start.,Hard
+694,JSS3,Mathematics,Geometry & Measurement,A ship sails 8 km due east and then 6 km due north. Its distance from the start is,14 km,2 km,12 km,10 km,D,√(8² + 6²) = 10.,Hard
+695,JSS3,Mathematics,Numbers & Computation,-3 × (4 - 7) equals,-9,-15,9,15,C,"The bracket is -3, and -3 × -3 = 9.",Hard
+696,JSS3,Mathematics,Algebra,Factorize x² - x - 12,(x + 4)(x - 3),(x - 6)(x + 2),(x - 12)(x + 1),(x - 4)(x + 3),D,-4 × 3 = -12 and -4 + 3 = -1.,Hard
+697,JSS3,Mathematics,Algebra,Solve x² - 5x + 6 = 0,x = -2 or x = -3,x = 1 or x = 6,x = -1 or x = -6,x = 2 or x = 3,D,(x - 2)(x - 3) = 0.,Hard
+698,JSS3,Mathematics,Geometry & Measurement,The three-figure bearing of a point 30° west of north is,030°,330°,300°,210°,B,360° - 30° = 330°.,Hard
+699,JSS3,Mathematics,Algebra,Make h the subject of V = (1/3)πr²h,h = V/(3πr²),h = 3V/(πr²),h = 3Vπr²,h = πr²/(3V),B,"Multiply by 3, then divide by πr².",Hard
+700,JSS3,Mathematics,Algebra,"If y varies directly as x and y = 9 when x = 3, then y when x = 10 is",19,30,90,13,B,"k = 3, so y = 30.",Hard
 701,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the sum of the interior angles of a triangle.,90 degrees,180 degrees,360 degrees,270 degrees,B,Interior angles of any triangle add to 180 degrees.,Easy
 702,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the sum of the interior angles of a quadrilateral.,180 degrees,360 degrees,540 degrees,270 degrees,B,A quadrilateral's interior angles add to 360 degrees.,Easy
-703,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of sides of a pentagon.,4,5,6,7,B,Pentagon comes from the Greek for five.,Easy
-704,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of sides of a hexagon.,5,8,6,7,C,Hexagon has six sides.,Easy
+703,JSS3,Mathematics,Algebra,Solve 2x < 8,x < 16,x < 4,x > 4,x < 6,B,Divide both sides by 2.,Easy
+704,JSS3,Mathematics,Algebra,Which number satisfies x ≥ 5?,4,3,2,5,D,x ≥ 5 includes 5 and everything larger.,Easy
 705,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the name of an angle measuring 90 degrees.,an acute angle,a right angle,an obtuse angle,a straight angle,B,A right angle is 90 degrees.,Easy
-706,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the name of an angle measuring 180 degrees.,a straight angle,a right angle,a full angle,an acute angle,A,A straight angle measures 180 degrees.,Easy
-707,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the name of an angle measuring 360 degrees.,a straight angle,a full angle,a reflex angle,a right angle,B,A full turn is 360 degrees.,Easy
+706,JSS3,Mathematics,Numbers & Computation,(-3) × 4 equals,-12,12,-7,7,A,Negative times positive gives a negative.,Easy
+707,JSS3,Mathematics,Numbers & Computation,(-8) ÷ (-2) equals,4,-4,16,-16,A,Negative divided by negative gives a positive.,Easy
 708,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the type of angle measuring 45 degrees.,an obtuse angle,a right angle,an acute angle,a reflex angle,C,Angles under 90 degrees are acute.,Easy
 709,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the type of angle over 90 degrees but under 180 degrees.,an obtuse angle,an acute angle,a right angle,a straight angle,A,Obtuse angles sit between 90 and 180 degrees.,Easy
 710,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the circumference of a circle with radius 5.,10 pi,5 pi,20 pi,25 pi,A,Circumference = 2 pi r = 2 pi x 5 = 10 pi.,Easy
@@ -716,19 +716,19 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 715,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the volume of a cube with side 3.,27,9,18,36,A,Volume = side cubed = 3 x 3 x 3 = 27.,Easy
 716,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the volume of a box 2 by 3 by 4.,9,12,36,24,D,Volume = 2 x 3 x 4 = 24.,Easy
 717,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the area of a triangle with base 10 and height 6.,60,16,35,30,D,Area = half x base x height = 0.5 x 10 x 6 = 30.,Easy
-718,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of vertices of a cube.,6,12,8,4,C,A cube has eight corners.,Easy
-719,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of faces of a cube.,4,8,6,12,C,A cube has six square faces.,Easy
-720,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of edges of a cube.,12,6,8,10,A,A cube has twelve edges.,Easy
-721,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of faces of a triangular pyramid.,3,5,4,6,C,Four triangular faces: one base and three sides.,Easy
-722,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of faces of a cylinder.,2,4,3,5,C,Two circular ends and one curved surface.,Easy
+718,JSS3,Mathematics,Algebra,Factorize 3x + 6,3(x + 2),3(x + 6),x(3 + 6),6(x + 3),A,3 is a common factor of both terms.,Easy
+719,JSS3,Mathematics,Algebra,The highest common factor of 4x and 6x is,4x,6x,2x,12x,C,"2 is the HCF of 4 and 6, and x is common.",Easy
+720,JSS3,Mathematics,Algebra,Factorize 5a - 10,5(a - 10),5(a - 2),a(5 - 10),5(a + 2),B,Take out the common factor 5.,Easy
+721,JSS3,Mathematics,Algebra,Make x the subject of x + 3 = y,x = y - 3,x = y + 3,x = 3 - y,x = 3y,A,Subtract 3 from both sides.,Easy
+722,JSS3,Mathematics,Algebra,Make x the subject of x - a = b,x = b - a,x = a + b,x = a - b,x = ab,B,Add a to both sides.,Easy
 723,JSS3,Mathematics,Geometry & Measurement,Select the correct value of a quarter of a full turn in degrees.,90 degrees,45 degrees,135 degrees,180 degrees,A,360 divided by 4 is 90.,Easy
 724,JSS3,Mathematics,Geometry & Measurement,Select the correct value of 30 degrees expressed in radians.,pi over 3,pi over 4,pi over 6,pi over 12,C,"30 is one twelfth of 360, and pi is half a turn, so pi/6.",Easy
 725,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the angle supplementary to 40 degrees.,50 degrees,100 degrees,150 degrees,140 degrees,D,"Supplementary angles add to 180, so 180 - 40 = 140.",Easy
 726,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the angle complementary to 35 degrees.,55 degrees,45 degrees,65 degrees,145 degrees,A,"Complementary angles add to 90, so 90 - 35 = 55.",Easy
-727,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of lines of symmetry of an equilateral triangle.,1,3,2,4,B,Each vertex to the midpoint of the opposite side.,Easy
-728,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of lines of symmetry of a square.,2,3,6,4,D,Two diagonals and two midlines.,Easy
-729,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of lines of symmetry of a rectangle.,1,4,2,0,C,One vertical and one horizontal midline.,Easy
-730,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of lines of symmetry of a circle.,1,2,infinite,4,C,Every line through the centre is a line of symmetry.,Easy
+727,JSS3,Mathematics,Algebra,Make x the subject of 2x = y,x = 2y,x = y - 2,x = y/2,x = y + 2,C,Divide both sides by 2.,Easy
+728,JSS3,Mathematics,Algebra,y varies directly as x means,y = k/x,y = k + x,y = kx,y = kx²,C,Direct variation: y is a constant multiple of x.,Easy
+729,JSS3,Mathematics,Algebra,y varies inversely as x means,y = k/x,y = kx,y = k - x,y = kx²,A,Inverse variation: y × x is constant.,Easy
+730,JSS3,Mathematics,Numbers & Computation,-3 + 5 equals,-8,2,8,-2,B,Start at -3 and move 5 to the right: 2.,Easy
 731,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the relationship of opposite angles in a parallelogram.,they add to 180 degrees,they are right,they are always acute,they are equal,D,Opposite angles of a parallelogram are equal.,Easy
 732,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the relationship of opposite sides in a rhombus.,they are perpendicular,they are curved,they are parallel,they are unequal,C,A rhombus is a special parallelogram with parallel sides.,Easy
 733,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the property of the sides of a rhombus.,they differ in length,all four are equal in length,they are curved,only two are equal,B,All four sides of a rhombus are the same length.,Easy
@@ -737,7 +737,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 736,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the sum of the interior angles of a pentagon.,720 degrees,360 degrees,540 degrees,900 degrees,C,(5 - 2) x 180 = 540.,Easy
 737,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the sum of the interior angles of a hexagon.,540 degrees,900 degrees,720 degrees,360 degrees,C,(6 - 2) x 180 = 720.,Easy
 738,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the sum of the exterior angles of any polygon.,360 degrees,180 degrees,90 degrees,720 degrees,A,A full turn around the polygon is 360 degrees.,Easy
-739,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the number of sides of a polygon whose interior angles add to 540 degrees.,4,6,7,5,D,540 / 180 + 2 = 5 sides.,Easy
+739,JSS3,Mathematics,Numbers & Computation,4 - 9 equals,-5,5,-13,13,A,Taking away more than you have gives a negative: -5.,Easy
 740,JSS3,Mathematics,Geometry & Measurement,Select the correct value of the area of a triangle with base 8 and height 5.,40,13,20,10,C,Area = half x base x height = 0.5 x 8 x 5 = 20.,Easy
 741,JSS3,Mathematics,Geometry & Measurement,Pick the right answer for the sum of the interior angles of a triangle.,90 degrees,180 degrees,360 degrees,270 degrees,B,Interior angles of any triangle add to 180 degrees.,Easy
 742,JSS3,Mathematics,Geometry & Measurement,Pick the right answer for the sum of the interior angles of a quadrilateral.,180 degrees,540 degrees,360 degrees,270 degrees,C,A quadrilateral's interior angles add to 360 degrees.,Easy
@@ -786,17 +786,17 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 785,JSS3,Mathematics,"Data, Statistics & Probability",What is the probability of an even number on a die?,1/6,1/3,2/6,1/2,D,"Three even faces out of six, so half.",Medium
 786,JSS3,Mathematics,"Data, Statistics & Probability",What is the probability of drawing a red ball from 3 red and 7 blue?,7/10,3/7,1/3,3/10,D,3 red out of 10 balls total.,Medium
 787,JSS3,Mathematics,"Data, Statistics & Probability",What is the probability of a certain event?,0,1/2,1,100,C,"Certain events always happen, probability 1.",Medium
-788,JSS3,Mathematics,"Data, Statistics & Probability","What is the mean of 5, 5, 5?",15,3,1,5,D,Same numbers average to themselves.,Medium
-789,JSS3,Mathematics,"Data, Statistics & Probability","What is the median of 2, 2, 4, 4, 6?",2,4,3,6,B,The middle of five ordered values is the third.,Medium
-790,JSS3,Mathematics,"Data, Statistics & Probability","What is the median of 2, 2, 4, 4?",3,2,4,5,A,"With four ordered values, average the two middle ones: (2 + 4) / 2 = 3.",Medium
+788,JSS3,Mathematics,Numbers & Computation,3⁵ ÷ 3² equals,3⁷,3³,3¹⁰,1³,B,"When dividing, subtract the powers.",Medium
+789,JSS3,Mathematics,Numbers & Computation,The ratio of boys to girls is 3 : 5 in a class of 40. The number of girls is,15,25,24,8,B,40 × 5/8 = 25.,Medium
+790,JSS3,Mathematics,Numbers & Computation,A car travels 180 km in 3 hours. Its speed is,60 km/h,540 km/h,90 km/h,30 km/h,A,Speed = distance ÷ time = 180 ÷ 3.,Medium
 791,JSS3,Mathematics,"Data, Statistics & Probability","Find the mean of 2, 4, 6.",3,5,4,12,C,"Add to 12, divide by 3.",Hard
 792,JSS3,Mathematics,"Data, Statistics & Probability","Find the median of 3, 1, 7.",1,3,7,4,B,"Order them: 1, 3, 7; the middle is 3.",Hard
 793,JSS3,Mathematics,"Data, Statistics & Probability","Find the mode of 4, 4, 7, 9.",7,9,4,15,C,The most frequent value is 4.,Hard
 794,JSS3,Mathematics,"Data, Statistics & Probability","Find the range of 5, 9, 2.",7,4,5,9,A,Largest minus smallest: 9 - 2 = 7.,Hard
-795,JSS3,Mathematics,"Data, Statistics & Probability","Find the median of 1, 2, 3, 4, 5.",2,3,4,15,B,The middle value of five numbers is the third.,Hard
-796,JSS3,Mathematics,"Data, Statistics & Probability","Find the mean of 10, 20, 30.",15,25,20,60,C,60 divided by 3 is 20.,Hard
-797,JSS3,Mathematics,"Data, Statistics & Probability","Find the mode of 2, 3, 3, 5.",3,2,5,8,A,"Three appears twice, the rest once.",Hard
-798,JSS3,Mathematics,"Data, Statistics & Probability","Find the range of 1, 5, 9.",8,4,6,9,A,9 - 1 = 8.,Hard
+795,JSS3,Mathematics,Algebra,Factorize 2x² + 5x + 3,(2x + 1)(x + 3),(2x + 3)(x + 1),(2x - 3)(x - 1),(x + 3)(x + 1),B,Expanding (2x + 3)(x + 1) gives 2x² + 5x + 3.,Hard
+796,JSS3,Mathematics,Algebra,Make l the subject of T = 2π√(l/g),l = T²/(4π²g),l = 4π²g/T²,l = gT²/(4π²),l = gT/(2π),C,"Square both sides, then multiply by g.",Hard
+797,JSS3,Mathematics,Numbers & Computation,(-2)³ + (-3)² equals,1,-17,17,-1,A,-8 + 9 = 1.,Hard
+798,JSS3,Mathematics,Numbers & Computation,A price is increased by 20% and then decreased by 20%. The net change is,a 4% decrease,no change,a 4% increase,a 20% decrease,A,1.2 × 0.8 = 0.96.,Hard
 799,JSS3,Mathematics,"Data, Statistics & Probability",Find the number of outcomes when one die is thrown.,6,4,8,12,A,A die has faces numbered 1 to 6.,Hard
 800,JSS3,Mathematics,"Data, Statistics & Probability",Find the probability of heads on one coin toss.,1/4,1/2,1,2/3,B,"Two equally likely outcomes, one is heads.",Hard
 801,JSS3,Mathematics,"Data, Statistics & Probability",Find the probability of landing on a red face of a cube painted red on all sides.,1,0,1/6,1/2,A,"Every outcome is red, so it is certain.",Easy
@@ -873,10 +873,10 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 872,JSS3,Mathematics,"Data, Statistics & Probability","Calculate the median of 3, 1, 7.",1,7,3,4,C,"Order them: 1, 3, 7; the middle is 3.",Medium
 873,JSS3,Mathematics,"Data, Statistics & Probability","Calculate the mode of 4, 4, 7, 9.",7,9,4,15,C,The most frequent value is 4.,Medium
 874,JSS3,Mathematics,"Data, Statistics & Probability","Calculate the range of 5, 9, 2.",4,7,5,9,B,Largest minus smallest: 9 - 2 = 7.,Medium
-875,JSS3,Mathematics,"Data, Statistics & Probability","Calculate the median of 1, 2, 3, 4, 5.",3,2,4,15,A,The middle value of five numbers is the third.,Medium
-876,JSS3,Mathematics,"Data, Statistics & Probability","Calculate the mean of 10, 20, 30.",15,25,20,60,C,60 divided by 3 is 20.,Medium
-877,JSS3,Mathematics,"Data, Statistics & Probability","Calculate the mode of 2, 3, 3, 5.",3,2,5,8,A,"Three appears twice, the rest once.",Medium
-878,JSS3,Mathematics,"Data, Statistics & Probability","Calculate the range of 1, 5, 9.",4,8,6,9,B,9 - 1 = 8.,Medium
+875,JSS3,Mathematics,Numbers & Computation,The time to travel 150 km at 50 km/h is,3 hours,"7,500 hours",2 hours,4 hours,A,Time = distance ÷ speed = 150 ÷ 50.,Medium
+876,JSS3,Mathematics,Geometry & Measurement,The bearing of B from A is 050°. The bearing of A from B is,130°,310°,230°,050°,C,Add 180°: 050° + 180° = 230°.,Medium
+877,JSS3,Mathematics,Geometry & Measurement,The scale factor from a side of 5 cm to a side of 15 cm is,3,10,75,1/3,A,15 ÷ 5 = 3.,Medium
+878,JSS3,Mathematics,Geometry & Measurement,"On a map with scale 1 : 50,000, 2 cm represents",10 km,1 km,100 km,100 m,B,"2 × 50,000 = 100,000 cm = 1 km.",Medium
 879,JSS3,Mathematics,"Data, Statistics & Probability",Calculate the number of outcomes when one die is thrown.,4,6,8,12,B,A die has faces numbered 1 to 6.,Medium
 880,JSS3,Mathematics,"Data, Statistics & Probability",Calculate the probability of heads on one coin toss.,1/2,1/4,1,2/3,A,"Two equally likely outcomes, one is heads.",Medium
 881,JSS3,Mathematics,"Data, Statistics & Probability",Calculate the probability of landing on a red face of a cube painted red on all sides.,0,1/6,1,1/2,C,"Every outcome is red, so it is certain.",Medium
@@ -884,7 +884,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 883,JSS3,Mathematics,"Data, Statistics & Probability",Calculate the angle of a pie chart sector representing 25 percent.,45 degrees,135 degrees,90 degrees,60 degrees,C,25% of 360 degrees is 90 degrees.,Medium
 884,JSS3,Mathematics,"Data, Statistics & Probability",Calculate 100 percent as a fraction.,0,1/2,10,1,D,A whole is the fraction 1.,Medium
 885,JSS3,Mathematics,"Data, Statistics & Probability",Calculate 50 percent of 30.,15,10,30,5,A,Half of 30 is 15.,Medium
-886,JSS3,Mathematics,"Data, Statistics & Probability",Calculate 10 percent of 80.,4,16,8,80,C,One tenth of 80 is 8.,Medium
+886,JSS3,Mathematics,Geometry & Measurement,"On a map, 1 cm represents 5 km. A distance of 3.5 cm on the map represents",8.5 km,1.75 km,17.5 km,15 km,C,3.5 × 5 = 17.5.,Medium
 887,JSS3,Mathematics,"Data, Statistics & Probability",Calculate the total of all probabilities in one experiment.,0,100,1,10,C,All outcomes together have probability 1.,Medium
 888,JSS3,Mathematics,"Data, Statistics & Probability",Calculate the probability of an impossible event.,1,1/2,0,100,C,An event that cannot happen has probability 0.,Medium
 889,JSS3,Mathematics,"Data, Statistics & Probability",Calculate the name of the most frequent value in a data set.,the mode,the median,the mean,the range,A,Frequency peaks define the mode.,Medium
@@ -957,7 +957,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 956,JSS3,Mathematics,"Data, Statistics & Probability","Select the correct value of the mean of 10, 20, 30.",15,25,60,20,D,60 divided by 3 is 20.,Easy
 957,JSS3,Mathematics,"Data, Statistics & Probability","Select the correct value of the mode of 2, 3, 3, 5.",2,3,5,8,B,"Three appears twice, the rest once.",Easy
 958,JSS3,Mathematics,"Data, Statistics & Probability","Select the correct value of the range of 1, 5, 9.",8,4,6,9,A,9 - 1 = 8.,Easy
-959,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the number of outcomes when one die is thrown.,4,6,8,12,B,A die has faces numbered 1 to 6.,Easy
+959,JSS3,Mathematics,Numbers & Computation,-6 - 2 equals,-4,8,4,-8,D,Moving 2 further left of -6 gives -8.,Easy
 960,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the probability of heads on one coin toss.,1/2,1/4,1,2/3,A,"Two equally likely outcomes, one is heads.",Easy
 961,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the probability of landing on a red face of a cube painted red on all sides.,1,0,1/6,1/2,A,"Every outcome is red, so it is certain.",Easy
 962,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the probability of rolling a 6 on a die.,1/2,1/6,1/3,6,B,One favourable face out of six.,Easy
@@ -967,35 +967,35 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 966,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of 10 percent of 80.,4,16,8,80,C,One tenth of 80 is 8.,Easy
 967,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the total of all probabilities in one experiment.,0,100,1,10,C,All outcomes together have probability 1.,Easy
 968,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the probability of an impossible event.,1,1/2,0,100,C,An event that cannot happen has probability 0.,Easy
-969,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the name of the most frequent value in a data set.,the mode,the median,the mean,the range,A,Frequency peaks define the mode.,Easy
-970,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the name of the middle value of ordered data.,the median,the mode,the mean,the range,A,Ordering and picking the centre gives the median.,Easy
-971,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the name of the average of a set of numbers.,the mode,the median,the range,the mean,D,Sum divided by count is the mean.,Medium
-972,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the name of the difference between the largest and smallest values.,the mean,the mode,the median,the range,D,Spread is measured by the range.,Medium
-973,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the tally mark for 5.,five vertical lines,four vertical lines with a diagonal across,a single cross,two vertical lines,B,The fifth stroke crosses the group of four.,Medium
-974,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the meaning of the height of a bar on a frequency bar chart.,the frequency,the label,the total,the mode,A,Bar height counts how often a value occurs.,Medium
-975,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the number of days in a week.,5,6,7,10,C,A week has seven days.,Medium
-976,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the number of months in a year.,10,11,12,14,C,A year has twelve months.,Medium
-977,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the number of days in a leap year.,365,364,367,366,D,Leap years have one extra day.,Medium
-978,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the number of days in a common year.,366,364,365,360,C,A common year has 365 days.,Medium
-979,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the number of hours in a day.,12,48,24,100,C,A day is 24 hours.,Medium
-980,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the number of minutes in an hour.,100,30,24,60,D,Sixty minutes make one hour.,Medium
-981,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the name of a chart that uses bars to show frequencies.,a line chart,a bar chart,a pie chart,a tally,B,Bars represent each frequency.,Medium
-982,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the chart type used to show change over time.,a pie chart,a line chart,a bar chart,a table,B,Joined points trace trends through time.,Medium
-983,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the purpose of a pie chart.,to show parts of a whole,to show growth over time,to show averages,to show ranges,A,Sectors compare shares of one total.,Medium
-984,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the number of outcomes when two coins are tossed.,2,4,3,8,B,Head or tail on each coin: 2 x 2 = 4.,Medium
-985,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the probability of an even number on a die.,1/6,1/3,2/6,1/2,D,"Three even faces out of six, so half.",Medium
-986,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the probability of drawing a red ball from 3 red and 7 blue.,7/10,3/10,3/7,1/3,B,3 red out of 10 balls total.,Medium
-987,JSS3,Mathematics,"Data, Statistics & Probability",Select the correct value of the probability of a certain event.,1,0,1/2,100,A,"Certain events always happen, probability 1.",Medium
-988,JSS3,Mathematics,"Data, Statistics & Probability","Select the correct value of the mean of 5, 5, 5.",15,3,1,5,D,Same numbers average to themselves.,Medium
-989,JSS3,Mathematics,"Data, Statistics & Probability","Select the correct value of the median of 2, 2, 4, 4, 6.",2,3,6,4,D,The middle of five ordered values is the third.,Medium
-990,JSS3,Mathematics,"Data, Statistics & Probability","Select the correct value of the median of 2, 2, 4, 4.",2,4,3,5,C,"With four ordered values, average the two middle ones: (2 + 4) / 2 = 3.",Medium
-991,JSS3,Mathematics,"Data, Statistics & Probability","Pick the right answer for the mean of 2, 4, 6.",3,4,5,12,B,"Add to 12, divide by 3.",Hard
-992,JSS3,Mathematics,"Data, Statistics & Probability","Pick the right answer for the median of 3, 1, 7.",1,7,4,3,D,"Order them: 1, 3, 7; the middle is 3.",Hard
-993,JSS3,Mathematics,"Data, Statistics & Probability","Pick the right answer for the mode of 4, 4, 7, 9.",4,7,9,15,A,The most frequent value is 4.,Hard
-994,JSS3,Mathematics,"Data, Statistics & Probability","Pick the right answer for the range of 5, 9, 2.",7,4,5,9,A,Largest minus smallest: 9 - 2 = 7.,Hard
-995,JSS3,Mathematics,"Data, Statistics & Probability","Pick the right answer for the median of 1, 2, 3, 4, 5.",2,3,4,15,B,The middle value of five numbers is the third.,Hard
-996,JSS3,Mathematics,"Data, Statistics & Probability","Pick the right answer for the mean of 10, 20, 30.",20,15,25,60,A,60 divided by 3 is 20.,Hard
-997,JSS3,Mathematics,"Data, Statistics & Probability","Pick the right answer for the mode of 2, 3, 3, 5.",2,5,3,8,C,"Three appears twice, the rest once.",Hard
-998,JSS3,Mathematics,"Data, Statistics & Probability","Pick the right answer for the range of 1, 5, 9.",8,4,6,9,A,9 - 1 = 8.,Hard
-999,JSS3,Mathematics,"Data, Statistics & Probability",Pick the right answer for the number of outcomes when one die is thrown.,4,8,12,6,D,A die has faces numbered 1 to 6.,Hard
-1000,JSS3,Mathematics,"Data, Statistics & Probability",Pick the right answer for the probability of heads on one coin toss.,1/4,1/2,1,2/3,B,"Two equally likely outcomes, one is heads.",Hard
+969,JSS3,Mathematics,Numbers & Computation,"Sharing ₦60 in the ratio 1 : 2, the smaller share is",₦30,₦20,₦40,₦10,B,60 ÷ 3 = 20 for one part.,Easy
+970,JSS3,Mathematics,Numbers & Computation,The ratio 12 : 18 in its simplest form is,3 : 2,4 : 5,6 : 9,2 : 3,D,Divide both by 6.,Easy
+971,JSS3,Mathematics,Algebra,The largest whole number that satisfies 2x + 1 < 10 is,5,3,9,4,D,"2x < 9, so x < 4.5 and the largest whole number is 4.",Medium
+972,JSS3,Mathematics,Algebra,The smallest whole number that satisfies x/2 > 3 is,6,7,3,5,B,"x > 6, so the smallest whole number is 7.",Medium
+973,JSS3,Mathematics,Geometry & Measurement,Bisecting a right angle gives,45°,30°,60°,90°,A,90° ÷ 2 = 45°.,Medium
+974,JSS3,Mathematics,Geometry & Measurement,Bisecting 60° gives,30°,45°,15°,120°,A,60° ÷ 2 = 30°.,Medium
+975,JSS3,Mathematics,Algebra,"If x + y = 8 and 2x + y = 11, then x is",5,8,4,3,D,Subtract the first from the second: x = 3.,Medium
+976,JSS3,Mathematics,Algebra,Adding 3x + 2y = 13 and 2x - 2y = 2 gives,x = 15,5x = 11,5x = 15,5y = 15,C,The y terms cancel: 3x + 2x = 5x and 13 + 2 = 15.,Medium
+977,JSS3,Mathematics,Algebra,Two numbers add up to 15 and differ by 3. The larger number is,6,12,9,18,C,x + y = 15 and x - y = 3 give x = 9.,Medium
+978,JSS3,Mathematics,Algebra,A pen and a book cost ₦300 together and the book costs ₦200 more than the pen. The pen costs,₦100,₦50,₦150,₦200,B,"p + (p + 200) = 300, so p = 50.",Medium
+979,JSS3,Mathematics,Algebra,Solve 3x - 2 > 7,x > 1,x < 3,x > 3,x > 9,C,"3x > 9, so x > 3.",Medium
+980,JSS3,Mathematics,Algebra,Solve 5 - x > 2,x > 3,x < 3,x < 7,x > 7,B,"-x > -3, so x < 3 (the sign flips).",Medium
+981,JSS3,Mathematics,Algebra,The integers that satisfy -2 < x ≤ 2 are,"-2, -1, 0, 1, 2","-1, 0, 1, 2","-1, 0, 1","0, 1, 2",B,-2 is not included but 2 is.,Medium
+982,JSS3,Mathematics,Geometry & Measurement,Each angle of an equilateral triangle is,90°,45°,30°,60°,D,180° ÷ 3 = 60°.,Medium
+983,JSS3,Mathematics,Geometry & Measurement,"A triangle with sides 3 cm, 4 cm and 5 cm has one angle of",60°,90°,45°,120°,B,"3² + 4² = 5², so it is right-angled.",Medium
+984,JSS3,Mathematics,Algebra,Solve -2x > 6,x > -3,x < 3,x < -3,x > 3,C,Dividing by a negative number reverses the sign.,Medium
+985,JSS3,Mathematics,Algebra,Make w the subject of A = lw,w = A/l,w = Al,w = l/A,w = A - l,A,Divide both sides by l.,Medium
+986,JSS3,Mathematics,Algebra,Make x the subject of y = 3x - 5,x = (y - 5)/3,x = (y + 5)/3,x = 3(y + 5),x = y/3 + 5,B,"Add 5, then divide by 3.",Medium
+987,JSS3,Mathematics,Algebra,Make r the subject of C = 2πr,r = 2πC,r = C/(2π),r = C - 2π,r = 2C/π,B,Divide both sides by 2π.,Medium
+988,JSS3,Mathematics,Geometry & Measurement,The bearing of B from A is 120°. The bearing of A from B is,300°,060°,240°,120°,A,Add 180°: 120° + 180° = 300°.,Medium
+989,JSS3,Mathematics,Numbers & Computation,"If 5 kg of rice cost ₦7,500, then 8 kg cost","₦11,000","₦10,000","₦12,000","₦9,000",C,"1 kg costs ₦1,500, so 8 kg cost ₦12,000.",Medium
+990,JSS3,Mathematics,Numbers & Computation,0.35 as a percentage is,3.5%,35%,0.35%,350%,B,Multiply by 100.,Medium
+991,JSS3,Mathematics,"Data, Statistics & Probability","The mean of 6 numbers is 10. When a 7th number, 24, is added, the new mean is",14,12,11,17,B,(60 + 24) ÷ 7 = 12.,Hard
+992,JSS3,Mathematics,"Data, Statistics & Probability",Two dice are thrown. The probability that the sum is 7 is,1/12,7/36,1/6,1/7,C,6 of the 36 outcomes give 7.,Hard
+993,JSS3,Mathematics,"Data, Statistics & Probability",Two dice are thrown. The probability that both show 6 is,1/6,1/12,2/6,1/36,D,1/6 × 1/6 = 1/36.,Hard
+994,JSS3,Mathematics,"Data, Statistics & Probability",Two coins are tossed. The probability of one head and one tail is,1/4,1/3,3/4,1/2,D,HT and TH are 2 of the 4 outcomes.,Hard
+995,JSS3,Mathematics,Numbers & Computation,A boy walks 3 km/h for 2 hours then 5 km/h for 1 hour. His average speed is,4 km/h,3 2/3 km/h,8 km/h,4.5 km/h,B,Total 11 km in 3 hours.,Hard
+996,JSS3,Mathematics,Numbers & Computation,"₦5,000 at 4% simple interest amounts to ₦5,800. The time in years is",2,5,3,4,D,"Interest is ₦800 = 5000 × 4 × T ÷ 100, so T = 4.",Hard
+997,JSS3,Mathematics,Numbers & Computation,"If a : b = 2 : 3 and b : c = 4 : 5, then a : b : c is",8 : 12 : 15,2 : 3 : 5,8 : 12 : 5,4 : 6 : 5,A,Make b equal: 8 : 12 and 12 : 15.,Hard
+998,JSS3,Mathematics,Numbers & Computation,The value of 2⁻¹ × 4 is,1/2,8,1/8,2,D,"2⁻¹ = 1/2, and 1/2 × 4 = 2.",Hard
+999,JSS3,Mathematics,Algebra,Make a the subject of s = ut + (1/2)at²,a = (s - ut)/(2t²),a = 2(s + ut)/t²,a = 2s/t² - u,a = 2(s - ut)/t²,D,"Subtract ut, multiply by 2, divide by t².",Hard
+1000,JSS3,Mathematics,"Data, Statistics & Probability","Five marks 5, 6, 6, 7, 8 and a sixth mark x have a mean of 7. The value of x is",10,8,9,7,A,Total must be 42 and the five add to 32.,Hard

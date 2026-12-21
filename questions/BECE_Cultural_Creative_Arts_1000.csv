@@ -1,4 +1,4 @@
-No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
+﻿No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 1,JSS3,Cultural & Creative Arts,Music,Which element of music refers to the pattern of beats in time?,Melody,Timbre,Harmony,Rhythm,D,Rhythm is the pattern of long and short sounds that creates the pulse of music.,Easy
 2,JSS3,Cultural & Creative Arts,Music,A high or low sound quality is known as pitch.,Tempo,Dynamics,Timbre,Pitch,D,Pitch describes how high or low a sound is.,Easy
 3,JSS3,Cultural & Creative Arts,Music,Which element controls the loudness or softness of the music?,Tempo,Pitch,Harmony,Dynamics,D,Dynamics show how loud or soft the music is played.,Easy
@@ -25,7 +25,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 24,JSS3,Cultural & Creative Arts,Music,A gong is a type of percussion instrument.,Violin,Flute,Harp,Gong,D,The gong is a metal instrument that is struck to make sound.,Easy
 25,JSS3,Cultural & Creative Arts,Music,The kora is an African stringed instrument.,Djembe,Mbira,Kora,Balafon,C,The kora has many strings and is played with the fingers.,Easy
 26,JSS3,Cultural & Creative Arts,Music,Which of these is a brass instrument?,Flute,Violin,Trumpet,Drum,C,The trumpet is a brass instrument with valves.,Easy
-27,JSS3,Cultural & Creative Arts,Music,Which of these is a woodwind instrument?,Trumpet,Cello,Drum,Flute,D,The flute is a woodwind instrument played by blowing air.,Easy
+27,JSS3,Cultural & Creative Arts,Music,The drum is an example of what type of instrument?,String,Wind,Keyboard,Percussion,D,The drum is a percussion instrument that is struck.,Easy
 28,JSS3,Cultural & Creative Arts,Music,The cello belongs to which instrument family?,Brass,Woodwind,Percussion,String,D,The cello is a large string instrument.,Easy
 29,JSS3,Cultural & Creative Arts,Music,Which term means to play the music fast?,Largo,Piano,Allegro,Forte,C,Allegro is a tempo marking that means fast.,Easy
 30,JSS3,Cultural & Creative Arts,Music,Which term means to play the music very slowly?,Adagio,Allegro,Staccato,Piano,A,Adagio is a tempo marking that means slow.,Easy
@@ -48,7 +48,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 47,JSS3,Cultural & Creative Arts,Music,The beat is the steady pulse that you can clap along to.,Melody,Beat,Pitch,Timbre,B,The beat is the regular pulse underneath the music.,Easy
 48,JSS3,Cultural & Creative Arts,Music,"In many cultures, music is played at celebrations and rituals such as weddings and funerals. These events are called ceremonies.",Competitions,Drills,Meetings,Ceremonies,D,Ceremonies are formal events where music marks an occasion.,Easy
 49,JSS3,Cultural & Creative Arts,Music,Which instrument makes sound with vibrating strings?,Flute,Drum,Bell,Guitar,D,The guitar makes sound when its strings vibrate.,Easy
-50,JSS3,Cultural & Creative Arts,Music,Which instrument makes sound with vibrating air?,Drum,Flute,Violin,Cymbal,B,The flute makes sound with a moving stream of air.,Easy
+50,JSS3,Cultural & Creative Arts,Music,What is the basic unit of rhythm?,Beat,Pitch,Timbre,Melody,A,The beat is the basic unit of rhythm in time.,Easy
 51,JSS3,Cultural & Creative Arts,Music,The ngoni is a West African stringed instrument.,Mbira,Gong,Shekere,Ngoni,D,The ngoni is a traditional West African lute-like instrument.,Easy
 52,JSS3,Cultural & Creative Arts,Music,Presto means to play very fast.,Presto,Largo,Adagio,Andante,A,Presto is a very fast tempo marking.,Medium
 53,JSS3,Cultural & Creative Arts,Music,Andante means to play at a walking pace.,Presto,Forte,Piano,Andante,D,"Andante means a slow, walking speed.",Medium
@@ -72,7 +72,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 71,JSS3,Cultural & Creative Arts,Music,A half note is held for two beats.,One,Four,Two,Eight,C,A half note lasts for two beats.,Easy
 72,JSS3,Cultural & Creative Arts,Music,An eighth note is held for half a beat.,Quarter note,Half note,Whole note,Eighth note,D,An eighth note lasts for half a beat.,Easy
 73,JSS3,Cultural & Creative Arts,Music,A rest tells the musician to be silent for that duration.,Note,Rest,Clef,Beat,B,A rest marks a period of silence in the music.,Easy
-74,JSS3,Cultural & Creative Arts,Music,Which of these is a type of African drum?,Banjo,Snare,Dundun,Timpani,C,The dundun is a traditional Nigerian drum.,Easy
+74,JSS3,Cultural & Creative Arts,Music,What is the speed at which a piece of music is performed?,Pitch,Key,Chord,Tempo,D,Tempo is the speed or pace of a musical piece.,Easy
 75,JSS3,Cultural & Creative Arts,Music,Talking drums are used to imitate the tone patterns of speech.,Gongs,Shekere,Talking drums,Balafon,C,Talking drums bend their pitch to match the tones of speech.,Medium
 76,JSS3,Cultural & Creative Arts,Music,The gong is often used in Nigerian ceremonies.,Flute,Violin,Gong,Harp,C,Gongs are commonly heard at traditional Nigerian events.,Easy
 77,JSS3,Cultural & Creative Arts,Music,Burna Boy is a famous Nigerian artist known for Afrobeats.,Highlife,Juju,Afrobeats,Folk,C,Burna Boy is a leading Afrobeats musician.,Medium
@@ -90,12 +90,12 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 89,JSS3,Cultural & Creative Arts,Music,A fermata is a symbol that tells the musician to hold the note longer.,Staccato,Sharp,Fermata,Rest,C,The fermata mark shows a note or rest to be held longer.,Hard
 90,JSS3,Cultural & Creative Arts,Music,The composer is the person who writes or creates the music.,Composer,Performer,Listener,Conductor,A,The composer creates and notates the music.,Easy
 91,JSS3,Cultural & Creative Arts,Music,The conductor leads the musicians during an orchestra performance.,Composer,Drummer,Guitarist,Conductor,D,The conductor directs the players with hand gestures.,Easy
-92,JSS3,Cultural & Creative Arts,Music,Which of these is a percussion instrument in the band?,Snare drum,Flute,Violin,Clarinet,A,The snare drum is a band percussion instrument.,Easy
+92,JSS3,Cultural & Creative Arts,Music,Which of these is a traditional West African drum?,Violin,Piano,Harpsichord,Djembe,D,The djembe is a traditional West African hand drum.,Easy
 93,JSS3,Cultural & Creative Arts,Music,The clarinet is a woodwind instrument.,Brass,Percussion,Woodwind,String,C,The clarinet is played with a single reed and is a woodwind.,Easy
 94,JSS3,Cultural & Creative Arts,Music,The trombone is a brass instrument.,Woodwind,Brass,String,Percussion,B,The trombone is a long brass instrument with a slide.,Easy
 95,JSS3,Cultural & Creative Arts,Music,The French horn is a brass instrument.,Woodwind,String,Brass,Percussion,C,The French horn is a coiled brass instrument.,Easy
 96,JSS3,Cultural & Creative Arts,Music,"Music can express feelings such as joy, sadness and pride.",Feelings,Measurements,Directions,Shapes,A,Music is a powerful way to express feelings.,Easy
-97,JSS3,Cultural & Creative Arts,Music,Which of these is a traditional Nigerian instrument?,Accordion,Calabash,Saxophone,Oboe,B,The calabash is a traditional Nigerian drum and shaker.,Easy
+97,JSS3,Cultural & Creative Arts,Music,Which musical interval spans five scale degrees?,Fifth,Third,Sixth,Second,A,A fifth covers five scale degrees (e.g. C to G).,Medium
 98,JSS3,Cultural & Creative Arts,Music,The oboe is a woodwind instrument with a reed.,Trumpet,Drum,Harp,Oboe,D,The oboe uses a double reed and is a woodwind instrument.,Medium
 99,JSS3,Cultural & Creative Arts,Music,An interval is the distance in pitch between two notes.,Interval,Chord,Scale,Rest,A,An interval measures the gap between two notes.,Hard
 100,JSS3,Cultural & Creative Arts,Music,The element of composition that unifies a piece of music is the theme.,Audience,Theme,Venue,Program,B,The theme is the main musical idea that ties a piece together.,Hard
@@ -138,7 +138,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 137,JSS3,Cultural & Creative Arts,Music,The small mark above a note that asks the player to hold it longer,Fermata,Staccato,Tenuto,Sforzando,A,A fermata tells the musician to pause on that note,Hard
 138,JSS3,Cultural & Creative Arts,Music,A marking that asks for a sudden strong accent on one note,Diminuendo,Sforzato,Crescendo,Rallentando,B,Sforzato adds a sudden loud accent to a single note,Easy
 139,JSS3,Cultural & Creative Arts,Music,A marking that tells a piece to gradually speed up,Rallentando,Accelerando,Diminuendo,Piu piano,B,Accelerando means to increase the tempo as the piece goes on,Easy
-140,JSS3,Cultural & Creative Arts,Music,A marking that tells a piece to gradually get quieter,Diminuendo,Crescendo,Accelerando,Sforzando,A,Diminuendo or decrescendo means to slowly become softer,Medium
+140,JSS3,Cultural & Creative Arts,Visual Arts,Which of the following is a primary colour?,Green,Orange,Purple,Red,D,Red is a primary colour that cannot be mixed.,Easy
 141,JSS3,Cultural & Creative Arts,Music,The talking drum is a traditional instrument made famous in,South America,Scandinavia,West Africa,Polynesia,C,The talking drum is a traditional instrument of West African groups,Easy
 142,JSS3,Cultural & Creative Arts,Music,The main body of a talking drum is shaped like a,Sphere,Cylinder,Cone,Flat disc,B,A talking drum holds its skin over a narrow cylindrical frame,Easy
 143,JSS3,Cultural & Creative Arts,Music,The talking drum gets its name because it can be made to,Speak in English,Play two voices,Mimic the tones of speech,Echo the singer,C,Its sound imitates the rhythm and tones of human talking,Easy
@@ -203,18 +203,18 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 202,JSS3,Cultural & Creative Arts,Dance,Which element of dance tells us where the body moves?,Emotion,Space,Music,Costume,B,Space describes the area and levels a dancer moves in.,Easy
 203,JSS3,Cultural & Creative Arts,Dance,What does a choreographer do?,Designs and arranges dance movements,Sells the tickets,Repairs the stage,Paints the walls,A,A choreographer plans the dance steps for a performance.,Easy
 204,JSS3,Cultural & Creative Arts,Dance,"In dance, ""time"" is best shown by which of these?",The rhythm and speed of the movement,The color of the costume,The number of shoes,The type of food,A,"Time covers the tempo, beat and rhythm of the dance.",Easy
-205,JSS3,Cultural & Creative Arts,Dance,Which of these is a warm-up activity before dancing?,Eating a heavy meal,Stretching the arms and legs,Sleeping for two hours,Running off the stage,B,Stretching warms the muscles and helps prevent injury.,Easy
+205,JSS3,Cultural & Creative Arts,Music,"In the key of C major, which is the subdominant chord?",G major,D major,A minor,F major,D,The subdominant (IV) in C major is F major.,Medium
 206,JSS3,Cultural & Creative Arts,Dance,What is a beat in music?,A loud noise only,A broken drum,A type of dance shoe,A steady pulse you can clap to,D,A beat is the regular pulse that keeps the rhythm.,Easy
-207,JSS3,Cultural & Creative Arts,Dance,Which of these is a social dance?,A dance people enjoy together for fun,A solo war battle,A dance for a computer,A silent car ride,A,Social dances are done by people in pairs or groups for fun.,Easy
+207,JSS3,Cultural & Creative Arts,Music,Which musical term means gradually getting louder?,Crescendo,Diminuendo,Staccato,Legato,A,Crescendo means to gradually increase in volume.,Medium
 208,JSS3,Cultural & Creative Arts,Dance,What do we call traditional dances that tell the story of a community?,Ballet,Folk dances,Modern jazz,Yoga,B,Folk dances are traditional community dances from a region.,Medium
 209,JSS3,Cultural & Creative Arts,Dance,Which dance form grew in Europe and uses set foot positions?,Football,Chess,Karate,Ballet,D,Ballet is a classical European dance with specific positions.,Medium
 210,JSS3,Cultural & Creative Arts,Dance,"The four main elements of dance are body, space, time and which one more?",Cooking,Driving,Reading,Energy,D,"The fourth element is energy, the power and force of movement.",Hard
 211,JSS3,Cultural & Creative Arts,Dance,What is a masquerade dance?,A dance with a plain face,A silent dance only,A ballroom dance,A dance that uses a carved mask,D,"Masquerade dances, like the Egungun, wear masks and cloth.",Easy
 212,JSS3,Cultural & Creative Arts,Dance,Which stage direction points toward the audience?,Back,Front,Up,Down,B,Front means facing the audience in a performance.,Easy
 213,JSS3,Cultural & Creative Arts,Dance,What is the name of the raised platform where a dance performance takes place?,Stage,Drum,Shoe,Song,A,The stage is the raised platform where the performance happens.,Easy
-214,JSS3,Cultural & Creative Arts,Dance,Which of these is a basic starting position in dance?,Sleeping on the floor,Running on the road,Standing upright,Reading a book,C,Standing upright is a simple starting position.,Easy
+214,JSS3,Cultural & Creative Arts,Music,Which is the dominant chord in the key of G major?,C major,A major,D major,E major,C,The dominant (V) in G major is D major.,Medium
 215,JSS3,Cultural & Creative Arts,Dance,What is the outfit a dancer wears specifically for a performance called?,Rule book,Costume,Dance floor,Microphone,B,A costume is the special outfit a dancer wears for a dance.,Easy
-216,JSS3,Cultural & Creative Arts,Dance,Which of these is a prop in a dance?,A radio,A television,A fan,A car,C,Props like fans are held and used by dancers.,Easy
+216,JSS3,Cultural & Creative Arts,Music,Which musical texture has a single melody line without harmony?,Homophonic,Monophonic,Polyphonic,Heterophonic,B,Monophonic texture is one unaccompanied melody line.,Hard
 217,JSS3,Cultural & Creative Arts,Dance,What is a prop in dance?,An object a dancer uses in the performance,A type of music,A dance group,A stage light,A,Props are objects such as fans or baskets used in the dance.,Easy
 218,JSS3,Cultural & Creative Arts,Dance,The talking drum makes different sounds because the player squeezes which part?,The stage,The floor,The rope or string with the arm,The costume,C,Squeezing the rope changes the tone of the drum.,Medium
 219,JSS3,Cultural & Creative Arts,Dance,A dance that tells a story through movement is called which kind of dance?,A story dance,A math lesson,A cooking class,A car race,A,A story dance uses movement to tell a tale.,Medium
@@ -225,7 +225,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 224,JSS3,Cultural & Creative Arts,Dance,Dance is a good way to express what?,A math problem,A car part,Feelings and emotions,A weather report,C,"Dancers show joy, sadness and other feelings through movement.",Easy
 225,JSS3,Cultural & Creative Arts,Dance,The person who watches a dance performance is called the what?,The dancer,The choreographer,The painter,The audience,D,The audience is the people who watch the performance.,Easy
 226,JSS3,Cultural & Creative Arts,Dance,What is the main job of a dancer?,To sell the seats,To fix the lights,To perform the movements,To clean the hall,C,The dancer's main job is to perform the steps.,Easy
-227,JSS3,Cultural & Creative Arts,Dance,Which of these is a basic dance step?,A jump into a river,A fall on the floor,A break of the leg,A turn,D,A turn is a common building step in dance.,Easy
+227,JSS3,Cultural & Creative Arts,Dance,What is the art of creating and arranging dance movements?,Calligraphy,Choreography,Pottery,Weaving,B,Choreography designs and sequences dance movements.,Easy
 228,JSS3,Cultural & Creative Arts,Dance,"In Yoruba tradition, the Egungun masquerade is worn by which group?",Men,Children,Dogs,Trees,A,The Egungun masquerade is worn by men in Yoruba festivals.,Medium
 229,JSS3,Cultural & Creative Arts,Dance,"A dance that is new, free and personal is called what?",Contemporary dance,Football,Chess,Karate,A,"Contemporary dance is free, modern and personal expression.",Medium
 230,JSS3,Cultural & Creative Arts,Dance,Which pioneer is famous for modern dance?,A farmer,Martha Graham,A driver,A pilot,B,Martha Graham is a leading pioneer of modern dance.,Hard
@@ -248,12 +248,12 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 247,JSS3,Cultural & Creative Arts,Dance,The main role of the audience is to do what?,Perform the dance,Break the stage,Sell the costumes,Watch and enjoy the performance,D,The audience watches and enjoys the performance.,Easy
 248,JSS3,Cultural & Creative Arts,Dance,Which Nigerian festival is known for its masquerade dancing?,The Egungun festival,The school meeting,The car show,The book fair,A,The Egungun festival features masquerade dancing.,Medium
 249,JSS3,Cultural & Creative Arts,Dance,A formation of dancers means which of these?,A type of music,A car part,The way the dancers are arranged,A song title,C,A formation is how the dancers are placed on stage.,Medium
-250,JSS3,Cultural & Creative Arts,Dance,Which of these is a form of classical dance?,Football,Chess,Ballet,Cooking,C,Ballet is the classic form of formal dance.,Hard
+250,JSS3,Cultural & Creative Arts,Drama,What is the written text of a drama called?,Script,Prop,Set,Costume,A,The script is the written text of a drama.,Easy
 251,JSS3,Cultural & Creative Arts,Dance,"A ""step"" in dance moves which part?",The head only,The eyes only,The feet,The hair,C,A step is a foot movement that moves the body along.,Easy
 252,JSS3,Cultural & Creative Arts,Dance,Which kind of dance usually shows happiness?,A quick and light dance,A slow and heavy dance,A silent walk,A sitting pose,A,"Quick, light steps often show happiness.",Easy
 253,JSS3,Cultural & Creative Arts,Dance,"A ""turn"" in dance means what?",The head dropping,The feet freezing,The body rotating around,The arm breaking,C,A turn is when the body rotates around.,Easy
 254,JSS3,Cultural & Creative Arts,Dance,The beat of music can best be felt by which sense?,The nose,The ears,The tongue,The feet only,B,We feel the beat through our ears.,Easy
-255,JSS3,Cultural & Creative Arts,Dance,Which of these is a performance dance?,A dance shown to an audience,A dance for a car,A dance in a book,A dance for a tree,A,A performance dance is done to be seen by an audience.,Easy
+255,JSS3,Cultural & Creative Arts,Dance,Which dance form is typically performed in pointe shoes?,Folk dance,Ballet,Masquerade,Tap,B,Ballet is a classical dance often in pointe shoes.,Easy
 256,JSS3,Cultural & Creative Arts,Dance,"The ""front"" of the stage faces which of these?",The back wall,The kitchen,The audience,The sky,C,The front of the stage faces the audience.,Easy
 257,JSS3,Cultural & Creative Arts,Dance,Basic fitness for dancing includes which of these?,Sleeping all day,Strength and flexibility,Eating sweets only,Sitting still,B,Dancers need strength and flexibility to move well.,Easy
 258,JSS3,Cultural & Creative Arts,Dance,The talking drum is most linked to which West African group?,The ocean,The mountain,The forest,The Yoruba,D,The talking drum is closely linked to the Yoruba people.,Medium
@@ -264,24 +264,24 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 263,JSS3,Cultural & Creative Arts,Dance,Which part of a costume can cover the head?,A book,A car key,A mask or hat,A song lyric,C,A mask or hat covers the head in a costume.,Easy
 264,JSS3,Cultural & Creative Arts,Dance,Dance can be used to show which of these?,A car part,A math symbol,Joy or sadness,A weather sign,C,Dance expresses feelings like joy and sadness.,Easy
 265,JSS3,Cultural & Creative Arts,Dance,"A ""line"" on stage means what?",A broken drum,A car line,A row of dancers,A book line,C,A line is a row of dancers placed together.,Easy
-266,JSS3,Cultural & Creative Arts,Dance,Which of these is a direction for a dance step?,Under the sea,To the side,Into the sky,Around the world,B,"Steps can move to the side, front, back or other directions.",Easy
+266,JSS3,Cultural & Creative Arts,Dance,What is a masked masquerade dance called?,Salsa,Tango,Waltz,Egungun,D,Egungun is a masquerade dance with head-and-body costumes.,Easy
 267,JSS3,Cultural & Creative Arts,Dance,The dancer's body is best described as which of these?,A car part,A book,An instrument,A song,C,The body is the instrument the dancer uses to move.,Easy
 268,JSS3,Cultural & Creative Arts,Dance,Which of these best describes a harvest dance?,A dance about cars,A dance about phones,A dance about games,A dance that thanks the earth for crops,D,Harvest dances celebrate a good crop and give thanks.,Medium
 269,JSS3,Cultural & Creative Arts,Dance,"A ""level"" change in dance shows which of these?",A car speed,A book page,Moving to a higher or lower position,A song lyric,C,Changing level moves the dancer higher or lower.,Medium
 270,JSS3,Cultural & Creative Arts,Dance,Which famous entertainer is well known for a smooth dance style?,Fred Astaire,A farmer,A driver,A pilot,A,Fred Astaire was famous for his smooth dancing.,Hard
-271,JSS3,Cultural & Creative Arts,Dance,Which of these is a basic foot position?,Feet shoulder width apart,Feet on the head,Feet in the sky,Feet under the bed,A,"Feet shoulder width apart is a simple, balanced position.",Easy
+271,JSS3,Cultural & Creative Arts,Dance,Which term describes a dance performed by a large group?,Solo,Pantomime,Chorus,Ensemble,D,An ensemble is a large group of dancers performing together.,Easy
 272,JSS3,Cultural & Creative Arts,Dance,Rhythm in a dance helps the dancers to do what?,Break the floor,Move together in time,Sleep,Drive,B,Rhythm helps the group move together in time.,Easy
 273,JSS3,Cultural & Creative Arts,Dance,"A ""ballet position"" keeps the body in which way?",Messy and broken,Sleeping,Neat and balanced,Hiding,C,Ballet positions keep the body neat and balanced.,Easy
-274,JSS3,Cultural & Creative Arts,Dance,Which of these is a good habit before a dance?,Run fast first,Warm up first,Sit all day,Sleep first,B,Warming up first prepares the body and avoids injury.,Easy
+274,JSS3,Cultural & Creative Arts,Dance,What is the central element that drives a folk dance?,Calligraphy,Weaving,Pottery,Rhythm,D,Rhythm drives the movement of a folk dance.,Easy
 275,JSS3,Cultural & Creative Arts,Dance,"A ""beat"" that is fast makes the dance feel which way?",Quick and lively,Slow and heavy,Silent,Boring,A,A fast beat makes the dance quick and lively.,Easy
 276,JSS3,Cultural & Creative Arts,Dance,"The ""back"" of the stage is best described as which of these?",The front only,The floor,The light,The side away from the audience,D,The back of the stage is away from the audience.,Easy
-277,JSS3,Cultural & Creative Arts,Dance,Which of these is a simple dance step?,A fall,A step forward,A break,A crash,B,A step forward is a simple building step.,Easy
+277,JSS3,Cultural & Creative Arts,Dance,Which dance is most often performed at traditional celebrations?,Folk dance,Ballet,Tap,Pantomime,A,Folk dance is usually performed at traditional celebrations.,Easy
 278,JSS3,Cultural & Creative Arts,Dance,"A ""choreographer"" and a ""dancer"" share which job?",To sell the seats,To fix the lights,To make the dance happen,To drive the cars,C,Both the choreographer and dancer help the dance happen.,Medium
 279,JSS3,Cultural & Creative Arts,Dance,Which of these best describes folk dance music?,It is played on a car,It is silent only,It is read,It is played with traditional drums,D,Folk dance music usually uses traditional drums.,Medium
 280,JSS3,Cultural & Creative Arts,Dance,Which pioneer is linked with early modern dance?,Isadora Duncan,A farmer,A driver,A pilot,A,Isadora Duncan is a leading figure in early modern dance.,Hard
-281,JSS3,Cultural & Creative Arts,Dance,Which of these is a way to end a dance?,A car crash,A sleep,A break,A final pose,D,Dancers often end with a final held pose.,Easy
+281,JSS3,Cultural & Creative Arts,Dance,Which stage position refers to the performer's own left side?,Stage left,Stage right,Stage centre,Front of stage,A,Stage left is the performer's left when facing the audience.,Medium
 282,JSS3,Cultural & Creative Arts,Dance,A dancer who is well fit usually has which of these?,Good strength and balance,A broken leg,A parked car,A sleeping body,A,Fitness gives a dancer strength and balance.,Easy
-283,JSS3,Cultural & Creative Arts,Dance,Which of these is a basic movement in dance?,A crash,A sleep,A step,A break,C,A step is a basic movement.,Easy
+283,JSS3,Cultural & Creative Arts,Dance,Which dance style often blends traditional and modern movement?,Contemporary,Classical ballet,Pantomime,Tango,A,Contemporary dance often fuses traditional and modern styles.,Medium
 284,JSS3,Cultural & Creative Arts,Dance,Costumes in a dance help to show which of these?,A car part,The theme or culture of the dance,A book page,A song lyric,B,Costumes show the theme or culture of the dance.,Easy
 285,JSS3,Cultural & Creative Arts,Dance,"A ""level"" that is low means the dancer is in which position?",On the ceiling,In the sky,Near the floor,In the book,C,A low level is near the floor.,Easy
 286,JSS3,Cultural & Creative Arts,Dance,Which sense helps a dancer feel the beat?,Hearing,Smelling,Tasting,Touching the wall,A,The dancer feels the beat with hearing.,Easy
@@ -290,12 +290,12 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 289,JSS3,Cultural & Creative Arts,Dance,Which of these best describes a war dance costume?,It is silent,It is broken,It is bold and proud,It is sleeping,C,War dance costumes are bold and proud.,Medium
 290,JSS3,Cultural & Creative Arts,Dance,Which famous figure is known as a modern ballet master?,A farmer,A driver,George Balanchine,A pilot,C,George Balanchine was a famous ballet master.,Hard
 291,JSS3,Cultural & Creative Arts,Dance,"A ""stretch"" helps the body to do what?",Move more freely,Break faster,Sleep,Crash,A,Stretching helps the body move more freely.,Easy
-292,JSS3,Cultural & Creative Arts,Dance,Which of these is a dance step direction?,Under the sea,Into the sky,Around the world,To the left,D,"A step can go to the left, right, front or back.",Easy
+292,JSS3,Cultural & Creative Arts,Dance,What type of rhythm is common in traditional street drumming?,Polyrhythm,Monorhythm,Silence,Steady beat,A,Traditional street drumming uses complex polyrhythms.,Medium
 293,JSS3,Cultural & Creative Arts,Dance,"The ""body"" element of dance means which of these?",The parts used to make the movement,A car part,A book,A song,A,The body element is the parts used to make the movement.,Easy
 294,JSS3,Cultural & Creative Arts,Dance,A good dancer keeps their movement which way?,Broken,Smooth and in time,Sleeping,Hiding,B,A good dancer moves smoothly and stays in time.,Easy
-295,JSS3,Cultural & Creative Arts,Dance,Which of these is a common dance prop?,A basket,A car,A phone,A television,A,A basket is a common prop in dance.,Easy
+295,JSS3,Cultural & Creative Arts,Dance,Which of the following is NOT a choreography technique?,Mirroring,Writing a novel,Clapping,Sequencing,B,Only 'Writing a novel' is not a choreography technique; the other three are movement patterns in dance.,Hard
 296,JSS3,Cultural & Creative Arts,Dance,"A ""beat"" in a dance helps the dancers to do what?",Sleep,Crash,Stay in time,Break,C,The beat helps dancers stay in time.,Easy
-297,JSS3,Cultural & Creative Arts,Dance,Which of these is a purpose of folk dance?,To share a culture,To drive a car,To read a book,To build a wall,A,Folk dances share the culture of a people.,Easy
+297,JSS3,Cultural & Creative Arts,Dance,Which contemporary West African dance uses complex polyrhythms?,Waltz,Azonto,Tango,Pantomime,B,Azonto is a contemporary West African dance style.,Hard
 298,JSS3,Cultural & Creative Arts,Dance,"A ""contemporary"" dance usually uses which of these?",Free and personal movement,Only a car,Only a book,Only a phone,A,"Contemporary dance uses free, personal movement.",Medium
 299,JSS3,Cultural & Creative Arts,Dance,"A ""choreography"" is written down so that which of these?",The dance can be learned and repeated,The stage breaks,The car drives,The book sleeps,A,Writing down a choreography helps others learn and repeat it.,Medium
 300,JSS3,Cultural & Creative Arts,Dance,"Which of these best shows how ""time"" and ""energy"" work together in dance?",A broken car,A sleeping book,A parked phone,"Fast, strong movement with a quick beat",D,"Fast, strong movement matched to a quick beat shows time and energy together.",Hard
@@ -315,7 +315,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 314,JSS3,Cultural & Creative Arts,Dance,A movement in which the dancer spins around in place is called?,Leap,Glide,Crouch,Turn,D,"A turn, or pirouette, is when a dancer spins on the spot.",Easy
 315,JSS3,Cultural & Creative Arts,Dance,Which part of the body is most used in footwork?,Feet,Elbows,Shoulders,Neck,A,Footwork moves the feet to follow the rhythm of the dance.,Easy
 316,JSS3,Cultural & Creative Arts,Dance,The arrangement of dance steps and positions is called?,Painting,Sculpture,Choreography,Printing,C,Choreography is the planning of the steps of a dance.,Easy
-317,JSS3,Cultural & Creative Arts,Dance,Which of the following is a category of dance?,Folk dance,Folk song,Folk tale,Folk game,A,"Folk dance is a category of dance, the others are not.",Easy
+317,JSS3,Cultural & Creative Arts,Visual Arts,What art technique applies hot wax before dyeing?,Collage,Paper mâché,Batik,Pottery,C,Batik applies wax before dye in a wax-resist method.,Easy
 318,JSS3,Cultural & Creative Arts,Dance,"In ballet, a jump in which the dancer moves forward is called?",Turn,Jete,Slide,Crouch,B,A jete is a ballet jump to a landing ahead of the start.,Medium
 319,JSS3,Cultural & Creative Arts,Dance,"In stage directions, downstage is closest to which part?",The audience,The back wall,The ceiling,The window,A,Downstage is the part of the stage nearest to the audience.,Medium
 320,JSS3,Cultural & Creative Arts,Dance,"In the first basic position of ballet, the feet are?",Closed and turned out,Wide apart,Crossed behind,On tiptoes,A,"In first position, the heels meet and the feet point outward.",Hard
@@ -324,8 +324,8 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 323,JSS3,Cultural & Creative Arts,Dance,A dance performed by one person only is called a?,Pair,Solo,Circle,Duet,B,A solo is danced by a single dancer.,Easy
 324,JSS3,Cultural & Creative Arts,Dance,Which prop makes a sound to guide a traditional African dance?,Brush,Comb,Scissors,Drum,D,Drums and bells set the rhythm of a traditional dance.,Easy
 325,JSS3,Cultural & Creative Arts,Dance,"In a masquerade dance, a mask is worn to represent?",A hat,A spirit or ancestor,A tool,A toy,B,Masks in masquerade dances stand for spirits or ancestors.,Easy
-326,JSS3,Cultural & Creative Arts,Dance,A dance that tells a story through movement is called?,Sound dance,Paint dance,Narrative dance,Cook dance,C,Narrative dance tells a story through the dancer's movements.,Easy
-327,JSS3,Cultural & Creative Arts,Dance,Which of the following is a basic dance movement?,Jump,Speak,Read,Write,A,Jumping is a basic movement in many dances.,Easy
+326,JSS3,Cultural & Creative Arts,Music,What term refers to the highness or lowness of a sound?,Pitch,Tempo,Dynamics,Timbre,A,Pitch describes how high or low a sound is.,Easy
+327,JSS3,Cultural & Creative Arts,Visual Arts,What art is built from small pieces of stone or glass?,Sculpture,Mosaic,Collage,Weaving,B,A mosaic is built from small pieces called tesserae.,Easy
 328,JSS3,Cultural & Creative Arts,Dance,"In ballet, the term port de bras refers to?",Footwork,Turns,Leaps,Arm positions,D,"Port de bras is French for carrying the arms, that is, arm positions.",Medium
 329,JSS3,Cultural & Creative Arts,Dance,A slow tempo in a dance is shown by which word?,Adagio,Staccato,Forte,Legato,A,"Adagio means a slow, smooth tempo in a dance.",Medium
 330,JSS3,Cultural & Creative Arts,Dance,Syncopation in the rhythm of a dance means?,A shift of the accent off the beat,A stop of the music,A louder key,A faster sound,A,Syncopation puts the accent on an off-beat for effect.,Hard
@@ -334,21 +334,21 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 333,JSS3,Cultural & Creative Arts,Dance,Stretching helps a dancer to gain?,Hunger,Flexibility,Drowsiness,Headache,B,Stretching makes the muscles of a dancer supple and flexible.,Easy
 334,JSS3,Cultural & Creative Arts,Dance,A dance done by many people in a circle is called a?,Circle dance,Solo,Duet,Monologue,A,"In a circle dance, many dancers move around a center.",Easy
 335,JSS3,Cultural & Creative Arts,Dance,Moving toward the back of the stage in dance is called?,Center,Diagonal,Level,Upstage,D,"Upstage is the back of the stage, away from the audience.",Easy
-336,JSS3,Cultural & Creative Arts,Dance,Which of the following is a level in a dance?,Low,Fast,Loud,Bright,A,"Dance levels are high, medium and low.",Easy
+336,JSS3,Cultural & Creative Arts,Visual Arts,What is the decorative treatment of letters and words?,Sculpture,Lettering,Weaving,Pottery,B,Lettering decorates written letters and words.,Easy
 337,JSS3,Cultural & Creative Arts,Dance,Which is a harvest festival dance of the Igbo people?,Ballet,Tap,Jazz,Afo,D,Afo is an Igbo dance performed at harvest festivals.,Easy
 338,JSS3,Cultural & Creative Arts,Dance,"In ballet, a graceful sliding step is called a?",Turn,Glissade,Plié,Leap,B,"A glissade is a smooth, sliding step in ballet.",Medium
 339,JSS3,Cultural & Creative Arts,Dance,A diagonal in a dance is a type of?,Rhythm,Direction of travel,Costume,Music,B,A diagonal is a path across the stage from one corner to the other.,Medium
 340,JSS3,Cultural & Creative Arts,Dance,"In classical ballet, the pose with one leg raised behind is called?",Pointe,Tendu,Arabesque,Crouch,C,The arabesque is a pose with the body balanced on one raised leg.,Hard
-341,JSS3,Cultural & Creative Arts,Dance,Which of the following is a type of traditional dance?,Choir,Orchestra,Masquerade dance,Gallery,C,Masquerade dance is a traditional form in many African cultures.,Easy
+341,JSS3,Cultural & Creative Arts,Visual Arts,What art form is made with a single hook and yarn?,Crochet,Lettering,Mosaic,Model making,A,Crochet uses a single hook and yarn.,Easy
 342,JSS3,Cultural & Creative Arts,Dance,Raffia is used in traditional costumes to make a?,Drum,Flute,Fringe,Horn,C,Raffia is woven or cut into fringe to decorate dance costumes.,Easy
 343,JSS3,Cultural & Creative Arts,Dance,Which movement best shows joy in a dance?,"Heavy, slow falls",Stillness,Silence,"Bright, fast movement",D,"Fast, bright movement shows the feeling of joy.",Easy
 344,JSS3,Cultural & Creative Arts,Dance,The dancer who leads a group performance is called the?,Painter,Baker,Driver,Lead dancer,D,The lead dancer sets the pace for the whole group.,Easy
 345,JSS3,Cultural & Creative Arts,Dance,"In a dance, the word tempo means?",The color of the costume,The size of the stage,The name of the tune,The speed of the beat,D,Tempo is the fast or slow speed of the beat.,Easy
-346,JSS3,Cultural & Creative Arts,Dance,Which of the following is a category of world dance?,Novel,Essay,Ballet,Prose,C,Ballet is a classical category of dance.,Easy
+346,JSS3,Cultural & Creative Arts,Music,Which instrument makes sound from a vibrating string?,Drum,Flute,Trumpet,Guitar,D,A guitar produces sound from its vibrating strings.,Easy
 347,JSS3,Cultural & Creative Arts,Dance,A gentle swaying of the body in a dance is called a?,Jump,Sway,Spin,Leap,B,"A sway is a gentle, side-to-side movement of the body.",Easy
 348,JSS3,Cultural & Creative Arts,Dance,"In ballet, pointing the foot toward the floor is called a?",Tendu,Turn,Slide,Sway,A,Tendu means to stretch the foot to the floor in ballet.,Medium
 349,JSS3,Cultural & Creative Arts,Dance,A pas de deux is a dance performed by?,Two people,One person,Ten people,Twenty people,A,A pas de deux is a classical duet for a pair of dancers.,Medium
-350,JSS3,Cultural & Creative Arts,Dance,Which of the following is a famous choreographer of classical ballet?,Balanchine,Monet,Picasso,Degas,A,Georges Balanchine was a famous ballet choreographer; Degas was a painter of dancers.,Hard
+350,JSS3,Cultural & Creative Arts,Drama,What are the objects an actor handles in a play called?,Props,Sets,Costumes,Scripts,A,Props are the objects an actor handles.,Easy
 351,JSS3,Cultural & Creative Arts,Dance,Which of the following is a basic foot movement?,Fly,Step,Swim,Draw,B,Stepping is the basic foot movement in a dance.,Easy
 352,JSS3,Cultural & Creative Arts,Dance,The Bata drum is linked to the dances of which Nigerian people?,Igbo,Hausa,Yoruba,Tiv,C,The Bata drum is a sacred drum of the Yoruba people.,Easy
 353,JSS3,Cultural & Creative Arts,Dance,Which of the following is an example of a festival dance?,Sleep,Carnival dance,Work,Study,B,Carnival dances are performed at festive celebrations.,Easy
@@ -405,12 +405,12 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 404,JSS3,Cultural & Creative Arts,Visual Arts,Which element of art refers to the surface quality of a material,Space,Value,Colour,Texture,D,Texture can be actual or visual,Easy
 405,JSS3,Cultural & Creative Arts,Visual Arts,The element of art that creates the illusion of depth is,Line,Shape,Space,Form,C,Space involves positive and negative areas,Easy
 406,JSS3,Cultural & Creative Arts,Visual Arts,A principle of art that arrangements of elements to create stability,Balance,Contrast,Harmony,Rhythm,A,Balance distributes visual weight evenly,Easy
-407,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that makes parts differ to create interest,Balance,Contrast,Harmony,Rhythm,A,Contrast uses opposite elements,Easy
-408,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that combines elements to create a pleasing whole,Balance,Contrast,Harmony,Rhythm,A,Harmony creates unity through similarity,Easy
-409,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that repeats elements to create movement,Contrast,Harmony,Balance,Rhythm,C,Rhythm organizes art through repetition,Easy
-410,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that compares size of elements,Contrast,Balance,Harmony,Proportion,B,Proportion relates parts to whole,Easy
-411,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that highlights a specific area,Contrast,Balance,Emphasis,Unity,B,Emphasis creates a focal point,Easy
-412,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that connects all parts of an artwork,Contrast,Harmony,Unity,Balance,D,Unity makes an artwork feel complete,Medium
+407,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that makes parts differ to create interest,Balance,Contrast,Harmony,Rhythm,B,Contrast uses opposite elements,Easy
+408,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that combines elements to create a pleasing whole,Balance,Contrast,Harmony,Rhythm,C,Harmony creates unity through similarity,Easy
+409,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that repeats elements to create movement,Contrast,Harmony,Balance,Rhythm,D,Rhythm organizes art through repetition,Easy
+410,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that compares size of elements,Contrast,Balance,Harmony,Proportion,D,Proportion relates parts to whole,Easy
+411,JSS3,Cultural & Creative Arts,Visual Arts,Principle of art that highlights a specific area,Contrast,Balance,Emphasis,Unity,C,Emphasis creates a focal point,Easy
+412,JSS3,Cultural & Creative Arts,Drama,Which person performs a role in a drama?,Painter,Choreographer,Tailor,Actor,D,An actor performs a role in a drama.,Easy
 413,JSS3,Cultural & Creative Arts,Visual Arts,Primary colours cannot be mixed from other colours,Green Orange Purple,Red Yellow Blue,Secondary colours,Tertiary colours,B,Primary colours are red yellow blue,Medium
 414,JSS3,Cultural & Creative Arts,Visual Arts,Green orange and purple are examples of,Secondary colours,Primary colours,Tertiary colours,Complementary colours,A,Secondary colours are made by mixing two primaries,Medium
 415,JSS3,Cultural & Creative Arts,Visual Arts,Tertiary colours are made by mixing a primary and a secondary colour,Tertiary,Secondary,Primary,Complementary,A,Tertiary colours have three components,Medium
@@ -423,24 +423,24 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 422,JSS3,Cultural & Creative Arts,Visual Arts,Colours opposite each other on the colour wheel,Analogous,Complementary,Primary,Secondary,B,Complementary colours create strong contrast,Hard
 423,JSS3,Cultural & Creative Arts,Visual Arts,Colours side by side on the colour wheel,Analogous,Complementary,Primary,Secondary,A,Analogous colours share a common hue,Hard
 424,JSS3,Cultural & Creative Arts,Visual Arts,Red and green are this type of colour scheme,Complementary,Analogous,Primary,Tertiary,A,Red and green are complementary colours,Hard
-425,JSS3,Cultural & Creative Arts,Visual Arts,Blue and orange are this type of colour scheme,Complementary,Primary,Tertiary,Analogous,D,Blue and orange are complementary colours,Hard
-426,JSS3,Cultural & Creative Arts,Visual Arts,Yellow and purple are this type of colour scheme,Complementary,Analogous,Primary,Tertiary,C,Yellow and purple are complementary colours,Hard
-427,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool used for sketching and shading,Pencil,Charcoal,Crayon,Oil pastel,C,Pencil is most common for sketching,Easy
-428,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool that creates dark bold lines,Crayon,Charcoal,Pencil,Oil pastel,C,Charcoal creates dark expressive lines,Easy
+425,JSS3,Cultural & Creative Arts,Visual Arts,Blue and orange are this type of colour scheme,Complementary,Primary,Tertiary,Analogous,A,Blue and orange are complementary colours,Hard
+426,JSS3,Cultural & Creative Arts,Visual Arts,Yellow and purple are this type of colour scheme,Complementary,Analogous,Primary,Tertiary,A,Yellow and purple are complementary colours,Hard
+427,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool used for sketching and shading,Pencil,Charcoal,Crayon,Oil pastel,A,Pencil is most common for sketching,Easy
+428,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool that creates dark bold lines,Crayon,Charcoal,Pencil,Oil pastel,B,Charcoal creates dark expressive lines,Easy
 429,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool used for smudging and blending,Crayon,Charcoal,Pencil,Oil pastel,B,Charcoal is good for blending tones,Easy
 430,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool that adds colour in wax-based form,Crayon,Pencil,Charcoal,Oil pastel,D,Oil pastel adds rich colour in wax form,Easy
-431,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using water-based pigments,Pencil,Charcoal,Crayon,Water colour,C,Water colour is transparent and fluid,Easy
-432,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using plastic-based pigments,Crayon,Charcoal,Acrylic,Pencil,D,Acrylic is opaque and versatile,Easy
-433,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool made from pigment and binder,Crayon,Charcoal,Pencil,Ink,B,Ink creates permanent marks,Easy
+431,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using water-based pigments,Pencil,Charcoal,Crayon,Water colour,D,Water colour is transparent and fluid,Easy
+432,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using plastic-based pigments,Crayon,Charcoal,Acrylic,Pencil,C,Acrylic is opaque and versatile,Easy
+433,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool made from pigment and binder,Crayon,Charcoal,Pencil,Ink,D,Ink creates permanent marks,Easy
 434,JSS3,Cultural & Creative Arts,Visual Arts,Liquid pigment used for writing and drawing,Crayon,Pencil,Ink,Charcoal,C,Ink can be black or coloured,Easy
 435,JSS3,Cultural & Creative Arts,Visual Arts,Traditional Nigerian textile made with resist-dyeing technique,Indigo,Adire,Batik,tie-dye,B,Adire is Yoruba traditional fabric,Easy
 436,JSS3,Cultural & Creative Arts,Visual Arts,Natural dye produced from indigo plant,Adire,Indigo,Batik,tie-dye,B,Indigo gives deep blue colour,Easy
 437,JSS3,Cultural & Creative Arts,Visual Arts,A wax-resistant dyeing technique,Adire,Batik,Indigo,tie-dye,B,Batik uses wax to resist dye,Easy
 438,JSS3,Cultural & Creative Arts,Visual Arts,A stitching technique to create patterns on fabric,tie-dye,Adire,Indigo,Batik,A,Tie-dye uses folding and tying,Easy
 439,JSS3,Cultural & Creative Arts,Visual Arts,Decorative beads used for adornment,Weaving,Beadwork,Embroidery,Carving,B,Beadwork decorates clothing and objects,Easy
-440,JSS3,Cultural & Creative Arts,Visual Arts,Beads made from animal shells and bones,Beadwork,Embroidery,Carving,Weaving,D,Traditional beadwork uses natural materials,Easy
-441,JSS3,Cultural & Creative Arts,Visual Arts,Beads arranged in geometric patterns,Embroidery,Beadwork,Weaving,Carving,A,Beadwork can form pictures and designs,Easy
-442,JSS3,Cultural & Creative Arts,Visual Arts,Beads used in masquerade regalia,Carving,Beadwork,Weaving,Embroidery,A,Beadwork decorates mask costumes,Easy
+440,JSS3,Cultural & Creative Arts,Visual Arts,Beads made from animal shells and bones,Beadwork,Embroidery,Carving,Weaving,A,Traditional beadwork uses natural materials,Easy
+441,JSS3,Cultural & Creative Arts,Visual Arts,Beads arranged in geometric patterns,Embroidery,Beadwork,Weaving,Carving,B,Beadwork can form pictures and designs,Easy
+442,JSS3,Cultural & Creative Arts,Visual Arts,Beads used in masquerade regalia,Carving,Beadwork,Weaving,Embroidery,B,Beadwork decorates mask costumes,Easy
 443,JSS3,Cultural & Creative Arts,Visual Arts,Worn during traditional ceremonies and performances,Pottery,Basketry,Masquerade mask,Sculpture,C,Masquerade masks represent spirits and ancestors,Easy
 444,JSS3,Cultural & Creative Arts,Visual Arts,Masquerade masks often have exaggerated features,Masquerade mask,Basketry,Sculpture,Pottery,D,Exaggerated features convey meaning,Easy
 445,JSS3,Cultural & Creative Arts,Visual Arts,Masquerade masks are carved from wood,Masquerade mask,Pottery,Sculpture,Basketry,D,Wood is common material for masks,Easy
@@ -449,13 +449,13 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 448,JSS3,Cultural & Creative Arts,Visual Arts,Ceramic ware used for serving food,Ceramics,Pottery,Basketry,Sculpture,A,Ceramics includes decorative pieces,Easy
 449,JSS3,Cultural & Creative Arts,Visual Arts,Pottery decorated with incised patterns,Basketry,Pottery,Ceramics,Sculpture,A,Incised patterns carve into wet clay,Easy
 450,JSS3,Cultural & Creative Arts,Visual Arts,Pottery fired in open kiln,Pottery,Sculpture,Ceramics,Basketry,B,Open firing creates unique surface effects,Easy
-451,JSS3,Cultural & Creative Arts,Visual Arts,Woven container made from straw or grass,Ceramics,Basketry,Sculpture,Pottery,D,Basketry weaves plant materials,Easy
-452,JSS3,Cultural & Creative Arts,Visual Arts,Basket with geometric woven pattern,Ceramics,Pottery,Basketry,Sculpture,A,Basketry creates functional containers,Easy
+451,JSS3,Cultural & Creative Arts,Visual Arts,Woven container made from straw or grass,Ceramics,Basketry,Sculpture,Pottery,B,Basketry weaves plant materials,Easy
+452,JSS3,Cultural & Creative Arts,Visual Arts,Basket with geometric woven pattern,Ceramics,Pottery,Basketry,Sculpture,C,Basketry creates functional containers,Easy
 453,JSS3,Cultural & Creative Arts,Visual Arts,Basket used for carrying markets,Pottery,Basketry,Ceramics,Sculpture,B,Market baskets are woven strong,Easy
 454,JSS3,Cultural & Creative Arts,Visual Arts,Basketry made from raffia palm strands,Pottery,Ceramics,Basketry,Sculpture,D,Raffia palm is common material,Easy
 455,JSS3,Cultural & Creative Arts,Visual Arts,Creating three-dimensional forms from wood and stone,Pottery,Basketry,Carving,Sculpture,C,Carving removes material to form shape,Easy
-456,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture carved from ivory,Carving,Basketry,Sculpture,Pottery,D,Ivory carving requires skill and patience,Easy
-457,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture in the round is viewed from all sides,Carving,Basketry,Pottery,Sculpture,B,Sculpture in the round is 360 degrees,Easy
+456,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture carved from ivory,Carving,Basketry,Sculpture,Pottery,A,Ivory carving requires skill and patience,Easy
+457,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture in the round is viewed from all sides,Carving,Basketry,Pottery,Sculpture,D,Sculpture in the round is 360 degrees,Easy
 458,JSS3,Cultural & Creative Arts,Visual Arts,Relief sculpture attached to a flat surface,Sculpture,Carving,Pottery,Basketry,A,Relief projects from a background,Easy
 459,JSS3,Cultural & Creative Arts,Visual Arts,Large-scale painting on wall surface,Sculpture,Printing,Mural,Collage,C,Murals decorate public walls and buildings,Easy
 460,JSS3,Cultural & Creative Arts,Visual Arts,Mural depicting historical events,Mural,Printing,Collage,Sculpture,D,Historical murals teach community history,Easy
@@ -568,8 +568,8 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 567,JSS3,Cultural & Creative Arts,Visual Arts,A sculpture that projects less than halfway from its background,High relief,Free standing,Wire,Bas relief,D,Bas relief is low raised art,Medium
 568,JSS3,Cultural & Creative Arts,Visual Arts,A sculpture that projects more than halfway,Bas relief,High relief,Flat,Cut,B,High relief has deep raised forms,Medium
 569,JSS3,Cultural & Creative Arts,Visual Arts,A sculpture that stands alone and can be walked around,Bas relief,High relief,Panel,Free standing,D,Free standing art is seen from all sides,Medium
-570,JSS3,Cultural & Creative Arts,Visual Arts,Which of these is a warm colour?,Blue,Orange,Green,Purple,B,Orange feels warm like the sun,Easy
-571,JSS3,Cultural & Creative Arts,Visual Arts,Which of these is a cool colour?,Red,Orange,Yellow,Blue,D,Blue feels cool like water,Easy
+570,JSS3,Cultural & Creative Arts,Visual Arts,What craft is made by layering paper with paste?,Batik,Weaving,Knitting,Paper mâché,D,Paper mâché layers paper with paste to form shapes.,Easy
+571,JSS3,Cultural & Creative Arts,Visual Arts,What art technique assembles paper and fabric into a picture?,Collage,Weaving,Knitting,Pottery,A,Collage glues paper and fabric to make an image.,Easy
 572,JSS3,Cultural & Creative Arts,Visual Arts,Colours that look next to each other on the wheel,Complementary,Primary,Tertiary,Analogous,D,Analogous colours sit side by side,Medium
 573,JSS3,Cultural & Creative Arts,Visual Arts,Colours equally spaced around the wheel,Complementary,Triadic,Tint,Shade,B,Triadic uses three far apart hues,Medium
 574,JSS3,Cultural & Creative Arts,Visual Arts,The pure colour of a pigment,Value,Tone,Tint,Hue,D,Hue names the colour itself,Medium
@@ -583,7 +583,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 582,JSS3,Cultural & Creative Arts,Visual Arts,Using almost no water with a brush,Wet painting,Underpainting,Drybrush,Staining,C,Drybrush leaves a scratchy texture,Medium
 583,JSS3,Cultural & Creative Arts,Visual Arts,The layer of paint placed before the main picture,Underpainting,Varnish,Glaze,Seal,A,Underpainting sets the base tones,Medium
 584,JSS3,Cultural & Creative Arts,Visual Arts,The technique of applying paint with a wide flat tool,Stippling,Crosshatching,Scumbling,Hatching,C,Scumbling blends with soft layers,Medium
-585,JSS3,Cultural & Creative Arts,Visual Arts,A screen printing method that pushes ink through a mesh,Screen,Sieve,Sponge,Cotton,B,Screen printing uses a fabric mesh,Hard
+585,JSS3,Cultural & Creative Arts,Visual Arts,A screen printing method that pushes ink through a mesh,Screen,Sieve,Sponge,Cotton,A,Screen printing uses a fabric mesh,Hard
 586,JSS3,Cultural & Creative Arts,Visual Arts,The Nigerian sculptor famous for the head called Ozo,Ben Enwonwu,Yusuf Grillo,Aloma Kwesede,Bruce Onobrakpeya,A,Ozo is Ben Enwonwu's famous head,Hard
 587,JSS3,Cultural & Creative Arts,Visual Arts,The Nigerian printmaker known for religious art,Bruce Onobrakpeya,Ben Enwonwu,Adebayo,Kwesede,A,Onobrakpeya makes many religious prints,Hard
 588,JSS3,Cultural & Creative Arts,Visual Arts,The Nigerian potter famous for large ceramic works,Enwonwu,Aloma Kwesede,Onobrakpeya,Grillo,B,Kwesede makes large ceramic art,Hard
@@ -769,36 +769,36 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 768,JSS3,Cultural & Creative Arts,Drama,What do we call the person who purchases tickets and enters to watch a show?,Performer,Director,Audience member,Stagehand,C,The audience member experiences the live theatrical presentation.,Easy
 769,JSS3,Cultural & Creative Arts,Drama,Which theatrical term refers to the physical position of actors on stage?,Costume fittings,Blocking positions,Sound levels,Light cues,B,Blocking positions dictate where actors stand and move during scenes.,Easy
 770,JSS3,Cultural & Creative Arts,Drama,What is the primary function of costume design in dramatic storytelling?,To keep actors warm during cold outdoor night shows,To establish character social status time period and occupation,To provide extra pockets for storing actor scripts,To reflect light onto dark backstage corners,B,Costumes visually communicate essential facts about each character.,Easy
-771,JSS3,Cultural & Creative Arts,Drama,Which term describes a drama performance presented outdoors in public open spaces?,Proscenium theatre,Arena theatre,Black box theatre,Open-air theatre,D,Open-air theatre utilizes natural outdoor environments for performance.,Medium
-772,JSS3,Cultural & Creative Arts,Drama,What do we call the physical items carried and handled by actors on stage?,Scenery flats,Hand props,Costume accessories,Lighting fixtures,B,Hand props are portable objects manipulated by actors during action.,Medium
+771,JSS3,Cultural & Creative Arts,Visual Arts,What craft uses two knitting needles to interlock yarn?,Crochet,Weaving,Batik,Knitting,D,Knitting uses two needles to interlock loops of yarn.,Hard
+772,JSS3,Cultural & Creative Arts,Visual Arts,Which element of art refers to the lightness or darkness of a colour?,Form,Texture,Space,Value,D,Value is the lightness or darkness of a colour.,Easy
 773,JSS3,Cultural & Creative Arts,Drama,Which theatrical professional is responsible for overall financial budgeting of a tour?,Producer,Director,Stage manager,Playwright,A,The producer manages financial backing and commercial operations.,Medium
-774,JSS3,Cultural & Creative Arts,Drama,What is the term for speaking lines aloud with correct pronunciation and enunciation?,Mumbling dialogue,Whispering lines,Diction and articulation,Sprinting speech,C,Clear diction and articulation ensure every word is understood.,Medium
+774,JSS3,Cultural & Creative Arts,Visual Arts,Which packaging feature identifies and brands a product?,Prop,Brand label,Set,Costume,B,A brand label on packaging identifies a product.,Medium
 775,JSS3,Cultural & Creative Arts,Drama,Which dramatic element involves the physical and emotional obstacles faced by heroes?,Resolution steps,Conflict obstacles,Exposition facts,Epilogue notes,B,Conflict obstacles create tension and challenge the protagonist.,Medium
 776,JSS3,Cultural & Creative Arts,Drama,What do we call a play that emphasizes moral lessons through allegorical figures?,Farce comedy,Tragic opera,Morality play,Melodrama,C,Morality plays use allegorical characters to teach ethical conduct.,Medium
 777,JSS3,Cultural & Creative Arts,Drama,Which term refers to the artistic arrangement of lighting instruments on lighting bars?,Sound score,Lighting plot,Costume schedule,Set blueprint,B,A lighting plot maps out instrument placement and focus areas.,Medium
 778,JSS3,Cultural & Creative Arts,Drama,What is the role of the prompt assistant during live performance runs?,Operating the main curtain motor switch cord,Adjusting actor microphone volume sliders,Painting background scenery canvases,Following the master script to supply forgotten lines instantly,D,The prompter follows the book to assist actors if lines slip from memory.,Medium
 779,JSS3,Cultural & Creative Arts,Drama,Which Nigerian dramatist wrote the play 'Thus Spake Osofisan'?,Femi Osofisan,Wole Soyinka,Ola Rotimi,Biyi Bandele,A,Femi Osofisan is a renowned Nigerian playwright and theatre director.,Medium
-780,JSS3,Cultural & Creative Arts,Drama,What do we call the initial auditions where actors read scenes for casting directors?,Dress rehearsals,Auditions,Tech runs,Performances,B,Auditions allow directors to evaluate actor suitability for roles.,Medium
-781,JSS3,Cultural & Creative Arts,Drama,Which term describes the movement of the story from exposition to climax?,Falling action,Epilogue,Rising action,Resolution,C,Rising action builds tension through successive complications.,Medium
+780,JSS3,Cultural & Creative Arts,Visual Arts,Which element creates the illusion of depth on a flat surface?,Line,Shape,Colour,Perspective,D,Perspective creates the illusion of depth in a flat work.,Easy
+781,JSS3,Cultural & Creative Arts,Visual Arts,Which is a basic small stitch used in embroidery?,Knot stitch,Running stitch,Blanket stitch,Chain stitch,B,The running stitch is a basic small stitch.,Hard
 782,JSS3,Cultural & Creative Arts,Drama,What is the main purpose of using masks in traditional African drama?,To keep actors faces hidden from bright sunlight,To amplify actor speaking voices naturally,To hold scripts securely during performance,To embody spirits ancestors or animal characters,D,Masks transform performers into ancestral or supernatural entities.,Medium
 783,JSS3,Cultural & Creative Arts,Drama,Which theatrical term refers to the area of the stage closest to the audience?,Upstage,Downstage,Stage left,Stage right,B,Downstage is the forward part of the stage nearest to viewers.,Medium
-784,JSS3,Cultural & Creative Arts,Drama,What do we call the area of the stage located furthest from the audience?,Downstage,Upstage,Center stage,Apron,B,Upstage is the rear portion of the stage furthest from the house.,Medium
-785,JSS3,Cultural & Creative Arts,Drama,Which term describes stage right from the perspective of an actor facing viewers?,House right,Audience left,Actor stage right,Wings right,C,Stage right corresponds to the actor right when facing the audience.,Medium
-786,JSS3,Cultural & Creative Arts,Drama,What is the term for stage left from the viewpoint of an actor facing the audience?,Actor stage left,House left,Audience right,Wings left,A,Stage left corresponds to the actor left when facing viewers.,Medium
+784,JSS3,Cultural & Creative Arts,Visual Arts,What printing method uses a raised surface?,Screen printing,Relief printing,Collage,Weaving,B,Relief printing prints from a raised surface.,Medium
+785,JSS3,Cultural & Creative Arts,Visual Arts,Which is a main way artists market their work?,Weaving,Exhibition and social media,Knitting,Pottery,B,Art is marketed through exhibitions and social media.,Hard
+786,JSS3,Cultural & Creative Arts,Visual Arts,Which is a resist-dyeing method where cloth is bound?,Screen printing,Relief printing,Collage,Tie-dyeing,D,Tie-dyeing binds cloth before it is dyed.,Hard
 787,JSS3,Cultural & Creative Arts,Drama,Which Nigerian female playwright authored 'For Broken Blossoms'?,Buchi Emecheta,Zulu Sofola,Chimamanda Adichie,Zaynab Alkali,B,Zulu Sofola was a trailblazing female Nigerian dramatist and scholar.,Medium
-788,JSS3,Cultural & Creative Arts,Drama,What do we call the central character around whom the dramatic plot revolves?,Antagonist,Narrator,Protagonist,Prompter,C,The protagonist is the main hero or central figure in the story.,Medium
+788,JSS3,Cultural & Creative Arts,Visual Arts,What craft produces beads by stringing or moulding?,Weaving,Batik,Mosaic,Bead making,D,Bead making produces beads.,Medium
 789,JSS3,Cultural & Creative Arts,Drama,Which term denotes a play written specifically to be read rather than acted out?,Stage play,Closet drama,Screenplay,Radio drama,B,A closet drama is literary work formatted as a play for reading.,Medium
 790,JSS3,Cultural & Creative Arts,Drama,What is the purpose of a stage fight choreographer during action sequences?,To stage safe and convincing physical combat movements,To design historical costume armor and shields,To compose dramatic background fight music,To build wooden swords and rubber daggers,A,Fight choreographers ensure safety and realism in physical staging.,Medium
-791,JSS3,Cultural & Creative Arts,Drama,Which theatrical term describes the rhythm and timing of comedic delivery?,Blocking pace,Voice projection,Comic timing,Stage direction,C,Comic timing ensures punchlines land effectively for laughter.,Hard
+791,JSS3,Cultural & Creative Arts,Drama,"What is a short, comic physical sketch called?",Pantomime,One-act play,Tragedy,Chorus,A,A pantomime is a short comic sketch.,Medium
 792,JSS3,Cultural & Creative Arts,Drama,What do we call a performance piece created by students without a published script?,Devised theatre,Classical tragedy,Opera production,Published comedy,A,Devised theatre is collaboratively created by the ensemble without a text.,Hard
 793,JSS3,Cultural & Creative Arts,Drama,Which term refers to the specialized speech and mannerisms of a specific character?,Blocking,Scenery,Characterization,Lighting,C,Characterization builds the unique personality traits of a role.,Hard
 794,JSS3,Cultural & Creative Arts,Drama,What is the function of a smoke machine in theatrical stage effects?,To clean dust from backstage rigging ropes,To create atmospheric mist or fog effects for scenes,To cool down overheated actors after dancing,To extinguish accidental electrical fires,B,Smoke and haze machines generate atmospheric visual effects.,Hard
 795,JSS3,Cultural & Creative Arts,Drama,Which Nigerian cultural festival features extensive theatrical masquerade displays?,Osun Osogbo Festival,Eyo Masquerade Festival,New Yam Festival,Argungu Fishing Festival,D,Nigerian cultural festivals integrate rich theatrical masquerade traditions.,Hard
-796,JSS3,Cultural & Creative Arts,Drama,What do we call the person who sells tickets at the theatre box office?,Stage manager,Director,Box office attendant,Prompt master,C,The box office attendant handles ticket purchases and reservations.,Hard
-797,JSS3,Cultural & Creative Arts,Drama,Which theatrical term describes the physical weight and visual balance of set design?,Visual balance,Acoustic resonance,Lighting intensity,Tempo pacing,A,Visual balance ensures set elements look stable and harmonious.,Hard
+796,JSS3,Cultural & Creative Arts,Drama,What is the physical background or setting of a play called?,Prop,Costume,Script,Set,D,The set is the physical setting of a play.,Easy
+797,JSS3,Cultural & Creative Arts,Drama,Which role involves a group singing or speaking together?,Solo,Pantomime,Chorus,Duet,C,A chorus is a group that performs together.,Hard
 798,JSS3,Cultural & Creative Arts,Drama,What is the main goal of theatrical improvisation exercises in training?,To memorize classical scripts word-for-word,To develop quick thinking trust and spontaneity in actors,To construct heavy wooden stage platforms,To sew elaborate velvet stage curtains,B,Improvisation exercises build responsive acting skills and ensemble trust.,Hard
-799,JSS3,Cultural & Creative Arts,Drama,Which term describes the unstated thoughts and motivations behind character dialogue?,Explicit text,Stage direction,Subtext,Prologue,C,Subtext represents the underlying meaning beneath spoken lines.,Hard
-800,JSS3,Cultural & Creative Arts,Drama,What do we call the final applause where actors bow before the audience?,Epilogue speech,Intermission break,Curtain call,Table read,C,The curtain call lets performers acknowledge audience appreciation.,Hard
+799,JSS3,Cultural & Creative Arts,Drama,Which role is in charge of running the production?,Actor,Stage manager,Choreographer,Painter,B,The stage manager coordinates the production.,Medium
+800,JSS3,Cultural & Creative Arts,Drama,What is the clothing worn by actors in a play called?,Set,Prop,Costume,Script,C,Costumes are the clothes actors wear.,Easy
 801,JSS3,Cultural & Creative Arts,Music,What is the element of music that refers to the pattern of strong and weak beats?,Rhythm,Melody,Harmony,Timbre,A,Rhythm is the pattern of strong and weak beats that gives music its pulse.,Medium
 802,JSS3,Cultural & Creative Arts,Dance,Which of the following is a Nigerian traditional dance?,Salsa,Tango,Waltz,Afo,D,Afo is a traditional Igbo dance from the south-east of Nigeria.,Easy
 803,JSS3,Cultural & Creative Arts,Visual Arts,What are the three primary colours of paint?,"Red, green, blue","Orange, yellow, purple","White, black, grey","Red, yellow, blue",D,"Red, yellow and blue are the primary colours of paint.",Medium
@@ -808,7 +808,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 807,JSS3,Cultural & Creative Arts,Visual Arts,Which of the following is a fine art?,Painting,Cooking,Farming,Driving,A,"Painting is one of the fine arts, along with sculpture and drawing.",Easy
 808,JSS3,Cultural & Creative Arts,Drama,What do we call a short dramatic performance on a stage?,A painting,A song,A poem,A play,D,A play is a dramatic performance that is acted on a stage.,Medium
 809,JSS3,Cultural & Creative Arts,Music,Which instrument makes sound when its strings are plucked?,Guitar,Flute,Trumpet,Drum,A,Guitar strings vibrate when they are plucked to make sound.,Easy
-810,JSS3,Cultural & Creative Arts,Dance,Which of the following best describes ballet?,A type of drum used in Nigeria,A folk song of the Hausa people,A mask dance of the Yoruba people,A classical dance with a fixed set of steps,D,Ballet is a classical form of dance with a fixed set of steps.,Hard
+810,JSS3,Cultural & Creative Arts,Drama,What is a short play in a single act called?,Pantomime,Choreography,Ballad,One-act play,D,A one-act play is performed in a single act.,Easy
 811,JSS3,Cultural & Creative Arts,Visual Arts,"Paintings and drawings are flat, so they belong to which art category?",Three-dimensional art,Two-dimensional art,Performing art,Applied art,B,"Paintings and drawings are flat, so they are two-dimensional works.",Easy
 812,JSS3,Cultural & Creative Arts,Drama,What is comic relief in a play?,The saddest scene,The end of the play,A funny scene that lightens the tension,A type of costume,C,Comic relief is a funny moment that relieves the tension of a serious scene.,Easy
 813,JSS3,Cultural & Creative Arts,Music,What does the musical sign crescendo tell a musician to do?,Gradually get softer,Gradually get louder,Play faster,Stop playing,B,Crescendo is a sign that means to slowly get louder.,Medium
@@ -816,7 +816,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 815,JSS3,Cultural & Creative Arts,Visual Arts,Which of the following is a secondary colour?,Red,Green,Blue,Yellow,B,Green is made by mixing the two primary colours yellow and blue.,Easy
 816,JSS3,Cultural & Creative Arts,Drama,What is the set of a stage?,The actors,The audience,The script,The background and objects of the stage,D,The set is the background and objects on the stage where the play happens.,Easy
 817,JSS3,Cultural & Creative Arts,Music,The length of time a musical sound lasts is its,Duration,Pitch,Volume,Quality,A,Duration refers to the length of sound.,Easy
-818,JSS3,Cultural & Creative Arts,Music,The speed at which a piece of music is played,Pitch,Dynamics,Timbre,Tempo,D,Tempo is the speed of the musical pulse.,Easy
+818,JSS3,Cultural & Creative Arts,Music,Which solfa note is the first degree of the scale?,Do,Re,Mi,Sol,A,Do is the first degree (tonic) of the scale.,Easy
 819,JSS3,Cultural & Creative Arts,Music,The highness or lowness of a musical sound,Duration,Pitch,Volume,Texture,B,Pitch is determined by the frequency of vibration.,Easy
 820,JSS3,Cultural & Creative Arts,Music,The degree of loudness or softness in music,Tempo,Dynamics,Pitch,Harmony,B,Dynamics refer to volume levels in music.,Easy
 821,JSS3,Cultural & Creative Arts,Music,The first note of a major scale is called,Re,Mi,Do,Fa,C,Do is the tonic or first note of the scale.,Easy
@@ -903,7 +903,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 902,JSS3,Cultural & Creative Arts,Dance,The acrobatic Atilogwu dance is a traditional dance of which people?,Hausa,Yoruba,Igbo,Nupe,C,Atilogwu is an energetic acrobatic dance of south eastern Nigeria.,Easy
 903,JSS3,Cultural & Creative Arts,Visual Arts,Which element of art is formed by a moving point?,Shape,Space,Value,Line,D,A line is the path traced by a moving point.,Medium
 904,JSS3,Cultural & Creative Arts,Drama,Which theatre practitioner interprets the script and guides the actors?,Playwright,Prompter,Director,Usher,C,The director interprets the script and guides the actors in performance.,Medium
-905,JSS3,Cultural & Creative Arts,Music,The speed at which a piece of music is performed is called what?,Pitch,Tempo,Scale,Timbre,B,Tempo describes how fast or slow music is performed.,Medium
+905,JSS3,Cultural & Creative Arts,Visual Arts,What art is displayed and sold at an exhibition?,Painting,Crochet,Weaving,Singing,A,Paintings and artworks are shown at exhibitions.,Easy
 906,JSS3,Cultural & Creative Arts,Dance,The Bata dance accompanied by talking drums is associated with which people?,Igbo,Hausa,Yoruba,Tiv,C,Bata drumming and dance are strongly associated with Yoruba culture.,Easy
 907,JSS3,Cultural & Creative Arts,Visual Arts,Mixing blue and yellow paint gives which colour?,Green,Orange,Purple,Brown,A,Blue and yellow are primary colours whose mixture gives green.,Easy
 908,JSS3,Cultural & Creative Arts,Drama,Which character opposes the protagonist in a play?,Narrator,Chorus leader,Prompter,Antagonist,D,The antagonist creates conflict by opposing the protagonist.,Easy
@@ -939,7 +939,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 938,JSS3,Cultural & Creative Arts,Dance,The area covered by a dancer while performing is which element of dance?,Space,Energy,Body,Action,A,Space refers to the area in which movement takes place.,Easy
 939,JSS3,Cultural & Creative Arts,Visual Arts,The ancient Nok sculptures of Nigeria were mainly made of what material?,Bronze,Terracotta clay,Ivory,Wood,B,Nok figures were modelled in terracotta and fired in kilns.,Easy
 940,JSS3,Cultural & Creative Arts,Drama,Which playwright wrote the Nigerian play The Gods Are Not to Blame?,Wole Soyinka,James Ene Henshaw,John Pepper Clark,Ola Rotimi,D,Ola Rotimi wrote The Gods Are Not to Blame based on the Oedipus story.,Hard
-941,JSS3,Cultural & Creative Arts,Music,Which of these is a string instrument?,Trumpet,Drum,Guitar,Flute,C,The guitar produces sound from vibrating strings.,Easy
+941,JSS3,Cultural & Creative Arts,Visual Arts,What craft cuts designs out of paper?,Knitting,Batik,Model making,Paper cutting,D,Paper cutting cuts patterns from paper.,Easy
 942,JSS3,Cultural & Creative Arts,Dance,Traditional dances primarily help to preserve what?,Modern fashion,Foreign games,Written records,Cultural heritage,D,Traditional dance passes customs and values to younger generations.,Easy
 943,JSS3,Cultural & Creative Arts,Visual Arts,Art made by sticking paper cloth and other materials onto a surface is called what?,Collage,Etching,Fresco,Engraving,A,Collage means pasting found materials onto a flat surface.,Easy
 944,JSS3,Cultural & Creative Arts,Drama,What is a short remark spoken by an actor quietly to the audience?,Aside,Soliloquy,Dialogue,Prologue,A,An aside is spoken quietly so other characters do not hear it.,Medium

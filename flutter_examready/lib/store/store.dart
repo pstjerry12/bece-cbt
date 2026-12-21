@@ -67,9 +67,9 @@ class Store {
     if (lastDay == today) {
       return; // already counted today
     }
-    final String twoDaysAgo =
-        DateTime.now().subtract(const Duration(days: 2)).toIso8601String().substring(0, 10);
-    _state['streak'] = (lastDay == twoDaysAgo ? (streak) : 0) + 1;
+    final String yesterday =
+        DateTime.now().subtract(const Duration(days: 1)).toIso8601String().substring(0, 10);
+    _state['streak'] = (lastDay == yesterday ? streak : 0) + 1;
     _state['lastDay'] = today;
   }
 
