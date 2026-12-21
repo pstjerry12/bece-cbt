@@ -123,24 +123,24 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 122,JSS3,French Language,Vocabulary and Meanings,Select the French word that means orange.,pomme,banane,orange,raisin,C,An orange is 'orange' in French.,Easy
 123,JSS3,French Language,Vocabulary and Meanings,Select the French word that means pen.,crayon,stylo,livre,règle,B,A pen is 'stylo' in French.,Easy
 124,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for water?,pain,lait,sel,eau,D,Water is 'eau' in French.,Easy
-125,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for book?,chaise,table,livre,porte,C,A book is 'livre' in French.,Easy
-126,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for house?,école,maison,hôpital,église,B,A house is 'maison' in French.,Easy
-127,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for school?,maison,bureau,école,hôpital,C,A school is 'école' in French.,Easy
-128,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for food?,vêtements,nourriture,livres,machines,B,Food is 'nourriture' in French.,Easy
-129,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for money?,eau,feu,pain,argent,D,Money is 'argent' in French.,Easy
-130,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for market?,église,marché,hôpital,cinéma,B,A market is 'marché' in French.,Easy
-131,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for doctor?,maître,médecin,pilote,fermier,B,A doctor is 'médecin' in French.,Easy
-132,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for teacher?,médecin,fermier,maître,boulanger,C,A teacher is 'maître' in French.,Easy
-133,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for student?,maître,parent,élève,docteur,C,A student is 'élève' in French.,Easy
-134,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for father?,mère,frère,sœur,père,D,Father is 'père' in French.,Easy
-135,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for mother?,père,mère,frère,oncle,B,Mother is 'mère' in French.,Easy
-136,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for brother?,frère,sœur,oncle,tante,A,Brother is 'frère' in French.,Easy
-137,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for sister?,sœur,frère,oncle,père,A,Sister is 'sœur' in French.,Easy
-138,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for sun?,lune,étoile,nuage,soleil,D,The sun is 'le soleil' in French.,Easy
-139,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for moon?,soleil,étoile,lune,vent,C,The moon is 'la lune' in French.,Easy
-140,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for star?,étoile,lune,soleil,pluie,A,A star is 'étoile' in French.,Easy
-141,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for rain?,pluie,neige,vent,soleil,A,Rain is 'pluie' in French.,Easy
-142,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for wind?,vent,pluie,neige,feu,A,Wind is 'vent' in French.,Easy
+125,JSS3,French Language,Vocabulary and Meanings,What is 'tree' in French?,arbre,fleur,rivière,maison,A,Arbre means 'tree' in French.,Easy
+126,JSS3,French Language,Vocabulary and Meanings,What is 'week' in French?,jour,mois,heure,semaine,D,Semaine means 'week' in French.,Easy
+127,JSS3,French Language,Vocabulary and Meanings,What is 'year' in French?,mois,année,semaine,jour,B,Année means 'year' in French.,Easy
+128,JSS3,French Language,Vocabulary and Meanings,What is 'month' in French?,jour,mois,semaine,heure,B,Mois means 'month' in French.,Easy
+129,JSS3,French Language,Vocabulary and Meanings,What is 'rain' in French?,pluie,vent,eau,feu,A,Pluie means 'rain' in French.,Easy
+130,JSS3,French Language,Vocabulary and Meanings,What is 'day' in French?,mois,semaine,heure,jour,D,Jour means 'day' in French.,Easy
+131,JSS3,French Language,Vocabulary and Meanings,What is 'hour' in French?,jour,mois,semaine,heure,D,Heure means 'hour' in French.,Easy
+132,JSS3,French Language,Vocabulary and Meanings,What is 'doctor' in French?,maître,médecin,élève,frère,B,Médecin means 'doctor' in French.,Easy
+133,JSS3,French Language,Verbs and Tenses,What is 'I am' in French?,j'ai,je vais,tu es,je suis,D,Je suis is the present form of 'être'.,Easy
+134,JSS3,French Language,Verbs and Tenses,What is 'he is' in French?,il a,il va,elle est,il est,D,Il est is the present form of 'être'.,Easy
+135,JSS3,French Language,Verbs and Tenses,"What is 'you are (singular, informal)' in French?",tu as,tu vas,tu es,vous êtes,C,Tu es is the present form of 'être' for the informal 'you'.,Easy
+136,JSS3,French Language,Verbs and Tenses,What is 'we are' in French?,nous avons,nous étions,vous êtes,nous sommes,D,Nous sommes is the present form of 'être'.,Easy
+137,JSS3,French Language,Verbs and Tenses,What is 'you are (plural or formal)' in French?,tu es,ils sont,elle est,vous êtes,D,Vous êtes is the present form of 'être' for the plural or formal 'you'.,Easy
+138,JSS3,French Language,"Numbers, Days and Months",What is 'two' in French?,un,deux,trois,quatre,B,Deux means 'two' in French.,Easy
+139,JSS3,French Language,"Numbers, Days and Months",What is 'eleven' in French?,dix,douze,neuf,onze,D,Onze means 'eleven' in French.,Medium
+140,JSS3,French Language,"Numbers, Days and Months",What is 'twelve' in French?,douze,treize,quatorze,quinze,A,Douze means 'twelve' in French.,Medium
+141,JSS3,French Language,"Numbers, Days and Months",What is 'thirteen' in French?,douze,quatorze,onze,treize,D,Treize means 'thirteen' in French.,Medium
+142,JSS3,French Language,"Numbers, Days and Months",What is 'fourteen' in French?,quinze,treize,douze,quatorze,D,Quatorze means 'fourteen' in French.,Medium
 143,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for fire?,eau,glace,neige,feu,D,Fire is 'feu' in French.,Easy
 144,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for tree?,fleur,champ,arbre,route,C,A tree is 'arbre' in French.,Easy
 145,JSS3,French Language,Vocabulary and Meanings,Which one is the French word for flower?,arbre,pierre,eau,fleur,D,A flower is 'fleur' in French.,Easy
@@ -246,9 +246,9 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 245,JSS3,French Language,Vocabulary and Meanings,Pick the French meaning of orange below.,pomme,banane,orange,raisin,C,An orange is 'orange' in French.,Easy
 246,JSS3,French Language,Vocabulary and Meanings,Pick the French meaning of pen below.,stylo,crayon,livre,règle,A,A pen is 'stylo' in French.,Easy
 247,JSS3,French Language,Vocabulary and Meanings,In which option do you find the French for water?,pain,lait,eau,sel,C,Water is 'eau' in French.,Easy
-248,JSS3,French Language,Vocabulary and Meanings,In which option do you find the French for book?,chaise,table,livre,porte,C,A book is 'livre' in French.,Easy
-249,JSS3,French Language,Vocabulary and Meanings,In which option do you find the French for house?,maison,école,hôpital,église,A,A house is 'maison' in French.,Easy
-250,JSS3,French Language,Vocabulary and Meanings,In which option do you find the French for school?,maison,école,bureau,hôpital,B,A school is 'école' in French.,Easy
+248,JSS3,French Language,Vocabulary and Meanings,What is 'fish' in French?,poisson,oiseau,vache,chat,A,Poisson means 'fish' in French.,Easy
+249,JSS3,French Language,Vocabulary and Meanings,What is 'flower' in French?,fleur,arbre,rivière,route,A,Fleur means 'flower' in French.,Easy
+250,JSS3,French Language,Vocabulary and Meanings,What is 'food' in French?,nourriture,eau,lait,pain,A,Nourriture means 'food' in French.,Easy
 251,JSS3,French Language,Verbs and Tenses,Which French form means I walk?,je cours,je saute,je marche,je nage,C,'I walk' is 'je marche' in French.,Easy
 252,JSS3,French Language,Verbs and Tenses,Which French form means I run?,je marche,je nage,je cours,je danse,C,'I run' is 'je cours' in French.,Easy
 253,JSS3,French Language,Verbs and Tenses,Which French form means I eat?,je bois,je dors,je chante,je mange,D,'I eat' is 'je mange' in French.,Easy
@@ -739,16 +739,16 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 738,JSS3,French Language,"Numbers, Days and Months",Pick the French meaning of day below.,jour,semaine,mois,année,A,A day is 'jour' in French.,Easy
 739,JSS3,French Language,"Numbers, Days and Months",Pick the French meaning of month below.,jour,mois,semaine,heure,B,A month is 'mois' in French.,Easy
 740,JSS3,French Language,"Numbers, Days and Months",Pick the French meaning of hour below.,minute,jour,heure,semaine,C,An hour is 'heure' in French.,Easy
-741,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for one?,deux,un,trois,quatre,B,One is 'un' in French.,Easy
-742,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for two?,un,trois,deux,quatre,C,Two is 'deux' in French.,Easy
-743,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for three?,un,deux,cinq,trois,D,Three is 'trois' in French.,Easy
-744,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for four?,quatre,trois,deux,cinq,A,Four is 'quatre' in French.,Easy
-745,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for five?,quatre,trois,six,cinq,D,Five is 'cinq' in French.,Easy
-746,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for six?,cinq,quatre,sept,six,D,Six is 'six' in French.,Easy
-747,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for seven?,six,cinq,sept,huit,C,Seven is 'sept' in French.,Easy
-748,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for eight?,sept,six,neuf,huit,D,Eight is 'huit' in French.,Easy
-749,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for nine?,huit,sept,neuf,dix,C,Nine is 'neuf' in French.,Easy
-750,JSS3,French Language,"Numbers, Days and Months",In which option do you find the French for ten?,neuf,dix,huit,onze,B,Ten is 'dix' in French.,Easy
+741,JSS3,French Language,Vocabulary and Meanings,What is 'goat' in French?,vache,chat,poisson,chèvre,D,Chèvre means 'goat' in French.,Easy
+742,JSS3,French Language,Vocabulary and Meanings,What is 'house' in French?,école,route,maison,marché,C,Maison means 'house' in French.,Easy
+743,JSS3,French Language,Vocabulary and Meanings,What is 'horse' in French?,cheval,vache,chèvre,chien,A,Cheval means 'horse' in French.,Easy
+744,JSS3,French Language,Vocabulary and Meanings,What is 'milk' in French?,eau,lait,riz,pain,B,Lait means 'milk' in French.,Easy
+745,JSS3,French Language,Vocabulary and Meanings,What is 'market' in French?,école,marché,maison,route,B,Marché means 'market' in French.,Easy
+746,JSS3,French Language,Vocabulary and Meanings,What is 'money' in French?,argent,livre,stylo,école,A,Argent means 'money' in French.,Easy
+747,JSS3,French Language,Vocabulary and Meanings,What is 'moon' in French?,le soleil,pluie,vent,la lune,D,La lune means 'moon' in French.,Easy
+748,JSS3,French Language,Vocabulary and Meanings,What is 'mother' in French?,père,sœur,frère,mère,D,Mère means 'mother' in French.,Easy
+749,JSS3,French Language,Vocabulary and Meanings,What is 'orange' in French?,pomme,banane,orange,pain,C,Orange means 'orange' (the fruit) in French.,Easy
+750,JSS3,French Language,Vocabulary and Meanings,What is 'pen' in French?,livre,école,stylo,pain,C,Stylo means 'pen' in French.,Easy
 751,JSS3,French Language,Reading and Comprehension,What is the correct French for I am a student?,Je suis maître.,Je suis médecin.,Je suis fermier.,Je suis étudiant.,D,The correct French for 'I am a student' is 'Je suis étudiant.',Easy
 752,JSS3,French Language,Reading and Comprehension,What is the correct French for She is a teacher?,Il est élève.,Nous sommes amis.,Elle est maître.,Tu es docteur.,C,'She is a teacher' is 'Elle est maître.' in French.,Easy
 753,JSS3,French Language,Reading and Comprehension,What is the correct French for They are happy?,Elles sont tristes.,Ils sont contents.,Nous sommes malades.,Vous êtes fatigués.,B,'They are happy' is 'Ils sont contents.' in French.,Easy
@@ -848,10 +848,10 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 847,JSS3,French Language,Reading and Comprehension,Choose the French translation of The house is big.,La maison est grande.,La porte est petite.,La chaise est rouge.,Le livre est blanc.,A,'The house is big' is 'La maison est grande.' in French.,Easy
 848,JSS3,French Language,Reading and Comprehension,Choose the French translation of She wears a dress.,Il porte un pantalon.,Je porte un chapeau.,Elle porte une robe.,Nous portons des chaussures.,C,'She wears a dress' is 'Elle porte une robe.' in French.,Easy
 849,JSS3,French Language,Reading and Comprehension,Choose the French translation of The children are singing.,Les adultes dansent.,Les oiseaux volent.,Les poissons nagent.,Les enfants chantent.,D,'The children are singing' is 'Les enfants chantent.' in French.,Easy
-850,JSS3,French Language,Reading and Comprehension,Choose the French translation of I open the door.,J'ouvre la porte.,Je ferme la fenêtre.,Tu montes l'escalier.,Elle descend du jardin.,A,'I open the door' is 'J'ouvre la porte.' in French.,Easy
+850,JSS3,French Language,Vocabulary and Meanings,What is 'sun' in French?,la lune,étoile,pluie,le soleil,D,Le soleil means 'sun' in French.,Easy
 851,JSS3,French Language,Reading and Comprehension,Choose the French translation of He writes a letter.,Elle lit un journal.,Il écrit une lettre.,Nous mangeons du pain.,Vous buvez du thé.,B,'He writes a letter' is 'Il écrit une lettre.' in French.,Easy
 852,JSS3,French Language,Reading and Comprehension,Choose the French translation of The car is fast.,Le train est lent.,La voiture est rapide.,L'oiseau est beau.,Le cheval est fort.,B,'The car is fast' is 'La voiture est rapide.' in French.,Easy
-853,JSS3,French Language,Reading and Comprehension,Choose the French translation of I give her a flower.,Je te vois.,Je lui donne une fleur.,Nous restons.,Vous partez.,B,'I give her a flower' is 'Je lui donne une fleur.' in French.,Easy
+853,JSS3,French Language,Vocabulary and Meanings,What is 'teacher' in French?,élève,médecin,maître,frère,C,Maître means 'teacher' in French.,Easy
 854,JSS3,French Language,Reading and Comprehension,Choose the French translation of The market is near.,Le marché est proche.,L'école est loin.,La rivière est large.,Le pont est haut.,A,'The market is near' is 'Le marché est proche.' in French.,Easy
 855,JSS3,French Language,Reading and Comprehension,Choose the French translation of We wash our hands.,Ils mangent des fruits.,Nous lavons nos mains.,Elle brosse ses dents.,Tu laves la voiture.,B,'We wash our hands' is 'Nous lavons nos mains.' in French.,Easy
 856,JSS3,French Language,Reading and Comprehension,Choose the French translation of The river is wide.,La route est étroite.,Le lac est profond.,La rivière est large.,La mer est calme.,C,'The river is wide' is 'La rivière est large.' in French.,Easy
@@ -862,53 +862,53 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 861,JSS3,French Language,Reading and Comprehension,Choose the French translation of My father works in the field.,Ma mère cuisine à la maison.,Mon père travaille dans le champ.,Mon frère joue au parc.,Ma sœur danse.,B,'My father works in the field' is 'Mon père travaille dans le champ.' in French.,Easy
 862,JSS3,French Language,Reading and Comprehension,Choose the French translation of The door is closed.,La fenêtre est ouverte.,Le livre est lu.,La bouche est pleine.,La porte est fermée.,D,'The door is closed' is 'La porte est fermée.' in French.,Easy
 863,JSS3,French Language,Reading and Comprehension,Choose the French translation of She brings me water.,Il me donne un livre.,Nous partons ensemble.,Vous restez ici.,Elle me rapporte de l'eau.,D,'She brings me water' is 'Elle me rapporte de l'eau.' in French.,Easy
-864,JSS3,French Language,Reading and Comprehension,Choose the French translation of The child is small.,L'homme est grand.,La femme est belle.,L'enfant est petit.,Le vieil homme est sage.,C,'The child is small' is 'L'enfant est petit.' in French.,Easy
+864,JSS3,French Language,Vocabulary and Meanings,What is 'water' in French?,lait,eau,riz,feu,B,Eau means 'water' in French.,Easy
 865,JSS3,French Language,Reading and Comprehension,Choose the French translation of I am learning French.,Tu manges du pain.,Il dort profondément.,J'apprends le français.,Elle pleure doucement.,C,'I am learning French' is 'J'apprends le français.' in French.,Easy
 866,JSS3,French Language,Reading and Comprehension,Choose the French translation of The book is on the table.,Le livre est sur la table.,Le chat est sous le lit.,L'oiseau est dans l'arbre.,La voiture est dans la cour.,A,'The book is on the table' is 'Le livre est sur la table.' in French.,Easy
 867,JSS3,French Language,Reading and Comprehension,Choose the French translation of We are happy together.,Vous êtes tristes seuls.,Ils sont malades.,Elles sont fatiguées.,Nous sommes heureux ensemble.,D,'We are happy together' is 'Nous sommes heureux ensemble.' in French.,Easy
 868,JSS3,French Language,Reading and Comprehension,Choose the French translation of The farmer sows seeds.,Le fermier sème des graines.,Le pêcheur pêche des poissons.,Le berger garde les moutons.,Le tailleur coud des robes.,A,'The farmer sows seeds' is 'Le fermier sème des graines.' in French.,Easy
 869,JSS3,French Language,Reading and Comprehension,Choose the French translation of It is dark at night.,Il fait sombre la nuit.,Il fait clair le matin.,Le soleil brille à midi.,La lune brille dans le ciel.,A,'It is dark at night' is 'Il fait sombre la nuit.' in French.,Easy
-870,JSS3,French Language,Reading and Comprehension,Choose the French translation of I speak English at home.,Tu parles français à l'école.,Il chante dans la cour.,Je parle anglais à la maison.,Elle danse dans la chambre.,C,'I speak English at home' is 'Je parle anglais à la maison.' in French.,Easy
+870,JSS3,French Language,Vocabulary and Meanings,What is 'student' in French?,maître,médecin,frère,élève,D,Élève means 'student' in French.,Easy
 871,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of I am a student?,Je suis étudiant.,Je suis maître.,Je suis médecin.,Je suis fermier.,A,The correct French for 'I am a student' is 'Je suis étudiant.',Medium
 872,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of She is a teacher?,Il est élève.,Nous sommes amis.,Tu es docteur.,Elle est maître.,D,'She is a teacher' is 'Elle est maître.' in French.,Medium
 873,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of They are happy?,Elles sont tristes.,Nous sommes malades.,Ils sont contents.,Vous êtes fatigués.,C,'They are happy' is 'Ils sont contents.' in French.,Medium
 874,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of He reads a book?,Elle mange du pain.,Nous jouons au ballon.,Il lit un livre.,Tu dors dans la chambre.,C,'He reads a book' is 'Il lit un livre.' in French.,Medium
-875,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The boy eats rice?,Le garçon boit de l'eau.,La fille mange du pain.,Les enfants chantent.,Le garçon mange du riz.,D,'The boy eats rice' is 'Le garçon mange du riz.' in French.,Medium
-876,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The girl drinks water?,Le garçon mange du pain.,La fille dort.,La fille boit de l'eau.,Les enfants jouent.,C,'The girl drinks water' is 'La fille boit de l'eau.' in French.,Medium
+875,JSS3,French Language,"Numbers, Days and Months",What is 'fifteen' in French?,quatorze,seize,quinze,treize,C,Quinze means 'fifteen' in French.,Medium
+876,JSS3,French Language,"Numbers, Days and Months",What is 'sixteen' in French?,quinze,seize,quatorze,dix,B,Seize means 'sixteen' in French.,Medium
 877,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of We play football?,Vous marchez dans le parc.,Nous jouons au football.,Ils mangent des pommes.,Tu lis un livre.,B,'We play football' is 'Nous jouons au football.' in French.,Medium
 878,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of I love my family?,Je déteste l'école.,Nous chantons une chanson.,Vous travaillez beaucoup.,J'aime ma famille.,D,'I love my family' is 'J'aime ma famille.' in French.,Medium
 879,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of My mother cooks?,Mon père dort.,Ma mère cuisine.,Ma sœur danse.,Mon frère lit.,B,'My mother cooks' is 'Ma mère cuisine.' in French.,Medium
-880,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The cat sleeps?,Le chien mange du pain.,Le chat dort.,L'oiseau chante dans l'arbre.,Le cheval court dans le champ.,B,'The cat sleeps' is 'Le chat dort.' in French.,Medium
-881,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of There are two books?,Il y a trois chaises.,Il y a une table.,Il n'y a personne.,Il y a deux livres.,D,'There are two books' is 'Il y a deux livres.' in French.,Medium
-882,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The sun rises in the morning?,La lune brille la nuit.,Le soleil se lève le matin.,La pluie tombe le soir.,Le vent souffle fort.,B,'The sun rises in the morning' is 'Le soleil se lève le matin.' in French.,Medium
+880,JSS3,French Language,"Numbers, Days and Months",What is 'July' in French?,juin,août,septembre,juillet,D,Juillet means 'July' in French.,Medium
+881,JSS3,French Language,"Numbers, Days and Months",What is 'August' in French?,juillet,août,juin,septembre,B,Août means 'August' in French.,Medium
+882,JSS3,French Language,"Numbers, Days and Months",What is 'September' in French?,août,octobre,septembre,juillet,C,Septembre means 'September' in French.,Medium
 883,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of I go to school?,Tu vas au marché.,Il va à l'hôpital.,Je vais à l'école.,Elle va au jardin.,C,'I go to school' is 'Je vais à l'école.' in French.,Medium
 884,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of My name is John?,Mon nom est Mary.,Il est grand.,Elle est petite.,Mon nom est John.,D,'My name is John' is 'Mon nom est John.' in French.,Medium
-885,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The food is sweet?,Le pain est salé.,La nourriture est douce.,Le jus est acide.,La viande est amère.,B,'The food is sweet' is 'La nourriture est douce.' in French.,Medium
+885,JSS3,French Language,"Numbers, Days and Months",What is 'October' in French?,septembre,novembre,octobre,août,C,Octobre means 'October' in French.,Medium
 886,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of It is raining?,Il fait chaud.,Il pleut.,Il neige.,Il vente.,B,'It is raining' is 'Il pleut.' in French.,Medium
-887,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The house is big?,La porte est petite.,La chaise est rouge.,La maison est grande.,Le livre est blanc.,C,'The house is big' is 'La maison est grande.' in French.,Medium
+887,JSS3,French Language,"Numbers, Days and Months",What is 'November' in French?,octobre,novembre,décembre,septembre,B,Novembre means 'November' in French.,Medium
 888,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of She wears a dress?,Elle porte une robe.,Il porte un pantalon.,Je porte un chapeau.,Nous portons des chaussures.,A,'She wears a dress' is 'Elle porte une robe.' in French.,Medium
-889,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The children are singing?,Les enfants chantent.,Les adultes dansent.,Les oiseaux volent.,Les poissons nagent.,A,'The children are singing' is 'Les enfants chantent.' in French.,Medium
+889,JSS3,French Language,"Numbers, Days and Months",What is 'December' in French?,décembre,novembre,janvier,octobre,A,Décembre means 'December' in French.,Medium
 890,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of I open the door?,Je ferme la fenêtre.,Tu montes l'escalier.,Elle descend du jardin.,J'ouvre la porte.,D,'I open the door' is 'J'ouvre la porte.' in French.,Medium
-891,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of He writes a letter?,Il écrit une lettre.,Elle lit un journal.,Nous mangeons du pain.,Vous buvez du thé.,A,'He writes a letter' is 'Il écrit une lettre.' in French.,Hard
-892,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The car is fast?,Le train est lent.,L'oiseau est beau.,La voiture est rapide.,Le cheval est fort.,C,'The car is fast' is 'La voiture est rapide.' in French.,Hard
-893,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of I give her a flower?,Je te vois.,Nous restons.,Je lui donne une fleur.,Vous partez.,C,'I give her a flower' is 'Je lui donne une fleur.' in French.,Hard
-894,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The market is near?,L'école est loin.,Le marché est proche.,La rivière est large.,Le pont est haut.,B,'The market is near' is 'Le marché est proche.' in French.,Hard
-895,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of We wash our hands?,Ils mangent des fruits.,Elle brosse ses dents.,Tu laves la voiture.,Nous lavons nos mains.,D,'We wash our hands' is 'Nous lavons nos mains.' in French.,Hard
-896,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The river is wide?,La rivière est large.,La route est étroite.,Le lac est profond.,La mer est calme.,A,'The river is wide' is 'La rivière est large.' in French.,Hard
-897,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of He helps his mother?,Elle aide son père.,Nous aidons nos frères.,Il aide sa mère.,Vous aidez vos amis.,C,'He helps his mother' is 'Il aide sa mère.' in French.,Hard
-898,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The bird flies in the sky?,Le poisson nage dans l'eau.,Le chat court dans le jardin.,L'oiseau vole dans le ciel.,Le chien aboie fort.,C,'The bird flies in the sky' is 'L'oiseau vole dans le ciel.' in French.,Hard
-899,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of I want to read?,Je veux lire.,Tu veux dormir.,Il veut manger.,Elle veut danser.,A,'I want to read' is 'Je veux lire.' in French.,Hard
-900,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The lesson is easy?,L'examen est difficile.,Le problème est simple.,La route est longue.,La leçon est facile.,D,'The lesson is easy' is 'La leçon est facile.' in French.,Hard
-901,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of My father works in the field?,Ma mère cuisine à la maison.,Mon frère joue au parc.,Mon père travaille dans le champ.,Ma sœur danse.,C,'My father works in the field' is 'Mon père travaille dans le champ.' in French.,Easy
-902,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The door is closed?,La fenêtre est ouverte.,Le livre est lu.,La porte est fermée.,La bouche est pleine.,C,'The door is closed' is 'La porte est fermée.' in French.,Easy
-903,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of She brings me water?,Elle me rapporte de l'eau.,Il me donne un livre.,Nous partons ensemble.,Vous restez ici.,A,'She brings me water' is 'Elle me rapporte de l'eau.' in French.,Easy
-904,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The child is small?,L'homme est grand.,La femme est belle.,Le vieil homme est sage.,L'enfant est petit.,D,'The child is small' is 'L'enfant est petit.' in French.,Easy
-905,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of I am learning French?,Tu manges du pain.,Il dort profondément.,J'apprends le français.,Elle pleure doucement.,C,'I am learning French' is 'J'apprends le français.' in French.,Easy
-906,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The book is on the table?,Le chat est sous le lit.,L'oiseau est dans l'arbre.,La voiture est dans la cour.,Le livre est sur la table.,D,'The book is on the table' is 'Le livre est sur la table.' in French.,Easy
-907,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of We are happy together?,Nous sommes heureux ensemble.,Vous êtes tristes seuls.,Ils sont malades.,Elles sont fatiguées.,A,'We are happy together' is 'Nous sommes heureux ensemble.' in French.,Easy
-908,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of The farmer sows seeds?,Le pêcheur pêche des poissons.,Le berger garde les moutons.,Le tailleur coud des robes.,Le fermier sème des graines.,D,'The farmer sows seeds' is 'Le fermier sème des graines.' in French.,Easy
-909,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of It is dark at night?,Il fait clair le matin.,Le soleil brille à midi.,La lune brille dans le ciel.,Il fait sombre la nuit.,D,'It is dark at night' is 'Il fait sombre la nuit.' in French.,Easy
-910,JSS3,French Language,Reading and Comprehension,Which option is the French meaning of I speak English at home?,Je parle anglais à la maison.,Tu parles français à l'école.,Il chante dans la cour.,Elle danse dans la chambre.,A,'I speak English at home' is 'Je parle anglais à la maison.' in French.,Easy
+891,JSS3,French Language,"Numbers, Days and Months",What is 'tomorrow' in French?,hier,demain,aujourd'hui,jour,B,Demain means 'tomorrow' in French.,Hard
+892,JSS3,French Language,Reading and Comprehension,What is 'The problem is difficult' in French?,Le problème est facile,Le livre est difficile,Le jour est difficile,Le problème est difficile,D,Le problème est difficile means 'The problem is difficult'.,Hard
+893,JSS3,French Language,Verbs and Tenses,What tense is 'il eut' in French?,passé composé,passé simple,imparfait,futur,B,Il eut is the passé simple (simple past) form of 'avoir'.,Hard
+894,JSS3,French Language,Verbs and Tenses,What is 'I had' in French?,j'avais,j'eus,je suis,j'ai,A,J'avais is the imperfect form of 'avoir'.,Hard
+895,JSS3,French Language,Reading and Comprehension,What is 'They had bread' in French?,Ils ont du pain,Nous avions du riz,Ils avaient du pain,Vous avez de l'eau,C,Ils avaient du pain means 'They had bread'.,Hard
+896,JSS3,French Language,Verbs and Tenses,What is 'they were' in French?,ils eurent,ils ont,ils étaient,ils sont,C,Ils étaient is the imperfect form of 'être'.,Hard
+897,JSS3,French Language,Reading and Comprehension,What is 'I was a student' in French?,J'étais élève,J'avais élève,Je suis élève,Je serai élève,A,J'étais élève means 'I was a student'.,Hard
+898,JSS3,French Language,Verbs and Tenses,What is 'she was' in French?,elle eut,elle était,elle a,elle fut,B,Elle était is the imperfect form of 'être'.,Hard
+899,JSS3,French Language,"Numbers, Days and Months",What is 'yesterday' in French?,aujourd'hui,demain,hier,jour,C,Hier means 'yesterday' in French.,Hard
+900,JSS3,French Language,Verbs and Tenses,What is 'we will be' in French?,nous avons,nous étions,nous serons,nous sommes,C,Nous serons is the future form of 'être'.,Hard
+901,JSS3,French Language,Vocabulary and Meanings,What is 'sea' in French?,rivière,route,mer,pluie,C,Mer means 'sea' in French.,Easy
+902,JSS3,French Language,Vocabulary and Meanings,What is 'apple' in French?,banane,pain,pomme,orange,C,Pomme means 'apple' in French.,Easy
+903,JSS3,French Language,Vocabulary and Meanings,What is 'road' in French?,pont,route,mer,rivière,B,Route means 'road' in French.,Easy
+904,JSS3,French Language,Vocabulary and Meanings,What is 'banana' in French?,pomme,banane,orange,pain,B,Banane means 'banana' in French.,Easy
+905,JSS3,French Language,Vocabulary and Meanings,What is 'rice' in French?,lait,pain,eau,riz,D,Riz means 'rice' in French.,Easy
+906,JSS3,French Language,Vocabulary and Meanings,What is 'bird' in French?,chat,chien,oiseau,poisson,C,Oiseau means 'bird' in French.,Easy
+907,JSS3,French Language,Vocabulary and Meanings,What is 'school' in French?,marché,maison,école,route,C,École means 'school' in French.,Easy
+908,JSS3,French Language,Vocabulary and Meanings,What is 'book' in French?,stylo,école,livre,pomme,C,Livre means 'book' in French.,Easy
+909,JSS3,French Language,Vocabulary and Meanings,What is 'wind' in French?,pluie,eau,feu,vent,D,Vent means 'wind' in French.,Easy
+910,JSS3,French Language,Vocabulary and Meanings,What is 'river' in French?,route,pont,mer,rivière,D,Rivière means 'river' in French.,Easy
 911,JSS3,French Language,Reading and Comprehension,The French way of saying I am a student is which of these?,Je suis maître.,Je suis médecin.,Je suis étudiant.,Je suis fermier.,C,The correct French for 'I am a student' is 'Je suis étudiant.',Easy
 912,JSS3,French Language,Reading and Comprehension,The French way of saying She is a teacher is which of these?,Il est élève.,Elle est maître.,Nous sommes amis.,Tu es docteur.,B,'She is a teacher' is 'Elle est maître.' in French.,Easy
 913,JSS3,French Language,Reading and Comprehension,The French way of saying They are happy is which of these?,Elles sont tristes.,Nous sommes malades.,Vous êtes fatigués.,Ils sont contents.,D,'They are happy' is 'Ils sont contents.' in French.,Easy
@@ -953,36 +953,36 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 952,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for She is a teacher.,Elle est maître.,Il est élève.,Nous sommes amis.,Tu es docteur.,A,'She is a teacher' is 'Elle est maître.' in French.,Easy
 953,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for They are happy.,Elles sont tristes.,Nous sommes malades.,Vous êtes fatigués.,Ils sont contents.,D,'They are happy' is 'Ils sont contents.' in French.,Easy
 954,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for He reads a book.,Il lit un livre.,Elle mange du pain.,Nous jouons au ballon.,Tu dors dans la chambre.,A,'He reads a book' is 'Il lit un livre.' in French.,Easy
-955,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The boy eats rice.,Le garçon boit de l'eau.,Le garçon mange du riz.,La fille mange du pain.,Les enfants chantent.,B,'The boy eats rice' is 'Le garçon mange du riz.' in French.,Easy
-956,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The girl drinks water.,Le garçon mange du pain.,La fille dort.,Les enfants jouent.,La fille boit de l'eau.,D,'The girl drinks water' is 'La fille boit de l'eau.' in French.,Easy
+955,JSS3,French Language,Vocabulary and Meanings,What is 'bread' in French?,lait,riz,eau,pain,D,Pain means 'bread' in French.,Easy
+956,JSS3,French Language,Vocabulary and Meanings,What is 'bridge' in French?,pont,route,mer,rivière,A,Pont means 'bridge' in French.,Easy
 957,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for We play football.,Vous marchez dans le parc.,Ils mangent des pommes.,Nous jouons au football.,Tu lis un livre.,C,'We play football' is 'Nous jouons au football.' in French.,Easy
 958,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for I love my family.,J'aime ma famille.,Je déteste l'école.,Nous chantons une chanson.,Vous travaillez beaucoup.,A,'I love my family' is 'J'aime ma famille.' in French.,Easy
 959,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for My mother cooks.,Mon père dort.,Ma sœur danse.,Mon frère lit.,Ma mère cuisine.,D,'My mother cooks' is 'Ma mère cuisine.' in French.,Easy
-960,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The cat sleeps.,Le chat dort.,Le chien mange du pain.,L'oiseau chante dans l'arbre.,Le cheval court dans le champ.,A,'The cat sleeps' is 'Le chat dort.' in French.,Easy
-961,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for There are two books.,Il y a trois chaises.,Il y a deux livres.,Il y a une table.,Il n'y a personne.,B,'There are two books' is 'Il y a deux livres.' in French.,Easy
-962,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The sun rises in the morning.,La lune brille la nuit.,La pluie tombe le soir.,Le vent souffle fort.,Le soleil se lève le matin.,D,'The sun rises in the morning' is 'Le soleil se lève le matin.' in French.,Easy
+960,JSS3,French Language,Vocabulary and Meanings,What is 'brother' in French?,sœur,père,frère,mère,C,Frère means 'brother' in French.,Easy
+961,JSS3,French Language,Vocabulary and Meanings,What is 'cat' in French?,chien,cheval,oiseau,chat,D,Chat means 'cat' in French.,Easy
+962,JSS3,French Language,Vocabulary and Meanings,What is 'cow' in French?,chèvre,vache,cheval,poisson,B,Vache means 'cow' in French.,Easy
 963,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for I go to school.,Tu vas au marché.,Il va à l'hôpital.,Elle va au jardin.,Je vais à l'école.,D,'I go to school' is 'Je vais à l'école.' in French.,Easy
-964,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for My name is John.,Mon nom est Mary.,Mon nom est John.,Il est grand.,Elle est petite.,B,'My name is John' is 'Mon nom est John.' in French.,Easy
-965,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The food is sweet.,Le pain est salé.,Le jus est acide.,La viande est amère.,La nourriture est douce.,D,'The food is sweet' is 'La nourriture est douce.' in French.,Easy
+964,JSS3,French Language,Vocabulary and Meanings,What is 'star' in French?,la lune,le soleil,étoile,pluie,C,Étoile means 'star' in French.,Easy
+965,JSS3,French Language,Vocabulary and Meanings,What is 'dog' in French?,chat,chien,cheval,oiseau,B,Chien means 'dog' in French.,Easy
 966,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for It is raining.,Il fait chaud.,Il pleut.,Il neige.,Il vente.,B,'It is raining' is 'Il pleut.' in French.,Easy
-967,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The house is big.,La porte est petite.,La maison est grande.,La chaise est rouge.,Le livre est blanc.,B,'The house is big' is 'La maison est grande.' in French.,Easy
-968,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for She wears a dress.,Il porte un pantalon.,Je porte un chapeau.,Elle porte une robe.,Nous portons des chaussures.,C,'She wears a dress' is 'Elle porte une robe.' in French.,Easy
-969,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The children are singing.,Les adultes dansent.,Les oiseaux volent.,Les poissons nagent.,Les enfants chantent.,D,'The children are singing' is 'Les enfants chantent.' in French.,Easy
+967,JSS3,French Language,Vocabulary and Meanings,What is 'egg' in French?,lait,pain,eau,œuf,D,Œuf means 'egg' in French.,Easy
+968,JSS3,French Language,Vocabulary and Meanings,What is 'sister' in French?,sœur,frère,père,mère,A,Sœur means 'sister' in French.,Easy
+969,JSS3,French Language,Vocabulary and Meanings,What is 'fire' in French?,feu,vent,pluie,eau,A,Feu means 'fire' in French.,Easy
 970,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for I open the door.,Je ferme la fenêtre.,J'ouvre la porte.,Tu montes l'escalier.,Elle descend du jardin.,B,'I open the door' is 'J'ouvre la porte.' in French.,Easy
 971,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for He writes a letter.,Elle lit un journal.,Nous mangeons du pain.,Vous buvez du thé.,Il écrit une lettre.,D,'He writes a letter' is 'Il écrit une lettre.' in French.,Medium
-972,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The car is fast.,La voiture est rapide.,Le train est lent.,L'oiseau est beau.,Le cheval est fort.,A,'The car is fast' is 'La voiture est rapide.' in French.,Medium
+972,JSS3,French Language,Verbs and Tenses,What is 'I was' in French?,j'étais,j'avais,j'ai,je suis,A,J'étais is the imperfect form of 'être'.,Medium
 973,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for I give her a flower.,Je lui donne une fleur.,Je te vois.,Nous restons.,Vous partez.,A,'I give her a flower' is 'Je lui donne une fleur.' in French.,Medium
-974,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The market is near.,L'école est loin.,La rivière est large.,Le marché est proche.,Le pont est haut.,C,'The market is near' is 'Le marché est proche.' in French.,Medium
+974,JSS3,French Language,Reading and Comprehension,What is 'The food is good' in French?,La nourriture est bonne,La nourriture est chère,La nourriture est mauvaise,La nourriture est froide,A,La nourriture est bonne means 'The food is good'.,Medium
 975,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for We wash our hands.,Ils mangent des fruits.,Nous lavons nos mains.,Elle brosse ses dents.,Tu laves la voiture.,B,'We wash our hands' is 'Nous lavons nos mains.' in French.,Medium
-976,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The river is wide.,La route est étroite.,Le lac est profond.,La rivière est large.,La mer est calme.,C,'The river is wide' is 'La rivière est large.' in French.,Medium
+976,JSS3,French Language,Reading and Comprehension,What is 'He is a doctor' in French?,Elle est médecin,Je suis médecin,Vous êtes médecins,Il est médecin,D,Il est médecin means 'He is a doctor'.,Medium
 977,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for He helps his mother.,Il aide sa mère.,Elle aide son père.,Nous aidons nos frères.,Vous aidez vos amis.,A,'He helps his mother' is 'Il aide sa mère.' in French.,Medium
-978,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The bird flies in the sky.,L'oiseau vole dans le ciel.,Le poisson nage dans l'eau.,Le chat court dans le jardin.,Le chien aboie fort.,A,'The bird flies in the sky' is 'L'oiseau vole dans le ciel.' in French.,Medium
+978,JSS3,French Language,Reading and Comprehension,What is 'I am a student' in French?,J'ai un élève,Je suis un maître,Je suis un élève,Je suis un médecin,C,Je suis un élève means 'I am a student'.,Easy
 979,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for I want to read.,Tu veux dormir.,Je veux lire.,Il veut manger.,Elle veut danser.,B,'I want to read' is 'Je veux lire.' in French.,Medium
-980,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The lesson is easy.,La leçon est facile.,L'examen est difficile.,Le problème est simple.,La route est longue.,A,'The lesson is easy' is 'La leçon est facile.' in French.,Medium
+980,JSS3,French Language,Reading and Comprehension,What is 'It is a cat' in French?,C'est un chien,C'est un oiseau,C'est une vache,C'est un chat,D,C'est un chat means 'It is a cat'.,Easy
 981,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for My father works in the field.,Mon père travaille dans le champ.,Ma mère cuisine à la maison.,Mon frère joue au parc.,Ma sœur danse.,A,'My father works in the field' is 'Mon père travaille dans le champ.' in French.,Medium
-982,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The door is closed.,La fenêtre est ouverte.,La porte est fermée.,Le livre est lu.,La bouche est pleine.,B,'The door is closed' is 'La porte est fermée.' in French.,Medium
+982,JSS3,French Language,Reading and Comprehension,What is 'There is a book' in French?,Il y a une école,Il y a un livre,Il y a un chat,Il y a une vache,B,Il y a un livre means 'There is a book'.,Easy
 983,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for She brings me water.,Il me donne un livre.,Nous partons ensemble.,Elle me rapporte de l'eau.,Vous restez ici.,C,'She brings me water' is 'Elle me rapporte de l'eau.' in French.,Medium
-984,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The child is small.,L'enfant est petit.,L'homme est grand.,La femme est belle.,Le vieil homme est sage.,A,'The child is small' is 'L'enfant est petit.' in French.,Medium
+984,JSS3,French Language,Reading and Comprehension,What is 'My father is a doctor' in French?,Mon père est médecin,Ma mère est médecin,Mon frère est élève,Ma sœur est élève,A,Mon père est médecin means 'My father is a doctor'.,Easy
 985,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for I am learning French.,Tu manges du pain.,Il dort profondément.,J'apprends le français.,Elle pleure doucement.,C,'I am learning French' is 'J'apprends le français.' in French.,Medium
 986,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for The book is on the table.,Le livre est sur la table.,Le chat est sous le lit.,L'oiseau est dans l'arbre.,La voiture est dans la cour.,A,'The book is on the table' is 'Le livre est sur la table.' in French.,Medium
 987,JSS3,French Language,Reading and Comprehension,Pick the correct French sentence for We are happy together.,Vous êtes tristes seuls.,Nous sommes heureux ensemble.,Ils sont malades.,Elles sont fatiguées.,B,'We are happy together' is 'Nous sommes heureux ensemble.' in French.,Medium

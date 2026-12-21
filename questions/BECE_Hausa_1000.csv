@@ -1,4 +1,4 @@
-No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
+﻿No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 1,JSS3,Hausa,Vocabulary & Meaning,What is the Hausa word for 'water'?,iska,ruwa,wuta,abinci,B,Water is 'ruwa' in Hausa.,Easy
 2,JSS3,Hausa,Vocabulary & Meaning,What is the Hausa word for 'food'?,ruwa,nama,abinci,shinkafa,C,Food is 'abinci' in Hausa.,Easy
 3,JSS3,Hausa,Vocabulary & Meaning,What is the Hausa word for 'house'?,makaranta,kasuwa,asibiti,gida,D,House is 'gida' in Hausa.,Easy
@@ -330,45 +330,45 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 329,JSS3,Hausa,Grammar & Morphology,Which Hausa sentence means 'Our house'?,Gidana,Gidansu,Gidanku,Gidanmu,D,-nmu is 'our'.,Easy
 330,JSS3,Hausa,Grammar & Morphology,Which Hausa sentence means 'Their house'?,Gidansu,Gidana,Gidanmu,Gidanku,A,-nsu is 'their'.,Easy
 331,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I am going'.,Ina cin,Ina tafiya,Ina sha,Ina barci,B,Ina tafiya = I am going.,Easy
-332,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I am eating'.,Ina tafiya,Ina sha,Ina cin abinci,Ina barci,C,Ina cin abinci = I am eating.,Easy
-333,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I am drinking'.,Ina cin,Ina tafiya,Ina barci,Ina shan ruwa,D,Ina shan ruwa = I am drinking.,Easy
-334,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I am sleeping'.,Ina barci,Ina tafiya,Ina cin,Ina sha,A,Ina barci = I am sleeping.,Easy
-335,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I am reading'.,Ina rubuta,Ina karanta littafi,Ina tafiya,Ina cin,B,Ina karanta littafi = I am reading.,Easy
-336,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I am writing'.,Ina karanta,Ina tafiya,Ina rubutu,Ina barci,C,Ina rubutu = I am writing.,Easy
-337,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I am buying'.,Ina sayarwa,Ina cin,Ina tafiya,Ina saya,D,Ina saya = I am buying.,Easy
-338,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I am selling'.,Ina sayarwa,Ina saya,Ina cin,Ina tafiya,A,Ina sayarwa = I am selling.,Easy
-339,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I see'.,Na tafi,Na gani,Na ci,Na sha,B,Na gani = I see (past/completed).,Easy
-340,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I went'.,Na zo,Na ci,Na tafi,Na sha,C,Na tafi = I went.,Easy
-341,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I came'.,Na tafi,Na ci,Na sha,Na zo,D,Na zo = I came.,Easy
-342,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I ate'.,Na ci,Na sha,Na tafi,Na zo,A,Na ci = I ate.,Easy
-343,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I drank'.,Na ci,Na sha,Na tafi,Na zo,B,Na sha = I drank.,Easy
-344,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'He is going'.,Ina tafiya,Tana tafiya,Yana tafiya,Muna tafiya,C,Yana = He is.,Easy
-345,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'She is going'.,Ina tafiya,Yana tafiya,Muna tafiya,Tana tafiya,D,Tana = She is.,Easy
-346,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'We are going'.,Muna tafiya,Ina tafiya,Yana tafiya,Tana tafiya,A,Muna = We are.,Easy
-347,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'They are going'.,Ina tafiya,Suna tafiya,Yana tafiya,Tana tafiya,B,Suna = They are.,Easy
-348,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Go! (imperative)'.,Zo!,Ci!,Tafi!,Sha!,C,Tafi! is the command to go.,Easy
-349,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Come! (imperative)'.,Tafi!,Ci!,Sha!,Zo!,D,Zo! is the command to come.,Easy
-350,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Eat! (imperative)'.,Ci!,Sha!,Tafi!,Zo!,A,Ci! is the command to eat.,Easy
-351,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Drink! (imperative)'.,Ci!,Sha!,Tafi!,Zo!,B,Sha! is the command to drink.,Easy
-352,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Speak! (imperative)'.,Yi barci!,Tafi!,Yi magana!,Zo!,C,Yi magana = Speak.,Easy
-353,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Sleep! (imperative)'.,Yi magana!,Tafi!,Zo!,Yi barci!,D,Yi barci = Sleep.,Easy
-354,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Stand! (imperative)'.,Tsaya!,Tafi!,Zo!,Ci!,A,Tsaya! = Stand!/Stop!,Easy
-355,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I will go'.,Na tafi,Zan tafi,Ina tafiya,Suna tafiya,B,Zan = I will.,Easy
-356,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'You (male) will go'.,Za ki tafi,Zan tafi,Za ka tafi,Za su tafi,C,Za ka = You (m) will.,Easy
-357,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'You (female) will go'.,Za ka tafi,Zan tafi,Za mu tafi,Za ki tafi,D,Za ki = You (f) will.,Easy
-358,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'We will go'.,Za mu tafi,Zan tafi,Za su tafi,Za ku tafi,A,Za mu = We will.,Easy
-359,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'They will go'.,Zan tafi,Za su tafi,Za mu tafi,Za ku tafi,B,Za su = They will.,Easy
-360,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'I have a book'.,Ina da alkalami,Ina da gida,Ina da littafi,Ina da kudi,C,Ina da = I have.,Easy
-361,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'He has a house'.,Tana da gida,Ina da gida,Muna da gida,Yana da gida,D,Yana da = He has.,Easy
-362,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'The boy is big'.,Yaron babba ne,Yaron karami ne,Yaron fari ne,Yaron baki ne,A,Babba = Big.,Easy
-363,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'The girl is small'.,Yarinyar babba ce,Yarinyar karama ce,Yarinyar fari ce,Yarinyar baki ce,B,Karama = Small.,Easy
-364,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'My house'.,Gidanka,Gidanki,Gidana,Gidansu,C,-na is 'my' for masculine nouns.,Easy
-365,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Your (m) house'.,Gidana,Gidanki,Gidansu,Gidanka,D,-nka is 'your (m)'.,Easy
-366,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Your (f) house'.,Gidanki,Gidana,Gidanka,Gidansu,A,-nki is 'your (f)'.,Easy
-367,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'His house'.,Gidana,Gidansa,Gidanta,Gidansu,B,-nsa is 'his'.,Easy
-368,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Her house'.,Gidana,Gidansa,Gidanta,Gidansu,C,-nta is 'her'.,Easy
-369,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Our house'.,Gidana,Gidansu,Gidanku,Gidanmu,D,-nmu is 'our'.,Easy
-370,JSS3,Hausa,Grammar & Morphology,Select the correct Hausa translation for 'Their house'.,Gidansu,Gidana,Gidanmu,Gidanku,A,-nsu is 'their'.,Easy
+332,JSS3,Hausa,Vocabulary & Meaning,What is 'water' called in Hausa?,ruwa,ruwan sama,iska,wuta,A,'Water' is 'ruwa' in Hausa.,Easy
+333,JSS3,Hausa,Vocabulary & Meaning,What is 'food' called in Hausa?,ruwa,kudi,abinci,kasuwa,C,'Food' is 'abinci' in Hausa.,Easy
+334,JSS3,Hausa,Vocabulary & Meaning,What is 'house' called in Hausa?,kofa,bango,gado,gida,D,'House' is 'gida' in Hausa.,Easy
+335,JSS3,Hausa,Vocabulary & Meaning,What is 'dog' called in Hausa?,doki,kifi,kare,kaza,C,'Dog' is 'kare' in Hausa.,Easy
+336,JSS3,Hausa,Vocabulary & Meaning,What is 'cow' called in Hausa?,saniya,doki,kaza,kifi,A,'Cow' is 'saniya' in Hausa.,Easy
+337,JSS3,Hausa,Vocabulary & Meaning,What is 'horse' called in Hausa?,saniya,kare,kaza,doki,D,'Horse' is 'doki' in Hausa.,Easy
+338,JSS3,Hausa,Vocabulary & Meaning,What is 'fish' called in Hausa?,kaza,kifi,saniya,doki,B,'Fish' is 'kifi' in Hausa.,Easy
+339,JSS3,Hausa,Vocabulary & Meaning,What is 'chicken' called in Hausa?,kifi,saniya,kaza,kare,C,'Chicken' is 'kaza' in Hausa.,Easy
+340,JSS3,Hausa,Vocabulary & Meaning,What is 'egg' called in Hausa?,kaza,kifi,kwai,ruwa,C,'Egg' is 'kwai' in Hausa.,Easy
+341,JSS3,Hausa,Vocabulary & Meaning,What is 'fire' called in Hausa?,wuta,iska,ruwan sama,rana,A,'Fire' is 'wuta' in Hausa.,Easy
+342,JSS3,Hausa,Vocabulary & Meaning,What is 'rain' called in Hausa?,wuta,iska,ruwan sama,rana,C,'Rain' is 'ruwan sama' in Hausa.,Easy
+343,JSS3,Hausa,Vocabulary & Meaning,What is 'wind' called in Hausa?,wuta,rana,ruwan sama,iska,D,'Wind' is 'iska' in Hausa.,Easy
+344,JSS3,Hausa,Vocabulary & Meaning,What is 'sun' called in Hausa?,rana,wuta,safe,dare,A,'Sun' is 'rana' in Hausa.,Easy
+345,JSS3,Hausa,Vocabulary & Meaning,What is 'night' called in Hausa?,safe,yamma,yau,dare,D,'Night' is 'dare' in Hausa.,Easy
+346,JSS3,Hausa,Vocabulary & Meaning,What is 'morning' called in Hausa?,yamma,dare,yau,safe,D,'Morning' is 'safe' in Hausa.,Easy
+347,JSS3,Hausa,Vocabulary & Meaning,What is 'evening' called in Hausa?,safe,dare,yamma,rana,C,'Evening' is 'yamma' in Hausa.,Easy
+348,JSS3,Hausa,Vocabulary & Meaning,What is 'today' called in Hausa?,yau,jiya,gobe,yanzu,A,'Today' is 'yau' in Hausa.,Easy
+349,JSS3,Hausa,Vocabulary & Meaning,What is 'yesterday' called in Hausa?,jiya,yau,gobe,mako,A,'Yesterday' is 'jiya' in Hausa.,Easy
+350,JSS3,Hausa,Vocabulary & Meaning,What is 'tomorrow' called in Hausa?,yau,jiya,gobe,safe,C,'Tomorrow' is 'gobe' in Hausa.,Easy
+351,JSS3,Hausa,Vocabulary & Meaning,What is 'week' called in Hausa?,mako,shekara,lokaci,sa'a,A,'Week' is 'mako' in Hausa.,Easy
+352,JSS3,Hausa,Vocabulary & Meaning,What is 'year' called in Hausa?,mako,wata,shekara,lokaci,C,'Year' is 'shekara' in Hausa.,Easy
+353,JSS3,Hausa,Vocabulary & Meaning,What is 'money' called in Hausa?,kudi,ruwa,kofa,bango,A,'Money' is 'kudi' in Hausa.,Easy
+354,JSS3,Hausa,Vocabulary & Meaning,What is 'market' called in Hausa?,makaranta,asibiti,kasuwa,gida,C,'Market' is 'kasuwa' in Hausa.,Easy
+355,JSS3,Hausa,Vocabulary & Meaning,What is 'school' called in Hausa?,kasuwa,asibiti,gida,makaranta,D,'School' is 'makaranta' in Hausa.,Easy
+356,JSS3,Hausa,Vocabulary & Meaning,What is 'teacher' called in Hausa?,likita,dalibi,malami,baba,C,'Teacher' is 'malami' in Hausa.,Easy
+357,JSS3,Hausa,Vocabulary & Meaning,What is 'student' called in Hausa?,malami,likita,yaro,dalibi,D,'Student' is 'dalibi' in Hausa.,Easy
+358,JSS3,Hausa,Vocabulary & Meaning,What is 'doctor' called in Hausa?,malami,likita,dalibi,asibiti,B,'Doctor' is 'likita' in Hausa.,Easy
+359,JSS3,Hausa,Vocabulary & Meaning,What is 'hospital' called in Hausa?,makaranta,asibiti,kasuwa,gida,B,'Hospital' is 'asibiti' in Hausa.,Easy
+360,JSS3,Hausa,Vocabulary & Meaning,What is 'book' called in Hausa?,littafi,alkalami,kwai,kudi,A,'Book' is 'littafi' in Hausa.,Easy
+361,JSS3,Hausa,Vocabulary & Meaning,What is 'pen' called in Hausa?,littafi,gado,alkalami,bango,C,'Pen' is 'alkalami' in Hausa.,Easy
+362,JSS3,Hausa,Vocabulary & Meaning,What is 'door' called in Hausa?,gida,bango,gado,kofa,D,'Door' is 'kofa' in Hausa.,Easy
+363,JSS3,Hausa,Vocabulary & Meaning,What is 'head' called in Hausa?,idanu,hannu,kai,yaro,C,'Head' is 'kai' in Hausa.,Easy
+364,JSS3,Hausa,Vocabulary & Meaning,What is 'child' called in Hausa?,malami,yaro,likita,dalibi,B,'Child' is 'yaro' in Hausa.,Easy
+365,JSS3,Hausa,"Numbers, Days & Time",What is 'one' in Hausa?,daya,biyu,uku,hudu,A,'One' is 'daya' in Hausa.,Easy
+366,JSS3,Hausa,"Numbers, Days & Time",What is 'two' in Hausa?,daya,uku,biyu,biyar,C,'Two' is 'biyu' in Hausa.,Easy
+367,JSS3,Hausa,"Numbers, Days & Time",What is 'three' in Hausa?,biyu,hudu,uku,takwas,C,'Three' is 'uku' in Hausa.,Easy
+368,JSS3,Hausa,"Numbers, Days & Time",What is 'four' in Hausa?,uku,hudu,biyar,shida,B,'Four' is 'hudu' in Hausa.,Easy
+369,JSS3,Hausa,"Numbers, Days & Time",What is 'five' in Hausa?,hudu,shida,biyar,takwas,C,'Five' is 'biyar' in Hausa.,Easy
+370,JSS3,Hausa,"Numbers, Days & Time",What is 'six' in Hausa?,biyar,takwas,tara,shida,D,'Six' is 'shida' in Hausa.,Easy
 371,JSS3,Hausa,Grammar & Morphology,"In Hausa grammar, how do you say 'I am going'?",Ina cin,Ina tafiya,Ina sha,Ina barci,B,Ina tafiya = I am going.,Medium
 372,JSS3,Hausa,Grammar & Morphology,"In Hausa grammar, how do you say 'I am eating'?",Ina tafiya,Ina sha,Ina cin abinci,Ina barci,C,Ina cin abinci = I am eating.,Medium
 373,JSS3,Hausa,Grammar & Morphology,"In Hausa grammar, how do you say 'I am drinking'?",Ina cin,Ina tafiya,Ina barci,Ina shan ruwa,D,Ina shan ruwa = I am drinking.,Medium
@@ -490,7 +490,7 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 489,JSS3,Hausa,Grammar & Morphology,The Hausa rendering of 'Our house' is which one?,Gidana,Gidansu,Gidanku,Gidanmu,D,-nmu is 'our'.,Medium
 490,JSS3,Hausa,Grammar & Morphology,The Hausa rendering of 'Their house' is which one?,Gidansu,Gidana,Gidanmu,Gidanku,A,-nsu is 'their'.,Medium
 491,JSS3,Hausa,Grammar & Morphology,Which option correctly translates 'I am going' into Hausa?,Ina cin,Ina tafiya,Ina sha,Ina barci,B,Ina tafiya = I am going.,Hard
-492,JSS3,Hausa,Grammar & Morphology,Which option correctly translates 'I am eating' into Hausa?,Ina tafiya,Ina sha,Ina cin abinci,Ina barci,C,Ina cin abinci = I am eating.,Hard
+492,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Ina jin tsoro' mean in English?,I am happy,I am afraid,I am hungry,I am sleeping,B,'Ina jin tsoro' means 'I am afraid'.,Hard
 493,JSS3,Hausa,Grammar & Morphology,Which option correctly translates 'I am drinking' into Hausa?,Ina cin,Ina tafiya,Ina barci,Ina shan ruwa,D,Ina shan ruwa = I am drinking.,Hard
 494,JSS3,Hausa,Grammar & Morphology,Which option correctly translates 'I am sleeping' into Hausa?,Ina barci,Ina tafiya,Ina cin,Ina sha,A,Ina barci = I am sleeping.,Hard
 495,JSS3,Hausa,Grammar & Morphology,Which option correctly translates 'I am reading' into Hausa?,Ina rubuta,Ina karanta littafi,Ina tafiya,Ina cin,B,Ina karanta littafi = I am reading.,Hard
@@ -750,55 +750,55 @@ No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 749,JSS3,Hausa,"Numbers, Days & Time",Which option gives the Hausa for 'nine'?,takwas,tara,goma,bakwai,B,Nine is 'tara' in Hausa.,Easy
 750,JSS3,Hausa,"Numbers, Days & Time",Which option gives the Hausa for 'ten'?,tara,bakwai,goma,ashirin,C,Ten is 'goma' in Hausa.,Easy
 751,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina shan ruwa'?,I am eating food,I am drinking water,I am going home,I am sleeping,B,Ina shan ruwa = I am drinking water.,Easy
-752,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina cin abinci'?,I am drinking water,I am going home,I am eating food,I am sleeping,C,Ina cin abinci = I am eating food.,Easy
-753,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Na tafi kasuwa'?,I am going home,I saw a dog,I bought a book,I went to the market,D,Na tafi kasuwa = I went to the market.,Easy
-754,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina da littafi'?,I have a book,I am reading a book,I bought a book,I saw a book,A,Ina da littafi = I have a book.,Easy
-755,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Yaro yana kuka'?,The boy is laughing,The boy is crying,The boy is playing,The boy is sleeping,B,Kuka = Crying.,Easy
-756,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Baba yana aiki'?,Father is sleeping,Father is eating,Father is working,Father is going,C,Aiki = Work.,Easy
-757,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Uwa tana girki'?,Mother is washing,Mother is cleaning,Mother is sleeping,Mother is cooking,D,Girki = Cooking.,Easy
-758,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Muna tafiya makaranta'?,We are going to school,They are going to school,I am going to school,She is going to school,A,Muna = We are.,Easy
-759,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Na gani kare'?,I saw a cat,I saw a dog,I saw a horse,I saw a cow,B,Kare = Dog.,Easy
-760,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina so ruwa'?,I want food,I want a book,I want water,I want money,C,Ina so = I want.,Easy
-761,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Yaro yana wasa'?,The boy is sleeping,The boy is eating,The boy is crying,The boy is playing,D,Wasa = Play.,Easy
-762,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Gida yana da kyau'?,The house is beautiful,The house is big,The house is small,The house is old,A,Kyau = Good/Beautiful.,Easy
-763,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Na saya riga'?,I bought a book,I bought a shirt,I bought a pen,I bought a house,B,Riga = Gown/Shirt.,Easy
-764,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Likita yana asibiti'?,The teacher is at the school,The boy is at the market,The doctor is at the hospital,The father is at the house,C,Likita = Doctor.,Easy
-765,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Alƙalami yana kan tebur'?,The book is on the table,The pen is in the bag,The pen is on the chair,The pen is on the table,D,Kan tebur = On the table.,Easy
-766,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina jin yunwa'?,I am hungry,I am thirsty,I am tired,I am happy,A,Yunwa = Hunger.,Easy
-767,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina jin ƙishirwa'?,I am hungry,I am thirsty,I am tired,I am happy,B,Ƙishirwa = Thirst.,Easy
+752,JSS3,Hausa,"Numbers, Days & Time",What is 'seven' in Hausa?,shida,tara,bakwai,takwas,C,'Seven' is 'bakwai' in Hausa.,Easy
+753,JSS3,Hausa,"Numbers, Days & Time",What is 'ten' in Hausa?,goma,tara,takwas,hamsin,A,'Ten' is 'goma' in Hausa.,Easy
+754,JSS3,Hausa,"Numbers, Days & Time",What is 'Sunday' in Hausa?,Lahadi,Asabar,Jumma'a,Litinin,A,'Sunday' is 'Lahadi' in Hausa.,Easy
+755,JSS3,Hausa,"Numbers, Days & Time",What is 'Monday' in Hausa?,Talata,Litinin,Laraba,Lahadi,B,'Monday' is 'Litinin' in Hausa.,Easy
+756,JSS3,Hausa,"Numbers, Days & Time",What is 'eleven' in Hausa?,goma,goma sha daya,goma sha biyu,hamsin,B,"In Hausa, eleven means ten and one.",Medium
+757,JSS3,Hausa,"Numbers, Days & Time",What is 'twelve' in Hausa?,goma,goma sha biyu,goma sha daya,ashirin,B,"In Hausa, twelve means ten and two.",Medium
+758,JSS3,Hausa,"Numbers, Days & Time",What is 'twenty' in Hausa?,talatin,goma,ashirin,arba'in,C,'Twenty' is 'ashirin' in Hausa.,Medium
+759,JSS3,Hausa,"Numbers, Days & Time",What is 'Wednesday' in Hausa?,Alhamis,Laraba,Talata,Jumma'a,B,'Wednesday' is 'Laraba' in Hausa.,Medium
+760,JSS3,Hausa,"Numbers, Days & Time",What is 'fifty' in Hausa?,arba'in,ashirin,hamsin,talatin,C,'Fifty' is 'hamsin' in Hausa.,Hard
+761,JSS3,Hausa,"Numbers, Days & Time",What is 'Thursday' in Hausa?,Laraba,Alhamis,Asabar,Jumma'a,B,'Thursday' is 'Alhamis' in Hausa.,Hard
+762,JSS3,Hausa,Grammar & Morphology,How do you say 'I am going' in Hausa?,Ina cin abinci,Ina tafiya,Ina shan ruwa,Ina barci,B,'I am going' is 'Ina tafiya' in Hausa.,Easy
+763,JSS3,Hausa,Grammar & Morphology,How do you say 'I am eating' in Hausa?,Ina shan ruwa,Ina cin abinci,Ina tafiya,Ina saya,B,'I am eating' is 'Ina cin abinci' in Hausa.,Easy
+764,JSS3,Hausa,Grammar & Morphology,How do you say 'I am drinking' in Hausa?,Ina cin abinci,Ina karanta littafi,Ina rubutu,Ina shan ruwa,D,'I am drinking' is 'Ina shan ruwa' in Hausa.,Easy
+765,JSS3,Hausa,Grammar & Morphology,How do you say 'I am sleeping' in Hausa?,Ina saya,Ina sayarwa,Ina barci,Ina karanta littafi,C,'I am sleeping' is 'Ina barci' in Hausa.,Easy
+766,JSS3,Hausa,Grammar & Morphology,How do you say 'I am reading' in Hausa?,Ina rubutu,Ina saya,Ina shan ruwa,Ina karanta littafi,D,'I am reading' is 'Ina karanta littafi' in Hausa.,Easy
+767,JSS3,Hausa,Grammar & Morphology,How do you say 'I am writing' in Hausa?,Ina karanta littafi,Ina cin abinci,Ina rubutu,Ina barci,C,'I am writing' is 'Ina rubutu' in Hausa.,Easy
 768,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Gobe zan tafi'?,I went yesterday,I am going today,I will go tomorrow,I will go next week,C,Gobe = Tomorrow.,Easy
 769,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Jiya na tafi'?,I will go tomorrow,I am going today,I went last week,I went yesterday,D,Jiya = Yesterday.,Easy
 770,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina son ka'?,I like you,I hate you,I see you,I know you,A,Son = Like/Love.,Easy
-771,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina jin tsoro'?,I am happy,I am afraid,I am sad,I am angry,B,Tsoro = Fear.,Medium
-772,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Yana da kudi'?,She has money,I have money,He has money,We have money,C,Yana da = He has.,Medium
-773,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ruwa yana da zafi'?,The water is cold,The water is dirty,The water is clean,The water is hot,D,Zafi = Heat/Hot.,Medium
-774,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ruwa yana da sanyi'?,The water is cold,The water is hot,The water is dirty,The water is clean,A,Sanyi = Cold.,Medium
-775,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Kofa tana a bude'?,The door is closed,The door is open,The door is broken,The door is big,B,A bude = Open.,Medium
-776,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Kofa tana a rufe'?,The door is open,The door is broken,The door is closed,The door is small,C,A rufe = Closed.,Medium
-777,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Doki yana gudu'?,The horse is eating,The horse is sleeping,The horse is jumping,The horse is running,D,Gudu = Run.,Medium
-778,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina rubuta wasiƙa'?,I am writing a letter,I am reading a book,I am buying a pen,I am going home,A,Wasiƙa = Letter.,Medium
-779,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Na ci shinkafa'?,I ate beans,I ate rice,I ate meat,I ate fish,B,Shinkafa = Rice.,Medium
-780,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Muna zaune a gida'?,They are sitting at home,I am sitting at home,We are sitting at home,We are going home,C,Zaune = Sitting.,Medium
-781,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina karatu'?,I am playing,I am sleeping,I am working,I am studying/reading,D,Karatu = Reading/Studying.,Medium
-782,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Tana wanke riga'?,She is washing a shirt,She is buying a shirt,She is wearing a shirt,She is making a shirt,A,Wanke = Wash.,Medium
-783,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Babba ne'?,It is small,It is big,It is new,It is old,B,Babba = Big.,Medium
-784,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Karami ne'?,It is big,It is new,It is small,It is old,C,Karami = Small.,Medium
-785,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Fari ne'?,It is black,It is red,It is green,It is white,D,Fari = White.,Medium
+771,JSS3,Hausa,Grammar & Morphology,How do you say 'I went' in Hausa?,Na zo,Na ci,Na sha,Na tafi,D,'I went' is 'Na tafi' in Hausa.,Easy
+772,JSS3,Hausa,Grammar & Morphology,How do you say 'I came' in Hausa?,Na tafi,Na zo,Na gani,Na ci,B,'I came' is 'Na zo' in Hausa.,Easy
+773,JSS3,Hausa,Grammar & Morphology,How do you say 'He is going' in Hausa?,Yana tafiya,Tana tafiya,Muna tafiya,Suna tafiya,A,'He is going' is 'Yana tafiya' in Hausa.,Medium
+774,JSS3,Hausa,Grammar & Morphology,How do you say 'She is going' in Hausa?,Yana tafiya,Tana tafiya,Suna tafiya,Muna tafiya,B,'She is going' is 'Tana tafiya' in Hausa.,Medium
+775,JSS3,Hausa,Grammar & Morphology,How do you say 'We are going' in Hausa?,Suna tafiya,Muna tafiya,Yana tafiya,Tana tafiya,B,'We are going' is 'Muna tafiya' in Hausa.,Medium
+776,JSS3,Hausa,Grammar & Morphology,How do you say 'They are going' in Hausa?,Muna tafiya,Suna tafiya,Yana tafiya,Tana tafiya,B,'They are going' is 'Suna tafiya' in Hausa.,Medium
+777,JSS3,Hausa,Grammar & Morphology,How do you say 'I have a book' in Hausa?,Ina tafiya,Ina da littafi,Ina shan ruwa,Ina saya,B,'I have a book' is 'Ina da littafi' in Hausa.,Medium
+778,JSS3,Hausa,Grammar & Morphology,How do you say 'Go!' in Hausa?,Tafi!,Zo!,Ci!,Sha!,A,'Go!' is 'Tafi!' in Hausa.,Medium
+779,JSS3,Hausa,Grammar & Morphology,How do you say 'I will go' in Hausa?,Zan tafi,Za mu tafi,Za su tafi,Za ka tafi,A,'I will go' is 'Zan tafi' in Hausa.,Hard
+780,JSS3,Hausa,Grammar & Morphology,How do you say 'You (male) will go' in Hausa?,Za ki tafi,Za ka tafi,Za mu tafi,Zan tafi,B,'You (male) will go' is 'Za ka tafi' in Hausa.,Hard
+781,JSS3,Hausa,Grammar & Morphology,How do you say 'We will go' in Hausa?,Za su tafi,Za mu tafi,Za ka tafi,Zan tafi,B,'We will go' is 'Za mu tafi' in Hausa.,Hard
+782,JSS3,Hausa,Grammar & Morphology,How do you say 'I see' in Hausa?,Na tafi,Na zo,Na ci,Na gani,D,'I see' is 'Na gani' in Hausa.,Hard
+783,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Na tafi kasuwa' mean in English?,I went to school,I went to the market,I went home,I bought a book,B,'Na tafi kasuwa' means 'I went to the market'.,Easy
+784,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Ina da littafi' mean in English?,I have a pen,I have water,I have a book,I have money,C,'Ina da littafi' means 'I have a book'.,Easy
+785,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Yaro yana kuka' mean in English?,The boy is playing,The girl is crying,The boy is sleeping,The boy is crying,D,'Yaro yana kuka' means 'The boy is crying'.,Easy
 786,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Baki ne'?,It is black,It is white,It is red,It is blue,A,Baki = Black.,Medium
 787,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina son shayi'?,I like water,I like tea,I like milk,I like coffee,B,Shayi = Tea.,Medium
 788,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Malami yana magana'?,The student is speaking,The teacher is reading,The teacher is speaking,The teacher is writing,C,Magana = Speaking.,Medium
 789,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina jin dadi'?,I am sad,I am angry,I am sick,I am happy/feeling good,D,Jin dadi = Feeling good.,Medium
 790,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Sun zo'?,They came,We came,I came,He came,A,Sun = They (past).,Medium
 791,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Ina shan ruwa'?,I am eating food,I am drinking water,I am going home,I am sleeping,B,Ina shan ruwa = I am drinking water.,Hard
-792,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Ina cin abinci'?,I am drinking water,I am going home,I am eating food,I am sleeping,C,Ina cin abinci = I am eating food.,Hard
-793,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Na tafi kasuwa'?,I am going home,I saw a dog,I bought a book,I went to the market,D,Na tafi kasuwa = I went to the market.,Hard
-794,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Ina da littafi'?,I have a book,I am reading a book,I bought a book,I saw a book,A,Ina da littafi = I have a book.,Hard
-795,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Yaro yana kuka'?,The boy is laughing,The boy is crying,The boy is playing,The boy is sleeping,B,Kuka = Crying.,Hard
-796,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Baba yana aiki'?,Father is sleeping,Father is eating,Father is working,Father is going,C,Aiki = Work.,Hard
-797,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Uwa tana girki'?,Mother is washing,Mother is cleaning,Mother is sleeping,Mother is cooking,D,Girki = Cooking.,Hard
-798,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Muna tafiya makaranta'?,We are going to school,They are going to school,I am going to school,She is going to school,A,Muna = We are.,Hard
-799,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Na gani kare'?,I saw a cat,I saw a dog,I saw a horse,I saw a cow,B,Kare = Dog.,Hard
-800,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Ina so ruwa'?,I want food,I want a book,I want water,I want money,C,Ina so = I want.,Hard
+792,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Ina shan ruwa' mean in English?,I am eating food,I am drinking water,I am drinking milk,I am sleeping,B,'Ina shan ruwa' means 'I am drinking water'.,Easy
+793,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Baba yana aiki' mean in English?,Father is working,Mother is working,The boy is playing,Father is sleeping,A,'Baba yana aiki' means 'Father is working'.,Medium
+794,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Uwa tana girki' mean in English?,Father is cooking,Mother is sleeping,Mother is cooking,The girl is playing,C,'Uwa tana girki' means 'Mother is cooking'.,Medium
+795,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Muna tafiya makaranta' mean in English?,They are going to school,We are sitting at home,We are going to the market,We are going to school,D,'Muna tafiya makaranta' means 'We are going to school'.,Medium
+796,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Na gani kare' mean in English?,I saw a horse,I ate a fish,I bought a book,I saw a dog,D,'Na gani kare' means 'I saw a dog'.,Medium
+797,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Gobe zan tafi' mean in English?,I went yesterday,I went today,I came today,I will go tomorrow,D,'Gobe zan tafi' means 'I will go tomorrow'.,Medium
+798,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Ruwa yana da zafi' mean in English?,The water is cold,The fire is hot,The water is hot,The food is sweet,C,'Ruwa yana da zafi' means 'The water is hot'.,Hard
+799,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Kofa tana a rufe' mean in English?,The door is open,The window is open,The door is closed,The book is closed,C,'Kofa tana a rufe' means 'The door is closed'.,Hard
+800,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Doki yana gudu' mean in English?,The dog is running,The horse is sleeping,The cow is running,The horse is running,D,'Doki yana gudu' means 'The horse is running'.,Hard
 801,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Yaro yana wasa'?,The boy is sleeping,The boy is eating,The boy is crying,The boy is playing,D,Wasa = Play.,Easy
 802,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Gida yana da kyau'?,The house is beautiful,The house is big,The house is small,The house is old,A,Kyau = Good/Beautiful.,Easy
 803,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Na saya riga'?,I bought a book,I bought a shirt,I bought a pen,I bought a house,B,Riga = Gown/Shirt.,Easy
