@@ -19,7 +19,10 @@ const TABS = [
 
 export default function App() {
   const [index, setIndex] = useState(null);
-  const [tab, setTab] = useState("home");
+  const [tab, setTab] = useState(() => {
+    // reopen a mock exam that was in progress when the page was closed
+    try { return localStorage.getItem("bece_cbt_exam_v1") ? "exam" : "home"; } catch { return "home"; }
+  });
   const [subjectSlug, setSubjectSlug] = useState(null);
   const [reload, setReload] = useState(0);
 

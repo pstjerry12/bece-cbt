@@ -141,7 +141,7 @@ export default function Exam({ index, onChange }) {
         total++;
         if (s.answers[qi] != null && s.answers[qi] === q.answer.charCodeAt(0) - 65) { c++; correct++; }
       });
-      return { slug: s.slug, name: s.subject.display, pct: Math.round((c / s.questions.length) * 100), c, n: s.questions.length };
+      return { slug: s.slug, name: s.subject.display || s.subject.subject, pct: Math.round((c / s.questions.length) * 100), c, n: s.questions.length };
     });
     const pct = total ? correct / total : 0;
     recordMockResult(chosen, pct, { perSubject, auto });
@@ -181,7 +181,7 @@ export default function Exam({ index, onChange }) {
   }
 
   if (stage === "running") {
-    const subjLabel = cur ? flat[idx].s.subject.display : "";
+    const subjLabel = cur ? (flat[idx].s.subject.display || flat[idx].s.subject.subject) : "";
     return (
       <div className="mockrun">
         <div className="mocktop">
