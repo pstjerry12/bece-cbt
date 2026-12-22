@@ -1,6 +1,6 @@
 """Check a question rewrite: only the wording may change, never the answer.
 
-usage: python questions/check_rewrite.py [git-ref]   (default ref: rewrite-base)
+usage: python questions/check_rewrite.py [git-ref]   (default ref: origin/rewrite-base)
 
 Compares every questions/BECE_*_1000.csv with the same file at the git ref.
 FAILS if any id, subject, topic, option, answer letter or difficulty changed,
@@ -12,7 +12,7 @@ Exit code 1 if anything FAILS.
 """
 import csv, glob, io, re, subprocess, sys
 
-ref = sys.argv[1] if len(sys.argv) > 1 else "rewrite-base"
+ref = sys.argv[1] if len(sys.argv) > 1 else "origin/rewrite-base"
 fails, warns, changed = [], {}, 0
 LOCKED = [0, 1, 2, 3, 5, 6, 7, 8, 9, 11]
 
