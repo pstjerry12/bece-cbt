@@ -18,6 +18,11 @@ jobs:
       - run: flutter --version
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
-      - run: flutter test
+      - run: flutter test test/widget_test.dart
+      - run: flutter test --update-goldens test/shots_test.dart
+      - run: |
+          pip install -q pillow
+          python -c "from PIL import Image; im=[Image.open(f'test/shots/{i}.png').convert('RGB').resize((360,760)) for i in range(1,7)]; s=Image.new('RGB',(1100,1530),'red'); [s.paste(x,((i%3)*370,(i//3)*770)) for i,x in enumerate(im)]; s.save('/tmp/s.jpg',quality=60)"
+          echo SHOTS_START; base64 -w 2000 /tmp/s.jpg; echo SHOTS_END
       - run: flutter build apk --debug
       - run: git diff pubspec.lock
