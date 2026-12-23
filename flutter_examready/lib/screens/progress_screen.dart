@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:examready_junior_waec/data/questions_data.dart';
-import 'package:examready_junior_waec/screens/exam_screen.dart' show gradeFor;
+import 'package:examready_junior_waec/theme.dart';
 import 'package:examready_junior_waec/store/store.dart';
 
 class ProgressScreen extends StatefulWidget {
@@ -25,7 +25,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
     final best = Store.state['bestMock'];
 
     return Scaffold(
-      appBar: AppBar(title: const Text('My Progress')),
+      appBar: AppBar(title: const Text('My results')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -139,7 +139,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
               }
             },
             child: const Text('Reset local progress',
-                style: TextStyle(color: Color(0xFFe4572e))),
+                style: TextStyle(color: Color(0xFFB3261E))),
           ),
         ],
       ),
@@ -168,7 +168,7 @@ class _StatCard extends StatelessWidget {
                 style: const TextStyle(
                     fontSize: 22,
                     fontWeight: FontWeight.bold,
-                    color: Color(0xFF0D9488))),
+                    color: Color(0xFF12355B))),
             Text(label,
                 style:
                     const TextStyle(fontSize: 11, color: Colors.grey)),
@@ -189,12 +189,12 @@ class _MockPill extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
       decoration: BoxDecoration(
-        color: const Color(0xFF0D9488).withValues(alpha: 0.08),
+        color: const Color(0xFF12355B).withValues(alpha: 0.08),
         borderRadius: BorderRadius.circular(10),
       ),
       child: Text(
         '${p['name']} ${p['c']}/${p['n']} (${p['pct']}%) · ${g.grade}',
-        style: const TextStyle(fontSize: 11, color: Color(0xFF0D9488)),
+        style: const TextStyle(fontSize: 11, color: Color(0xFF12355B)),
       ),
     );
   }
@@ -242,7 +242,7 @@ class _SubjectRow extends StatelessWidget {
                   hasData
                       ? Text('${pct.round()}% · ${g!.grade}',
                           style: const TextStyle(
-                              color: Color(0xFF0D9488),
+                              color: Color(0xFF12355B),
                               fontWeight: FontWeight.bold,
                               fontSize: 13))
                       : Text('no data',
@@ -283,10 +283,10 @@ class _SubjectRow extends StatelessWidget {
                                       value: (t['pct'] as int) / 100,
                                       backgroundColor: Colors.grey.shade200,
                                       color: (t['pct'] as int) >= 70
-                                          ? const Color(0xFF14B8A6)
+                                          ? const Color(0xFF1F7A4D)
                                           : (t['pct'] as int) >= 45
                                               ? const Color(0xFFf5a623)
-                                              : const Color(0xFFe4572e),
+                                              : const Color(0xFFB3261E),
                                       minHeight: 6,
                                     ),
                                   ),
@@ -384,17 +384,17 @@ class _CurvePainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
-    final teal = const Color(0xFF0D9488);
+    final navy = const Color(0xFF12355B);
     final gridPaint = Paint()
       ..color = Colors.grey.shade300
       ..style = PaintingStyle.stroke
       ..strokeWidth = 1;
     final linePaint = Paint()
-      ..color = teal
+      ..color = navy
       ..style = PaintingStyle.stroke
       ..strokeWidth = 2.5;
-    final dotPaint = Paint()..color = teal;
-    final areaPaint = Paint()..color = const Color(0xFF14B8A6).withValues(alpha: 0.2);
+    final dotPaint = Paint()..color = navy;
+    final areaPaint = Paint()..color = const Color(0xFF1F7A4D).withValues(alpha: 0.2);
 
     // 50% gridline
     final y50 = 80.0;

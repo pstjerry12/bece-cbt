@@ -14,7 +14,7 @@ publish_to: 'none'
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.1+2
+version: 1.0.2+3
 
 environment:
   sdk: ^3.14.0
@@ -36,6 +36,9 @@ dependencies:
   material_ui: ^1.14.0
 
   shared_preferences: ^2.5.3
+
+  # Opens the official source links in the phone's browser.
+  url_launcher: ^6.3.1
 
 dev_dependencies:
   flutter_test:
@@ -61,6 +64,28 @@ flutter:
 
   assets:
     - assets/data/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter_400Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter_600SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter_700Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Inter_800ExtraBold.ttf
+          weight: 800
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins_400Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins_600SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins_700Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins_800ExtraBold.ttf
+          weight: 800
 
   # To add assets to your application, add an assets section, like this:
   # assets:
