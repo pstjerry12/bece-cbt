@@ -1,10 +1,13 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:examready_junior_waec/data/questions_data.dart';
-import 'learn_screen.dart';
+import 'package:examready_junior_waec/store/store.dart';
+import 'package:examready_junior_waec/theme.dart';
+import 'package:examready_junior_waec/widgets/common.dart';
+import 'about_screen.dart';
 import 'exam_screen.dart';
-import 'drill_screen.dart';
+import 'practice_screen.dart';
 import 'progress_screen.dart';
-import 'privacy_screen.dart';
+import 'review_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -14,131 +17,165 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
+  String _slug = 'mathematics';
+  bool _ready = false;
+
   @override
   void initState() {
     super.initState();
-    // Warm question bank + store
-    QuestionsData.loadAll();
+    QuestionsData.loadAll().then((_) {
+      if (!mounted) return;
+      setState(() {
+        if (QuestionsData.bankFor(_slug) == null) {
+          _slug = QuestionsData.subjects.first['slug'] as String;
+        }
+        _ready = true;
+      });
+    });
+  }
+
+  /// Opens a screen, then refreshes so the missed count stays current.
+  Future<void> _open(Widget screen) async {
+    await Navigator.push(context, MaterialPageRoute(builder: (_) => screen));
+    if (mounted) setState(() {});
   }
 
   @override
   Widget build(BuildContext context) {
+    final missed = _ready ? missedQuestions().length : 0;
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('ExamReady: Junior Waec CBT'),
-        backgroundColor: Color(0xFF0D9488),
-        foregroundColor: Colors.white,
-        actions: [
-          IconButton(
-            icon: const Icon(Icons.privacy_tip_outlined),
-            tooltip: 'Privacy policy',
-            onPressed: () => Navigator.push(
-              context,
-              MaterialPageRoute(builder: (_) => const PrivacyScreen()),
+      body: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            _header(context),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 2, 16, 24),
+              child: !_ready
+                  ? const Padding(
+                      padding: EdgeInsets.all(48),
+                      child: Center(child: CircularProgressIndicator()),
+                    )
+                  : Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        const Label('Your subject'),
+                        Picker<String>(
+                          value: _slug,
+                          items: [for (final s in QuestionsData.subjects) s['slug'] as String],
+                          label: (slug) => QuestionsData.bankFor(slug)!.display,
+                          onPick: (slug) => setState(() => _slug = slug),
+                        ),
+                        const SizedBox(height: 16),
+                        _BigButton('Practise', 'Answers explained as you go',
+                            color: C.navy,
+                            textColor: Colors.white,
+                            subColor: C.onNavy,
+                            onTap: () => _open(PracticeSetupScreen(slug: _slug))),
+                        const SizedBox(height: 14),
+                        _BigButton('Mock exam', 'Timed, just like the real CBT',
+                            color: C.gold,
+                            textColor: C.navy,
+                            subColor: C.navy,
+                            onTap: () => _open(const ExamScreen())),
+                        const SizedBox(height: 14),
+                        _BigButton('My results', 'Scores and weak topics',
+                            color: Colors.white,
+                            textColor: C.ink,
+                            subColor: C.muted,
+                            onTap: () => _open(const ProgressScreen())),
+                        const SizedBox(height: 28),
+                        if (missed > 0) ...[
+                          _missedButton(missed),
+                          const SizedBox(height: 16),
+                        ],
+                        TextButton(
+                          onPressed: () => _open(const AboutScreen()),
+                          child: const Text('Official sources · About · Privacy'),
+                        ),
+                        const Text(
+                          'Independent practice app. Not affiliated with any government agency or examination body.',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(fontSize: 12, color: C.muted, height: 1.4),
+                        ),
+                      ],
+                    ),
             ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _header(BuildContext context) {
+    return Container(
+      color: C.navy,
+      padding: EdgeInsets.fromLTRB(20, MediaQuery.of(context).padding.top + 18, 20, 22),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                width: 40,
+                height: 40,
+                padding: const EdgeInsets.all(7),
+                decoration: BoxDecoration(color: C.gold, borderRadius: BorderRadius.circular(10)),
+                child: GridView.count(
+                  crossAxisCount: 2,
+                  mainAxisSpacing: 4,
+                  crossAxisSpacing: 4,
+                  padding: EdgeInsets.zero,
+                  physics: const NeverScrollableScrollPhysics(),
+                  children: [
+                    for (int i = 0; i < 4; i++)
+                      DecoratedBox(
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: i == 3 ? C.navy : null,
+                          border: Border.all(color: C.navy, width: 2.5),
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: 10),
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('ExamReady', style: heading(18, color: Colors.white)),
+                  const Text('Junior WAEC · BECE practice',
+                      style: TextStyle(fontSize: 13, color: C.onNavy)),
+                ],
+              ),
+            ],
           ),
+          const SizedBox(height: 14),
+          Text('What do you want to do today?', style: heading(26, color: Colors.white)),
         ],
       ),
-      body: SingleChildScrollView(
+    );
+  }
+
+  Widget _missedButton(int count) {
+    return Material(
+      color: C.redBg,
+      borderRadius: BorderRadius.circular(16),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: () => _open(ReviewScreen(title: 'Questions I got wrong', items: missedQuestions())),
         child: Padding(
-          padding: const EdgeInsets.all(24.0),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+          child: Row(
             children: [
-              // Hero badge matching ExamReady screens
-              const Row(
-                children: [
-                  Icon(Icons.emoji_events, color: Color(0xFF0D9488), size: 28),
-                  SizedBox(width: 8),
-                  Text(
-                    'PASS YOUR BECE',
-                    style: TextStyle(
-                      fontSize: 28,
-                      fontWeight: FontWeight.bold,
-                      color: Color(0xFF0D9488),
-                    ),
-                  ),
-                ],
+              const Expanded(
+                child: Text('Questions I got wrong',
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: Color(0xFF8C1D18))),
               ),
-              const SizedBox(height: 16),
-              // Tagline
-              const Text(
-                'Practice Junior WAEC the smart way:',
-                style: TextStyle(fontSize: 16, color: Colors.grey),
-              ),
-              const SizedBox(height: 20),
-              // Checklist matching ExamReady promo
-              const Text(
-                'Features:',
-                style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: Color(0xFF0D9488)),
-              ),
-              const SizedBox(height: 8),
-              Wrap(
-                spacing: 12,
-                runSpacing: 8,
-                children: const [
-                  _Chip('10,000+ questions'),
-                  _Chip('Learn mode with explanations'),
-                  _Chip('Timed CBT mocks'),
-                  _Chip('Topic Drill'),
-                  _Chip('Progress analysis'),
-                ],
-              ),
-              const SizedBox(height: 32),
-              // Quick start buttons matching ExamReady format
-              const Text(
-                'Start Practising:',
-                style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
-              ),
-              const SizedBox(height: 12),
-              Wrap(
-                spacing: 12,
-                runSpacing: 12,
-                children: [
-                  _StartButton(
-                    icon: Icons.book,
-                    label: 'Learn Mode',
-                    onTap: () => Navigator.push(
-                      context,
-                      MaterialPageRoute(builder: (_) => const LearnScreen()),
-                    ),
-                    color: Color(0xFF0D9488),
-                  ),
-                  _StartButton(
-                    icon: Icons.timer,
-                    label: 'Timed Mock',
-                    onTap: () => Navigator.push(
-                      context,
-                      MaterialPageRoute(builder: (_) => const ExamScreen()),
-                    ),
-                    color: Color(0xFF0D9488),
-                  ),
-                  _StartButton(
-                    icon: Icons.palette,
-                    label: 'Topic Drill',
-                    onTap: () => Navigator.push(
-                      context,
-                      MaterialPageRoute(builder: (_) => const DrillScreen()),
-                    ),
-                    color: Color(0xFF0D9488),
-                  ),
-                  _StartButton(
-                    icon: Icons.bar_chart,
-                    label: 'Progress',
-                    onTap: () => Navigator.push(
-                      context,
-                      MaterialPageRoute(builder: (_) => ProgressScreen()),
-                    ),
-                    color: Color(0xFF0D9488),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 40),
-              // Footer note
-              const Text(
-                'All questions include explanations. Data stored locally — practice offline.',
-                style: TextStyle(fontSize: 13, color: Colors.grey),
-                textAlign: TextAlign.center,
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+                decoration: BoxDecoration(color: C.red, borderRadius: BorderRadius.circular(99)),
+                child: Text('$count', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
               ),
             ],
           ),
@@ -148,60 +185,49 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 }
 
-class _Chip extends StatelessWidget {
-  final String label;
-  const _Chip(this.label);
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-      decoration: BoxDecoration(
-        color: Color(0xFF0D9488).withValues(alpha: 0.1),
-        border: Border.all(color: Color(0xFF0D9488), width: 1),
-        borderRadius: BorderRadius.circular(20),
-      ),
-      child: Text(
-        label,
-        style: const TextStyle(color: Color(0xFF0D9488), fontSize: 12),
-      ),
-    );
+/// Questions the pupil last answered wrongly, across all subjects.
+List<ReviewItem> missedQuestions() {
+  final missed = Store.state['missed'] as Map<String, dynamic>;
+  final items = <ReviewItem>[];
+  for (final entry in missed.entries) {
+    final bank = QuestionsData.bankFor(entry.key);
+    if (bank == null) continue;
+    final ids = {for (final id in entry.value as List<dynamic>) id.toString()};
+    for (final q in bank.questions) {
+      if (ids.contains(q.id.toString())) items.add(ReviewItem(bank.display, q, null));
+    }
   }
+  return items;
 }
 
-class _StartButton extends StatelessWidget {
-  final IconData icon;
-  final String label;
-  final VoidCallback onTap;
+class _BigButton extends StatelessWidget {
+  final String title;
+  final String subtitle;
   final Color color;
-  const _StartButton({
-    required this.icon,
-    required this.label,
-    required this.onTap,
-    required this.color,
-  });
+  final Color textColor;
+  final Color subColor;
+  final VoidCallback onTap;
+  const _BigButton(this.title, this.subtitle,
+      {required this.color, required this.textColor, required this.subColor, required this.onTap});
+
   @override
   Widget build(BuildContext context) {
     return Material(
-      color: Colors.white,
-      borderRadius: BorderRadius.circular(12),
+      color: color,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: color == Colors.white ? const BorderSide(color: C.line, width: 2) : BorderSide.none,
+      ),
+      clipBehavior: Clip.antiAlias,
       child: InkWell(
-        borderRadius: BorderRadius.circular(12),
         onTap: onTap,
-        child: Container(
-          padding: const EdgeInsets.all(16),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
+        child: Padding(
+          padding: const EdgeInsets.all(18),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Icon(icon, color: color, size: 28),
-              const SizedBox(width: 12),
-              Text(
-                label,
-                style: TextStyle(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w600,
-                  color: color,
-                ),
-              ),
+              Text(title, style: TextStyle(fontSize: 19, fontWeight: FontWeight.w700, color: textColor)),
+              Text(subtitle, style: TextStyle(fontSize: 14, color: subColor)),
             ],
           ),
         ),

@@ -14,9 +14,9 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-copy /Y "build\app\outputs\bundle\release\app-release.aab" "%USERPROFILE%\Downloads\ExamReady-Junior-WAEC-1.0.1.aab"
+copy /Y "build\app\outputs\bundle\release\app-release.aab" "%USERPROFILE%\Downloads\ExamReady-Junior-WAEC-1.0.2.aab"
 echo.
 echo DONE. The file is in your Downloads folder:
-echo ExamReady-Junior-WAEC-1.0.1.aab
-explorer /select,"%USERPROFILE%\Downloads\ExamReady-Junior-WAEC-1.0.1.aab"
+echo ExamReady-Junior-WAEC-1.0.2.aab
+explorer /select,"%USERPROFILE%\Downloads\ExamReady-Junior-WAEC-1.0.2.aab"
 pause

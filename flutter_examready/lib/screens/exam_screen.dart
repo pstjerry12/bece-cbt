@@ -5,13 +5,27 @@ import 'package:material_ui/material_ui.dart';
 import 'package:examready_junior_waec/data/questions_data.dart';
 import 'package:examready_junior_waec/models/question_model.dart';
 import 'package:examready_junior_waec/store/store.dart';
-import 'package:examready_junior_waec/widgets/question_card.dart';
+import 'package:examready_junior_waec/theme.dart';
+import 'package:examready_junior_waec/widgets/common.dart';
+import 'package:examready_junior_waec/widgets/question_view.dart';
+import 'review_screen.dart';
 
-class ExamScreen extends StatefulWidget {
-  const ExamScreen({super.key});
+const subjectsPerMock = 4;
+const qPerSubject = 15;
+const secondsPerSubject = 3600; // 1 hour per subject, BECE-style
 
-  @override
-  State<ExamScreen> createState() => _ExamScreenState();
+/// 10 Easy, 3 Medium and 2 Hard questions, the same mix as the web app.
+List<Question> mockQuestions(List<Question> bank, Random random) {
+  final picked = <Question>[];
+  for (final (level, n) in const [('Easy', 10), ('Medium', 3), ('Hard', 2)]) {
+    final pool = bank.where((q) => q.difficulty == level).toList()..shuffle(random);
+    picked.addAll(pool.take(n));
+  }
+  if (picked.length < qPerSubject) {
+    final rest = bank.where((q) => !picked.contains(q)).toList()..shuffle(random);
+    picked.addAll(rest.take(qPerSubject - picked.length));
+  }
+  return picked..shuffle(random);
 }
 
 class MockSub {
@@ -22,24 +36,37 @@ class MockSub {
 
   MockSub(this.slug, this.bank, this.questions)
       : answers = List<int?>.filled(questions.length, null);
+
+  int get answered => answers.where((a) => a != null).length;
+
+  int get correct => [
+        for (int i = 0; i < questions.length; i++)
+          if (answers[i] == questions[i].correctIndex) i
+      ].length;
+}
+
+/// Mock exam: setup, then the timed paper, then the result.
+class ExamScreen extends StatefulWidget {
+  const ExamScreen({super.key});
+
+  @override
+  State<ExamScreen> createState() => _ExamScreenState();
 }
 
 class _ExamScreenState extends State<ExamScreen> {
-  static const int subjectsPerMock = 4;
-  static const int qPerSubject = 15;
-  static const int secondsPerSubject = 3600; // 1 hour per subject, BECE-style
-
-  List<String> _chosen = [];
-  String _stage = 'setup'; // setup | running | review
+  final List<String> _chosen = [];
   List<MockSub> _subs = [];
+  bool _finished = false;
+  bool _timeUp = false;
+  int _sub = 0;
   int _idx = 0;
-  int _timeLeft = 0;
+  DateTime _end = DateTime.now();
   Timer? _timer;
-  List<Map<String, dynamic>> _perSubject = [];
-  int _total = 0;
-  int _correct = 0;
-  int _pct = 0;
-  bool _auto = false;
+
+  bool get _running => _subs.isNotEmpty && !_finished;
+
+  // Counted from the end time, so leaving the app does not pause the clock.
+  int get _secondsLeft => max(0, _end.difference(DateTime.now()).inSeconds);
 
   @override
   void dispose() {
@@ -47,409 +74,360 @@ class _ExamScreenState extends State<ExamScreen> {
     super.dispose();
   }
 
-  Future<void> _start() async {
-    await QuestionsData.loadAll();
-    final subs = <MockSub>[];
-    for (final slug in _chosen) {
-      final bank = QuestionsData.bankFor(slug)!;
-      final pool = List<Question>.from(bank.questions)
-        ..shuffle(Random(DateTime.now().microsecond));
-      subs.add(MockSub(slug, bank, pool.sublist(0, qPerSubject)));
-    }
+  void _start() {
+    final random = Random();
     setState(() {
-      _subs = subs;
+      _subs = [
+        for (final slug in _chosen)
+          MockSub(slug, QuestionsData.bankFor(slug)!,
+              mockQuestions(QuestionsData.bankFor(slug)!.questions, random)),
+      ];
+      _sub = 0;
       _idx = 0;
-      _timeLeft = subs.length * secondsPerSubject;
-      _stage = 'running';
+      _finished = false;
+      _timeUp = false;
+      _end = DateTime.now().add(Duration(seconds: _subs.length * secondsPerSubject));
     });
-    _timer?.cancel();
     _timer = Timer.periodic(const Duration(seconds: 1), (_) {
-      if (_timeLeft <= 1) {
-        _finish(auto: true);
-        return;
+      if (_secondsLeft == 0) {
+        _finish(timeUp: true);
+      } else {
+        setState(() {});
       }
-      setState(() => _timeLeft--);
     });
   }
 
-  void _answer(int i) {
-    if (_stage != 'running' || _idx >= _flat().length) return;
-    final f = _flat()[_idx];
-    final q = f.q;
-    f.sub.answers[f.qi] = i;
-    Store.recordAnswer(f.sub.slug, q.id.toString(), q.topic, i == q.correctIndex);
-    setState(() {
-      _idx = _idx + 1 < _flat().length ? _idx + 1 : _idx;
-    });
-  }
-
-  List<({MockSub sub, int qi, Question q})> _flat() =>
-      [for (final s in _subs)
-        for (int qi = 0; qi < s.questions.length; qi++)
-          (sub: s, qi: qi, q: s.questions[qi])];
-
-  void _finish({bool auto = false}) {
-    if (_stage == 'review') return;
+  void _finish({bool timeUp = false}) {
+    if (!_running) return;
     _timer?.cancel();
-    int total = 0, correct = 0;
+    // Close any open dialog or subject list before showing the result.
+    final route = ModalRoute.of(context);
+    Navigator.popUntil(context, (r) => r == route);
+
     final perSubject = <Map<String, dynamic>>[];
+    int total = 0, correct = 0;
     for (final s in _subs) {
-      int c = 0;
-      for (int qi = 0; qi < s.questions.length; qi++) {
-        total++;
-        if (s.answers[qi] == s.questions[qi].correctIndex) c++;
+      for (int i = 0; i < s.questions.length; i++) {
+        final a = s.answers[i];
+        if (a == null) continue;
+        final q = s.questions[i];
+        Store.recordAnswer(s.slug, q.id.toString(), q.topic, a == q.correctIndex);
       }
-      correct += c;
+      total += s.questions.length;
+      correct += s.correct;
       perSubject.add({
         'slug': s.slug,
         'name': s.bank.display,
-        'pct': (c / s.questions.length * 100).round(),
-        'c': c,
+        'pct': (s.correct / s.questions.length * 100).round(),
+        'c': s.correct,
         'n': s.questions.length,
       });
     }
-    final pct = total > 0 ? (correct / total * 100).round() : 0;
-    Store.recordMockResult(pct.toDouble(), perSubject);
+    Store.recordMockResult((correct / total * 100).roundToDouble(), perSubject);
     setState(() {
-      _perSubject = perSubject;
-      _total = total;
-      _correct = correct;
-      _pct = pct;
-      _auto = auto;
-      _stage = 'review';
-      _idx = 0;
+      _finished = true;
+      _timeUp = timeUp;
     });
   }
 
-  void _reset() {
-    setState(() {
-      _stage = 'setup';
-      _subs = [];
-      _perSubject = [];
-      _chosen = [];
-    });
-  }
-
-  String get _mmss =>
-      '${(_timeLeft ~/ 60).toString().padLeft(2, '0')}:${(_timeLeft % 60).toString().padLeft(2, '0')}';
-
-  // --- stages ---
-
-  Widget _setup(BuildContext context) {
-    final subjects = QuestionsData.subjects;
-    return Scaffold(
-      appBar: AppBar(title: const Text('Timed CBT Mock')),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            const Text(
-              'Answer $qPerSubject questions in each of $subjectsPerMock subjects, one hour per subject — timed like the real exam. No explanations during the mock; they appear at review.',
-              style: TextStyle(color: Colors.grey, height: 1.5),
-            ),
-            const SizedBox(height: 16),
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                for (final s in subjects)
-                  _Chip(
-                    label: s['display'] as String,
-                    on: _chosen.contains(s['slug']),
-                    disabled:
-                        !_chosen.contains(s['slug']) && _chosen.length >= subjectsPerMock,
-                    onTap: () => setState(() {
-                      final slug = s['slug'] as String;
-                      if (_chosen.contains(slug)) {
-                        _chosen.remove(slug);
-                      } else if (_chosen.length < subjectsPerMock) {
-                        _chosen.add(slug);
-                      }
-                    }),
-                  ),
-              ],
-            ),
-            const SizedBox(height: 12),
-            Text(
-              '$_chosen.length of $subjectsPerMock subjects selected — pick exactly $subjectsPerMock',
-              style: const TextStyle(fontSize: 12, color: Colors.grey),
-            ),
-            const SizedBox(height: 16),
-            SizedBox(
-              width: double.infinity,
-              child: ElevatedButton(
-                onPressed: _chosen.length == subjectsPerMock ? _start : null,
-                style:
-                    ElevatedButton.styleFrom(padding: const EdgeInsets.all(14)),
-                child: Text('Start mock · ${subjectsPerMock * secondsPerSubject ~/ 60} min',
-                    style: const TextStyle(fontSize: 16)),
-              ),
-            ),
-          ],
-        ),
+  Future<bool> _confirm(String title, String body, String yes) async {
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text(title),
+        content: Text(body),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context, false), child: const Text('No, go back')),
+          FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(yes)),
+        ],
       ),
+    );
+    return ok == true;
+  }
+
+  Future<void> _submit() async {
+    final done = _subs.fold<int>(0, (sum, s) => sum + s.answered);
+    final ok = await _confirm(
+        'Submit your exam?',
+        'You answered $done of ${_subs.length * qPerSubject} questions. You cannot change your answers after you submit.',
+        'Yes, submit');
+    if (ok && mounted) _finish();
+  }
+
+  Future<void> _leave() async {
+    final ok = await _confirm('Leave the exam?', 'Your answers in this mock will be lost.', 'Yes, leave');
+    if (ok && mounted && _running) {
+      _timer?.cancel();
+      Navigator.pop(context);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return PopScope(
+      canPop: !_running,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _leave();
+      },
+      child: _finished ? _result() : (_running ? _paper() : _setup()),
     );
   }
 
-  Widget _running(BuildContext context) {
-    final flat = _flat();
-    final cur = _idx < flat.length ? flat[_idx] : null;
+  Widget _setup() {
+    final full = _chosen.length == subjectsPerMock;
+    return AppPage(
+      title: 'Mock exam',
+      footer: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text('Total time: ${_chosen.length} ${_chosen.length == 1 ? 'hour' : 'hours'}',
+              style: const TextStyle(color: C.muted)),
+          const SizedBox(height: 8),
+          AppButton('Start mock exam', onTap: full ? _start : null),
+        ],
+      ),
+      children: [
+        Container(
+          padding: const EdgeInsets.all(14),
+          decoration: BoxDecoration(color: C.note, borderRadius: BorderRadius.circular(12)),
+          child: const Text('15 questions per subject, 1 hour per subject. Explanations come after you submit.',
+              style: TextStyle(fontSize: 15, height: 1.4)),
+        ),
+        Label('Tick $subjectsPerMock subjects · ${_chosen.length} of $subjectsPerMock chosen'),
+        Material(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(14),
+          clipBehavior: Clip.antiAlias,
+          child: Column(
+            children: [
+              for (final s in QuestionsData.subjects)
+                CheckboxListTile(
+                  controlAffinity: ListTileControlAffinity.leading,
+                  title: Text(s['display'] as String),
+                  value: _chosen.contains(s['slug']),
+                  onChanged: full && !_chosen.contains(s['slug'])
+                      ? null
+                      : (on) => setState(() {
+                            final slug = s['slug'] as String;
+                            on == true ? _chosen.add(slug) : _chosen.remove(slug);
+                          }),
+                ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+
+  Widget _paper() {
+    final sub = _subs[_sub];
+    final left = _secondsLeft;
+    final time =
+        '${left ~/ 3600}:${(left % 3600 ~/ 60).toString().padLeft(2, '0')}:${(left % 60).toString().padLeft(2, '0')}';
     return Scaffold(
       appBar: AppBar(
-        title: Row(
+        backgroundColor: C.navy,
+        foregroundColor: Colors.white,
+        toolbarHeight: 68,
+        title: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Icon(Icons.timer, size: 18),
-            const SizedBox(width: 6),
-            Text(_mmss,
-                style: const TextStyle(fontWeight: FontWeight.bold, fontFeatures: [FontFeature.tabularFigures()])),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Text(
-                cur != null
-                    ? '${cur.sub.bank.display} · ${_idx + 1}/${flat.length}'
-                    : 'All questions answered',
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(fontSize: 13, color: Colors.white70),
-              ),
-            ),
+            const Text('TIME LEFT',
+                style: TextStyle(fontSize: 12, color: C.onNavy, fontWeight: FontWeight.w600)),
+            Text(time,
+                style: heading(22, color: Colors.white)
+                    .copyWith(fontFeatures: const [FontFeature.tabularFigures()])),
           ],
         ),
-      ),
-      body: cur == null
-          ? const Center(
-              child: Text('All questions answered — finish when ready.'))
-          : ListView(
-              padding: const EdgeInsets.all(16),
-              children: [
-                QuestionCard(
-                  q: cur.q,
-                  showExplanation: false,
-                  locked: true,
-                  chosen: cur.sub.answers[cur.qi],
-                  onAnswer: (i) => _answer(i),
-                ),
-                const SizedBox(height: 16),
-                // Question navigation grid
-                Container(
-                  padding: const EdgeInsets.all(12),
-                  decoration: BoxDecoration(
-                    color: Colors.white,
-                    borderRadius: BorderRadius.circular(12),
-                  ),
-                  child: Wrap(
-                    spacing: 6,
-                    runSpacing: 6,
-                    children: [
-                      for (int i = 0; i < flat.length; i++)
-                        Material(
-                          color: i == _idx
-                              ? const Color(0xFF0D9488)
-                              : flat[i].sub.answers[flat[i].qi] != null
-                                  ? const Color(0xFF14B8A6).withValues(alpha: 0.3)
-                                  : Colors.transparent,
-                          borderRadius: BorderRadius.circular(6),
-                          child: InkWell(
-                            borderRadius: BorderRadius.circular(6),
-                            onTap: () => setState(() => _idx = i),
-                            child: Padding(
-                              padding: const EdgeInsets.symmetric(
-                                  horizontal: 8, vertical: 6),
-                              child: Text(
-                                '${i + 1}',
-                                style: TextStyle(
-                                    fontSize: 12,
-                                    color: i == _idx
-                                        ? Colors.white
-                                        : Colors.black87),
-                              ),
-                            ),
-                          ),
-                        ),
-                    ],
-                  ),
-                ),
-                const SizedBox(height: 16),
-                SizedBox(
-                  width: double.infinity,
-                  child: ElevatedButton(
-                    onPressed: () => _finish(),
-                    style: ElevatedButton.styleFrom(
-                        padding: const EdgeInsets.all(14)),
-                    child:
-                        const Text('Finish & review', style: TextStyle(fontSize: 16)),
-                  ),
-                ),
-              ],
-            ),
-    );
-  }
-
-  Widget _review(BuildContext context) {
-    final g = gradeFor(_pct.toDouble());
-    return Scaffold(
-      appBar: AppBar(title: const Text('Mock Review')),
-      body: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          // Result card
-          Container(
-            padding: const EdgeInsets.all(24),
-            decoration: BoxDecoration(
-              color: Colors.white,
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: const Color(0xFF0D9488)),
-            ),
-            child: Column(
-              children: [
-                Text('$_pct%',
-                    style: const TextStyle(
-                        fontSize: 48,
-                        fontWeight: FontWeight.bold,
-                        color: Color(0xFF0D9488))),
-                Text(
-                  '$_correct of $_total correct'
-                      '${_auto ? ' (time expired)' : ''}',
-                  style: const TextStyle(color: Colors.grey),
-                ),
-                const SizedBox(height: 10),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Text(g.grade,
-                        style: const TextStyle(
-                            fontSize: 28,
-                            fontWeight: FontWeight.bold,
-                            color: Color(0xFF0D9488))),
-                    const SizedBox(width: 8),
-                    Text(
-                        '${g.label} — ${g.note}',
-                        style: const TextStyle(color: Colors.grey)),
-                  ],
-                ),
-              ],
+        actions: [
+          Padding(
+            padding: const EdgeInsets.only(right: 12),
+            child: FilledButton(
+              style: FilledButton.styleFrom(backgroundColor: C.gold, foregroundColor: C.navy),
+              onPressed: _submit,
+              child: const Text('Submit', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
             ),
           ),
-          const SizedBox(height: 16),
-          // Per-subject
-          if (_perSubject.isNotEmpty)
-            Container(
-              padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(
-                  color: Colors.white,
-                  borderRadius: BorderRadius.circular(12)),
-              child: Column(
+        ],
+      ),
+      body: SafeArea(
+        top: false,
+        child: Column(
+          children: [
+            Expanded(
+              child: ListView(
+                key: ValueKey('$_sub-$_idx'),
+                padding: const EdgeInsets.all(16),
                 children: [
-                  for (final p in _perSubject)
-                    Padding(
-                      padding: const EdgeInsets.symmetric(vertical: 6),
-                      child: Row(
-                        children: [
-                          Expanded(
-                              child: Text(p['name'] as String,
-                                  style: const TextStyle(
-                                      fontWeight: FontWeight.bold,
-                                      fontSize: 14))),
-                          Text('${p['c']}/${p['n']} (${p['pct']}%)',
-                              style:
-                                  const TextStyle(color: Colors.grey, fontSize: 13)),
-                          const SizedBox(width: 8),
-                          Text(
-                            gradeFor((p['pct'] as num).toDouble()).grade,
-                            style: const TextStyle(
-                                color: Color(0xFF0D9488),
-                                fontWeight: FontWeight.bold),
-                          ),
-                        ],
+                  Picker<int>(
+                    value: _sub,
+                    items: [for (int i = 0; i < _subs.length; i++) i],
+                    caption: 'SUBJECT ${_sub + 1} OF ${_subs.length} · tap to change',
+                    label: (i) => _subs[i].bank.display,
+                    detail: (i) => '${_subs[i].answered}/$qPerSubject done',
+                    onPick: (i) => setState(() {
+                      _sub = i;
+                      _idx = 0;
+                    }),
+                  ),
+                  const SizedBox(height: 14),
+                  Text('Question ${_idx + 1} of ${sub.questions.length}',
+                      style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: C.muted)),
+                  const SizedBox(height: 10),
+                  QuestionView(
+                    q: sub.questions[_idx],
+                    chosen: sub.answers[_idx],
+                    onChoose: (i) => setState(() => sub.answers[_idx] = i),
+                  ),
+                  const SizedBox(height: 4),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: AppButton('Previous',
+                            outlined: true, onTap: _idx == 0 ? null : () => setState(() => _idx--)),
                       ),
-                    ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: AppButton('Next',
+                            onTap: _idx == sub.questions.length - 1 ? null : () => setState(() => _idx++)),
+                      ),
+                    ],
+                  ),
                 ],
               ),
             ),
-          const SizedBox(height: 16),
-          const Text('Answer review',
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
-          const SizedBox(height: 8),
-          for (final s in _subs)
-            for (int qi = 0; qi < s.questions.length; qi++)
-              QuestionCard(
-                q: s.questions[qi],
-                subjectSlug: s.slug,
-                locked: true,
-                chosen: s.answers[qi],
+            _numberGrid(sub),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _numberGrid(MockSub sub) {
+    return Container(
+      color: Colors.white,
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 10),
+      child: GridView.count(
+        crossAxisCount: 8,
+        mainAxisSpacing: 6,
+        crossAxisSpacing: 6,
+        childAspectRatio: 1,
+        shrinkWrap: true,
+        padding: EdgeInsets.zero,
+        physics: const NeverScrollableScrollPhysics(),
+        children: [
+          for (int i = 0; i < sub.questions.length; i++)
+            Material(
+              color: sub.answers[i] != null ? C.green : Colors.white,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(8),
+                side: BorderSide(
+                  color: i == _idx ? C.gold : (sub.answers[i] != null ? C.green : C.edge),
+                  width: i == _idx ? 3 : 2,
+                ),
               ),
-          const SizedBox(height: 24),
-          SizedBox(
-            width: double.infinity,
-            child: OutlinedButton(
-              onPressed: _reset,
-              style: OutlinedButton.styleFrom(
-                  padding: const EdgeInsets.all(14),
-                  side: const BorderSide(color: Color(0xFF0D9488))),
-              child: const Text('New mock',
-                  style: TextStyle(
-                      fontSize: 16, color: Color(0xFF0D9488))),
+              clipBehavior: Clip.antiAlias,
+              child: InkWell(
+                onTap: () => setState(() => _idx = i),
+                child: Center(
+                  child: Text('${i + 1}',
+                      style: TextStyle(
+                          fontWeight: FontWeight.w700,
+                          color: sub.answers[i] != null ? Colors.white : C.ink)),
+                ),
+              ),
             ),
-          ),
         ],
       ),
     );
   }
 
-  @override
-  Widget build(BuildContext context) {
-    switch (_stage) {
-      case 'running':
-        return _running(context);
-      case 'review':
-        return _review(context);
-      default:
-        return _setup(context);
-    }
-  }
-}
-
-class _Chip extends StatelessWidget {
-  final String label;
-  final bool on;
-  final bool disabled;
-  final VoidCallback onTap;
-  const _Chip({required this.label, required this.on, required this.onTap, this.disabled = false});
-
-  @override
-  Widget build(BuildContext context) {
-    return Material(
-      color: on ? const Color(0xFF0D9488) : Colors.white,
-      borderRadius: BorderRadius.circular(20),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(20),
-        onTap: disabled ? null : onTap,
-        child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(20),
-            border: Border.all(color: on ? const Color(0xFF0D9488) : Colors.grey.shade300),
-          ),
-          child: Text(label,
-              style: TextStyle(
-                  color: on ? Colors.white : Colors.black87,
-                  fontSize: 13,
-                  fontWeight: on ? FontWeight.bold : null)),
-        ),
+  Widget _result() {
+    final total = _subs.length * qPerSubject;
+    final correct = _subs.fold<int>(0, (sum, s) => sum + s.correct);
+    final pct = (correct / total * 100).round();
+    final grade = gradeFor(pct.toDouble());
+    final mistakes = [
+      for (final s in _subs)
+        for (int i = 0; i < s.questions.length; i++)
+          if (s.answers[i] != s.questions[i].correctIndex)
+            ReviewItem(s.bank.display, s.questions[i], s.answers[i])
+    ];
+    return AppPage(
+      title: _timeUp ? 'Time is up' : 'Mock exam complete',
+      footer: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (mistakes.isNotEmpty) ...[
+            AppButton('Review my mistakes',
+                onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                        builder: (_) => ReviewScreen(title: 'My mistakes', items: mistakes)))),
+            const SizedBox(height: 10),
+          ],
+          AppButton('Back home', outlined: true, onTap: () => Navigator.pop(context)),
+        ],
       ),
+      children: [
+        Container(
+          padding: const EdgeInsets.all(22),
+          decoration: BoxDecoration(color: C.navy, borderRadius: BorderRadius.circular(16)),
+          child: Column(
+            children: [
+              SizedBox(
+                width: 132,
+                height: 132,
+                child: Stack(
+                  fit: StackFit.expand,
+                  children: [
+                    CircularProgressIndicator(
+                        value: pct / 100, strokeWidth: 12, color: C.gold, backgroundColor: Colors.white24),
+                    Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text('$pct%', style: heading(30, color: Colors.white, weight: FontWeight.w800)),
+                        Text('$correct of $total', style: const TextStyle(fontSize: 12, color: C.onNavy)),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 14),
+              Text('Grade estimate: ${grade.grade} (${grade.label})',
+                  textAlign: TextAlign.center, style: heading(20, color: Colors.white)),
+              Text(grade.note,
+                  textAlign: TextAlign.center, style: const TextStyle(color: C.onNavy)),
+            ],
+          ),
+        ),
+        const Label('By subject'),
+        for (final s in _subs)
+          Container(
+            margin: const EdgeInsets.only(bottom: 10),
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(12)),
+            child: Column(
+              children: [
+                Row(
+                  children: [
+                    Expanded(child: Text(s.bank.display, style: const TextStyle(fontWeight: FontWeight.w600))),
+                    Text('${s.correct} / ${s.questions.length}',
+                        style: const TextStyle(fontWeight: FontWeight.w600)),
+                  ],
+                ),
+                const SizedBox(height: 8),
+                LinearProgressIndicator(
+                  value: s.correct / s.questions.length,
+                  minHeight: 6,
+                  borderRadius: BorderRadius.circular(9),
+                  color: s.correct / s.questions.length >= 0.7 ? C.green : C.amber,
+                  backgroundColor: C.line,
+                ),
+              ],
+            ),
+          ),
+      ],
     );
   }
-}
-
-/// Grade bands matching React data.js gradeFor (input: 0–100).
-({String grade, String label, String note}) gradeFor(double pct) {
-  if (pct >= 90) return (grade: 'A', label: 'Excellent', note: 'Distinction level');
-  if (pct >= 80) return (grade: 'B', label: 'Very Good', note: 'High credit');
-  if (pct >= 70) return (grade: 'C', label: 'Good', note: 'Solid credit');
-  if (pct >= 60) return (grade: 'D', label: 'Credit', note: 'Above pass mark');
-  if (pct >= 50) return (grade: 'E', label: 'Pass', note: 'Above the 50% pass line');
-  if (pct >= 40) {
-    return (grade: 'F5–F6', label: 'Marginal', note: 'Below pass — keep drilling weak topics');
-  }
-  return (grade: 'F7', label: 'Fail', note: 'Below 40% — use Learn mode to rebuild basics');
 }
