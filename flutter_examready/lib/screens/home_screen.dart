@@ -140,13 +140,15 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
               ),
               const SizedBox(width: 10),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text('ExamReady', style: heading(18, color: Colors.white)),
-                  const Text('Junior WAEC · BECE practice',
-                      style: TextStyle(fontSize: 13, color: C.onNavy)),
-                ],
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('ExamReady', style: heading(18, color: Colors.white)),
+                    const Text('Junior WAEC · BECE practice',
+                        style: TextStyle(fontSize: 13, color: C.onNavy)),
+                  ],
+                ),
               ),
             ],
           ),
