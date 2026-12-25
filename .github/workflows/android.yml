@@ -16,6 +16,9 @@ on:
     paths: ['flutter_examready/**', '.github/workflows/android.yml']
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -42,6 +45,32 @@ jobs:
           name: screenshots
           path: flutter_examready/test/shots/*.png
           retention-days: 30
+
+      - name: Publish screenshots to the Vercel preview branch
+        if: github.ref == 'refs/heads/master'
+        working-directory: .
+        run: |
+          set -e
+          mkdir -p /tmp/shots && cp flutter_examready/test/shots/*.png /tmp/shots/
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -B app-screenshots
+          mkdir -p app/public/screens
+          cp /tmp/shots/*.png app/public/screens/
+          V=$(grep '^version:' flutter_examready/pubspec.yaml | cut -d' ' -f2)
+          {
+            echo '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">'
+            echo '<title>ExamReady Junior WAEC - Android screens</title>'
+            echo '<style>body{margin:0;font-family:system-ui,sans-serif;background:#F4F6FA;color:#12233A}header{background:#12355B;color:#fff;padding:18px 20px}h1{margin:0;font-size:22px}p{margin:6px 0 0;color:#C9D6E6;font-size:14px}main{display:flex;flex-wrap:wrap;gap:20px;padding:20px;justify-content:center}figure{margin:0;background:#fff;border-radius:16px;padding:10px;box-shadow:0 6px 20px rgba(18,53,91,.12)}img{width:300px;max-width:85vw;border-radius:10px;display:block}figcaption{text-align:center;font-weight:600;padding:8px 0 2px}</style></head><body>'
+            echo "<header><h1>ExamReady: Junior WAEC CBT - Android app screens</h1><p>Version $V, built $(date -u '+%d %b %Y %H:%M') UTC from commit ${GITHUB_SHA::7}</p></header><main>"
+            n=1; for c in Home Practice "Mock exam: pick subjects" "Mock exam question" Result "About and official sources"; do
+              echo "<figure><img src=\"$n.png\" alt=\"$c\"><figcaption>$n. $c</figcaption></figure>"; n=$((n+1)); done
+            echo '</main></body></html>'
+          } > app/public/screens/index.html
+          git add app/public/screens
+          git commit -q -m "Android screenshots for ${GITHUB_SHA::7} [skip ci]"
+          git push -f origin app-screenshots
+          git checkout -q ${GITHUB_SHA}
 
       - name: Set up the Play upload key
         if: env.KEYSTORE_B64 != ''
