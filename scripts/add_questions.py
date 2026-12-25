@@ -40,7 +40,8 @@ def main(slug, batch):
     seen = {norm(r[c["Question"]]) for r in body}
     subject = body[0][c["Subject"]]
     exam = body[0][c["Exam"]]
-    nxt = max(int(r[c["No"]]) for r in body) + 1
+    # Numbers 1-1000 were used by the original bank (some removed since); never reuse them.
+    nxt = max(1000, *(int(r[c["No"]]) for r in body)) + 1
     new = []
     for n, line in enumerate(Path(batch).read_text(encoding="utf-8").splitlines(), 1):
         if not line.strip():
