@@ -63,12 +63,12 @@ jobs:
             echo '<title>ExamReady Junior WAEC - Android screens</title>'
             echo '<style>body{margin:0;font-family:system-ui,sans-serif;background:#F4F6FA;color:#12233A}header{background:#12355B;color:#fff;padding:18px 20px}h1{margin:0;font-size:22px}p{margin:6px 0 0;color:#C9D6E6;font-size:14px}main{display:flex;flex-wrap:wrap;gap:20px;padding:20px;justify-content:center}figure{margin:0;background:#fff;border-radius:16px;padding:10px;box-shadow:0 6px 20px rgba(18,53,91,.12)}img{width:300px;max-width:85vw;border-radius:10px;display:block}figcaption{text-align:center;font-weight:600;padding:8px 0 2px}</style></head><body>'
             echo "<header><h1>ExamReady: Junior WAEC CBT - Android app screens</h1><p>Version $V, built $(date -u '+%d %b %Y %H:%M') UTC from commit ${GITHUB_SHA::7}</p></header><main>"
-            n=1; for c in Home Practice "Mock exam: pick subjects" "Mock exam question" Result "About and official sources"; do
+            n=1; for c in Home "Practice question" "Mock exam: pick subjects" "Mock exam question" Result "About and official sources"; do
               echo "<figure><img src=\"$n.png\" alt=\"$c\"><figcaption>$n. $c</figcaption></figure>"; n=$((n+1)); done
             echo '</main></body></html>'
           } > app/public/screens/index.html
           git add app/public/screens
-          git commit -q -m "Android screenshots for ${GITHUB_SHA::7} [skip ci]"
+          git commit -q -m "Android screenshots for ${GITHUB_SHA::7}"
           git push -f origin app-screenshots
           git checkout -q ${GITHUB_SHA}
 
