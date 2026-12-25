@@ -67,7 +67,7 @@ jobs:
               echo "<figure><img src=\"$n.png\" alt=\"$c\"><figcaption>$n. $c</figcaption></figure>"; n=$((n+1)); done
             echo '</main></body></html>'
           } > app/public/screens/index.html
-          git add app/public/screens
+          git add -f app/public/screens
           git commit -q -m "Android screenshots for ${GITHUB_SHA::7}"
           git push -f origin app-screenshots
           git checkout -q ${GITHUB_SHA}
