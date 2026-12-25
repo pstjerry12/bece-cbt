@@ -37,7 +37,7 @@ export default function App() {
       <button className="btn" onClick={() => location.reload()}>Retry</button>
     </Center>;
   if (!index)
-    return <Center msg="Loading 10,000 questions…"><Spin /></Center>;
+    return <Center msg="Loading questions…"><Spin /></Center>;
 
   const streak = getState().streak;
 
@@ -46,7 +46,7 @@ export default function App() {
       <header className="topbar">
         <div className="brand" onClick={() => { setTab("home"); }}>
           <span className="brand-mark">B</span>
-          <span>ExamReady: Junior Waec CBT <small>JSS3 · 10 subjects · 10,000 Qs</small></span>
+          <span>ExamReady: Junior Waec CBT <small>JSS3 · {index.subjects.length} subjects · {index.subjects.reduce((n, x) => n + x.count, 0).toLocaleString("en")} Qs</small></span>
         </div>
         <div className="streak" title="Study streak">🔥 {streak}</div>
       </header>

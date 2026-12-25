@@ -1,0 +1,4744 @@
+# Repeated questions removed
+
+One question kept from each group of repeats (fewest wording problems, then lowest number).
+Removed 4709 questions in all.
+
+
+## Computer Studies: 1000 -> 911 (removed 89)
+
+- #42 (repeat of #162): Which of the following is a type of computer memory that does not lose data when power is off?
+- #88 (repeat of #251): The step in data processing where raw data is converted into useful information is called
+- #143 (repeat of #25): Which of the following describes a portable, light computer used on the go?
+- #178 (repeat of #45): Which of the following printers is usually the slowest and cheapest?
+- #185 (repeat of #8): Which of the following is NOT an output device?
+- #266 (repeat of #214): The number system used by a person when counting on their fingers is
+- #282 (repeat of #108): A group of two or more computers that are connected so they can share data is called
+- #288 (repeat of #189): The device that controls traffic on a home or office network and gives out the internet connection is a
+- #320 (repeat of #283): A network that connects devices within one building is best described as a
+- #356 (repeat of #298): A message that is sent to a large list of people without their permission is called
+- #360 (repeat of #322): Which of the following is a computer that lets many people use the internet at the same time through one connection?
+- #394 (repeat of #336): A file that is copied from a website onto your computer is called
+- #407 (repeat of #189): A device that connects two computers so they can share one internet connection is a
+- #429 (repeat of #97): A person who writes programs for computers is called a
+- #445 (repeat of #437): In a program, the step where data is changed into a new value is called
+- #449 (repeat of #433): The name that a programmer gives to a piece of data that the program uses is a
+- #459 (repeat of #432): A decision step in a program that chooses between two paths uses
+- #463 (repeat of #432): The part of a program that runs only when a condition is met is called
+- #468 (repeat of #440): The step where you check that a program runs on different inputs is called
+- #472 (repeat of #466): A program that repeats the same steps over and over is using
+- #490 (repeat of #462): Which of the following is a small, single step that a program carries out?
+- #492 (repeat of #461): The main reason to keep a program free of bugs is so that it
+- #497 (repeat of #466): A program that repeats a step until a value reaches a limit is using
+- #504 (repeat of #457): A program that shows a list of results on the screen is giving its
+- #511 (repeat of #491): A loop that keeps going until the user gives the right answer is using
+- #519 (repeat of #341): A harmful program that locks the computer and asks for money before it will open is called a
+- #522 (repeat of #316): A person who pretends to be someone else online to steal their identity is committing
+- #558 (repeat of #415): The safe habit of reading an email before you open its attachment is called
+- #581 (repeat of #557): A harmful program that hides inside a normal file and waits for you to open it is called a
+- #582 (repeat of #415): The safe habit of not opening an email from someone you do not know is called
+- #592 (repeat of #404): The safe habit of not giving your home address to a site you do not know is called
+- #596 (repeat of #415): The safe habit of reading the message before you open its attachment is called
+- #598 (repeat of #565): The main reason to use a different password for each important account is that
+- #599 (repeat of #573): A backup that is kept on a disk that is stored in a safe place away from the computer is called
+- #603 (repeat of #587): A person who checks the web address before typing your details is using good
+- #607 (repeat of #569): A website that looks exactly like a bank but has a strange address is called
+- #611 (repeat of #576): A person who uses your password without asking is breaking the rule of
+- #618 (repeat of #570): The main use of a password on a tablet is to
+- #626 (repeat of #591): A website that looks like a famous shop but has a strange address is a sign of a
+- #637 (repeat of #591): A website that sends you a link asking for your password that you did not ask for is a
+- #639 (repeat of #622): The main use of a lock on a tablet you carry to school is to
+- #641 (repeat of #47): The card that can play video games and display moving pictures is the
+- #646 (repeat of #606): The main use of a password on a shared school computer is to
+- #647 (repeat of #615): A backup that is kept on a small disk you carry in your bag is called
+- #650 (repeat of #622): The main purpose of a lock on a laptop you take to the library is to
+- #652 (repeat of #570): The main use of a password on a phone you carry every day is to
+- #668 (repeat of #534): A program that is free for anyone to download and use without paying is called
+- #670 (repeat of #535): The program that shows a short trial of a paid program for a set number of days is called
+- #672 (repeat of #660): The program that helps you keep a list of your money coming in and going out is a
+- #675 (repeat of #660): The program that helps you work out the total of a column of numbers in a table is a
+- #676 (repeat of #665): The program that lets you make a simple map and put pictures on it is called
+- #682 (repeat of #660): The program that helps you make a chart that shows a story with numbers is a
+- #684 (repeat of #664): The program that lets you search for a name inside a large list of people is a
+- #688 (repeat of #680): The program that a person uses to play a stored song on the computer is a
+- #692 (repeat of #686): A program that keeps a list of all the files and folders on your computer is the
+- #694 (repeat of #680): The program that helps you make a picture that moves when you press play is a
+- #696 (repeat of #666): The program that a person uses to send a photo to a friend over the internet is an
+- #698 (repeat of #690): The program that helps you check the spelling of a typed letter is a
+- #700 (repeat of #686): A program that lets you open many files at the same time and switch between them is the
+- #702 (repeat of #690): The program that helps you put a border around your typed letter is a
+- #704 (repeat of #680): The program that a person uses to record a song they are singing is a
+- #706 (repeat of #690): The program that helps you make the words in a letter bold is a
+- #708 (repeat of #686): A program that lets you close the computer and open it up again to your last work is the
+- #710 (repeat of #690): The program that helps you change the colour of the letters in a document is a
+- #714 (repeat of #690): The program that helps you count the pages in a typed letter is a
+- #716 (repeat of #686): A program that keeps the screen from going blank while you are away and then waking it when you return is the
+- #718 (repeat of #690): The program that helps you find a word inside a long typed letter is a
+- #720 (repeat of #680): The program that a person uses to listen to a stored story for a child is a
+- #722 (repeat of #690): The program that helps you make the first letter of each paragraph the same size is a
+- #724 (repeat of #690): A program that helps you undo a change you made by mistake in a document is a
+- #726 (repeat of #690): The program that helps you print a typed letter two copies at once is a
+- #730 (repeat of #690): The program that helps you change the space between the lines in a typed letter is a
+- #732 (repeat of #690): A program that helps you save a typed letter under a name so you can find it later is a
+- #734 (repeat of #690): The program that helps you put a photo next to a typed letter is a
+- #740 (repeat of #690): A program that helps you change a typed word into a different spelling by mistake and fix it is a
+- #742 (repeat of #690): The program that helps you put your name under a typed letter is a
+- #748 (repeat of #690): A program that helps you open a saved letter and read it again later is a
+- #750 (repeat of #690): The program that helps you put a date under a typed letter is a
+- #756 (repeat of #690): A program that helps you find and replace a word that you typed wrong many times is a
+- #762 (repeat of #690): The program that helps you make a typed letter the same length on every page is a
+- #764 (repeat of #690): A program that helps you make a typed letter look the same when you open it again later is a
+- #766 (repeat of #690): The program that helps you put a small picture in the corner of a typed letter is a
+- #770 (repeat of #690): The program that helps you make the title of a typed letter bigger than the rest is a
+- #772 (repeat of #690): A program that helps you keep a typed letter safe by saving it under a name is a
+- #774 (repeat of #690): The program that helps you put a line under the title of a typed letter is a
+- #782 (repeat of #690): The program that helps you put your address under a typed letter is a
+- #798 (repeat of #690): The program that helps you put a date and a name under a typed letter to finish it is a
+- #806 (repeat of #690): The program that helps you put a small line under the title of a typed letter is a
+- #948 (repeat of #644): The tool used to measure right angles (90 degrees) on wood or metal before cutting is a
+
+## Cultural & Creative Arts: 1000 -> 955 (removed 45)
+
+- #2 (repeat of #101): A high or low sound quality is known as pitch.
+- #7 (repeat of #929): Forte is an Italian word meaning to play the music loudly.
+- #16 (repeat of #985): Soprano is the highest voice type.
+- #34 (repeat of #115): A whole note is held for four beats in 4/4 time.
+- #47 (repeat of #50): The beat is the steady pulse that you can clap along to.
+- #76 (repeat of #24): The gong is often used in Nigerian ceremonies.
+- #80 (repeat of #43): The Fuà style of Nigerian music took influence from dancehall and hip-hop.
+- #93 (repeat of #953): The clarinet is a woodwind instrument.
+- #94 (repeat of #909): The trombone is a brass instrument.
+- #95 (repeat of #909): The French horn is a brass instrument.
+- #194 (repeat of #15): A measure that holds four quarter notes is written in which signature
+- #262 (repeat of #210): Which element of dance is about the force of movement?
+- #304 (repeat of #240): Which of the following is not an element of dance?
+- #326 (repeat of #101): What term refers to the highness or lowness of a sound?
+- #416 (repeat of #907): Yellow mixed with blue creates this secondary colour
+- #418 (repeat of #417): Blue mixed with red creates this secondary colour
+- #419 (repeat of #576): Adding white to a colour creates this
+- #420 (repeat of #577): Adding black to a colour creates this
+- #425 (repeat of #424): Blue and orange are this type of colour scheme
+- #426 (repeat of #424): Yellow and purple are this type of colour scheme
+- #429 (repeat of #428): A drawing tool used for smudging and blending
+- #434 (repeat of #433): Liquid pigment used for writing and drawing
+- #440 (repeat of #439): Beads made from animal shells and bones
+- #441 (repeat of #439): Beads arranged in geometric patterns
+- #442 (repeat of #439): Beads used in masquerade regalia
+- #451 (repeat of #449): Woven container made from straw or grass
+- #452 (repeat of #449): Basket with geometric woven pattern
+- #453 (repeat of #449): Basket used for carrying markets
+- #454 (repeat of #450): Basketry made from raffia palm strands
+- #456 (repeat of #455): Sculpture carved from ivory
+- #458 (repeat of #457): Relief sculpture attached to a flat surface
+- #463 (repeat of #460): Three-dimensional art form expressing ideas
+- #464 (repeat of #459): Bronze sculpture from ancient Benin
+- #465 (repeat of #461): Uli wall drawing by Nigerian artists
+- #470 (repeat of #467): Shading creates illusion of form and volume
+- #482 (repeat of #479): Beadwork uses seed and glass beads
+- #483 (repeat of #480): Masquerade masks represent cultural spirits
+- #484 (repeat of #481): Pottery forms functional and decorative vessels
+- #801 (repeat of #1): What is the element of music that refers to the pattern of strong and weak beats?
+- #809 (repeat of #346): Which instrument makes sound when its strings are plucked?
+- #820 (repeat of #3): The degree of loudness or softness in music
+- #827 (repeat of #981): A note that lasts for four beats in 4/4 time
+- #906 (repeat of #352): The Bata dance accompanied by talking drums is associated with which people?
+- #911 (repeat of #140): Which of these colours is a primary colour?
+- #945 (repeat of #1): The regular recurrent pulse felt in music is called what?
+
+## English Language: 1000 -> 273 (removed 727)
+
+- #3 (repeat of #838): Which of the following is correct: plural of 'child'?
+- #7 (repeat of #916): Which of the following is correct: plural of 'mouse'?
+- #33 (repeat of #2): Which of the following is correct: type of 'is'?
+- #40 (repeat of #1): Complete: article before 'honest'
+- #41 (repeat of #2): Complete: type of 'run' in 'I ran fast'
+- #42 (repeat of #838): Complete: plural of 'child'
+- #43 (repeat of #4): Complete: past tense of 'go'
+- #44 (repeat of #5): Complete: singular of 'men'
+- #45 (repeat of #6): Complete: correct sentence
+- #46 (repeat of #916): Complete: plural of 'mouse'
+- #47 (repeat of #8): Complete: pronoun replacing 'the boy'
+- #48 (repeat of #9): Complete: comparative of 'good'
+- #49 (repeat of #10): Complete: superlative of 'tall'
+- #50 (repeat of #11): Complete: comparative of 'big'
+- #51 (repeat of #12): Complete: superlative of 'beautiful'
+- #52 (repeat of #13): Complete: preposition in 'behind the house'
+- #53 (repeat of #14): Complete: correct use of apostrophe
+- #54 (repeat of #15): Complete: adverb describing 'slowly'
+- #55 (repeat of #16): Complete: conjunction joining 'bread and butter'
+- #56 (repeat of #17): Complete: type of 'quickly'
+- #57 (repeat of #18): Complete: type of 'happy'
+- #58 (repeat of #19): Complete: type of 'dog'
+- #59 (repeat of #20): Complete: plural of 'box'
+- #60 (repeat of #21): Complete: correct spelling
+- #61 (repeat of #22): Complete: past tense of 'eat'
+- #62 (repeat of #23): Complete: past tense of 'write'
+- #63 (repeat of #24): Complete: past tense of 'speak'
+- #64 (repeat of #25): Complete: past tense of 'drive'
+- #65 (repeat of #26): Complete: past tense of 'fly'
+- #66 (repeat of #27): Complete: past tense of 'swim'
+- #67 (repeat of #28): Complete: past tense of 'sleep'
+- #68 (repeat of #29): Complete: subject of 'The cat sleeps on the mat'
+- #69 (repeat of #30): Complete: object of 'She bought a book'
+- #70 (repeat of #31): Complete: correct punctuation
+- #71 (repeat of #32): Complete: type of 'they'
+- #72 (repeat of #2): Complete: type of 'is'
+- #73 (repeat of #34): Complete: plural of 'knife'
+- #74 (repeat of #35): Complete: comparative of 'bad'
+- #75 (repeat of #36): Complete: superlative of 'bad'
+- #76 (repeat of #37): Complete: comparative of 'little'
+- #77 (repeat of #38): Complete: relative pronoun for a person
+- #78 (repeat of #39): Complete: correct form: 'one of the ___ boys'
+- #79 (repeat of #1): Choose the right answer for: article before 'honest'
+- #80 (repeat of #2): Choose the right answer for: type of 'run' in 'I ran fast'
+- #81 (repeat of #838): Choose the right answer for: plural of 'child'
+- #82 (repeat of #4): Choose the right answer for: past tense of 'go'
+- #83 (repeat of #5): Choose the right answer for: singular of 'men'
+- #84 (repeat of #6): Choose the right answer for: correct sentence
+- #85 (repeat of #916): Choose the right answer for: plural of 'mouse'
+- #86 (repeat of #8): Choose the right answer for: pronoun replacing 'the boy'
+- #87 (repeat of #9): Choose the right answer for: comparative of 'good'
+- #88 (repeat of #10): Choose the right answer for: superlative of 'tall'
+- #89 (repeat of #11): Choose the right answer for: comparative of 'big'
+- #90 (repeat of #12): Choose the right answer for: superlative of 'beautiful'
+- #91 (repeat of #13): Choose the right answer for: preposition in 'behind the house'
+- #92 (repeat of #14): Choose the right answer for: correct use of apostrophe
+- #93 (repeat of #15): Choose the right answer for: adverb describing 'slowly'
+- #94 (repeat of #16): Choose the right answer for: conjunction joining 'bread and butter'
+- #95 (repeat of #17): Choose the right answer for: type of 'quickly'
+- #96 (repeat of #18): Choose the right answer for: type of 'happy'
+- #97 (repeat of #19): Choose the right answer for: type of 'dog'
+- #98 (repeat of #20): Choose the right answer for: plural of 'box'
+- #99 (repeat of #21): Choose the right answer for: correct spelling
+- #100 (repeat of #22): Choose the right answer for: past tense of 'eat'
+- #101 (repeat of #23): Choose the right answer for: past tense of 'write'
+- #102 (repeat of #24): Choose the right answer for: past tense of 'speak'
+- #103 (repeat of #25): Choose the right answer for: past tense of 'drive'
+- #104 (repeat of #26): Choose the right answer for: past tense of 'fly'
+- #105 (repeat of #27): Choose the right answer for: past tense of 'swim'
+- #106 (repeat of #28): Choose the right answer for: past tense of 'sleep'
+- #107 (repeat of #29): Choose the right answer for: subject of 'The cat sleeps on the mat'
+- #108 (repeat of #30): Choose the right answer for: object of 'She bought a book'
+- #109 (repeat of #31): Choose the right answer for: correct punctuation
+- #110 (repeat of #32): Choose the right answer for: type of 'they'
+- #111 (repeat of #2): Choose the right answer for: type of 'is'
+- #112 (repeat of #34): Choose the right answer for: plural of 'knife'
+- #113 (repeat of #35): Choose the right answer for: comparative of 'bad'
+- #114 (repeat of #36): Choose the right answer for: superlative of 'bad'
+- #115 (repeat of #37): Choose the right answer for: comparative of 'little'
+- #116 (repeat of #38): Choose the right answer for: relative pronoun for a person
+- #117 (repeat of #39): Choose the right answer for: correct form: 'one of the ___ boys'
+- #118 (repeat of #1): What is the correct option for article before 'honest'?
+- #119 (repeat of #2): What is the correct option for type of 'run' in 'I ran fast'?
+- #120 (repeat of #838): What is the correct option for plural of 'child'?
+- #121 (repeat of #4): What is the correct option for past tense of 'go'?
+- #122 (repeat of #5): What is the correct option for singular of 'men'?
+- #123 (repeat of #6): What is the correct option for correct sentence?
+- #124 (repeat of #916): What is the correct option for plural of 'mouse'?
+- #125 (repeat of #8): What is the correct option for pronoun replacing 'the boy'?
+- #126 (repeat of #9): What is the correct option for comparative of 'good'?
+- #127 (repeat of #10): What is the correct option for superlative of 'tall'?
+- #128 (repeat of #11): What is the correct option for comparative of 'big'?
+- #129 (repeat of #12): What is the correct option for superlative of 'beautiful'?
+- #130 (repeat of #13): What is the correct option for preposition in 'behind the house'?
+- #131 (repeat of #14): What is the correct option for correct use of apostrophe?
+- #132 (repeat of #15): What is the correct option for adverb describing 'slowly'?
+- #133 (repeat of #16): What is the correct option for conjunction joining 'bread and butter'?
+- #134 (repeat of #17): What is the correct option for type of 'quickly'?
+- #135 (repeat of #18): What is the correct option for type of 'happy'?
+- #136 (repeat of #19): What is the correct option for type of 'dog'?
+- #137 (repeat of #20): What is the correct option for plural of 'box'?
+- #138 (repeat of #21): What is the correct option for correct spelling?
+- #139 (repeat of #22): What is the correct option for past tense of 'eat'?
+- #140 (repeat of #23): What is the correct option for past tense of 'write'?
+- #141 (repeat of #24): What is the correct option for past tense of 'speak'?
+- #142 (repeat of #25): What is the correct option for past tense of 'drive'?
+- #143 (repeat of #26): What is the correct option for past tense of 'fly'?
+- #144 (repeat of #27): What is the correct option for past tense of 'swim'?
+- #145 (repeat of #28): What is the correct option for past tense of 'sleep'?
+- #146 (repeat of #29): What is the correct option for subject of 'The cat sleeps on the mat'?
+- #147 (repeat of #30): What is the correct option for object of 'She bought a book'?
+- #148 (repeat of #31): What is the correct option for correct punctuation?
+- #149 (repeat of #32): What is the correct option for type of 'they'?
+- #150 (repeat of #2): What is the correct option for type of 'is'?
+- #151 (repeat of #34): What is the correct option for plural of 'knife'?
+- #152 (repeat of #35): What is the correct option for comparative of 'bad'?
+- #153 (repeat of #36): What is the correct option for superlative of 'bad'?
+- #154 (repeat of #37): What is the correct option for comparative of 'little'?
+- #155 (repeat of #38): What is the correct option for relative pronoun for a person?
+- #156 (repeat of #39): What is the correct option for correct form: 'one of the ___ boys'?
+- #157 (repeat of #1): Identify the correct choice: article before 'honest'
+- #158 (repeat of #2): Identify the correct choice: type of 'run' in 'I ran fast'
+- #159 (repeat of #838): Identify the correct choice: plural of 'child'
+- #160 (repeat of #4): Identify the correct choice: past tense of 'go'
+- #161 (repeat of #5): Identify the correct choice: singular of 'men'
+- #162 (repeat of #6): Identify the correct choice: correct sentence
+- #163 (repeat of #916): Identify the correct choice: plural of 'mouse'
+- #164 (repeat of #8): Identify the correct choice: pronoun replacing 'the boy'
+- #165 (repeat of #9): Identify the correct choice: comparative of 'good'
+- #166 (repeat of #10): Identify the correct choice: superlative of 'tall'
+- #167 (repeat of #11): Identify the correct choice: comparative of 'big'
+- #168 (repeat of #12): Identify the correct choice: superlative of 'beautiful'
+- #169 (repeat of #13): Identify the correct choice: preposition in 'behind the house'
+- #170 (repeat of #14): Identify the correct choice: correct use of apostrophe
+- #171 (repeat of #15): Identify the correct choice: adverb describing 'slowly'
+- #172 (repeat of #16): Identify the correct choice: conjunction joining 'bread and butter'
+- #173 (repeat of #17): Identify the correct choice: type of 'quickly'
+- #174 (repeat of #18): Identify the correct choice: type of 'happy'
+- #175 (repeat of #19): Identify the correct choice: type of 'dog'
+- #176 (repeat of #20): Identify the correct choice: plural of 'box'
+- #177 (repeat of #21): Identify the correct choice: correct spelling
+- #178 (repeat of #22): Identify the correct choice: past tense of 'eat'
+- #179 (repeat of #23): Identify the correct choice: past tense of 'write'
+- #180 (repeat of #24): Identify the correct choice: past tense of 'speak'
+- #181 (repeat of #25): Identify the correct choice: past tense of 'drive'
+- #182 (repeat of #26): Identify the correct choice: past tense of 'fly'
+- #183 (repeat of #27): Identify the correct choice: past tense of 'swim'
+- #184 (repeat of #28): Identify the correct choice: past tense of 'sleep'
+- #185 (repeat of #29): Identify the correct choice: subject of 'The cat sleeps on the mat'
+- #186 (repeat of #30): Identify the correct choice: object of 'She bought a book'
+- #187 (repeat of #31): Identify the correct choice: correct punctuation
+- #188 (repeat of #32): Identify the correct choice: type of 'they'
+- #189 (repeat of #2): Identify the correct choice: type of 'is'
+- #190 (repeat of #34): Identify the correct choice: plural of 'knife'
+- #191 (repeat of #35): Identify the correct choice: comparative of 'bad'
+- #192 (repeat of #36): Identify the correct choice: superlative of 'bad'
+- #193 (repeat of #37): Identify the correct choice: comparative of 'little'
+- #194 (repeat of #38): Identify the correct choice: relative pronoun for a person
+- #195 (repeat of #39): Identify the correct choice: correct form: 'one of the ___ boys'
+- #196 (repeat of #1): Pick the right one for: article before 'honest'
+- #197 (repeat of #2): Pick the right one for: type of 'run' in 'I ran fast'
+- #198 (repeat of #838): Pick the right one for: plural of 'child'
+- #199 (repeat of #4): Pick the right one for: past tense of 'go'
+- #200 (repeat of #5): Pick the right one for: singular of 'men'
+- #201 (repeat of #6): Pick the right one for: correct sentence
+- #202 (repeat of #916): Pick the right one for: plural of 'mouse'
+- #203 (repeat of #8): Pick the right one for: pronoun replacing 'the boy'
+- #204 (repeat of #9): Pick the right one for: comparative of 'good'
+- #205 (repeat of #10): Pick the right one for: superlative of 'tall'
+- #206 (repeat of #11): Pick the right one for: comparative of 'big'
+- #207 (repeat of #12): Pick the right one for: superlative of 'beautiful'
+- #208 (repeat of #13): Pick the right one for: preposition in 'behind the house'
+- #209 (repeat of #14): Pick the right one for: correct use of apostrophe
+- #210 (repeat of #15): Pick the right one for: adverb describing 'slowly'
+- #211 (repeat of #16): Pick the right one for: conjunction joining 'bread and butter'
+- #212 (repeat of #17): Pick the right one for: type of 'quickly'
+- #213 (repeat of #18): Pick the right one for: type of 'happy'
+- #214 (repeat of #19): Pick the right one for: type of 'dog'
+- #215 (repeat of #20): Pick the right one for: plural of 'box'
+- #216 (repeat of #21): Pick the right one for: correct spelling
+- #217 (repeat of #22): Pick the right one for: past tense of 'eat'
+- #218 (repeat of #23): Pick the right one for: past tense of 'write'
+- #219 (repeat of #24): Pick the right one for: past tense of 'speak'
+- #220 (repeat of #25): Pick the right one for: past tense of 'drive'
+- #221 (repeat of #26): Pick the right one for: past tense of 'fly'
+- #222 (repeat of #27): Pick the right one for: past tense of 'swim'
+- #223 (repeat of #28): Pick the right one for: past tense of 'sleep'
+- #224 (repeat of #29): Pick the right one for: subject of 'The cat sleeps on the mat'
+- #225 (repeat of #30): Pick the right one for: object of 'She bought a book'
+- #226 (repeat of #31): Pick the right one for: correct punctuation
+- #227 (repeat of #32): Pick the right one for: type of 'they'
+- #228 (repeat of #2): Pick the right one for: type of 'is'
+- #229 (repeat of #34): Pick the right one for: plural of 'knife'
+- #230 (repeat of #35): Pick the right one for: comparative of 'bad'
+- #231 (repeat of #36): Pick the right one for: superlative of 'bad'
+- #232 (repeat of #37): Pick the right one for: comparative of 'little'
+- #233 (repeat of #38): Pick the right one for: relative pronoun for a person
+- #234 (repeat of #39): Pick the right one for: correct form: 'one of the ___ boys'
+- #235 (repeat of #1): Select the answer that matches article before 'honest'
+- #236 (repeat of #2): Select the answer that matches type of 'run' in 'I ran fast'
+- #237 (repeat of #838): Select the answer that matches plural of 'child'
+- #238 (repeat of #4): Select the answer that matches past tense of 'go'
+- #239 (repeat of #5): Select the answer that matches singular of 'men'
+- #240 (repeat of #6): Select the answer that matches correct sentence
+- #241 (repeat of #916): Select the answer that matches plural of 'mouse'
+- #242 (repeat of #8): Select the answer that matches pronoun replacing 'the boy'
+- #243 (repeat of #9): Select the answer that matches comparative of 'good'
+- #244 (repeat of #10): Select the answer that matches superlative of 'tall'
+- #245 (repeat of #11): Select the answer that matches comparative of 'big'
+- #246 (repeat of #12): Select the answer that matches superlative of 'beautiful'
+- #247 (repeat of #13): Select the answer that matches preposition in 'behind the house'
+- #248 (repeat of #14): Select the answer that matches correct use of apostrophe
+- #249 (repeat of #15): Select the answer that matches adverb describing 'slowly'
+- #250 (repeat of #16): Select the answer that matches conjunction joining 'bread and butter'
+- #291 (repeat of #251): meaning of 'abundant' — pick the correct one.
+- #292 (repeat of #252): meaning of 'diligent' — pick the correct one.
+- #293 (repeat of #253): meaning of 'generous' — pick the correct one.
+- #294 (repeat of #254): meaning of 'honest' — pick the correct one.
+- #295 (repeat of #255): meaning of 'modest' — pick the correct one.
+- #296 (repeat of #256): meaning of 'patient' — pick the correct one.
+- #297 (repeat of #257): meaning of 'reluctant' — pick the correct one.
+- #298 (repeat of #258): meaning of 'shrewd' — pick the correct one.
+- #299 (repeat of #259): meaning of 'tidy' — pick the correct one.
+- #300 (repeat of #260): meaning of 'valuable' — pick the correct one.
+- #301 (repeat of #261): antonym of 'ancient' — pick the correct one.
+- #302 (repeat of #262): antonym of 'brave' — pick the correct one.
+- #303 (repeat of #263): antonym of 'clean' — pick the correct one.
+- #304 (repeat of #264): antonym of 'cheap' — pick the correct one.
+- #305 (repeat of #265): antonym of 'failure' — pick the correct one.
+- #306 (repeat of #266): antonym of 'generous' — pick the correct one.
+- #307 (repeat of #267): antonym of 'happy' — pick the correct one.
+- #308 (repeat of #268): antonym of 'narrow' — pick the correct one.
+- #309 (repeat of #269): antonym of 'polite' — pick the correct one.
+- #310 (repeat of #270): antonym of 'quiet' — pick the correct one.
+- #311 (repeat of #271): antonym of 'slow' — pick the correct one.
+- #312 (repeat of #272): synonym of 'big' — pick the correct one.
+- #313 (repeat of #273): synonym of 'bright' — pick the correct one.
+- #314 (repeat of #274): synonym of 'brave' — pick the correct one.
+- #315 (repeat of #275): synonym of 'calm' — pick the correct one.
+- #316 (repeat of #276): synonym of 'courageous' — pick the correct one.
+- #317 (repeat of #277): synonym of 'delicious' — pick the correct one.
+- #318 (repeat of #278): synonym of 'enormous' — pick the correct one.
+- #319 (repeat of #279): synonym of 'famous' — pick the correct one.
+- #320 (repeat of #280): synonym of 'happy' — pick the correct one.
+- #321 (repeat of #281): synonym of 'kind' — pick the correct one.
+- #322 (repeat of #282): synonym of 'loud' — pick the correct one.
+- #323 (repeat of #283): synonym of 'proud' — pick the correct one.
+- #324 (repeat of #284): synonym of 'quick' — pick the correct one.
+- #325 (repeat of #285): synonym of 'strong' — pick the correct one.
+- #326 (repeat of #286): word for 'one who writes' — pick the correct one.
+- #327 (repeat of #287): word for 'one who paints' — pick the correct one.
+- #328 (repeat of #288): word for 'one who teaches' — pick the correct one.
+- #329 (repeat of #289): word for 'one who flies a plane' — pick the correct one.
+- #330 (repeat of #290): word for 'one who drives a car' — pick the correct one.
+- #331 (repeat of #251): Choose the right answer: meaning of 'abundant'
+- #332 (repeat of #252): Choose the right answer: meaning of 'diligent'
+- #333 (repeat of #253): Choose the right answer: meaning of 'generous'
+- #334 (repeat of #254): Choose the right answer: meaning of 'honest'
+- #335 (repeat of #255): Choose the right answer: meaning of 'modest'
+- #336 (repeat of #256): Choose the right answer: meaning of 'patient'
+- #337 (repeat of #257): Choose the right answer: meaning of 'reluctant'
+- #338 (repeat of #258): Choose the right answer: meaning of 'shrewd'
+- #339 (repeat of #259): Choose the right answer: meaning of 'tidy'
+- #340 (repeat of #260): Choose the right answer: meaning of 'valuable'
+- #341 (repeat of #261): Choose the right answer: antonym of 'ancient'
+- #342 (repeat of #262): Choose the right answer: antonym of 'brave'
+- #343 (repeat of #263): Choose the right answer: antonym of 'clean'
+- #344 (repeat of #264): Choose the right answer: antonym of 'cheap'
+- #345 (repeat of #265): Choose the right answer: antonym of 'failure'
+- #346 (repeat of #266): Choose the right answer: antonym of 'generous'
+- #347 (repeat of #267): Choose the right answer: antonym of 'happy'
+- #348 (repeat of #268): Choose the right answer: antonym of 'narrow'
+- #349 (repeat of #269): Choose the right answer: antonym of 'polite'
+- #350 (repeat of #270): Choose the right answer: antonym of 'quiet'
+- #351 (repeat of #271): Choose the right answer: antonym of 'slow'
+- #352 (repeat of #272): Choose the right answer: synonym of 'big'
+- #353 (repeat of #273): Choose the right answer: synonym of 'bright'
+- #354 (repeat of #274): Choose the right answer: synonym of 'brave'
+- #355 (repeat of #275): Choose the right answer: synonym of 'calm'
+- #356 (repeat of #276): Choose the right answer: synonym of 'courageous'
+- #357 (repeat of #277): Choose the right answer: synonym of 'delicious'
+- #358 (repeat of #278): Choose the right answer: synonym of 'enormous'
+- #359 (repeat of #279): Choose the right answer: synonym of 'famous'
+- #360 (repeat of #280): Choose the right answer: synonym of 'happy'
+- #361 (repeat of #281): Choose the right answer: synonym of 'kind'
+- #362 (repeat of #282): Choose the right answer: synonym of 'loud'
+- #363 (repeat of #283): Choose the right answer: synonym of 'proud'
+- #364 (repeat of #284): Choose the right answer: synonym of 'quick'
+- #365 (repeat of #285): Choose the right answer: synonym of 'strong'
+- #366 (repeat of #286): Choose the right answer: word for 'one who writes'
+- #367 (repeat of #287): Choose the right answer: word for 'one who paints'
+- #368 (repeat of #288): Choose the right answer: word for 'one who teaches'
+- #369 (repeat of #289): Choose the right answer: word for 'one who flies a plane'
+- #370 (repeat of #290): Choose the right answer: word for 'one who drives a car'
+- #371 (repeat of #251): What is meaning of 'abundant'?
+- #372 (repeat of #252): What is meaning of 'diligent'?
+- #373 (repeat of #253): What is meaning of 'generous'?
+- #374 (repeat of #254): What is meaning of 'honest'?
+- #375 (repeat of #255): What is meaning of 'modest'?
+- #376 (repeat of #256): What is meaning of 'patient'?
+- #377 (repeat of #257): What is meaning of 'reluctant'?
+- #378 (repeat of #258): What is meaning of 'shrewd'?
+- #379 (repeat of #259): What is meaning of 'tidy'?
+- #380 (repeat of #260): What is meaning of 'valuable'?
+- #381 (repeat of #261): What is antonym of 'ancient'?
+- #382 (repeat of #262): What is antonym of 'brave'?
+- #383 (repeat of #263): What is antonym of 'clean'?
+- #384 (repeat of #264): What is antonym of 'cheap'?
+- #385 (repeat of #265): What is antonym of 'failure'?
+- #386 (repeat of #266): What is antonym of 'generous'?
+- #387 (repeat of #267): What is antonym of 'happy'?
+- #388 (repeat of #268): What is antonym of 'narrow'?
+- #389 (repeat of #269): What is antonym of 'polite'?
+- #390 (repeat of #270): What is antonym of 'quiet'?
+- #391 (repeat of #271): What is antonym of 'slow'?
+- #392 (repeat of #272): What is synonym of 'big'?
+- #393 (repeat of #273): What is synonym of 'bright'?
+- #394 (repeat of #274): What is synonym of 'brave'?
+- #395 (repeat of #275): What is synonym of 'calm'?
+- #396 (repeat of #276): What is synonym of 'courageous'?
+- #397 (repeat of #277): What is synonym of 'delicious'?
+- #398 (repeat of #278): What is synonym of 'enormous'?
+- #399 (repeat of #279): What is synonym of 'famous'?
+- #400 (repeat of #280): What is synonym of 'happy'?
+- #401 (repeat of #281): What is synonym of 'kind'?
+- #402 (repeat of #282): What is synonym of 'loud'?
+- #403 (repeat of #283): What is synonym of 'proud'?
+- #404 (repeat of #284): What is synonym of 'quick'?
+- #405 (repeat of #285): What is synonym of 'strong'?
+- #406 (repeat of #286): What is word for 'one who writes'?
+- #407 (repeat of #287): What is word for 'one who paints'?
+- #408 (repeat of #288): What is word for 'one who teaches'?
+- #409 (repeat of #289): What is word for 'one who flies a plane'?
+- #410 (repeat of #290): What is word for 'one who drives a car'?
+- #411 (repeat of #251): Identify the correct choice for meaning of 'abundant'
+- #412 (repeat of #252): Identify the correct choice for meaning of 'diligent'
+- #413 (repeat of #253): Identify the correct choice for meaning of 'generous'
+- #414 (repeat of #254): Identify the correct choice for meaning of 'honest'
+- #415 (repeat of #255): Identify the correct choice for meaning of 'modest'
+- #416 (repeat of #256): Identify the correct choice for meaning of 'patient'
+- #417 (repeat of #257): Identify the correct choice for meaning of 'reluctant'
+- #418 (repeat of #258): Identify the correct choice for meaning of 'shrewd'
+- #419 (repeat of #259): Identify the correct choice for meaning of 'tidy'
+- #420 (repeat of #260): Identify the correct choice for meaning of 'valuable'
+- #421 (repeat of #261): Identify the correct choice for antonym of 'ancient'
+- #422 (repeat of #262): Identify the correct choice for antonym of 'brave'
+- #423 (repeat of #263): Identify the correct choice for antonym of 'clean'
+- #424 (repeat of #264): Identify the correct choice for antonym of 'cheap'
+- #425 (repeat of #265): Identify the correct choice for antonym of 'failure'
+- #426 (repeat of #266): Identify the correct choice for antonym of 'generous'
+- #427 (repeat of #267): Identify the correct choice for antonym of 'happy'
+- #428 (repeat of #268): Identify the correct choice for antonym of 'narrow'
+- #429 (repeat of #269): Identify the correct choice for antonym of 'polite'
+- #430 (repeat of #270): Identify the correct choice for antonym of 'quiet'
+- #431 (repeat of #271): Identify the correct choice for antonym of 'slow'
+- #432 (repeat of #272): Identify the correct choice for synonym of 'big'
+- #442 (repeat of #282): Identify the correct choice for synonym of 'loud'
+- #443 (repeat of #283): Identify the correct choice for synonym of 'proud'
+- #444 (repeat of #284): Identify the correct choice for synonym of 'quick'
+- #445 (repeat of #285): Identify the correct choice for synonym of 'strong'
+- #446 (repeat of #286): Identify the correct choice for word for 'one who writes'
+- #447 (repeat of #287): Identify the correct choice for word for 'one who paints'
+- #448 (repeat of #288): Identify the correct choice for word for 'one who teaches'
+- #449 (repeat of #289): Identify the correct choice for word for 'one who flies a plane'
+- #450 (repeat of #290): Identify the correct choice for word for 'one who drives a car'
+- #451 (repeat of #251): Select the option that answers meaning of 'abundant'
+- #452 (repeat of #252): Select the option that answers meaning of 'diligent'
+- #453 (repeat of #253): Select the option that answers meaning of 'generous'
+- #454 (repeat of #254): Select the option that answers meaning of 'honest'
+- #455 (repeat of #255): Select the option that answers meaning of 'modest'
+- #456 (repeat of #256): Select the option that answers meaning of 'patient'
+- #457 (repeat of #257): Select the option that answers meaning of 'reluctant'
+- #458 (repeat of #258): Select the option that answers meaning of 'shrewd'
+- #459 (repeat of #259): Select the option that answers meaning of 'tidy'
+- #460 (repeat of #260): Select the option that answers meaning of 'valuable'
+- #461 (repeat of #261): Select the option that answers antonym of 'ancient'
+- #462 (repeat of #262): Select the option that answers antonym of 'brave'
+- #463 (repeat of #263): Select the option that answers antonym of 'clean'
+- #464 (repeat of #264): Select the option that answers antonym of 'cheap'
+- #465 (repeat of #265): Select the option that answers antonym of 'failure'
+- #466 (repeat of #266): Select the option that answers antonym of 'generous'
+- #467 (repeat of #267): Select the option that answers antonym of 'happy'
+- #468 (repeat of #268): Select the option that answers antonym of 'narrow'
+- #469 (repeat of #269): Select the option that answers antonym of 'polite'
+- #470 (repeat of #270): Select the option that answers antonym of 'quiet'
+- #471 (repeat of #271): Select the option that answers antonym of 'slow'
+- #472 (repeat of #272): Select the option that answers synonym of 'big'
+- #482 (repeat of #282): Select the option that answers synonym of 'loud'
+- #483 (repeat of #283): Select the option that answers synonym of 'proud'
+- #484 (repeat of #284): Select the option that answers synonym of 'quick'
+- #485 (repeat of #285): Select the option that answers synonym of 'strong'
+- #486 (repeat of #286): Select the option that answers word for 'one who writes'
+- #487 (repeat of #287): Select the option that answers word for 'one who paints'
+- #488 (repeat of #288): Select the option that answers word for 'one who teaches'
+- #489 (repeat of #289): Select the option that answers word for 'one who flies a plane'
+- #490 (repeat of #290): Select the option that answers word for 'one who drives a car'
+- #491 (repeat of #251): Which one is meaning of 'abundant'?
+- #492 (repeat of #252): Which one is meaning of 'diligent'?
+- #493 (repeat of #253): Which one is meaning of 'generous'?
+- #494 (repeat of #254): Which one is meaning of 'honest'?
+- #495 (repeat of #255): Which one is meaning of 'modest'?
+- #496 (repeat of #256): Which one is meaning of 'patient'?
+- #497 (repeat of #257): Which one is meaning of 'reluctant'?
+- #498 (repeat of #258): Which one is meaning of 'shrewd'?
+- #499 (repeat of #259): Which one is meaning of 'tidy'?
+- #500 (repeat of #260): Which one is meaning of 'valuable'?
+- #540 (repeat of #501): the saying 'actions speak louder than words' — what does it mean?
+- #541 (repeat of #502): the saying 'a friend in need is a friend indeed' — what does it mean?
+- #542 (repeat of #503): the saying 'don't count your chickens before they hatch' — what does it mean?
+- #543 (repeat of #504): the saying 'every cloud has a silver lining' — what does it mean?
+- #544 (repeat of #505): the saying 'birds of a feather flock together' — what does it mean?
+- #545 (repeat of #506): the saying 'the early bird catches the worm' — what does it mean?
+- #546 (repeat of #507): the saying 'a watched pot never boils' — what does it mean?
+- #547 (repeat of #508): the saying 'all that glitters is not gold' — what does it mean?
+- #548 (repeat of #509): the saying 'don't put all your eggs in one basket' — what does it mean?
+- #549 (repeat of #510): the saying 'practice makes perfect' — what does it mean?
+- #550 (repeat of #511): the saying 'a stitch in time saves nine' — what does it mean?
+- #551 (repeat of #512): the saying 'knowledge is power' — what does it mean?
+- #552 (repeat of #513): the saying 'rome wasn't built in a day' — what does it mean?
+- #553 (repeat of #514): the saying 'the end justifies the means' — what does it mean?
+- #554 (repeat of #515): the saying 'time is money' — what does it mean?
+- #555 (repeat of #516): the saying 'unity is strength' — what does it mean?
+- #556 (repeat of #517): the saying 'the more the merrier' — what does it mean?
+- #557 (repeat of #518): the saying 'what goes up must come down' — what does it mean?
+- #558 (repeat of #519): the saying 'a rolling stone gathers no moss' — what does it mean?
+- #559 (repeat of #520): the saying 'the last shall be first' — what does it mean?
+- #560 (repeat of #521): the greeting at morning — what does it mean?
+- #561 (repeat of #522): the greeting at noon — what does it mean?
+- #562 (repeat of #523): the greeting at evening — what does it mean?
+- #563 (repeat of #524): the farewell at night — what does it mean?
+- #564 (repeat of #525): the phrase when sneezing — what does it mean?
+- #565 (repeat of #526): the apology phrase — what does it mean?
+- #566 (repeat of #527): the reply to thanks — what does it mean?
+- #567 (repeat of #528): the polite request phrase — what does it mean?
+- #568 (repeat of #529): the phrase to ask permission — what does it mean?
+- #569 (repeat of #530): the expression of surprise — what does it mean?
+- #570 (repeat of #531): the expression of agreement — what does it mean?
+- #571 (repeat of #532): the expression of refusal — what does it mean?
+- #572 (repeat of #533): the expression of invitation — what does it mean?
+- #573 (repeat of #534): the phrase for condolences — what does it mean?
+- #574 (repeat of #535): the phrase for a birthday — what does it mean?
+- #575 (repeat of #536): the phrase for a sick friend — what does it mean?
+- #576 (repeat of #537): the phrase after a win — what does it mean?
+- #577 (repeat of #538): the phrase before a journey — what does it mean?
+- #578 (repeat of #539): the phrase on arrival — what does it mean?
+- #579 (repeat of #501): Choose the right meaning of the saying 'actions speak louder than words'
+- #599 (repeat of #521): Choose the right meaning of the greeting at morning
+- #600 (repeat of #522): Choose the right meaning of the greeting at noon
+- #601 (repeat of #523): Choose the right meaning of the greeting at evening
+- #602 (repeat of #524): Choose the right meaning of the farewell at night
+- #603 (repeat of #525): Choose the right meaning of the phrase when sneezing
+- #604 (repeat of #526): Choose the right meaning of the apology phrase
+- #605 (repeat of #527): Choose the right meaning of the reply to thanks
+- #606 (repeat of #528): Choose the right meaning of the polite request phrase
+- #607 (repeat of #529): Choose the right meaning of the phrase to ask permission
+- #608 (repeat of #530): Choose the right meaning of the expression of surprise
+- #609 (repeat of #531): Choose the right meaning of the expression of agreement
+- #610 (repeat of #532): Choose the right meaning of the expression of refusal
+- #611 (repeat of #533): Choose the right meaning of the expression of invitation
+- #612 (repeat of #534): Choose the right meaning of the phrase for condolences
+- #613 (repeat of #535): Choose the right meaning of the phrase for a birthday
+- #614 (repeat of #536): Choose the right meaning of the phrase for a sick friend
+- #615 (repeat of #537): Choose the right meaning of the phrase after a win
+- #616 (repeat of #538): Choose the right meaning of the phrase before a journey
+- #617 (repeat of #539): Choose the right meaning of the phrase on arrival
+- #618 (repeat of #501): Which option explains the saying 'actions speak louder than words'?
+- #619 (repeat of #502): Which option explains the saying 'a friend in need is a friend indeed'?
+- #620 (repeat of #503): Which option explains the saying 'don't count your chickens before they hatch'?
+- #621 (repeat of #504): Which option explains the saying 'every cloud has a silver lining'?
+- #622 (repeat of #505): Which option explains the saying 'birds of a feather flock together'?
+- #623 (repeat of #506): Which option explains the saying 'the early bird catches the worm'?
+- #624 (repeat of #507): Which option explains the saying 'a watched pot never boils'?
+- #625 (repeat of #508): Which option explains the saying 'all that glitters is not gold'?
+- #626 (repeat of #509): Which option explains the saying 'don't put all your eggs in one basket'?
+- #627 (repeat of #510): Which option explains the saying 'practice makes perfect'?
+- #628 (repeat of #511): Which option explains the saying 'a stitch in time saves nine'?
+- #629 (repeat of #512): Which option explains the saying 'knowledge is power'?
+- #630 (repeat of #513): Which option explains the saying 'rome wasn't built in a day'?
+- #631 (repeat of #514): Which option explains the saying 'the end justifies the means'?
+- #632 (repeat of #515): Which option explains the saying 'time is money'?
+- #633 (repeat of #516): Which option explains the saying 'unity is strength'?
+- #634 (repeat of #517): Which option explains the saying 'the more the merrier'?
+- #635 (repeat of #518): Which option explains the saying 'what goes up must come down'?
+- #636 (repeat of #519): Which option explains the saying 'a rolling stone gathers no moss'?
+- #637 (repeat of #520): Which option explains the saying 'the last shall be first'?
+- #638 (repeat of #521): Which option explains the greeting at morning?
+- #639 (repeat of #522): Which option explains the greeting at noon?
+- #640 (repeat of #523): Which option explains the greeting at evening?
+- #641 (repeat of #524): Which option explains the farewell at night?
+- #642 (repeat of #525): Which option explains the phrase when sneezing?
+- #643 (repeat of #526): Which option explains the apology phrase?
+- #644 (repeat of #527): Which option explains the reply to thanks?
+- #645 (repeat of #528): Which option explains the polite request phrase?
+- #646 (repeat of #529): Which option explains the phrase to ask permission?
+- #647 (repeat of #530): Which option explains the expression of surprise?
+- #648 (repeat of #531): Which option explains the expression of agreement?
+- #649 (repeat of #532): Which option explains the expression of refusal?
+- #650 (repeat of #533): Which option explains the expression of invitation?
+- #651 (repeat of #534): Which option explains the phrase for condolences?
+- #652 (repeat of #535): Which option explains the phrase for a birthday?
+- #653 (repeat of #536): Which option explains the phrase for a sick friend?
+- #654 (repeat of #537): Which option explains the phrase after a win?
+- #655 (repeat of #538): Which option explains the phrase before a journey?
+- #656 (repeat of #539): Which option explains the phrase on arrival?
+- #657 (repeat of #501): Identify what the saying 'actions speak louder than words' means
+- #658 (repeat of #502): Identify what the saying 'a friend in need is a friend indeed' means
+- #659 (repeat of #503): Identify what the saying 'don't count your chickens before they hatch' means
+- #660 (repeat of #504): Identify what the saying 'every cloud has a silver lining' means
+- #661 (repeat of #505): Identify what the saying 'birds of a feather flock together' means
+- #662 (repeat of #506): Identify what the saying 'the early bird catches the worm' means
+- #663 (repeat of #507): Identify what the saying 'a watched pot never boils' means
+- #664 (repeat of #508): Identify what the saying 'all that glitters is not gold' means
+- #665 (repeat of #509): Identify what the saying 'don't put all your eggs in one basket' means
+- #666 (repeat of #510): Identify what the saying 'practice makes perfect' means
+- #667 (repeat of #511): Identify what the saying 'a stitch in time saves nine' means
+- #668 (repeat of #512): Identify what the saying 'knowledge is power' means
+- #669 (repeat of #513): Identify what the saying 'rome wasn't built in a day' means
+- #670 (repeat of #514): Identify what the saying 'the end justifies the means' means
+- #671 (repeat of #515): Identify what the saying 'time is money' means
+- #672 (repeat of #516): Identify what the saying 'unity is strength' means
+- #673 (repeat of #517): Identify what the saying 'the more the merrier' means
+- #674 (repeat of #518): Identify what the saying 'what goes up must come down' means
+- #675 (repeat of #519): Identify what the saying 'a rolling stone gathers no moss' means
+- #676 (repeat of #520): Identify what the saying 'the last shall be first' means
+- #677 (repeat of #521): Identify what the greeting at morning means
+- #678 (repeat of #522): Identify what the greeting at noon means
+- #679 (repeat of #523): Identify what the greeting at evening means
+- #680 (repeat of #524): Identify what the farewell at night means
+- #681 (repeat of #525): Identify what the phrase when sneezing means
+- #682 (repeat of #526): Identify what the apology phrase means
+- #683 (repeat of #527): Identify what the reply to thanks means
+- #684 (repeat of #528): Identify what the polite request phrase means
+- #685 (repeat of #529): Identify what the phrase to ask permission means
+- #686 (repeat of #530): Identify what the expression of surprise means
+- #687 (repeat of #531): Identify what the expression of agreement means
+- #688 (repeat of #532): Identify what the expression of refusal means
+- #689 (repeat of #533): Identify what the expression of invitation means
+- #690 (repeat of #534): Identify what the phrase for condolences means
+- #691 (repeat of #535): Identify what the phrase for a birthday means
+- #692 (repeat of #536): Identify what the phrase for a sick friend means
+- #693 (repeat of #537): Identify what the phrase after a win means
+- #694 (repeat of #538): Identify what the phrase before a journey means
+- #695 (repeat of #539): Identify what the phrase on arrival means
+- #696 (repeat of #501): Select the correct interpretation of the saying 'actions speak louder than words'
+- #735 (repeat of #501): What does the saying 'actions speak louder than words' convey?
+- #736 (repeat of #502): What does the saying 'a friend in need is a friend indeed' convey?
+- #737 (repeat of #503): What does the saying 'don't count your chickens before they hatch' convey?
+- #738 (repeat of #504): What does the saying 'every cloud has a silver lining' convey?
+- #739 (repeat of #505): What does the saying 'birds of a feather flock together' convey?
+- #740 (repeat of #506): What does the saying 'the early bird catches the worm' convey?
+- #741 (repeat of #507): What does the saying 'a watched pot never boils' convey?
+- #742 (repeat of #508): What does the saying 'all that glitters is not gold' convey?
+- #743 (repeat of #509): What does the saying 'don't put all your eggs in one basket' convey?
+- #744 (repeat of #510): What does the saying 'practice makes perfect' convey?
+- #745 (repeat of #511): What does the saying 'a stitch in time saves nine' convey?
+- #746 (repeat of #512): What does the saying 'knowledge is power' convey?
+- #747 (repeat of #513): What does the saying 'rome wasn't built in a day' convey?
+- #748 (repeat of #514): What does the saying 'the end justifies the means' convey?
+- #749 (repeat of #515): What does the saying 'time is money' convey?
+- #750 (repeat of #516): What does the saying 'unity is strength' convey?
+- #776 (repeat of #767): Which option is genre of 'The Last Days of Pauper'?
+- #790 (repeat of #751): poetry term for the rhyme at line ends — select the right one.
+- #791 (repeat of #752): poetry term for repeated sounds — select the right one.
+- #792 (repeat of #753): poetry term for repeated vowel sounds — select the right one.
+- #793 (repeat of #754): poetry term for a poem's rhythm — select the right one.
+- #794 (repeat of #755): poetry term for a group of lines — select the right one.
+- #795 (repeat of #756): poetry term for two rhyming lines — select the right one.
+- #796 (repeat of #757): poetry term for four lines of a stanza — select the right one.
+- #797 (repeat of #758): poetry term for a 14-line poem — select the right one.
+- #798 (repeat of #759): poetry term for a short lyric poem — select the right one.
+- #799 (repeat of #760): poetry term for a narrative poem — select the right one.
+- #800 (repeat of #761): figure of speech: 'time flew' — select the right one.
+- #801 (repeat of #762): figure of speech: 'the wind whispered' — select the right one.
+- #802 (repeat of #763): figure of speech: 'big as a mountain' — select the right one.
+- #803 (repeat of #764): figure of speech: 'a million times I told you' — select the right one.
+- #804 (repeat of #765): figure of speech: words imitating sounds — select the right one.
+- #805 (repeat of #766): figure of speech: saying the opposite — select the right one.
+- #806 (repeat of #767): genre of 'Achebe's Things Fall Apart' — select the right one.
+- #807 (repeat of #768): author of 'Things Fall Apart' — select the right one.
+- #808 (repeat of #769): author of 'The Lion and the Jewel' — select the right one.
+- #809 (repeat of #770): Wole Soyinka's famous work — select the right one.
+- #810 (repeat of #771): genre of 'The Trial of Brother Jonathan' — select the right one.
+- #811 (repeat of #772): type of text telling a moral — select the right one.
+- #812 (repeat of #773): fable character 'the tortoise' — select the right one.
+- #813 (repeat of #774): term for the moral of a fable — select the right one.
+- #814 (repeat of #775): genre of 'Oye, Oye, Oye' — select the right one.
+- #815 (repeat of #767): genre of 'The Last Days of Pauper' — select the right one.
+- #816 (repeat of #777): author of 'The Last Days of Pauper' — select the right one.
+- #817 (repeat of #778): term for words repeated at line ends — select the right one.
+- #818 (repeat of #779): term for the meaning behind words — select the right one.
+- #819 (repeat of #780): term for the basic word meaning — select the right one.
+- #820 (repeat of #781): poetry term for a stanza of six lines — select the right one.
+- #821 (repeat of #782): poetry term for a stanza of eight lines — select the right one.
+- #822 (repeat of #783): poetry term for a poem's speaker — select the right one.
+- #823 (repeat of #784): poetry term for the emotion a poem evokes — select the right one.
+- #824 (repeat of #785): poetry term for the pattern of stressed beats — select the right one.
+- #825 (repeat of #786): term for a story with animals as characters — select the right one.
+- #826 (repeat of #787): term for the main event of a story — select the right one.
+- #827 (repeat of #788): term for characters in a story — select the right one.
+- #828 (repeat of #789): term for the place of a story — select the right one.
+- #829 (repeat of #751): Choose the correct answer: poetry term for the rhyme at line ends
+- #839 (repeat of #761): Choose the correct answer: figure of speech: 'time flew'
+- #840 (repeat of #762): Choose the correct answer: figure of speech: 'the wind whispered'
+- #841 (repeat of #763): Choose the correct answer: figure of speech: 'big as a mountain'
+- #842 (repeat of #764): Choose the correct answer: figure of speech: 'a million times I told you'
+- #843 (repeat of #765): Choose the correct answer: figure of speech: words imitating sounds
+- #844 (repeat of #766): Choose the correct answer: figure of speech: saying the opposite
+- #845 (repeat of #767): Choose the correct answer: genre of 'Achebe's Things Fall Apart'
+- #846 (repeat of #768): Choose the correct answer: author of 'Things Fall Apart'
+- #847 (repeat of #769): Choose the correct answer: author of 'The Lion and the Jewel'
+- #848 (repeat of #770): Choose the correct answer: Wole Soyinka's famous work
+- #849 (repeat of #771): Choose the correct answer: genre of 'The Trial of Brother Jonathan'
+- #850 (repeat of #772): Choose the correct answer: type of text telling a moral
+- #851 (repeat of #773): Choose the correct answer: fable character 'the tortoise'
+- #852 (repeat of #774): Choose the correct answer: term for the moral of a fable
+- #853 (repeat of #775): Choose the correct answer: genre of 'Oye, Oye, Oye'
+- #854 (repeat of #767): Choose the correct answer: genre of 'The Last Days of Pauper'
+- #855 (repeat of #777): Choose the correct answer: author of 'The Last Days of Pauper'
+- #856 (repeat of #778): Choose the correct answer: term for words repeated at line ends
+- #857 (repeat of #779): Choose the correct answer: term for the meaning behind words
+- #858 (repeat of #780): Choose the correct answer: term for the basic word meaning
+- #864 (repeat of #786): Choose the correct answer: term for a story with animals as characters
+- #865 (repeat of #787): Choose the correct answer: term for the main event of a story
+- #866 (repeat of #788): Choose the correct answer: term for characters in a story
+- #867 (repeat of #789): Choose the correct answer: term for the place of a story
+- #868 (repeat of #751): What is poetry term for the rhyme at line ends?
+- #869 (repeat of #752): What is poetry term for repeated sounds?
+- #870 (repeat of #753): What is poetry term for repeated vowel sounds?
+- #871 (repeat of #754): What is poetry term for a poem's rhythm?
+- #872 (repeat of #755): What is poetry term for a group of lines?
+- #873 (repeat of #756): What is poetry term for two rhyming lines?
+- #874 (repeat of #757): What is poetry term for four lines of a stanza?
+- #875 (repeat of #758): What is poetry term for a 14-line poem?
+- #876 (repeat of #759): What is poetry term for a short lyric poem?
+- #877 (repeat of #760): What is poetry term for a narrative poem?
+- #878 (repeat of #761): What is figure of speech: 'time flew'?
+- #879 (repeat of #762): What is figure of speech: 'the wind whispered'?
+- #880 (repeat of #763): What is figure of speech: 'big as a mountain'?
+- #881 (repeat of #764): What is figure of speech: 'a million times I told you'?
+- #882 (repeat of #765): What is figure of speech: words imitating sounds?
+- #883 (repeat of #766): What is figure of speech: saying the opposite?
+- #884 (repeat of #767): What is genre of 'Achebe's Things Fall Apart'?
+- #885 (repeat of #768): What is author of 'Things Fall Apart'?
+- #886 (repeat of #769): What is author of 'The Lion and the Jewel'?
+- #887 (repeat of #770): What is Wole Soyinka's famous work?
+- #888 (repeat of #771): What is genre of 'The Trial of Brother Jonathan'?
+- #889 (repeat of #772): What is type of text telling a moral?
+- #890 (repeat of #773): What is fable character 'the tortoise'?
+- #891 (repeat of #774): What is term for the moral of a fable?
+- #892 (repeat of #775): What is genre of 'Oye, Oye, Oye'?
+- #893 (repeat of #767): What is genre of 'The Last Days of Pauper'?
+- #894 (repeat of #777): What is author of 'The Last Days of Pauper'?
+- #895 (repeat of #778): What is term for words repeated at line ends?
+- #896 (repeat of #779): What is term for the meaning behind words?
+- #897 (repeat of #780): What is term for the basic word meaning?
+- #898 (repeat of #781): What is poetry term for a stanza of six lines?
+- #899 (repeat of #782): What is poetry term for a stanza of eight lines?
+- #900 (repeat of #783): What is poetry term for a poem's speaker?
+- #901 (repeat of #784): What is poetry term for the emotion a poem evokes?
+- #902 (repeat of #785): What is poetry term for the pattern of stressed beats?
+- #903 (repeat of #786): What is term for a story with animals as characters?
+- #904 (repeat of #787): What is term for the main event of a story?
+- #905 (repeat of #788): What is term for characters in a story?
+- #906 (repeat of #789): What is term for the place of a story?
+- #907 (repeat of #751): Identify the right choice for poetry term for the rhyme at line ends
+- #917 (repeat of #761): Identify the right choice for figure of speech: 'time flew'
+- #918 (repeat of #762): Identify the right choice for figure of speech: 'the wind whispered'
+- #919 (repeat of #763): Identify the right choice for figure of speech: 'big as a mountain'
+- #920 (repeat of #764): Identify the right choice for figure of speech: 'a million times I told you'
+- #921 (repeat of #765): Identify the right choice for figure of speech: words imitating sounds
+- #922 (repeat of #766): Identify the right choice for figure of speech: saying the opposite
+- #923 (repeat of #767): Identify the right choice for genre of 'Achebe's Things Fall Apart'
+- #924 (repeat of #768): Identify the right choice for author of 'Things Fall Apart'
+- #925 (repeat of #769): Identify the right choice for author of 'The Lion and the Jewel'
+- #926 (repeat of #770): Identify the right choice for Wole Soyinka's famous work
+- #927 (repeat of #771): Identify the right choice for genre of 'The Trial of Brother Jonathan'
+- #928 (repeat of #772): Identify the right choice for type of text telling a moral
+- #929 (repeat of #773): Identify the right choice for fable character 'the tortoise'
+- #930 (repeat of #774): Identify the right choice for term for the moral of a fable
+- #931 (repeat of #775): Identify the right choice for genre of 'Oye, Oye, Oye'
+- #932 (repeat of #767): Identify the right choice for genre of 'The Last Days of Pauper'
+- #933 (repeat of #777): Identify the right choice for author of 'The Last Days of Pauper'
+- #934 (repeat of #778): Identify the right choice for term for words repeated at line ends
+- #935 (repeat of #779): Identify the right choice for term for the meaning behind words
+- #936 (repeat of #780): Identify the right choice for term for the basic word meaning
+- #942 (repeat of #786): Identify the right choice for term for a story with animals as characters
+- #943 (repeat of #787): Identify the right choice for term for the main event of a story
+- #944 (repeat of #788): Identify the right choice for term for characters in a story
+- #945 (repeat of #789): Identify the right choice for term for the place of a story
+- #946 (repeat of #751): Pick the option that matches poetry term for the rhyme at line ends
+- #956 (repeat of #761): Pick the option that matches figure of speech: 'time flew'
+- #957 (repeat of #762): Pick the option that matches figure of speech: 'the wind whispered'
+- #958 (repeat of #763): Pick the option that matches figure of speech: 'big as a mountain'
+- #959 (repeat of #764): Pick the option that matches figure of speech: 'a million times I told you'
+- #960 (repeat of #765): Pick the option that matches figure of speech: words imitating sounds
+- #961 (repeat of #766): Pick the option that matches figure of speech: saying the opposite
+- #962 (repeat of #767): Pick the option that matches genre of 'Achebe's Things Fall Apart'
+- #963 (repeat of #768): Pick the option that matches author of 'Things Fall Apart'
+- #964 (repeat of #769): Pick the option that matches author of 'The Lion and the Jewel'
+- #965 (repeat of #770): Pick the option that matches Wole Soyinka's famous work
+- #966 (repeat of #771): Pick the option that matches genre of 'The Trial of Brother Jonathan'
+- #967 (repeat of #772): Pick the option that matches type of text telling a moral
+- #968 (repeat of #773): Pick the option that matches fable character 'the tortoise'
+- #969 (repeat of #774): Pick the option that matches term for the moral of a fable
+- #970 (repeat of #775): Pick the option that matches genre of 'Oye, Oye, Oye'
+- #971 (repeat of #767): Pick the option that matches genre of 'The Last Days of Pauper'
+- #972 (repeat of #777): Pick the option that matches author of 'The Last Days of Pauper'
+- #973 (repeat of #778): Pick the option that matches term for words repeated at line ends
+- #974 (repeat of #779): Pick the option that matches term for the meaning behind words
+- #975 (repeat of #780): Pick the option that matches term for the basic word meaning
+- #981 (repeat of #786): Pick the option that matches term for a story with animals as characters
+- #982 (repeat of #787): Pick the option that matches term for the main event of a story
+- #983 (repeat of #788): Pick the option that matches term for characters in a story
+- #984 (repeat of #789): Pick the option that matches term for the place of a story
+- #985 (repeat of #751): Select the answer that answers poetry term for the rhyme at line ends
+- #986 (repeat of #752): Select the answer that answers poetry term for repeated sounds
+- #987 (repeat of #753): Select the answer that answers poetry term for repeated vowel sounds
+- #988 (repeat of #754): Select the answer that answers poetry term for a poem's rhythm
+- #989 (repeat of #755): Select the answer that answers poetry term for a group of lines
+- #990 (repeat of #756): Select the answer that answers poetry term for two rhyming lines
+- #994 (repeat of #760): Select the answer that answers poetry term for a narrative poem
+- #995 (repeat of #761): Select the answer that answers figure of speech: 'time flew'
+- #996 (repeat of #762): Select the answer that answers figure of speech: 'the wind whispered'
+- #997 (repeat of #763): Select the answer that answers figure of speech: 'big as a mountain'
+- #998 (repeat of #764): Select the answer that answers figure of speech: 'a million times I told you'
+- #999 (repeat of #765): Select the answer that answers figure of speech: words imitating sounds
+- #1000 (repeat of #766): Select the answer that answers figure of speech: saying the opposite
+
+## French Language: 1000 -> 229 (removed 771)
+
+- #42 (repeat of #1): water is which of these in French?
+- #43 (repeat of #2): book is which of these in French?
+- #44 (repeat of #3): house is which of these in French?
+- #45 (repeat of #4): school is which of these in French?
+- #46 (repeat of #5): food is which of these in French?
+- #47 (repeat of #6): money is which of these in French?
+- #48 (repeat of #7): market is which of these in French?
+- #49 (repeat of #8): doctor is which of these in French?
+- #50 (repeat of #9): teacher is which of these in French?
+- #51 (repeat of #10): student is which of these in French?
+- #52 (repeat of #11): father is which of these in French?
+- #53 (repeat of #12): mother is which of these in French?
+- #54 (repeat of #13): brother is which of these in French?
+- #55 (repeat of #14): sister is which of these in French?
+- #56 (repeat of #15): sun is which of these in French?
+- #57 (repeat of #16): moon is which of these in French?
+- #58 (repeat of #17): star is which of these in French?
+- #59 (repeat of #18): rain is which of these in French?
+- #60 (repeat of #19): wind is which of these in French?
+- #61 (repeat of #20): fire is which of these in French?
+- #62 (repeat of #21): tree is which of these in French?
+- #63 (repeat of #22): flower is which of these in French?
+- #64 (repeat of #23): road is which of these in French?
+- #65 (repeat of #24): bridge is which of these in French?
+- #66 (repeat of #25): river is which of these in French?
+- #67 (repeat of #26): sea is which of these in French?
+- #68 (repeat of #27): fish is which of these in French?
+- #69 (repeat of #28): bird is which of these in French?
+- #70 (repeat of #29): dog is which of these in French?
+- #71 (repeat of #30): cat is which of these in French?
+- #72 (repeat of #31): horse is which of these in French?
+- #73 (repeat of #32): cow is which of these in French?
+- #74 (repeat of #33): goat is which of these in French?
+- #75 (repeat of #34): rice is which of these in French?
+- #76 (repeat of #35): bread is which of these in French?
+- #77 (repeat of #36): egg is which of these in French?
+- #78 (repeat of #37): milk is which of these in French?
+- #79 (repeat of #38): apple is which of these in French?
+- #80 (repeat of #39): banana is which of these in French?
+- #81 (repeat of #40): orange is which of these in French?
+- #82 (repeat of #41): pen is which of these in French?
+- #83 (repeat of #1): Select the French word that means water.
+- #84 (repeat of #2): Select the French word that means book.
+- #85 (repeat of #3): Select the French word that means house.
+- #86 (repeat of #4): Select the French word that means school.
+- #87 (repeat of #5): Select the French word that means food.
+- #88 (repeat of #6): Select the French word that means money.
+- #89 (repeat of #7): Select the French word that means market.
+- #90 (repeat of #8): Select the French word that means doctor.
+- #91 (repeat of #9): Select the French word that means teacher.
+- #92 (repeat of #10): Select the French word that means student.
+- #93 (repeat of #11): Select the French word that means father.
+- #94 (repeat of #12): Select the French word that means mother.
+- #95 (repeat of #13): Select the French word that means brother.
+- #96 (repeat of #14): Select the French word that means sister.
+- #97 (repeat of #15): Select the French word that means sun.
+- #98 (repeat of #16): Select the French word that means moon.
+- #99 (repeat of #17): Select the French word that means star.
+- #100 (repeat of #18): Select the French word that means rain.
+- #101 (repeat of #19): Select the French word that means wind.
+- #102 (repeat of #20): Select the French word that means fire.
+- #103 (repeat of #21): Select the French word that means tree.
+- #104 (repeat of #22): Select the French word that means flower.
+- #105 (repeat of #23): Select the French word that means road.
+- #106 (repeat of #24): Select the French word that means bridge.
+- #107 (repeat of #25): Select the French word that means river.
+- #108 (repeat of #26): Select the French word that means sea.
+- #109 (repeat of #27): Select the French word that means fish.
+- #110 (repeat of #28): Select the French word that means bird.
+- #111 (repeat of #29): Select the French word that means dog.
+- #112 (repeat of #30): Select the French word that means cat.
+- #113 (repeat of #31): Select the French word that means horse.
+- #114 (repeat of #32): Select the French word that means cow.
+- #115 (repeat of #33): Select the French word that means goat.
+- #116 (repeat of #34): Select the French word that means rice.
+- #117 (repeat of #35): Select the French word that means bread.
+- #118 (repeat of #36): Select the French word that means egg.
+- #119 (repeat of #37): Select the French word that means milk.
+- #120 (repeat of #38): Select the French word that means apple.
+- #121 (repeat of #39): Select the French word that means banana.
+- #122 (repeat of #40): Select the French word that means orange.
+- #123 (repeat of #41): Select the French word that means pen.
+- #124 (repeat of #1): Which one is the French word for water?
+- #143 (repeat of #20): Which one is the French word for fire?
+- #144 (repeat of #21): Which one is the French word for tree?
+- #145 (repeat of #22): Which one is the French word for flower?
+- #146 (repeat of #23): Which one is the French word for road?
+- #147 (repeat of #24): Which one is the French word for bridge?
+- #148 (repeat of #25): Which one is the French word for river?
+- #149 (repeat of #26): Which one is the French word for sea?
+- #150 (repeat of #27): Which one is the French word for fish?
+- #151 (repeat of #28): Which one is the French word for bird?
+- #152 (repeat of #29): Which one is the French word for dog?
+- #153 (repeat of #30): Which one is the French word for cat?
+- #154 (repeat of #31): Which one is the French word for horse?
+- #155 (repeat of #32): Which one is the French word for cow?
+- #156 (repeat of #33): Which one is the French word for goat?
+- #157 (repeat of #34): Which one is the French word for rice?
+- #158 (repeat of #35): Which one is the French word for bread?
+- #159 (repeat of #36): Which one is the French word for egg?
+- #160 (repeat of #37): Which one is the French word for milk?
+- #161 (repeat of #38): Which one is the French word for apple?
+- #162 (repeat of #39): Which one is the French word for banana?
+- #163 (repeat of #40): Which one is the French word for orange?
+- #164 (repeat of #41): Which one is the French word for pen?
+- #165 (repeat of #1): Identify the French word for water from the list.
+- #166 (repeat of #2): Identify the French word for book from the list.
+- #167 (repeat of #3): Identify the French word for house from the list.
+- #168 (repeat of #4): Identify the French word for school from the list.
+- #169 (repeat of #5): Identify the French word for food from the list.
+- #170 (repeat of #6): Identify the French word for money from the list.
+- #171 (repeat of #7): Identify the French word for market from the list.
+- #172 (repeat of #8): Identify the French word for doctor from the list.
+- #173 (repeat of #9): Identify the French word for teacher from the list.
+- #174 (repeat of #10): Identify the French word for student from the list.
+- #175 (repeat of #11): Identify the French word for father from the list.
+- #176 (repeat of #12): Identify the French word for mother from the list.
+- #177 (repeat of #13): Identify the French word for brother from the list.
+- #178 (repeat of #14): Identify the French word for sister from the list.
+- #179 (repeat of #15): Identify the French word for sun from the list.
+- #180 (repeat of #16): Identify the French word for moon from the list.
+- #181 (repeat of #17): Identify the French word for star from the list.
+- #182 (repeat of #18): Identify the French word for rain from the list.
+- #183 (repeat of #19): Identify the French word for wind from the list.
+- #184 (repeat of #20): Identify the French word for fire from the list.
+- #185 (repeat of #21): Identify the French word for tree from the list.
+- #186 (repeat of #22): Identify the French word for flower from the list.
+- #187 (repeat of #23): Identify the French word for road from the list.
+- #188 (repeat of #24): Identify the French word for bridge from the list.
+- #189 (repeat of #25): Identify the French word for river from the list.
+- #190 (repeat of #26): Identify the French word for sea from the list.
+- #191 (repeat of #27): Identify the French word for fish from the list.
+- #192 (repeat of #28): Identify the French word for bird from the list.
+- #193 (repeat of #29): Identify the French word for dog from the list.
+- #194 (repeat of #30): Identify the French word for cat from the list.
+- #195 (repeat of #31): Identify the French word for horse from the list.
+- #196 (repeat of #32): Identify the French word for cow from the list.
+- #197 (repeat of #33): Identify the French word for goat from the list.
+- #198 (repeat of #34): Identify the French word for rice from the list.
+- #199 (repeat of #35): Identify the French word for bread from the list.
+- #200 (repeat of #36): Identify the French word for egg from the list.
+- #201 (repeat of #37): Identify the French word for milk from the list.
+- #202 (repeat of #38): Identify the French word for apple from the list.
+- #203 (repeat of #39): Identify the French word for banana from the list.
+- #204 (repeat of #40): Identify the French word for orange from the list.
+- #205 (repeat of #41): Identify the French word for pen from the list.
+- #206 (repeat of #1): Pick the French meaning of water below.
+- #207 (repeat of #2): Pick the French meaning of book below.
+- #208 (repeat of #3): Pick the French meaning of house below.
+- #209 (repeat of #4): Pick the French meaning of school below.
+- #210 (repeat of #5): Pick the French meaning of food below.
+- #211 (repeat of #6): Pick the French meaning of money below.
+- #212 (repeat of #7): Pick the French meaning of market below.
+- #213 (repeat of #8): Pick the French meaning of doctor below.
+- #214 (repeat of #9): Pick the French meaning of teacher below.
+- #215 (repeat of #10): Pick the French meaning of student below.
+- #216 (repeat of #11): Pick the French meaning of father below.
+- #217 (repeat of #12): Pick the French meaning of mother below.
+- #218 (repeat of #13): Pick the French meaning of brother below.
+- #219 (repeat of #14): Pick the French meaning of sister below.
+- #220 (repeat of #15): Pick the French meaning of sun below.
+- #221 (repeat of #16): Pick the French meaning of moon below.
+- #222 (repeat of #17): Pick the French meaning of star below.
+- #223 (repeat of #18): Pick the French meaning of rain below.
+- #224 (repeat of #19): Pick the French meaning of wind below.
+- #225 (repeat of #20): Pick the French meaning of fire below.
+- #226 (repeat of #21): Pick the French meaning of tree below.
+- #227 (repeat of #22): Pick the French meaning of flower below.
+- #228 (repeat of #23): Pick the French meaning of road below.
+- #229 (repeat of #24): Pick the French meaning of bridge below.
+- #230 (repeat of #25): Pick the French meaning of river below.
+- #231 (repeat of #26): Pick the French meaning of sea below.
+- #232 (repeat of #27): Pick the French meaning of fish below.
+- #233 (repeat of #28): Pick the French meaning of bird below.
+- #234 (repeat of #29): Pick the French meaning of dog below.
+- #235 (repeat of #30): Pick the French meaning of cat below.
+- #236 (repeat of #31): Pick the French meaning of horse below.
+- #237 (repeat of #32): Pick the French meaning of cow below.
+- #238 (repeat of #33): Pick the French meaning of goat below.
+- #239 (repeat of #34): Pick the French meaning of rice below.
+- #240 (repeat of #35): Pick the French meaning of bread below.
+- #241 (repeat of #36): Pick the French meaning of egg below.
+- #242 (repeat of #37): Pick the French meaning of milk below.
+- #243 (repeat of #38): Pick the French meaning of apple below.
+- #244 (repeat of #39): Pick the French meaning of banana below.
+- #245 (repeat of #40): Pick the French meaning of orange below.
+- #246 (repeat of #41): Pick the French meaning of pen below.
+- #247 (repeat of #1): In which option do you find the French for water?
+- #291 (repeat of #251): In French, I walk is said as which of these?
+- #292 (repeat of #252): In French, I run is said as which of these?
+- #293 (repeat of #253): In French, I eat is said as which of these?
+- #294 (repeat of #254): In French, I drink is said as which of these?
+- #295 (repeat of #255): In French, I sleep is said as which of these?
+- #296 (repeat of #256): In French, I read is said as which of these?
+- #297 (repeat of #257): In French, I write is said as which of these?
+- #298 (repeat of #258): In French, I speak is said as which of these?
+- #299 (repeat of #259): In French, I see is said as which of these?
+- #300 (repeat of #260): In French, I hear is said as which of these?
+- #301 (repeat of #261): In French, I sing is said as which of these?
+- #302 (repeat of #262): In French, I dance is said as which of these?
+- #303 (repeat of #263): In French, I swim is said as which of these?
+- #304 (repeat of #264): In French, I jump is said as which of these?
+- #305 (repeat of #265): In French, I play is said as which of these?
+- #306 (repeat of #266): In French, I open is said as which of these?
+- #307 (repeat of #267): In French, I close is said as which of these?
+- #308 (repeat of #268): In French, I come is said as which of these?
+- #309 (repeat of #269): In French, I go is said as which of these?
+- #310 (repeat of #270): In French, I stay is said as which of these?
+- #311 (repeat of #271): In French, I leave is said as which of these?
+- #312 (repeat of #272): In French, I give is said as which of these?
+- #313 (repeat of #273): In French, I take is said as which of these?
+- #314 (repeat of #274): In French, I keep is said as which of these?
+- #315 (repeat of #275): In French, I buy is said as which of these?
+- #316 (repeat of #276): In French, I sell is said as which of these?
+- #317 (repeat of #277): In French, I help is said as which of these?
+- #318 (repeat of #278): In French, I work is said as which of these?
+- #319 (repeat of #279): In French, I study is said as which of these?
+- #320 (repeat of #280): In French, I learn is said as which of these?
+- #321 (repeat of #281): In French, I know is said as which of these?
+- #322 (repeat of #282): In French, I think is said as which of these?
+- #323 (repeat of #283): In French, I remember is said as which of these?
+- #324 (repeat of #284): In French, I forget is said as which of these?
+- #325 (repeat of #285): In French, I look is said as which of these?
+- #326 (repeat of #286): In French, I touch is said as which of these?
+- #327 (repeat of #287): In French, I taste is said as which of these?
+- #328 (repeat of #288): In French, I climb is said as which of these?
+- #329 (repeat of #289): In French, I descend is said as which of these?
+- #330 (repeat of #290): In French, I carry is said as which of these?
+- #331 (repeat of #251): Pick the French equivalent of I walk.
+- #332 (repeat of #252): Pick the French equivalent of I run.
+- #333 (repeat of #253): Pick the French equivalent of I eat.
+- #334 (repeat of #254): Pick the French equivalent of I drink.
+- #335 (repeat of #255): Pick the French equivalent of I sleep.
+- #336 (repeat of #256): Pick the French equivalent of I read.
+- #337 (repeat of #257): Pick the French equivalent of I write.
+- #338 (repeat of #258): Pick the French equivalent of I speak.
+- #339 (repeat of #259): Pick the French equivalent of I see.
+- #340 (repeat of #260): Pick the French equivalent of I hear.
+- #341 (repeat of #261): Pick the French equivalent of I sing.
+- #342 (repeat of #262): Pick the French equivalent of I dance.
+- #343 (repeat of #263): Pick the French equivalent of I swim.
+- #344 (repeat of #264): Pick the French equivalent of I jump.
+- #345 (repeat of #265): Pick the French equivalent of I play.
+- #346 (repeat of #266): Pick the French equivalent of I open.
+- #347 (repeat of #267): Pick the French equivalent of I close.
+- #348 (repeat of #268): Pick the French equivalent of I come.
+- #349 (repeat of #269): Pick the French equivalent of I go.
+- #350 (repeat of #270): Pick the French equivalent of I stay.
+- #351 (repeat of #271): Pick the French equivalent of I leave.
+- #352 (repeat of #272): Pick the French equivalent of I give.
+- #353 (repeat of #273): Pick the French equivalent of I take.
+- #354 (repeat of #274): Pick the French equivalent of I keep.
+- #355 (repeat of #275): Pick the French equivalent of I buy.
+- #356 (repeat of #276): Pick the French equivalent of I sell.
+- #357 (repeat of #277): Pick the French equivalent of I help.
+- #358 (repeat of #278): Pick the French equivalent of I work.
+- #359 (repeat of #279): Pick the French equivalent of I study.
+- #360 (repeat of #280): Pick the French equivalent of I learn.
+- #361 (repeat of #281): Pick the French equivalent of I know.
+- #362 (repeat of #282): Pick the French equivalent of I think.
+- #363 (repeat of #283): Pick the French equivalent of I remember.
+- #364 (repeat of #284): Pick the French equivalent of I forget.
+- #365 (repeat of #285): Pick the French equivalent of I look.
+- #366 (repeat of #286): Pick the French equivalent of I touch.
+- #367 (repeat of #287): Pick the French equivalent of I taste.
+- #368 (repeat of #288): Pick the French equivalent of I climb.
+- #369 (repeat of #289): Pick the French equivalent of I descend.
+- #370 (repeat of #290): Pick the French equivalent of I carry.
+- #371 (repeat of #251): The French for I walk is which of these?
+- #372 (repeat of #252): The French for I run is which of these?
+- #373 (repeat of #253): The French for I eat is which of these?
+- #374 (repeat of #254): The French for I drink is which of these?
+- #375 (repeat of #255): The French for I sleep is which of these?
+- #376 (repeat of #256): The French for I read is which of these?
+- #377 (repeat of #257): The French for I write is which of these?
+- #378 (repeat of #258): The French for I speak is which of these?
+- #379 (repeat of #259): The French for I see is which of these?
+- #380 (repeat of #260): The French for I hear is which of these?
+- #381 (repeat of #261): The French for I sing is which of these?
+- #382 (repeat of #262): The French for I dance is which of these?
+- #383 (repeat of #263): The French for I swim is which of these?
+- #384 (repeat of #264): The French for I jump is which of these?
+- #385 (repeat of #265): The French for I play is which of these?
+- #386 (repeat of #266): The French for I open is which of these?
+- #387 (repeat of #267): The French for I close is which of these?
+- #388 (repeat of #268): The French for I come is which of these?
+- #389 (repeat of #269): The French for I go is which of these?
+- #390 (repeat of #270): The French for I stay is which of these?
+- #391 (repeat of #271): The French for I leave is which of these?
+- #392 (repeat of #272): The French for I give is which of these?
+- #393 (repeat of #273): The French for I take is which of these?
+- #394 (repeat of #274): The French for I keep is which of these?
+- #395 (repeat of #275): The French for I buy is which of these?
+- #396 (repeat of #276): The French for I sell is which of these?
+- #397 (repeat of #277): The French for I help is which of these?
+- #398 (repeat of #278): The French for I work is which of these?
+- #399 (repeat of #279): The French for I study is which of these?
+- #400 (repeat of #280): The French for I learn is which of these?
+- #401 (repeat of #281): The French for I know is which of these?
+- #402 (repeat of #282): The French for I think is which of these?
+- #403 (repeat of #283): The French for I remember is which of these?
+- #404 (repeat of #284): The French for I forget is which of these?
+- #405 (repeat of #285): The French for I look is which of these?
+- #406 (repeat of #286): The French for I touch is which of these?
+- #407 (repeat of #287): The French for I taste is which of these?
+- #408 (repeat of #288): The French for I climb is which of these?
+- #409 (repeat of #289): The French for I descend is which of these?
+- #410 (repeat of #290): The French for I carry is which of these?
+- #411 (repeat of #251): Choose the French translation of I walk.
+- #412 (repeat of #252): Choose the French translation of I run.
+- #413 (repeat of #253): Choose the French translation of I eat.
+- #414 (repeat of #254): Choose the French translation of I drink.
+- #415 (repeat of #255): Choose the French translation of I sleep.
+- #416 (repeat of #256): Choose the French translation of I read.
+- #417 (repeat of #257): Choose the French translation of I write.
+- #418 (repeat of #258): Choose the French translation of I speak.
+- #419 (repeat of #259): Choose the French translation of I see.
+- #420 (repeat of #260): Choose the French translation of I hear.
+- #421 (repeat of #261): Choose the French translation of I sing.
+- #422 (repeat of #262): Choose the French translation of I dance.
+- #423 (repeat of #263): Choose the French translation of I swim.
+- #424 (repeat of #264): Choose the French translation of I jump.
+- #425 (repeat of #265): Choose the French translation of I play.
+- #426 (repeat of #266): Choose the French translation of I open.
+- #427 (repeat of #267): Choose the French translation of I close.
+- #428 (repeat of #268): Choose the French translation of I come.
+- #429 (repeat of #269): Choose the French translation of I go.
+- #430 (repeat of #270): Choose the French translation of I stay.
+- #431 (repeat of #271): Choose the French translation of I leave.
+- #432 (repeat of #272): Choose the French translation of I give.
+- #433 (repeat of #273): Choose the French translation of I take.
+- #434 (repeat of #274): Choose the French translation of I keep.
+- #435 (repeat of #275): Choose the French translation of I buy.
+- #436 (repeat of #276): Choose the French translation of I sell.
+- #437 (repeat of #277): Choose the French translation of I help.
+- #438 (repeat of #278): Choose the French translation of I work.
+- #439 (repeat of #279): Choose the French translation of I study.
+- #440 (repeat of #280): Choose the French translation of I learn.
+- #441 (repeat of #281): Choose the French translation of I know.
+- #442 (repeat of #282): Choose the French translation of I think.
+- #443 (repeat of #283): Choose the French translation of I remember.
+- #444 (repeat of #284): Choose the French translation of I forget.
+- #445 (repeat of #285): Choose the French translation of I look.
+- #446 (repeat of #286): Choose the French translation of I touch.
+- #447 (repeat of #287): Choose the French translation of I taste.
+- #448 (repeat of #288): Choose the French translation of I climb.
+- #449 (repeat of #289): Choose the French translation of I descend.
+- #450 (repeat of #290): Choose the French translation of I carry.
+- #451 (repeat of #251): How do you say I walk in French?
+- #452 (repeat of #252): How do you say I run in French?
+- #453 (repeat of #253): How do you say I eat in French?
+- #454 (repeat of #254): How do you say I drink in French?
+- #455 (repeat of #255): How do you say I sleep in French?
+- #456 (repeat of #256): How do you say I read in French?
+- #457 (repeat of #257): How do you say I write in French?
+- #458 (repeat of #258): How do you say I speak in French?
+- #459 (repeat of #259): How do you say I see in French?
+- #460 (repeat of #260): How do you say I hear in French?
+- #461 (repeat of #261): How do you say I sing in French?
+- #462 (repeat of #262): How do you say I dance in French?
+- #463 (repeat of #263): How do you say I swim in French?
+- #464 (repeat of #264): How do you say I jump in French?
+- #465 (repeat of #265): How do you say I play in French?
+- #466 (repeat of #266): How do you say I open in French?
+- #467 (repeat of #267): How do you say I close in French?
+- #468 (repeat of #268): How do you say I come in French?
+- #469 (repeat of #269): How do you say I go in French?
+- #470 (repeat of #270): How do you say I stay in French?
+- #471 (repeat of #271): How do you say I leave in French?
+- #472 (repeat of #272): How do you say I give in French?
+- #473 (repeat of #273): How do you say I take in French?
+- #474 (repeat of #274): How do you say I keep in French?
+- #475 (repeat of #275): How do you say I buy in French?
+- #476 (repeat of #276): How do you say I sell in French?
+- #477 (repeat of #277): How do you say I help in French?
+- #478 (repeat of #278): How do you say I work in French?
+- #479 (repeat of #279): How do you say I study in French?
+- #480 (repeat of #280): How do you say I learn in French?
+- #481 (repeat of #281): How do you say I know in French?
+- #482 (repeat of #282): How do you say I think in French?
+- #483 (repeat of #283): How do you say I remember in French?
+- #484 (repeat of #284): How do you say I forget in French?
+- #485 (repeat of #285): How do you say I look in French?
+- #486 (repeat of #286): How do you say I touch in French?
+- #487 (repeat of #287): How do you say I taste in French?
+- #488 (repeat of #288): How do you say I climb in French?
+- #489 (repeat of #289): How do you say I descend in French?
+- #490 (repeat of #290): How do you say I carry in French?
+- #491 (repeat of #251): Which one is the French form of I walk?
+- #492 (repeat of #252): Which one is the French form of I run?
+- #493 (repeat of #253): Which one is the French form of I eat?
+- #494 (repeat of #254): Which one is the French form of I drink?
+- #495 (repeat of #255): Which one is the French form of I sleep?
+- #496 (repeat of #256): Which one is the French form of I read?
+- #497 (repeat of #257): Which one is the French form of I write?
+- #498 (repeat of #258): Which one is the French form of I speak?
+- #499 (repeat of #259): Which one is the French form of I see?
+- #500 (repeat of #260): Which one is the French form of I hear?
+- #502 (repeat of #138): Which of the following is two?
+- #511 (repeat of #139): Which of the following is eleven?
+- #513 (repeat of #141): Which of the following is thirteen?
+- #514 (repeat of #142): Which of the following is fourteen?
+- #539 (repeat of #128): Which of the following is month?
+- #541 (repeat of #501): one is which of these in French?
+- #542 (repeat of #138): two is which of these in French?
+- #543 (repeat of #503): three is which of these in French?
+- #544 (repeat of #504): four is which of these in French?
+- #545 (repeat of #505): five is which of these in French?
+- #546 (repeat of #506): six is which of these in French?
+- #547 (repeat of #507): seven is which of these in French?
+- #548 (repeat of #508): eight is which of these in French?
+- #549 (repeat of #509): nine is which of these in French?
+- #550 (repeat of #510): ten is which of these in French?
+- #551 (repeat of #139): eleven is which of these in French?
+- #552 (repeat of #512): twelve is which of these in French?
+- #553 (repeat of #141): thirteen is which of these in French?
+- #554 (repeat of #142): fourteen is which of these in French?
+- #555 (repeat of #515): fifteen is which of these in French?
+- #556 (repeat of #516): sixteen is which of these in French?
+- #557 (repeat of #517): Monday is which of these in French?
+- #558 (repeat of #518): Tuesday is which of these in French?
+- #559 (repeat of #519): Wednesday is which of these in French?
+- #560 (repeat of #520): Thursday is which of these in French?
+- #561 (repeat of #521): Friday is which of these in French?
+- #562 (repeat of #522): Saturday is which of these in French?
+- #563 (repeat of #523): Sunday is which of these in French?
+- #564 (repeat of #524): January is which of these in French?
+- #565 (repeat of #525): February is which of these in French?
+- #566 (repeat of #526): March is which of these in French?
+- #567 (repeat of #527): April is which of these in French?
+- #568 (repeat of #528): May is which of these in French?
+- #569 (repeat of #529): June is which of these in French?
+- #570 (repeat of #530): July is which of these in French?
+- #571 (repeat of #531): August is which of these in French?
+- #572 (repeat of #532): September is which of these in French?
+- #573 (repeat of #533): October is which of these in French?
+- #574 (repeat of #534): November is which of these in French?
+- #575 (repeat of #535): December is which of these in French?
+- #576 (repeat of #536): year is which of these in French?
+- #577 (repeat of #537): week is which of these in French?
+- #578 (repeat of #538): day is which of these in French?
+- #579 (repeat of #128): month is which of these in French?
+- #580 (repeat of #540): hour is which of these in French?
+- #581 (repeat of #501): Select the French word that means one.
+- #582 (repeat of #138): Select the French word that means two.
+- #583 (repeat of #503): Select the French word that means three.
+- #584 (repeat of #504): Select the French word that means four.
+- #585 (repeat of #505): Select the French word that means five.
+- #586 (repeat of #506): Select the French word that means six.
+- #587 (repeat of #507): Select the French word that means seven.
+- #588 (repeat of #508): Select the French word that means eight.
+- #589 (repeat of #509): Select the French word that means nine.
+- #590 (repeat of #510): Select the French word that means ten.
+- #591 (repeat of #139): Select the French word that means eleven.
+- #592 (repeat of #512): Select the French word that means twelve.
+- #593 (repeat of #141): Select the French word that means thirteen.
+- #594 (repeat of #142): Select the French word that means fourteen.
+- #595 (repeat of #515): Select the French word that means fifteen.
+- #596 (repeat of #516): Select the French word that means sixteen.
+- #597 (repeat of #517): Select the French word that means Monday.
+- #598 (repeat of #518): Select the French word that means Tuesday.
+- #599 (repeat of #519): Select the French word that means Wednesday.
+- #600 (repeat of #520): Select the French word that means Thursday.
+- #601 (repeat of #521): Select the French word that means Friday.
+- #602 (repeat of #522): Select the French word that means Saturday.
+- #603 (repeat of #523): Select the French word that means Sunday.
+- #604 (repeat of #524): Select the French word that means January.
+- #605 (repeat of #525): Select the French word that means February.
+- #606 (repeat of #526): Select the French word that means March.
+- #607 (repeat of #527): Select the French word that means April.
+- #608 (repeat of #528): Select the French word that means May.
+- #609 (repeat of #529): Select the French word that means June.
+- #610 (repeat of #530): Select the French word that means July.
+- #611 (repeat of #531): Select the French word that means August.
+- #612 (repeat of #532): Select the French word that means September.
+- #613 (repeat of #533): Select the French word that means October.
+- #614 (repeat of #534): Select the French word that means November.
+- #615 (repeat of #535): Select the French word that means December.
+- #616 (repeat of #536): Select the French word that means year.
+- #617 (repeat of #537): Select the French word that means week.
+- #618 (repeat of #538): Select the French word that means day.
+- #619 (repeat of #128): Select the French word that means month.
+- #620 (repeat of #540): Select the French word that means hour.
+- #621 (repeat of #501): Which one is the French word for one?
+- #622 (repeat of #138): Which one is the French word for two?
+- #623 (repeat of #503): Which one is the French word for three?
+- #624 (repeat of #504): Which one is the French word for four?
+- #625 (repeat of #505): Which one is the French word for five?
+- #626 (repeat of #506): Which one is the French word for six?
+- #627 (repeat of #507): Which one is the French word for seven?
+- #628 (repeat of #508): Which one is the French word for eight?
+- #629 (repeat of #509): Which one is the French word for nine?
+- #630 (repeat of #510): Which one is the French word for ten?
+- #631 (repeat of #139): Which one is the French word for eleven?
+- #632 (repeat of #512): Which one is the French word for twelve?
+- #633 (repeat of #141): Which one is the French word for thirteen?
+- #634 (repeat of #142): Which one is the French word for fourteen?
+- #635 (repeat of #515): Which one is the French word for fifteen?
+- #636 (repeat of #516): Which one is the French word for sixteen?
+- #637 (repeat of #517): Which one is the French word for Monday?
+- #638 (repeat of #518): Which one is the French word for Tuesday?
+- #639 (repeat of #519): Which one is the French word for Wednesday?
+- #640 (repeat of #520): Which one is the French word for Thursday?
+- #641 (repeat of #521): Which one is the French word for Friday?
+- #642 (repeat of #522): Which one is the French word for Saturday?
+- #643 (repeat of #523): Which one is the French word for Sunday?
+- #644 (repeat of #524): Which one is the French word for January?
+- #645 (repeat of #525): Which one is the French word for February?
+- #646 (repeat of #526): Which one is the French word for March?
+- #647 (repeat of #527): Which one is the French word for April?
+- #648 (repeat of #528): Which one is the French word for May?
+- #649 (repeat of #529): Which one is the French word for June?
+- #650 (repeat of #530): Which one is the French word for July?
+- #651 (repeat of #531): Which one is the French word for August?
+- #652 (repeat of #532): Which one is the French word for September?
+- #653 (repeat of #533): Which one is the French word for October?
+- #654 (repeat of #534): Which one is the French word for November?
+- #655 (repeat of #535): Which one is the French word for December?
+- #656 (repeat of #536): Which one is the French word for year?
+- #657 (repeat of #537): Which one is the French word for week?
+- #658 (repeat of #538): Which one is the French word for day?
+- #659 (repeat of #128): Which one is the French word for month?
+- #660 (repeat of #540): Which one is the French word for hour?
+- #661 (repeat of #501): Identify the French word for one from the list.
+- #662 (repeat of #138): Identify the French word for two from the list.
+- #663 (repeat of #503): Identify the French word for three from the list.
+- #664 (repeat of #504): Identify the French word for four from the list.
+- #665 (repeat of #505): Identify the French word for five from the list.
+- #666 (repeat of #506): Identify the French word for six from the list.
+- #667 (repeat of #507): Identify the French word for seven from the list.
+- #668 (repeat of #508): Identify the French word for eight from the list.
+- #669 (repeat of #509): Identify the French word for nine from the list.
+- #670 (repeat of #510): Identify the French word for ten from the list.
+- #671 (repeat of #139): Identify the French word for eleven from the list.
+- #672 (repeat of #512): Identify the French word for twelve from the list.
+- #673 (repeat of #141): Identify the French word for thirteen from the list.
+- #674 (repeat of #142): Identify the French word for fourteen from the list.
+- #675 (repeat of #515): Identify the French word for fifteen from the list.
+- #676 (repeat of #516): Identify the French word for sixteen from the list.
+- #677 (repeat of #517): Identify the French word for Monday from the list.
+- #678 (repeat of #518): Identify the French word for Tuesday from the list.
+- #679 (repeat of #519): Identify the French word for Wednesday from the list.
+- #680 (repeat of #520): Identify the French word for Thursday from the list.
+- #681 (repeat of #521): Identify the French word for Friday from the list.
+- #682 (repeat of #522): Identify the French word for Saturday from the list.
+- #683 (repeat of #523): Identify the French word for Sunday from the list.
+- #684 (repeat of #524): Identify the French word for January from the list.
+- #685 (repeat of #525): Identify the French word for February from the list.
+- #686 (repeat of #526): Identify the French word for March from the list.
+- #687 (repeat of #527): Identify the French word for April from the list.
+- #688 (repeat of #528): Identify the French word for May from the list.
+- #689 (repeat of #529): Identify the French word for June from the list.
+- #690 (repeat of #530): Identify the French word for July from the list.
+- #691 (repeat of #531): Identify the French word for August from the list.
+- #692 (repeat of #532): Identify the French word for September from the list.
+- #693 (repeat of #533): Identify the French word for October from the list.
+- #694 (repeat of #534): Identify the French word for November from the list.
+- #695 (repeat of #535): Identify the French word for December from the list.
+- #696 (repeat of #536): Identify the French word for year from the list.
+- #697 (repeat of #537): Identify the French word for week from the list.
+- #698 (repeat of #538): Identify the French word for day from the list.
+- #699 (repeat of #128): Identify the French word for month from the list.
+- #700 (repeat of #540): Identify the French word for hour from the list.
+- #701 (repeat of #501): Pick the French meaning of one below.
+- #702 (repeat of #138): Pick the French meaning of two below.
+- #703 (repeat of #503): Pick the French meaning of three below.
+- #704 (repeat of #504): Pick the French meaning of four below.
+- #705 (repeat of #505): Pick the French meaning of five below.
+- #706 (repeat of #506): Pick the French meaning of six below.
+- #707 (repeat of #507): Pick the French meaning of seven below.
+- #708 (repeat of #508): Pick the French meaning of eight below.
+- #709 (repeat of #509): Pick the French meaning of nine below.
+- #710 (repeat of #510): Pick the French meaning of ten below.
+- #711 (repeat of #139): Pick the French meaning of eleven below.
+- #712 (repeat of #512): Pick the French meaning of twelve below.
+- #713 (repeat of #141): Pick the French meaning of thirteen below.
+- #714 (repeat of #142): Pick the French meaning of fourteen below.
+- #715 (repeat of #515): Pick the French meaning of fifteen below.
+- #716 (repeat of #516): Pick the French meaning of sixteen below.
+- #717 (repeat of #517): Pick the French meaning of Monday below.
+- #718 (repeat of #518): Pick the French meaning of Tuesday below.
+- #719 (repeat of #519): Pick the French meaning of Wednesday below.
+- #720 (repeat of #520): Pick the French meaning of Thursday below.
+- #721 (repeat of #521): Pick the French meaning of Friday below.
+- #722 (repeat of #522): Pick the French meaning of Saturday below.
+- #723 (repeat of #523): Pick the French meaning of Sunday below.
+- #724 (repeat of #524): Pick the French meaning of January below.
+- #725 (repeat of #525): Pick the French meaning of February below.
+- #726 (repeat of #526): Pick the French meaning of March below.
+- #727 (repeat of #527): Pick the French meaning of April below.
+- #728 (repeat of #528): Pick the French meaning of May below.
+- #729 (repeat of #529): Pick the French meaning of June below.
+- #730 (repeat of #530): Pick the French meaning of July below.
+- #731 (repeat of #531): Pick the French meaning of August below.
+- #732 (repeat of #532): Pick the French meaning of September below.
+- #733 (repeat of #533): Pick the French meaning of October below.
+- #734 (repeat of #534): Pick the French meaning of November below.
+- #735 (repeat of #535): Pick the French meaning of December below.
+- #736 (repeat of #536): Pick the French meaning of year below.
+- #737 (repeat of #537): Pick the French meaning of week below.
+- #738 (repeat of #538): Pick the French meaning of day below.
+- #739 (repeat of #128): Pick the French meaning of month below.
+- #740 (repeat of #540): Pick the French meaning of hour below.
+- #791 (repeat of #751): In French, I am a student is said as which of these?
+- #792 (repeat of #752): In French, She is a teacher is said as which of these?
+- #793 (repeat of #753): In French, They are happy is said as which of these?
+- #794 (repeat of #754): In French, He reads a book is said as which of these?
+- #795 (repeat of #755): In French, The boy eats rice is said as which of these?
+- #796 (repeat of #756): In French, The girl drinks water is said as which of these?
+- #797 (repeat of #757): In French, We play football is said as which of these?
+- #798 (repeat of #758): In French, I love my family is said as which of these?
+- #799 (repeat of #759): In French, My mother cooks is said as which of these?
+- #800 (repeat of #760): In French, The cat sleeps is said as which of these?
+- #801 (repeat of #761): In French, There are two books is said as which of these?
+- #802 (repeat of #762): In French, The sun rises in the morning is said as which of these?
+- #803 (repeat of #763): In French, I go to school is said as which of these?
+- #804 (repeat of #764): In French, My name is John is said as which of these?
+- #805 (repeat of #765): In French, The food is sweet is said as which of these?
+- #806 (repeat of #766): In French, It is raining is said as which of these?
+- #807 (repeat of #767): In French, The house is big is said as which of these?
+- #808 (repeat of #768): In French, She wears a dress is said as which of these?
+- #809 (repeat of #769): In French, The children are singing is said as which of these?
+- #810 (repeat of #770): In French, I open the door is said as which of these?
+- #811 (repeat of #771): In French, He writes a letter is said as which of these?
+- #812 (repeat of #772): In French, The car is fast is said as which of these?
+- #813 (repeat of #773): In French, I give her a flower is said as which of these?
+- #814 (repeat of #774): In French, The market is near is said as which of these?
+- #815 (repeat of #775): In French, We wash our hands is said as which of these?
+- #816 (repeat of #776): In French, The river is wide is said as which of these?
+- #817 (repeat of #777): In French, He helps his mother is said as which of these?
+- #818 (repeat of #778): In French, The bird flies in the sky is said as which of these?
+- #819 (repeat of #779): In French, I want to read is said as which of these?
+- #820 (repeat of #780): In French, The lesson is easy is said as which of these?
+- #821 (repeat of #781): In French, My father works in the field is said as which of these?
+- #822 (repeat of #782): In French, The door is closed is said as which of these?
+- #823 (repeat of #783): In French, She brings me water is said as which of these?
+- #824 (repeat of #784): In French, The child is small is said as which of these?
+- #825 (repeat of #785): In French, I am learning French is said as which of these?
+- #826 (repeat of #786): In French, The book is on the table is said as which of these?
+- #827 (repeat of #787): In French, We are happy together is said as which of these?
+- #828 (repeat of #788): In French, The farmer sows seeds is said as which of these?
+- #829 (repeat of #789): In French, It is dark at night is said as which of these?
+- #830 (repeat of #790): In French, I speak English at home is said as which of these?
+- #831 (repeat of #751): Choose the French translation of I am a student.
+- #832 (repeat of #752): Choose the French translation of She is a teacher.
+- #833 (repeat of #753): Choose the French translation of They are happy.
+- #834 (repeat of #754): Choose the French translation of He reads a book.
+- #835 (repeat of #755): Choose the French translation of The boy eats rice.
+- #836 (repeat of #756): Choose the French translation of The girl drinks water.
+- #837 (repeat of #757): Choose the French translation of We play football.
+- #838 (repeat of #758): Choose the French translation of I love my family.
+- #839 (repeat of #759): Choose the French translation of My mother cooks.
+- #840 (repeat of #760): Choose the French translation of The cat sleeps.
+- #841 (repeat of #761): Choose the French translation of There are two books.
+- #842 (repeat of #762): Choose the French translation of The sun rises in the morning.
+- #843 (repeat of #763): Choose the French translation of I go to school.
+- #844 (repeat of #764): Choose the French translation of My name is John.
+- #845 (repeat of #765): Choose the French translation of The food is sweet.
+- #846 (repeat of #766): Choose the French translation of It is raining.
+- #847 (repeat of #767): Choose the French translation of The house is big.
+- #848 (repeat of #768): Choose the French translation of She wears a dress.
+- #849 (repeat of #769): Choose the French translation of The children are singing.
+- #851 (repeat of #771): Choose the French translation of He writes a letter.
+- #852 (repeat of #772): Choose the French translation of The car is fast.
+- #854 (repeat of #774): Choose the French translation of The market is near.
+- #855 (repeat of #775): Choose the French translation of We wash our hands.
+- #856 (repeat of #776): Choose the French translation of The river is wide.
+- #857 (repeat of #777): Choose the French translation of He helps his mother.
+- #858 (repeat of #778): Choose the French translation of The bird flies in the sky.
+- #859 (repeat of #779): Choose the French translation of I want to read.
+- #860 (repeat of #780): Choose the French translation of The lesson is easy.
+- #861 (repeat of #781): Choose the French translation of My father works in the field.
+- #862 (repeat of #782): Choose the French translation of The door is closed.
+- #863 (repeat of #783): Choose the French translation of She brings me water.
+- #865 (repeat of #785): Choose the French translation of I am learning French.
+- #866 (repeat of #786): Choose the French translation of The book is on the table.
+- #867 (repeat of #787): Choose the French translation of We are happy together.
+- #868 (repeat of #788): Choose the French translation of The farmer sows seeds.
+- #869 (repeat of #789): Choose the French translation of It is dark at night.
+- #871 (repeat of #751): Which option is the French meaning of I am a student?
+- #872 (repeat of #752): Which option is the French meaning of She is a teacher?
+- #873 (repeat of #753): Which option is the French meaning of They are happy?
+- #874 (repeat of #754): Which option is the French meaning of He reads a book?
+- #875 (repeat of #515): What is 'fifteen' in French?
+- #877 (repeat of #757): Which option is the French meaning of We play football?
+- #878 (repeat of #758): Which option is the French meaning of I love my family?
+- #879 (repeat of #759): Which option is the French meaning of My mother cooks?
+- #881 (repeat of #531): What is 'August' in French?
+- #882 (repeat of #532): What is 'September' in French?
+- #883 (repeat of #763): Which option is the French meaning of I go to school?
+- #884 (repeat of #764): Which option is the French meaning of My name is John?
+- #885 (repeat of #533): What is 'October' in French?
+- #886 (repeat of #766): Which option is the French meaning of It is raining?
+- #887 (repeat of #534): What is 'November' in French?
+- #888 (repeat of #768): Which option is the French meaning of She wears a dress?
+- #889 (repeat of #535): What is 'December' in French?
+- #890 (repeat of #770): Which option is the French meaning of I open the door?
+- #911 (repeat of #751): The French way of saying I am a student is which of these?
+- #912 (repeat of #752): The French way of saying She is a teacher is which of these?
+- #913 (repeat of #753): The French way of saying They are happy is which of these?
+- #914 (repeat of #754): The French way of saying He reads a book is which of these?
+- #915 (repeat of #755): The French way of saying The boy eats rice is which of these?
+- #916 (repeat of #756): The French way of saying The girl drinks water is which of these?
+- #917 (repeat of #757): The French way of saying We play football is which of these?
+- #918 (repeat of #758): The French way of saying I love my family is which of these?
+- #919 (repeat of #759): The French way of saying My mother cooks is which of these?
+- #920 (repeat of #760): The French way of saying The cat sleeps is which of these?
+- #921 (repeat of #761): The French way of saying There are two books is which of these?
+- #922 (repeat of #762): The French way of saying The sun rises in the morning is which of these?
+- #923 (repeat of #763): The French way of saying I go to school is which of these?
+- #924 (repeat of #764): The French way of saying My name is John is which of these?
+- #925 (repeat of #765): The French way of saying The food is sweet is which of these?
+- #926 (repeat of #766): The French way of saying It is raining is which of these?
+- #927 (repeat of #767): The French way of saying The house is big is which of these?
+- #928 (repeat of #768): The French way of saying She wears a dress is which of these?
+- #929 (repeat of #769): The French way of saying The children are singing is which of these?
+- #930 (repeat of #770): The French way of saying I open the door is which of these?
+- #931 (repeat of #771): The French way of saying He writes a letter is which of these?
+- #932 (repeat of #772): The French way of saying The car is fast is which of these?
+- #933 (repeat of #773): The French way of saying I give her a flower is which of these?
+- #934 (repeat of #774): The French way of saying The market is near is which of these?
+- #935 (repeat of #775): The French way of saying We wash our hands is which of these?
+- #936 (repeat of #776): The French way of saying The river is wide is which of these?
+- #937 (repeat of #777): The French way of saying He helps his mother is which of these?
+- #938 (repeat of #778): The French way of saying The bird flies in the sky is which of these?
+- #939 (repeat of #779): The French way of saying I want to read is which of these?
+- #940 (repeat of #780): The French way of saying The lesson is easy is which of these?
+- #941 (repeat of #781): The French way of saying My father works in the field is which of these?
+- #942 (repeat of #782): The French way of saying The door is closed is which of these?
+- #943 (repeat of #783): The French way of saying She brings me water is which of these?
+- #944 (repeat of #784): The French way of saying The child is small is which of these?
+- #945 (repeat of #785): The French way of saying I am learning French is which of these?
+- #946 (repeat of #786): The French way of saying The book is on the table is which of these?
+- #947 (repeat of #787): The French way of saying We are happy together is which of these?
+- #948 (repeat of #788): The French way of saying The farmer sows seeds is which of these?
+- #949 (repeat of #789): The French way of saying It is dark at night is which of these?
+- #950 (repeat of #790): The French way of saying I speak English at home is which of these?
+- #951 (repeat of #751): Pick the correct French sentence for I am a student.
+- #952 (repeat of #752): Pick the correct French sentence for She is a teacher.
+- #953 (repeat of #753): Pick the correct French sentence for They are happy.
+- #954 (repeat of #754): Pick the correct French sentence for He reads a book.
+- #957 (repeat of #757): Pick the correct French sentence for We play football.
+- #958 (repeat of #758): Pick the correct French sentence for I love my family.
+- #959 (repeat of #759): Pick the correct French sentence for My mother cooks.
+- #963 (repeat of #763): Pick the correct French sentence for I go to school.
+- #965 (repeat of #29): What is 'dog' in French?
+- #966 (repeat of #766): Pick the correct French sentence for It is raining.
+- #970 (repeat of #770): Pick the correct French sentence for I open the door.
+- #971 (repeat of #771): Pick the correct French sentence for He writes a letter.
+- #973 (repeat of #773): Pick the correct French sentence for I give her a flower.
+- #975 (repeat of #775): Pick the correct French sentence for We wash our hands.
+- #977 (repeat of #777): Pick the correct French sentence for He helps his mother.
+- #979 (repeat of #779): Pick the correct French sentence for I want to read.
+- #981 (repeat of #781): Pick the correct French sentence for My father works in the field.
+- #983 (repeat of #783): Pick the correct French sentence for She brings me water.
+- #985 (repeat of #785): Pick the correct French sentence for I am learning French.
+- #986 (repeat of #786): Pick the correct French sentence for The book is on the table.
+- #987 (repeat of #787): Pick the correct French sentence for We are happy together.
+- #988 (repeat of #788): Pick the correct French sentence for The farmer sows seeds.
+- #989 (repeat of #789): Pick the correct French sentence for It is dark at night.
+- #990 (repeat of #790): Pick the correct French sentence for I speak English at home.
+- #991 (repeat of #751): Translate I am a student into French.
+- #992 (repeat of #752): Translate She is a teacher into French.
+- #993 (repeat of #753): Translate They are happy into French.
+- #994 (repeat of #754): Translate He reads a book into French.
+- #995 (repeat of #755): Translate The boy eats rice into French.
+- #996 (repeat of #756): Translate The girl drinks water into French.
+- #997 (repeat of #757): Translate We play football into French.
+- #998 (repeat of #758): Translate I love my family into French.
+- #999 (repeat of #759): Translate My mother cooks into French.
+- #1000 (repeat of #760): Translate The cat sleeps into French.
+
+## Hausa: 1000 -> 213 (removed 787)
+
+- #41 (repeat of #1): Which Hausa word means 'water'?
+- #42 (repeat of #2): Which Hausa word means 'food'?
+- #43 (repeat of #3): Which Hausa word means 'house'?
+- #44 (repeat of #4): Which Hausa word means 'market'?
+- #45 (repeat of #5): Which Hausa word means 'money'?
+- #46 (repeat of #6): Which Hausa word means 'child'?
+- #47 (repeat of #7): Which Hausa word means 'mother'?
+- #48 (repeat of #8): Which Hausa word means 'father'?
+- #49 (repeat of #9): Which Hausa word means 'teacher'?
+- #50 (repeat of #10): Which Hausa word means 'student'?
+- #51 (repeat of #11): Which Hausa word means 'book'?
+- #52 (repeat of #12): Which Hausa word means 'pen'?
+- #53 (repeat of #13): Which Hausa word means 'school'?
+- #54 (repeat of #14): Which Hausa word means 'hospital'?
+- #55 (repeat of #15): Which Hausa word means 'doctor'?
+- #56 (repeat of #16): Which Hausa word means 'dog'?
+- #57 (repeat of #17): Which Hausa word means 'horse'?
+- #58 (repeat of #18): Which Hausa word means 'cow'?
+- #59 (repeat of #19): Which Hausa word means 'chicken'?
+- #60 (repeat of #20): Which Hausa word means 'fish'?
+- #61 (repeat of #21): Which Hausa word means 'egg'?
+- #62 (repeat of #22): Which Hausa word means 'tree'?
+- #63 (repeat of #23): Which Hausa word means 'flower'?
+- #64 (repeat of #24): Which Hausa word means 'sun'?
+- #65 (repeat of #25): Which Hausa word means 'moon'?
+- #66 (repeat of #26): Which Hausa word means 'rain'?
+- #67 (repeat of #27): Which Hausa word means 'wind'?
+- #68 (repeat of #28): Which Hausa word means 'fire'?
+- #69 (repeat of #29): Which Hausa word means 'hand'?
+- #70 (repeat of #30): Which Hausa word means 'head'?
+- #71 (repeat of #31): Which Hausa word means 'eye'?
+- #72 (repeat of #32): Which Hausa word means 'door'?
+- #73 (repeat of #33): Which Hausa word means 'bed'?
+- #74 (repeat of #34): Which Hausa word means 'wall'?
+- #75 (repeat of #35): Which Hausa word means 'red'?
+- #76 (repeat of #36): Which Hausa word means 'yellow'?
+- #77 (repeat of #37): Which Hausa word means 'blue'?
+- #78 (repeat of #38): Which Hausa word means 'green'?
+- #79 (repeat of #39): Which Hausa word means 'black'?
+- #80 (repeat of #40): Which Hausa word means 'white'?
+- #81 (repeat of #1): In Hausa, 'water' is called which of these?
+- #82 (repeat of #2): In Hausa, 'food' is called which of these?
+- #83 (repeat of #3): In Hausa, 'house' is called which of these?
+- #84 (repeat of #4): In Hausa, 'market' is called which of these?
+- #85 (repeat of #5): In Hausa, 'money' is called which of these?
+- #86 (repeat of #6): In Hausa, 'child' is called which of these?
+- #87 (repeat of #7): In Hausa, 'mother' is called which of these?
+- #88 (repeat of #8): In Hausa, 'father' is called which of these?
+- #89 (repeat of #9): In Hausa, 'teacher' is called which of these?
+- #90 (repeat of #10): In Hausa, 'student' is called which of these?
+- #91 (repeat of #11): In Hausa, 'book' is called which of these?
+- #92 (repeat of #12): In Hausa, 'pen' is called which of these?
+- #93 (repeat of #13): In Hausa, 'school' is called which of these?
+- #94 (repeat of #14): In Hausa, 'hospital' is called which of these?
+- #95 (repeat of #15): In Hausa, 'doctor' is called which of these?
+- #96 (repeat of #16): In Hausa, 'dog' is called which of these?
+- #97 (repeat of #17): In Hausa, 'horse' is called which of these?
+- #98 (repeat of #18): In Hausa, 'cow' is called which of these?
+- #99 (repeat of #19): In Hausa, 'chicken' is called which of these?
+- #100 (repeat of #20): In Hausa, 'fish' is called which of these?
+- #101 (repeat of #21): In Hausa, 'egg' is called which of these?
+- #102 (repeat of #22): In Hausa, 'tree' is called which of these?
+- #103 (repeat of #23): In Hausa, 'flower' is called which of these?
+- #104 (repeat of #24): In Hausa, 'sun' is called which of these?
+- #105 (repeat of #25): In Hausa, 'moon' is called which of these?
+- #106 (repeat of #26): In Hausa, 'rain' is called which of these?
+- #107 (repeat of #27): In Hausa, 'wind' is called which of these?
+- #108 (repeat of #28): In Hausa, 'fire' is called which of these?
+- #109 (repeat of #29): In Hausa, 'hand' is called which of these?
+- #110 (repeat of #30): In Hausa, 'head' is called which of these?
+- #111 (repeat of #31): In Hausa, 'eye' is called which of these?
+- #112 (repeat of #32): In Hausa, 'door' is called which of these?
+- #113 (repeat of #33): In Hausa, 'bed' is called which of these?
+- #114 (repeat of #34): In Hausa, 'wall' is called which of these?
+- #115 (repeat of #35): In Hausa, 'red' is called which of these?
+- #116 (repeat of #36): In Hausa, 'yellow' is called which of these?
+- #117 (repeat of #37): In Hausa, 'blue' is called which of these?
+- #118 (repeat of #38): In Hausa, 'green' is called which of these?
+- #119 (repeat of #39): In Hausa, 'black' is called which of these?
+- #120 (repeat of #40): In Hausa, 'white' is called which of these?
+- #121 (repeat of #1): Pick the Hausa equivalent of 'water'.
+- #122 (repeat of #2): Pick the Hausa equivalent of 'food'.
+- #123 (repeat of #3): Pick the Hausa equivalent of 'house'.
+- #124 (repeat of #4): Pick the Hausa equivalent of 'market'.
+- #125 (repeat of #5): Pick the Hausa equivalent of 'money'.
+- #126 (repeat of #6): Pick the Hausa equivalent of 'child'.
+- #127 (repeat of #7): Pick the Hausa equivalent of 'mother'.
+- #128 (repeat of #8): Pick the Hausa equivalent of 'father'.
+- #129 (repeat of #9): Pick the Hausa equivalent of 'teacher'.
+- #130 (repeat of #10): Pick the Hausa equivalent of 'student'.
+- #131 (repeat of #11): Pick the Hausa equivalent of 'book'.
+- #132 (repeat of #12): Pick the Hausa equivalent of 'pen'.
+- #133 (repeat of #13): Pick the Hausa equivalent of 'school'.
+- #134 (repeat of #14): Pick the Hausa equivalent of 'hospital'.
+- #135 (repeat of #15): Pick the Hausa equivalent of 'doctor'.
+- #136 (repeat of #16): Pick the Hausa equivalent of 'dog'.
+- #137 (repeat of #17): Pick the Hausa equivalent of 'horse'.
+- #138 (repeat of #18): Pick the Hausa equivalent of 'cow'.
+- #139 (repeat of #19): Pick the Hausa equivalent of 'chicken'.
+- #140 (repeat of #20): Pick the Hausa equivalent of 'fish'.
+- #141 (repeat of #21): Pick the Hausa equivalent of 'egg'.
+- #142 (repeat of #22): Pick the Hausa equivalent of 'tree'.
+- #143 (repeat of #23): Pick the Hausa equivalent of 'flower'.
+- #144 (repeat of #24): Pick the Hausa equivalent of 'sun'.
+- #145 (repeat of #25): Pick the Hausa equivalent of 'moon'.
+- #146 (repeat of #26): Pick the Hausa equivalent of 'rain'.
+- #147 (repeat of #27): Pick the Hausa equivalent of 'wind'.
+- #148 (repeat of #28): Pick the Hausa equivalent of 'fire'.
+- #149 (repeat of #29): Pick the Hausa equivalent of 'hand'.
+- #150 (repeat of #30): Pick the Hausa equivalent of 'head'.
+- #151 (repeat of #31): Pick the Hausa equivalent of 'eye'.
+- #152 (repeat of #32): Pick the Hausa equivalent of 'door'.
+- #153 (repeat of #33): Pick the Hausa equivalent of 'bed'.
+- #154 (repeat of #34): Pick the Hausa equivalent of 'wall'.
+- #155 (repeat of #35): Pick the Hausa equivalent of 'red'.
+- #156 (repeat of #36): Pick the Hausa equivalent of 'yellow'.
+- #157 (repeat of #37): Pick the Hausa equivalent of 'blue'.
+- #158 (repeat of #38): Pick the Hausa equivalent of 'green'.
+- #159 (repeat of #39): Pick the Hausa equivalent of 'black'.
+- #160 (repeat of #40): Pick the Hausa equivalent of 'white'.
+- #161 (repeat of #1): The Hausa translation of 'water' is?
+- #162 (repeat of #2): The Hausa translation of 'food' is?
+- #163 (repeat of #3): The Hausa translation of 'house' is?
+- #164 (repeat of #4): The Hausa translation of 'market' is?
+- #165 (repeat of #5): The Hausa translation of 'money' is?
+- #166 (repeat of #6): The Hausa translation of 'child' is?
+- #167 (repeat of #7): The Hausa translation of 'mother' is?
+- #168 (repeat of #8): The Hausa translation of 'father' is?
+- #169 (repeat of #9): The Hausa translation of 'teacher' is?
+- #170 (repeat of #10): The Hausa translation of 'student' is?
+- #171 (repeat of #11): The Hausa translation of 'book' is?
+- #172 (repeat of #12): The Hausa translation of 'pen' is?
+- #173 (repeat of #13): The Hausa translation of 'school' is?
+- #174 (repeat of #14): The Hausa translation of 'hospital' is?
+- #175 (repeat of #15): The Hausa translation of 'doctor' is?
+- #176 (repeat of #16): The Hausa translation of 'dog' is?
+- #177 (repeat of #17): The Hausa translation of 'horse' is?
+- #178 (repeat of #18): The Hausa translation of 'cow' is?
+- #179 (repeat of #19): The Hausa translation of 'chicken' is?
+- #180 (repeat of #20): The Hausa translation of 'fish' is?
+- #181 (repeat of #21): The Hausa translation of 'egg' is?
+- #182 (repeat of #22): The Hausa translation of 'tree' is?
+- #183 (repeat of #23): The Hausa translation of 'flower' is?
+- #184 (repeat of #24): The Hausa translation of 'sun' is?
+- #185 (repeat of #25): The Hausa translation of 'moon' is?
+- #186 (repeat of #26): The Hausa translation of 'rain' is?
+- #187 (repeat of #27): The Hausa translation of 'wind' is?
+- #188 (repeat of #28): The Hausa translation of 'fire' is?
+- #189 (repeat of #29): The Hausa translation of 'hand' is?
+- #190 (repeat of #30): The Hausa translation of 'head' is?
+- #191 (repeat of #31): The Hausa translation of 'eye' is?
+- #192 (repeat of #32): The Hausa translation of 'door' is?
+- #193 (repeat of #33): The Hausa translation of 'bed' is?
+- #194 (repeat of #34): The Hausa translation of 'wall' is?
+- #195 (repeat of #35): The Hausa translation of 'red' is?
+- #196 (repeat of #36): The Hausa translation of 'yellow' is?
+- #197 (repeat of #37): The Hausa translation of 'blue' is?
+- #198 (repeat of #38): The Hausa translation of 'green' is?
+- #199 (repeat of #39): The Hausa translation of 'black' is?
+- #200 (repeat of #40): The Hausa translation of 'white' is?
+- #201 (repeat of #1): Choose the Hausa word that means 'water'.
+- #202 (repeat of #2): Choose the Hausa word that means 'food'.
+- #203 (repeat of #3): Choose the Hausa word that means 'house'.
+- #204 (repeat of #4): Choose the Hausa word that means 'market'.
+- #205 (repeat of #5): Choose the Hausa word that means 'money'.
+- #206 (repeat of #6): Choose the Hausa word that means 'child'.
+- #207 (repeat of #7): Choose the Hausa word that means 'mother'.
+- #208 (repeat of #8): Choose the Hausa word that means 'father'.
+- #209 (repeat of #9): Choose the Hausa word that means 'teacher'.
+- #210 (repeat of #10): Choose the Hausa word that means 'student'.
+- #211 (repeat of #11): Choose the Hausa word that means 'book'.
+- #212 (repeat of #12): Choose the Hausa word that means 'pen'.
+- #213 (repeat of #13): Choose the Hausa word that means 'school'.
+- #214 (repeat of #14): Choose the Hausa word that means 'hospital'.
+- #215 (repeat of #15): Choose the Hausa word that means 'doctor'.
+- #216 (repeat of #16): Choose the Hausa word that means 'dog'.
+- #217 (repeat of #17): Choose the Hausa word that means 'horse'.
+- #218 (repeat of #18): Choose the Hausa word that means 'cow'.
+- #219 (repeat of #19): Choose the Hausa word that means 'chicken'.
+- #220 (repeat of #20): Choose the Hausa word that means 'fish'.
+- #221 (repeat of #21): Choose the Hausa word that means 'egg'.
+- #222 (repeat of #22): Choose the Hausa word that means 'tree'.
+- #223 (repeat of #23): Choose the Hausa word that means 'flower'.
+- #224 (repeat of #24): Choose the Hausa word that means 'sun'.
+- #225 (repeat of #25): Choose the Hausa word that means 'moon'.
+- #226 (repeat of #26): Choose the Hausa word that means 'rain'.
+- #227 (repeat of #27): Choose the Hausa word that means 'wind'.
+- #228 (repeat of #28): Choose the Hausa word that means 'fire'.
+- #229 (repeat of #29): Choose the Hausa word that means 'hand'.
+- #230 (repeat of #30): Choose the Hausa word that means 'head'.
+- #231 (repeat of #31): Choose the Hausa word that means 'eye'.
+- #232 (repeat of #32): Choose the Hausa word that means 'door'.
+- #233 (repeat of #33): Choose the Hausa word that means 'bed'.
+- #234 (repeat of #34): Choose the Hausa word that means 'wall'.
+- #235 (repeat of #35): Choose the Hausa word that means 'red'.
+- #236 (repeat of #36): Choose the Hausa word that means 'yellow'.
+- #237 (repeat of #37): Choose the Hausa word that means 'blue'.
+- #238 (repeat of #38): Choose the Hausa word that means 'green'.
+- #239 (repeat of #39): Choose the Hausa word that means 'black'.
+- #240 (repeat of #40): Choose the Hausa word that means 'white'.
+- #241 (repeat of #1): 'water' in Hausa translates to which one?
+- #242 (repeat of #2): 'food' in Hausa translates to which one?
+- #243 (repeat of #3): 'house' in Hausa translates to which one?
+- #244 (repeat of #4): 'market' in Hausa translates to which one?
+- #245 (repeat of #5): 'money' in Hausa translates to which one?
+- #246 (repeat of #6): 'child' in Hausa translates to which one?
+- #247 (repeat of #7): 'mother' in Hausa translates to which one?
+- #248 (repeat of #8): 'father' in Hausa translates to which one?
+- #249 (repeat of #9): 'teacher' in Hausa translates to which one?
+- #250 (repeat of #10): 'student' in Hausa translates to which one?
+- #291 (repeat of #251): Which Hausa sentence means 'I am going'?
+- #292 (repeat of #252): Which Hausa sentence means 'I am eating'?
+- #293 (repeat of #253): Which Hausa sentence means 'I am drinking'?
+- #294 (repeat of #254): Which Hausa sentence means 'I am sleeping'?
+- #295 (repeat of #255): Which Hausa sentence means 'I am reading'?
+- #296 (repeat of #256): Which Hausa sentence means 'I am writing'?
+- #297 (repeat of #257): Which Hausa sentence means 'I am buying'?
+- #298 (repeat of #258): Which Hausa sentence means 'I am selling'?
+- #299 (repeat of #259): Which Hausa sentence means 'I see'?
+- #300 (repeat of #260): Which Hausa sentence means 'I went'?
+- #301 (repeat of #261): Which Hausa sentence means 'I came'?
+- #302 (repeat of #262): Which Hausa sentence means 'I ate'?
+- #303 (repeat of #263): Which Hausa sentence means 'I drank'?
+- #304 (repeat of #264): Which Hausa sentence means 'He is going'?
+- #305 (repeat of #265): Which Hausa sentence means 'She is going'?
+- #306 (repeat of #266): Which Hausa sentence means 'We are going'?
+- #307 (repeat of #267): Which Hausa sentence means 'They are going'?
+- #308 (repeat of #268): Which Hausa sentence means 'Go! (imperative)'?
+- #309 (repeat of #269): Which Hausa sentence means 'Come! (imperative)'?
+- #310 (repeat of #270): Which Hausa sentence means 'Eat! (imperative)'?
+- #311 (repeat of #271): Which Hausa sentence means 'Drink! (imperative)'?
+- #312 (repeat of #272): Which Hausa sentence means 'Speak! (imperative)'?
+- #313 (repeat of #273): Which Hausa sentence means 'Sleep! (imperative)'?
+- #314 (repeat of #274): Which Hausa sentence means 'Stand! (imperative)'?
+- #315 (repeat of #275): Which Hausa sentence means 'I will go'?
+- #316 (repeat of #276): Which Hausa sentence means 'You (male) will go'?
+- #317 (repeat of #277): Which Hausa sentence means 'You (female) will go'?
+- #318 (repeat of #278): Which Hausa sentence means 'We will go'?
+- #319 (repeat of #279): Which Hausa sentence means 'They will go'?
+- #320 (repeat of #280): Which Hausa sentence means 'I have a book'?
+- #321 (repeat of #281): Which Hausa sentence means 'He has a house'?
+- #322 (repeat of #282): Which Hausa sentence means 'The boy is big'?
+- #323 (repeat of #283): Which Hausa sentence means 'The girl is small'?
+- #324 (repeat of #284): Which Hausa sentence means 'My house'?
+- #325 (repeat of #285): Which Hausa sentence means 'Your (m) house'?
+- #326 (repeat of #286): Which Hausa sentence means 'Your (f) house'?
+- #327 (repeat of #287): Which Hausa sentence means 'His house'?
+- #328 (repeat of #288): Which Hausa sentence means 'Her house'?
+- #329 (repeat of #289): Which Hausa sentence means 'Our house'?
+- #330 (repeat of #290): Which Hausa sentence means 'Their house'?
+- #331 (repeat of #251): Select the correct Hausa translation for 'I am going'.
+- #337 (repeat of #17): What is 'horse' called in Hausa?
+- #342 (repeat of #26): What is 'rain' called in Hausa?
+- #355 (repeat of #13): What is 'school' called in Hausa?
+- #357 (repeat of #10): What is 'student' called in Hausa?
+- #359 (repeat of #14): What is 'hospital' called in Hausa?
+- #371 (repeat of #251): In Hausa grammar, how do you say 'I am going'?
+- #372 (repeat of #252): In Hausa grammar, how do you say 'I am eating'?
+- #373 (repeat of #253): In Hausa grammar, how do you say 'I am drinking'?
+- #374 (repeat of #254): In Hausa grammar, how do you say 'I am sleeping'?
+- #375 (repeat of #255): In Hausa grammar, how do you say 'I am reading'?
+- #376 (repeat of #256): In Hausa grammar, how do you say 'I am writing'?
+- #377 (repeat of #257): In Hausa grammar, how do you say 'I am buying'?
+- #378 (repeat of #258): In Hausa grammar, how do you say 'I am selling'?
+- #379 (repeat of #259): In Hausa grammar, how do you say 'I see'?
+- #380 (repeat of #260): In Hausa grammar, how do you say 'I went'?
+- #381 (repeat of #261): In Hausa grammar, how do you say 'I came'?
+- #382 (repeat of #262): In Hausa grammar, how do you say 'I ate'?
+- #383 (repeat of #263): In Hausa grammar, how do you say 'I drank'?
+- #384 (repeat of #264): In Hausa grammar, how do you say 'He is going'?
+- #385 (repeat of #265): In Hausa grammar, how do you say 'She is going'?
+- #386 (repeat of #266): In Hausa grammar, how do you say 'We are going'?
+- #387 (repeat of #267): In Hausa grammar, how do you say 'They are going'?
+- #388 (repeat of #268): In Hausa grammar, how do you say 'Go! (imperative)'?
+- #389 (repeat of #269): In Hausa grammar, how do you say 'Come! (imperative)'?
+- #390 (repeat of #270): In Hausa grammar, how do you say 'Eat! (imperative)'?
+- #391 (repeat of #271): In Hausa grammar, how do you say 'Drink! (imperative)'?
+- #392 (repeat of #272): In Hausa grammar, how do you say 'Speak! (imperative)'?
+- #393 (repeat of #273): In Hausa grammar, how do you say 'Sleep! (imperative)'?
+- #394 (repeat of #274): In Hausa grammar, how do you say 'Stand! (imperative)'?
+- #395 (repeat of #275): In Hausa grammar, how do you say 'I will go'?
+- #396 (repeat of #276): In Hausa grammar, how do you say 'You (male) will go'?
+- #397 (repeat of #277): In Hausa grammar, how do you say 'You (female) will go'?
+- #398 (repeat of #278): In Hausa grammar, how do you say 'We will go'?
+- #399 (repeat of #279): In Hausa grammar, how do you say 'They will go'?
+- #400 (repeat of #280): In Hausa grammar, how do you say 'I have a book'?
+- #401 (repeat of #281): In Hausa grammar, how do you say 'He has a house'?
+- #402 (repeat of #282): In Hausa grammar, how do you say 'The boy is big'?
+- #403 (repeat of #283): In Hausa grammar, how do you say 'The girl is small'?
+- #404 (repeat of #284): In Hausa grammar, how do you say 'My house'?
+- #405 (repeat of #285): In Hausa grammar, how do you say 'Your (m) house'?
+- #406 (repeat of #286): In Hausa grammar, how do you say 'Your (f) house'?
+- #407 (repeat of #287): In Hausa grammar, how do you say 'His house'?
+- #408 (repeat of #288): In Hausa grammar, how do you say 'Her house'?
+- #409 (repeat of #289): In Hausa grammar, how do you say 'Our house'?
+- #410 (repeat of #290): In Hausa grammar, how do you say 'Their house'?
+- #411 (repeat of #251): Pick the Hausa equivalent of 'I am going'.
+- #412 (repeat of #252): Pick the Hausa equivalent of 'I am eating'.
+- #413 (repeat of #253): Pick the Hausa equivalent of 'I am drinking'.
+- #414 (repeat of #254): Pick the Hausa equivalent of 'I am sleeping'.
+- #415 (repeat of #255): Pick the Hausa equivalent of 'I am reading'.
+- #416 (repeat of #256): Pick the Hausa equivalent of 'I am writing'.
+- #417 (repeat of #257): Pick the Hausa equivalent of 'I am buying'.
+- #418 (repeat of #258): Pick the Hausa equivalent of 'I am selling'.
+- #419 (repeat of #259): Pick the Hausa equivalent of 'I see'.
+- #420 (repeat of #260): Pick the Hausa equivalent of 'I went'.
+- #421 (repeat of #261): Pick the Hausa equivalent of 'I came'.
+- #422 (repeat of #262): Pick the Hausa equivalent of 'I ate'.
+- #423 (repeat of #263): Pick the Hausa equivalent of 'I drank'.
+- #424 (repeat of #264): Pick the Hausa equivalent of 'He is going'.
+- #425 (repeat of #265): Pick the Hausa equivalent of 'She is going'.
+- #426 (repeat of #266): Pick the Hausa equivalent of 'We are going'.
+- #427 (repeat of #267): Pick the Hausa equivalent of 'They are going'.
+- #428 (repeat of #268): Pick the Hausa equivalent of 'Go! (imperative)'.
+- #429 (repeat of #269): Pick the Hausa equivalent of 'Come! (imperative)'.
+- #430 (repeat of #270): Pick the Hausa equivalent of 'Eat! (imperative)'.
+- #431 (repeat of #271): Pick the Hausa equivalent of 'Drink! (imperative)'.
+- #432 (repeat of #272): Pick the Hausa equivalent of 'Speak! (imperative)'.
+- #433 (repeat of #273): Pick the Hausa equivalent of 'Sleep! (imperative)'.
+- #434 (repeat of #274): Pick the Hausa equivalent of 'Stand! (imperative)'.
+- #435 (repeat of #275): Pick the Hausa equivalent of 'I will go'.
+- #436 (repeat of #276): Pick the Hausa equivalent of 'You (male) will go'.
+- #437 (repeat of #277): Pick the Hausa equivalent of 'You (female) will go'.
+- #438 (repeat of #278): Pick the Hausa equivalent of 'We will go'.
+- #439 (repeat of #279): Pick the Hausa equivalent of 'They will go'.
+- #440 (repeat of #280): Pick the Hausa equivalent of 'I have a book'.
+- #441 (repeat of #281): Pick the Hausa equivalent of 'He has a house'.
+- #442 (repeat of #282): Pick the Hausa equivalent of 'The boy is big'.
+- #443 (repeat of #283): Pick the Hausa equivalent of 'The girl is small'.
+- #444 (repeat of #284): Pick the Hausa equivalent of 'My house'.
+- #445 (repeat of #285): Pick the Hausa equivalent of 'Your (m) house'.
+- #446 (repeat of #286): Pick the Hausa equivalent of 'Your (f) house'.
+- #447 (repeat of #287): Pick the Hausa equivalent of 'His house'.
+- #448 (repeat of #288): Pick the Hausa equivalent of 'Her house'.
+- #449 (repeat of #289): Pick the Hausa equivalent of 'Our house'.
+- #450 (repeat of #290): Pick the Hausa equivalent of 'Their house'.
+- #451 (repeat of #251): The Hausa rendering of 'I am going' is which one?
+- #452 (repeat of #252): The Hausa rendering of 'I am eating' is which one?
+- #453 (repeat of #253): The Hausa rendering of 'I am drinking' is which one?
+- #454 (repeat of #254): The Hausa rendering of 'I am sleeping' is which one?
+- #455 (repeat of #255): The Hausa rendering of 'I am reading' is which one?
+- #456 (repeat of #256): The Hausa rendering of 'I am writing' is which one?
+- #457 (repeat of #257): The Hausa rendering of 'I am buying' is which one?
+- #458 (repeat of #258): The Hausa rendering of 'I am selling' is which one?
+- #459 (repeat of #259): The Hausa rendering of 'I see' is which one?
+- #460 (repeat of #260): The Hausa rendering of 'I went' is which one?
+- #461 (repeat of #261): The Hausa rendering of 'I came' is which one?
+- #462 (repeat of #262): The Hausa rendering of 'I ate' is which one?
+- #463 (repeat of #263): The Hausa rendering of 'I drank' is which one?
+- #464 (repeat of #264): The Hausa rendering of 'He is going' is which one?
+- #465 (repeat of #265): The Hausa rendering of 'She is going' is which one?
+- #466 (repeat of #266): The Hausa rendering of 'We are going' is which one?
+- #467 (repeat of #267): The Hausa rendering of 'They are going' is which one?
+- #468 (repeat of #268): The Hausa rendering of 'Go! (imperative)' is which one?
+- #469 (repeat of #269): The Hausa rendering of 'Come! (imperative)' is which one?
+- #470 (repeat of #270): The Hausa rendering of 'Eat! (imperative)' is which one?
+- #471 (repeat of #271): The Hausa rendering of 'Drink! (imperative)' is which one?
+- #472 (repeat of #272): The Hausa rendering of 'Speak! (imperative)' is which one?
+- #473 (repeat of #273): The Hausa rendering of 'Sleep! (imperative)' is which one?
+- #474 (repeat of #274): The Hausa rendering of 'Stand! (imperative)' is which one?
+- #475 (repeat of #275): The Hausa rendering of 'I will go' is which one?
+- #476 (repeat of #276): The Hausa rendering of 'You (male) will go' is which one?
+- #477 (repeat of #277): The Hausa rendering of 'You (female) will go' is which one?
+- #478 (repeat of #278): The Hausa rendering of 'We will go' is which one?
+- #479 (repeat of #279): The Hausa rendering of 'They will go' is which one?
+- #480 (repeat of #280): The Hausa rendering of 'I have a book' is which one?
+- #481 (repeat of #281): The Hausa rendering of 'He has a house' is which one?
+- #482 (repeat of #282): The Hausa rendering of 'The boy is big' is which one?
+- #483 (repeat of #283): The Hausa rendering of 'The girl is small' is which one?
+- #484 (repeat of #284): The Hausa rendering of 'My house' is which one?
+- #485 (repeat of #285): The Hausa rendering of 'Your (m) house' is which one?
+- #486 (repeat of #286): The Hausa rendering of 'Your (f) house' is which one?
+- #487 (repeat of #287): The Hausa rendering of 'His house' is which one?
+- #488 (repeat of #288): The Hausa rendering of 'Her house' is which one?
+- #489 (repeat of #289): The Hausa rendering of 'Our house' is which one?
+- #490 (repeat of #290): The Hausa rendering of 'Their house' is which one?
+- #491 (repeat of #251): Which option correctly translates 'I am going' into Hausa?
+- #493 (repeat of #253): Which option correctly translates 'I am drinking' into Hausa?
+- #494 (repeat of #254): Which option correctly translates 'I am sleeping' into Hausa?
+- #495 (repeat of #255): Which option correctly translates 'I am reading' into Hausa?
+- #496 (repeat of #256): Which option correctly translates 'I am writing' into Hausa?
+- #497 (repeat of #257): Which option correctly translates 'I am buying' into Hausa?
+- #498 (repeat of #258): Which option correctly translates 'I am selling' into Hausa?
+- #499 (repeat of #259): Which option correctly translates 'I see' into Hausa?
+- #500 (repeat of #260): Which option correctly translates 'I went' into Hausa?
+- #501 (repeat of #365): What is the Hausa for 'one'?
+- #525 (repeat of #349): What is the Hausa for 'yesterday'?
+- #528 (repeat of #25): What is the Hausa for 'month'?
+- #531 (repeat of #24): What is the Hausa for 'afternoon'?
+- #532 (repeat of #347): What is the Hausa for 'evening'?
+- #537 (repeat of #24): What is the Hausa for 'day'?
+- #541 (repeat of #365): Which Hausa word means 'one'?
+- #542 (repeat of #502): Which Hausa word means 'two'?
+- #543 (repeat of #503): Which Hausa word means 'three'?
+- #544 (repeat of #504): Which Hausa word means 'four'?
+- #545 (repeat of #505): Which Hausa word means 'five'?
+- #546 (repeat of #506): Which Hausa word means 'six'?
+- #547 (repeat of #507): Which Hausa word means 'seven'?
+- #548 (repeat of #508): Which Hausa word means 'eight'?
+- #549 (repeat of #509): Which Hausa word means 'nine'?
+- #550 (repeat of #510): Which Hausa word means 'ten'?
+- #551 (repeat of #511): Which Hausa word means 'eleven'?
+- #552 (repeat of #512): Which Hausa word means 'twelve'?
+- #553 (repeat of #513): Which Hausa word means 'twenty'?
+- #554 (repeat of #514): Which Hausa word means 'thirty'?
+- #555 (repeat of #515): Which Hausa word means 'forty'?
+- #556 (repeat of #516): Which Hausa word means 'fifty'?
+- #557 (repeat of #517): Which Hausa word means 'Monday'?
+- #558 (repeat of #518): Which Hausa word means 'Tuesday'?
+- #559 (repeat of #519): Which Hausa word means 'Wednesday'?
+- #560 (repeat of #520): Which Hausa word means 'Thursday'?
+- #561 (repeat of #521): Which Hausa word means 'Friday'?
+- #562 (repeat of #522): Which Hausa word means 'Saturday'?
+- #563 (repeat of #523): Which Hausa word means 'Sunday'?
+- #564 (repeat of #524): Which Hausa word means 'today'?
+- #565 (repeat of #349): Which Hausa word means 'yesterday'?
+- #566 (repeat of #526): Which Hausa word means 'tomorrow'?
+- #567 (repeat of #527): Which Hausa word means 'week'?
+- #568 (repeat of #25): Which Hausa word means 'month'?
+- #569 (repeat of #529): Which Hausa word means 'year'?
+- #570 (repeat of #530): Which Hausa word means 'morning'?
+- #571 (repeat of #24): Which Hausa word means 'afternoon'?
+- #572 (repeat of #347): Which Hausa word means 'evening'?
+- #573 (repeat of #533): Which Hausa word means 'night'?
+- #574 (repeat of #534): Which Hausa word means 'now'?
+- #575 (repeat of #535): Which Hausa word means 'hour'?
+- #576 (repeat of #536): Which Hausa word means 'minute'?
+- #577 (repeat of #24): Which Hausa word means 'day'?
+- #578 (repeat of #538): Which Hausa word means 'sunrise'?
+- #579 (repeat of #539): Which Hausa word means 'sunset'?
+- #580 (repeat of #540): Which Hausa word means 'time'?
+- #581 (repeat of #365): Select the Hausa equivalent of 'one'.
+- #582 (repeat of #502): Select the Hausa equivalent of 'two'.
+- #583 (repeat of #503): Select the Hausa equivalent of 'three'.
+- #584 (repeat of #504): Select the Hausa equivalent of 'four'.
+- #585 (repeat of #505): Select the Hausa equivalent of 'five'.
+- #586 (repeat of #506): Select the Hausa equivalent of 'six'.
+- #587 (repeat of #507): Select the Hausa equivalent of 'seven'.
+- #588 (repeat of #508): Select the Hausa equivalent of 'eight'.
+- #589 (repeat of #509): Select the Hausa equivalent of 'nine'.
+- #590 (repeat of #510): Select the Hausa equivalent of 'ten'.
+- #591 (repeat of #511): Select the Hausa equivalent of 'eleven'.
+- #592 (repeat of #512): Select the Hausa equivalent of 'twelve'.
+- #593 (repeat of #513): Select the Hausa equivalent of 'twenty'.
+- #594 (repeat of #514): Select the Hausa equivalent of 'thirty'.
+- #595 (repeat of #515): Select the Hausa equivalent of 'forty'.
+- #596 (repeat of #516): Select the Hausa equivalent of 'fifty'.
+- #597 (repeat of #517): Select the Hausa equivalent of 'Monday'.
+- #598 (repeat of #518): Select the Hausa equivalent of 'Tuesday'.
+- #599 (repeat of #519): Select the Hausa equivalent of 'Wednesday'.
+- #600 (repeat of #520): Select the Hausa equivalent of 'Thursday'.
+- #601 (repeat of #521): Select the Hausa equivalent of 'Friday'.
+- #602 (repeat of #522): Select the Hausa equivalent of 'Saturday'.
+- #603 (repeat of #523): Select the Hausa equivalent of 'Sunday'.
+- #604 (repeat of #524): Select the Hausa equivalent of 'today'.
+- #605 (repeat of #349): Select the Hausa equivalent of 'yesterday'.
+- #606 (repeat of #526): Select the Hausa equivalent of 'tomorrow'.
+- #607 (repeat of #527): Select the Hausa equivalent of 'week'.
+- #608 (repeat of #25): Select the Hausa equivalent of 'month'.
+- #609 (repeat of #529): Select the Hausa equivalent of 'year'.
+- #610 (repeat of #530): Select the Hausa equivalent of 'morning'.
+- #611 (repeat of #24): Select the Hausa equivalent of 'afternoon'.
+- #612 (repeat of #347): Select the Hausa equivalent of 'evening'.
+- #613 (repeat of #533): Select the Hausa equivalent of 'night'.
+- #614 (repeat of #534): Select the Hausa equivalent of 'now'.
+- #615 (repeat of #535): Select the Hausa equivalent of 'hour'.
+- #616 (repeat of #536): Select the Hausa equivalent of 'minute'.
+- #617 (repeat of #24): Select the Hausa equivalent of 'day'.
+- #618 (repeat of #538): Select the Hausa equivalent of 'sunrise'.
+- #619 (repeat of #539): Select the Hausa equivalent of 'sunset'.
+- #620 (repeat of #540): Select the Hausa equivalent of 'time'.
+- #621 (repeat of #365): In Hausa, 'one' is which of these?
+- #622 (repeat of #502): In Hausa, 'two' is which of these?
+- #623 (repeat of #503): In Hausa, 'three' is which of these?
+- #624 (repeat of #504): In Hausa, 'four' is which of these?
+- #625 (repeat of #505): In Hausa, 'five' is which of these?
+- #626 (repeat of #506): In Hausa, 'six' is which of these?
+- #627 (repeat of #507): In Hausa, 'seven' is which of these?
+- #628 (repeat of #508): In Hausa, 'eight' is which of these?
+- #629 (repeat of #509): In Hausa, 'nine' is which of these?
+- #630 (repeat of #510): In Hausa, 'ten' is which of these?
+- #631 (repeat of #511): In Hausa, 'eleven' is which of these?
+- #632 (repeat of #512): In Hausa, 'twelve' is which of these?
+- #633 (repeat of #513): In Hausa, 'twenty' is which of these?
+- #634 (repeat of #514): In Hausa, 'thirty' is which of these?
+- #635 (repeat of #515): In Hausa, 'forty' is which of these?
+- #636 (repeat of #516): In Hausa, 'fifty' is which of these?
+- #637 (repeat of #517): In Hausa, 'Monday' is which of these?
+- #638 (repeat of #518): In Hausa, 'Tuesday' is which of these?
+- #639 (repeat of #519): In Hausa, 'Wednesday' is which of these?
+- #640 (repeat of #520): In Hausa, 'Thursday' is which of these?
+- #641 (repeat of #521): In Hausa, 'Friday' is which of these?
+- #642 (repeat of #522): In Hausa, 'Saturday' is which of these?
+- #643 (repeat of #523): In Hausa, 'Sunday' is which of these?
+- #644 (repeat of #524): In Hausa, 'today' is which of these?
+- #645 (repeat of #349): In Hausa, 'yesterday' is which of these?
+- #646 (repeat of #526): In Hausa, 'tomorrow' is which of these?
+- #647 (repeat of #527): In Hausa, 'week' is which of these?
+- #648 (repeat of #25): In Hausa, 'month' is which of these?
+- #649 (repeat of #529): In Hausa, 'year' is which of these?
+- #650 (repeat of #530): In Hausa, 'morning' is which of these?
+- #651 (repeat of #24): In Hausa, 'afternoon' is which of these?
+- #652 (repeat of #347): In Hausa, 'evening' is which of these?
+- #653 (repeat of #533): In Hausa, 'night' is which of these?
+- #654 (repeat of #534): In Hausa, 'now' is which of these?
+- #655 (repeat of #535): In Hausa, 'hour' is which of these?
+- #656 (repeat of #536): In Hausa, 'minute' is which of these?
+- #657 (repeat of #24): In Hausa, 'day' is which of these?
+- #658 (repeat of #538): In Hausa, 'sunrise' is which of these?
+- #659 (repeat of #539): In Hausa, 'sunset' is which of these?
+- #660 (repeat of #540): In Hausa, 'time' is which of these?
+- #661 (repeat of #365): Pick the Hausa word for 'one'.
+- #662 (repeat of #502): Pick the Hausa word for 'two'.
+- #663 (repeat of #503): Pick the Hausa word for 'three'.
+- #664 (repeat of #504): Pick the Hausa word for 'four'.
+- #665 (repeat of #505): Pick the Hausa word for 'five'.
+- #666 (repeat of #506): Pick the Hausa word for 'six'.
+- #667 (repeat of #507): Pick the Hausa word for 'seven'.
+- #668 (repeat of #508): Pick the Hausa word for 'eight'.
+- #669 (repeat of #509): Pick the Hausa word for 'nine'.
+- #670 (repeat of #510): Pick the Hausa word for 'ten'.
+- #671 (repeat of #511): Pick the Hausa word for 'eleven'.
+- #672 (repeat of #512): Pick the Hausa word for 'twelve'.
+- #673 (repeat of #513): Pick the Hausa word for 'twenty'.
+- #674 (repeat of #514): Pick the Hausa word for 'thirty'.
+- #675 (repeat of #515): Pick the Hausa word for 'forty'.
+- #676 (repeat of #516): Pick the Hausa word for 'fifty'.
+- #677 (repeat of #517): Pick the Hausa word for 'Monday'.
+- #678 (repeat of #518): Pick the Hausa word for 'Tuesday'.
+- #679 (repeat of #519): Pick the Hausa word for 'Wednesday'.
+- #680 (repeat of #520): Pick the Hausa word for 'Thursday'.
+- #681 (repeat of #521): Pick the Hausa word for 'Friday'.
+- #682 (repeat of #522): Pick the Hausa word for 'Saturday'.
+- #683 (repeat of #523): Pick the Hausa word for 'Sunday'.
+- #684 (repeat of #524): Pick the Hausa word for 'today'.
+- #685 (repeat of #349): Pick the Hausa word for 'yesterday'.
+- #686 (repeat of #526): Pick the Hausa word for 'tomorrow'.
+- #687 (repeat of #527): Pick the Hausa word for 'week'.
+- #688 (repeat of #25): Pick the Hausa word for 'month'.
+- #689 (repeat of #529): Pick the Hausa word for 'year'.
+- #690 (repeat of #530): Pick the Hausa word for 'morning'.
+- #691 (repeat of #24): Pick the Hausa word for 'afternoon'.
+- #692 (repeat of #347): Pick the Hausa word for 'evening'.
+- #693 (repeat of #533): Pick the Hausa word for 'night'.
+- #694 (repeat of #534): Pick the Hausa word for 'now'.
+- #695 (repeat of #535): Pick the Hausa word for 'hour'.
+- #696 (repeat of #536): Pick the Hausa word for 'minute'.
+- #697 (repeat of #24): Pick the Hausa word for 'day'.
+- #698 (repeat of #538): Pick the Hausa word for 'sunrise'.
+- #699 (repeat of #539): Pick the Hausa word for 'sunset'.
+- #700 (repeat of #540): Pick the Hausa word for 'time'.
+- #701 (repeat of #365): The Hausa translation of 'one' is which one?
+- #702 (repeat of #502): The Hausa translation of 'two' is which one?
+- #703 (repeat of #503): The Hausa translation of 'three' is which one?
+- #704 (repeat of #504): The Hausa translation of 'four' is which one?
+- #705 (repeat of #505): The Hausa translation of 'five' is which one?
+- #706 (repeat of #506): The Hausa translation of 'six' is which one?
+- #707 (repeat of #507): The Hausa translation of 'seven' is which one?
+- #708 (repeat of #508): The Hausa translation of 'eight' is which one?
+- #709 (repeat of #509): The Hausa translation of 'nine' is which one?
+- #710 (repeat of #510): The Hausa translation of 'ten' is which one?
+- #711 (repeat of #511): The Hausa translation of 'eleven' is which one?
+- #712 (repeat of #512): The Hausa translation of 'twelve' is which one?
+- #713 (repeat of #513): The Hausa translation of 'twenty' is which one?
+- #714 (repeat of #514): The Hausa translation of 'thirty' is which one?
+- #715 (repeat of #515): The Hausa translation of 'forty' is which one?
+- #716 (repeat of #516): The Hausa translation of 'fifty' is which one?
+- #717 (repeat of #517): The Hausa translation of 'Monday' is which one?
+- #718 (repeat of #518): The Hausa translation of 'Tuesday' is which one?
+- #719 (repeat of #519): The Hausa translation of 'Wednesday' is which one?
+- #720 (repeat of #520): The Hausa translation of 'Thursday' is which one?
+- #721 (repeat of #521): The Hausa translation of 'Friday' is which one?
+- #722 (repeat of #522): The Hausa translation of 'Saturday' is which one?
+- #723 (repeat of #523): The Hausa translation of 'Sunday' is which one?
+- #724 (repeat of #524): The Hausa translation of 'today' is which one?
+- #725 (repeat of #349): The Hausa translation of 'yesterday' is which one?
+- #726 (repeat of #526): The Hausa translation of 'tomorrow' is which one?
+- #727 (repeat of #527): The Hausa translation of 'week' is which one?
+- #728 (repeat of #25): The Hausa translation of 'month' is which one?
+- #729 (repeat of #529): The Hausa translation of 'year' is which one?
+- #730 (repeat of #530): The Hausa translation of 'morning' is which one?
+- #731 (repeat of #24): The Hausa translation of 'afternoon' is which one?
+- #732 (repeat of #347): The Hausa translation of 'evening' is which one?
+- #733 (repeat of #533): The Hausa translation of 'night' is which one?
+- #734 (repeat of #534): The Hausa translation of 'now' is which one?
+- #735 (repeat of #535): The Hausa translation of 'hour' is which one?
+- #736 (repeat of #536): The Hausa translation of 'minute' is which one?
+- #737 (repeat of #24): The Hausa translation of 'day' is which one?
+- #738 (repeat of #538): The Hausa translation of 'sunrise' is which one?
+- #739 (repeat of #539): The Hausa translation of 'sunset' is which one?
+- #740 (repeat of #540): The Hausa translation of 'time' is which one?
+- #741 (repeat of #365): Which option gives the Hausa for 'one'?
+- #742 (repeat of #502): Which option gives the Hausa for 'two'?
+- #743 (repeat of #503): Which option gives the Hausa for 'three'?
+- #744 (repeat of #504): Which option gives the Hausa for 'four'?
+- #745 (repeat of #505): Which option gives the Hausa for 'five'?
+- #746 (repeat of #506): Which option gives the Hausa for 'six'?
+- #747 (repeat of #507): Which option gives the Hausa for 'seven'?
+- #748 (repeat of #508): Which option gives the Hausa for 'eight'?
+- #749 (repeat of #509): Which option gives the Hausa for 'nine'?
+- #750 (repeat of #510): Which option gives the Hausa for 'ten'?
+- #758 (repeat of #513): What is 'twenty' in Hausa?
+- #762 (repeat of #251): How do you say 'I am going' in Hausa?
+- #763 (repeat of #252): How do you say 'I am eating' in Hausa?
+- #767 (repeat of #256): How do you say 'I am writing' in Hausa?
+- #771 (repeat of #260): How do you say 'I went' in Hausa?
+- #772 (repeat of #261): How do you say 'I came' in Hausa?
+- #773 (repeat of #264): How do you say 'He is going' in Hausa?
+- #774 (repeat of #265): How do you say 'She is going' in Hausa?
+- #775 (repeat of #266): How do you say 'We are going' in Hausa?
+- #776 (repeat of #267): How do you say 'They are going' in Hausa?
+- #778 (repeat of #268): How do you say 'Go!' in Hausa?
+- #780 (repeat of #276): How do you say 'You (male) will go' in Hausa?
+- #781 (repeat of #278): How do you say 'We will go' in Hausa?
+- #782 (repeat of #259): How do you say 'I see' in Hausa?
+- #791 (repeat of #751): Which English sentence matches the Hausa 'Ina shan ruwa'?
+- #792 (repeat of #751): What does the Hausa sentence 'Ina shan ruwa' mean in English?
+- #797 (repeat of #768): What does the Hausa sentence 'Gobe zan tafi' mean in English?
+- #808 (repeat of #768): Which English sentence matches the Hausa 'Gobe zan tafi'?
+- #809 (repeat of #769): Which English sentence matches the Hausa 'Jiya na tafi'?
+- #810 (repeat of #770): Which English sentence matches the Hausa 'Ina son ka'?
+- #826 (repeat of #786): Which English sentence matches the Hausa 'Baki ne'?
+- #827 (repeat of #787): Which English sentence matches the Hausa 'Ina son shayi'?
+- #828 (repeat of #788): Which English sentence matches the Hausa 'Malami yana magana'?
+- #829 (repeat of #789): Which English sentence matches the Hausa 'Ina jin dadi'?
+- #830 (repeat of #790): Which English sentence matches the Hausa 'Sun zo'?
+- #831 (repeat of #751): Select the meaning of the Hausa sentence 'Ina shan ruwa'.
+- #832 (repeat of #872): Select the meaning of the Hausa sentence 'Ina cin abinci'.
+- #833 (repeat of #873): Select the meaning of the Hausa sentence 'Na tafi kasuwa'.
+- #834 (repeat of #874): Select the meaning of the Hausa sentence 'Ina da littafi'.
+- #835 (repeat of #875): Select the meaning of the Hausa sentence 'Yaro yana kuka'.
+- #836 (repeat of #876): Select the meaning of the Hausa sentence 'Baba yana aiki'.
+- #837 (repeat of #877): Select the meaning of the Hausa sentence 'Uwa tana girki'.
+- #838 (repeat of #878): Select the meaning of the Hausa sentence 'Muna tafiya makaranta'.
+- #839 (repeat of #879): Select the meaning of the Hausa sentence 'Na gani kare'.
+- #840 (repeat of #880): Select the meaning of the Hausa sentence 'Ina so ruwa'.
+- #841 (repeat of #801): Select the meaning of the Hausa sentence 'Yaro yana wasa'.
+- #842 (repeat of #802): Select the meaning of the Hausa sentence 'Gida yana da kyau'.
+- #843 (repeat of #803): Select the meaning of the Hausa sentence 'Na saya riga'.
+- #844 (repeat of #804): Select the meaning of the Hausa sentence 'Likita yana asibiti'.
+- #845 (repeat of #805): Select the meaning of the Hausa sentence 'Alƙalami yana kan tebur'.
+- #846 (repeat of #806): Select the meaning of the Hausa sentence 'Ina jin yunwa'.
+- #847 (repeat of #807): Select the meaning of the Hausa sentence 'Ina jin ƙishirwa'.
+- #848 (repeat of #768): Select the meaning of the Hausa sentence 'Gobe zan tafi'.
+- #849 (repeat of #769): Select the meaning of the Hausa sentence 'Jiya na tafi'.
+- #850 (repeat of #770): Select the meaning of the Hausa sentence 'Ina son ka'.
+- #851 (repeat of #811): Select the meaning of the Hausa sentence 'Ina jin tsoro'.
+- #852 (repeat of #812): Select the meaning of the Hausa sentence 'Yana da kudi'.
+- #853 (repeat of #813): Select the meaning of the Hausa sentence 'Ruwa yana da zafi'.
+- #854 (repeat of #814): Select the meaning of the Hausa sentence 'Ruwa yana da sanyi'.
+- #855 (repeat of #815): Select the meaning of the Hausa sentence 'Kofa tana a bude'.
+- #856 (repeat of #816): Select the meaning of the Hausa sentence 'Kofa tana a rufe'.
+- #857 (repeat of #817): Select the meaning of the Hausa sentence 'Doki yana gudu'.
+- #858 (repeat of #818): Select the meaning of the Hausa sentence 'Ina rubuta wasiƙa'.
+- #859 (repeat of #819): Select the meaning of the Hausa sentence 'Na ci shinkafa'.
+- #860 (repeat of #820): Select the meaning of the Hausa sentence 'Muna zaune a gida'.
+- #861 (repeat of #821): Select the meaning of the Hausa sentence 'Ina karatu'.
+- #862 (repeat of #822): Select the meaning of the Hausa sentence 'Tana wanke riga'.
+- #863 (repeat of #823): Select the meaning of the Hausa sentence 'Babba ne'.
+- #864 (repeat of #824): Select the meaning of the Hausa sentence 'Karami ne'.
+- #865 (repeat of #825): Select the meaning of the Hausa sentence 'Fari ne'.
+- #866 (repeat of #786): Select the meaning of the Hausa sentence 'Baki ne'.
+- #867 (repeat of #787): Select the meaning of the Hausa sentence 'Ina son shayi'.
+- #868 (repeat of #788): Select the meaning of the Hausa sentence 'Malami yana magana'.
+- #869 (repeat of #789): Select the meaning of the Hausa sentence 'Ina jin dadi'.
+- #870 (repeat of #790): Select the meaning of the Hausa sentence 'Sun zo'.
+- #871 (repeat of #751): In English, 'Ina shan ruwa' is which of these?
+- #881 (repeat of #801): In English, 'Yaro yana wasa' is which of these?
+- #882 (repeat of #802): In English, 'Gida yana da kyau' is which of these?
+- #883 (repeat of #803): In English, 'Na saya riga' is which of these?
+- #884 (repeat of #804): In English, 'Likita yana asibiti' is which of these?
+- #885 (repeat of #805): In English, 'Alƙalami yana kan tebur' is which of these?
+- #886 (repeat of #806): In English, 'Ina jin yunwa' is which of these?
+- #887 (repeat of #807): In English, 'Ina jin ƙishirwa' is which of these?
+- #888 (repeat of #768): In English, 'Gobe zan tafi' is which of these?
+- #889 (repeat of #769): In English, 'Jiya na tafi' is which of these?
+- #890 (repeat of #770): In English, 'Ina son ka' is which of these?
+- #891 (repeat of #811): In English, 'Ina jin tsoro' is which of these?
+- #892 (repeat of #812): In English, 'Yana da kudi' is which of these?
+- #893 (repeat of #813): In English, 'Ruwa yana da zafi' is which of these?
+- #894 (repeat of #814): In English, 'Ruwa yana da sanyi' is which of these?
+- #895 (repeat of #815): In English, 'Kofa tana a bude' is which of these?
+- #896 (repeat of #816): In English, 'Kofa tana a rufe' is which of these?
+- #897 (repeat of #817): In English, 'Doki yana gudu' is which of these?
+- #898 (repeat of #818): In English, 'Ina rubuta wasiƙa' is which of these?
+- #899 (repeat of #819): In English, 'Na ci shinkafa' is which of these?
+- #900 (repeat of #820): In English, 'Muna zaune a gida' is which of these?
+- #901 (repeat of #821): In English, 'Ina karatu' is which of these?
+- #902 (repeat of #822): In English, 'Tana wanke riga' is which of these?
+- #903 (repeat of #823): In English, 'Babba ne' is which of these?
+- #904 (repeat of #824): In English, 'Karami ne' is which of these?
+- #905 (repeat of #825): In English, 'Fari ne' is which of these?
+- #906 (repeat of #786): In English, 'Baki ne' is which of these?
+- #907 (repeat of #787): In English, 'Ina son shayi' is which of these?
+- #908 (repeat of #788): In English, 'Malami yana magana' is which of these?
+- #909 (repeat of #789): In English, 'Ina jin dadi' is which of these?
+- #910 (repeat of #790): In English, 'Sun zo' is which of these?
+- #911 (repeat of #751): Pick the English translation of 'Ina shan ruwa'.
+- #912 (repeat of #872): Pick the English translation of 'Ina cin abinci'.
+- #913 (repeat of #873): Pick the English translation of 'Na tafi kasuwa'.
+- #914 (repeat of #874): Pick the English translation of 'Ina da littafi'.
+- #915 (repeat of #875): Pick the English translation of 'Yaro yana kuka'.
+- #916 (repeat of #876): Pick the English translation of 'Baba yana aiki'.
+- #917 (repeat of #877): Pick the English translation of 'Uwa tana girki'.
+- #918 (repeat of #878): Pick the English translation of 'Muna tafiya makaranta'.
+- #919 (repeat of #879): Pick the English translation of 'Na gani kare'.
+- #920 (repeat of #880): Pick the English translation of 'Ina so ruwa'.
+- #921 (repeat of #801): Pick the English translation of 'Yaro yana wasa'.
+- #922 (repeat of #802): Pick the English translation of 'Gida yana da kyau'.
+- #923 (repeat of #803): Pick the English translation of 'Na saya riga'.
+- #924 (repeat of #804): Pick the English translation of 'Likita yana asibiti'.
+- #925 (repeat of #805): Pick the English translation of 'Alƙalami yana kan tebur'.
+- #926 (repeat of #806): Pick the English translation of 'Ina jin yunwa'.
+- #927 (repeat of #807): Pick the English translation of 'Ina jin ƙishirwa'.
+- #928 (repeat of #768): Pick the English translation of 'Gobe zan tafi'.
+- #929 (repeat of #769): Pick the English translation of 'Jiya na tafi'.
+- #930 (repeat of #770): Pick the English translation of 'Ina son ka'.
+- #931 (repeat of #811): Pick the English translation of 'Ina jin tsoro'.
+- #932 (repeat of #812): Pick the English translation of 'Yana da kudi'.
+- #933 (repeat of #813): Pick the English translation of 'Ruwa yana da zafi'.
+- #934 (repeat of #814): Pick the English translation of 'Ruwa yana da sanyi'.
+- #935 (repeat of #815): Pick the English translation of 'Kofa tana a bude'.
+- #936 (repeat of #816): Pick the English translation of 'Kofa tana a rufe'.
+- #937 (repeat of #817): Pick the English translation of 'Doki yana gudu'.
+- #938 (repeat of #818): Pick the English translation of 'Ina rubuta wasiƙa'.
+- #939 (repeat of #819): Pick the English translation of 'Na ci shinkafa'.
+- #940 (repeat of #820): Pick the English translation of 'Muna zaune a gida'.
+- #941 (repeat of #821): Pick the English translation of 'Ina karatu'.
+- #942 (repeat of #822): Pick the English translation of 'Tana wanke riga'.
+- #943 (repeat of #823): Pick the English translation of 'Babba ne'.
+- #944 (repeat of #824): Pick the English translation of 'Karami ne'.
+- #945 (repeat of #825): Pick the English translation of 'Fari ne'.
+- #946 (repeat of #786): Pick the English translation of 'Baki ne'.
+- #947 (repeat of #787): Pick the English translation of 'Ina son shayi'.
+- #948 (repeat of #788): Pick the English translation of 'Malami yana magana'.
+- #949 (repeat of #789): Pick the English translation of 'Ina jin dadi'.
+- #950 (repeat of #790): Pick the English translation of 'Sun zo'.
+- #951 (repeat of #751): The English meaning of 'Ina shan ruwa' is which one?
+- #952 (repeat of #872): The English meaning of 'Ina cin abinci' is which one?
+- #953 (repeat of #873): The English meaning of 'Na tafi kasuwa' is which one?
+- #954 (repeat of #874): The English meaning of 'Ina da littafi' is which one?
+- #955 (repeat of #875): The English meaning of 'Yaro yana kuka' is which one?
+- #956 (repeat of #876): The English meaning of 'Baba yana aiki' is which one?
+- #957 (repeat of #877): The English meaning of 'Uwa tana girki' is which one?
+- #958 (repeat of #878): The English meaning of 'Muna tafiya makaranta' is which one?
+- #959 (repeat of #879): The English meaning of 'Na gani kare' is which one?
+- #960 (repeat of #880): The English meaning of 'Ina so ruwa' is which one?
+- #961 (repeat of #801): The English meaning of 'Yaro yana wasa' is which one?
+- #962 (repeat of #802): The English meaning of 'Gida yana da kyau' is which one?
+- #963 (repeat of #803): The English meaning of 'Na saya riga' is which one?
+- #964 (repeat of #804): The English meaning of 'Likita yana asibiti' is which one?
+- #965 (repeat of #805): The English meaning of 'Alƙalami yana kan tebur' is which one?
+- #966 (repeat of #806): The English meaning of 'Ina jin yunwa' is which one?
+- #967 (repeat of #807): The English meaning of 'Ina jin ƙishirwa' is which one?
+- #968 (repeat of #768): The English meaning of 'Gobe zan tafi' is which one?
+- #969 (repeat of #769): The English meaning of 'Jiya na tafi' is which one?
+- #970 (repeat of #770): The English meaning of 'Ina son ka' is which one?
+- #971 (repeat of #811): The English meaning of 'Ina jin tsoro' is which one?
+- #972 (repeat of #812): The English meaning of 'Yana da kudi' is which one?
+- #973 (repeat of #813): The English meaning of 'Ruwa yana da zafi' is which one?
+- #974 (repeat of #814): The English meaning of 'Ruwa yana da sanyi' is which one?
+- #975 (repeat of #815): The English meaning of 'Kofa tana a bude' is which one?
+- #976 (repeat of #816): The English meaning of 'Kofa tana a rufe' is which one?
+- #977 (repeat of #817): The English meaning of 'Doki yana gudu' is which one?
+- #978 (repeat of #818): The English meaning of 'Ina rubuta wasiƙa' is which one?
+- #979 (repeat of #819): The English meaning of 'Na ci shinkafa' is which one?
+- #980 (repeat of #820): The English meaning of 'Muna zaune a gida' is which one?
+- #981 (repeat of #821): The English meaning of 'Ina karatu' is which one?
+- #982 (repeat of #822): The English meaning of 'Tana wanke riga' is which one?
+- #983 (repeat of #823): The English meaning of 'Babba ne' is which one?
+- #984 (repeat of #824): The English meaning of 'Karami ne' is which one?
+- #985 (repeat of #825): The English meaning of 'Fari ne' is which one?
+- #986 (repeat of #786): The English meaning of 'Baki ne' is which one?
+- #987 (repeat of #787): The English meaning of 'Ina son shayi' is which one?
+- #988 (repeat of #788): The English meaning of 'Malami yana magana' is which one?
+- #989 (repeat of #789): The English meaning of 'Ina jin dadi' is which one?
+- #990 (repeat of #790): The English meaning of 'Sun zo' is which one?
+- #991 (repeat of #751): Which option is the English for 'Ina shan ruwa'?
+- #992 (repeat of #872): Which option is the English for 'Ina cin abinci'?
+- #993 (repeat of #873): Which option is the English for 'Na tafi kasuwa'?
+- #994 (repeat of #874): Which option is the English for 'Ina da littafi'?
+- #995 (repeat of #875): Which option is the English for 'Yaro yana kuka'?
+- #996 (repeat of #876): Which option is the English for 'Baba yana aiki'?
+- #997 (repeat of #877): Which option is the English for 'Uwa tana girki'?
+- #998 (repeat of #878): Which option is the English for 'Muna tafiya makaranta'?
+- #999 (repeat of #879): Which option is the English for 'Na gani kare'?
+- #1000 (repeat of #880): Which option is the English for 'Ina so ruwa'?
+
+## Igbo Language: 1000 -> 232 (removed 768)
+
+- #41 (repeat of #1): water is which of these in Igbo?
+- #42 (repeat of #122): food is which of these in Igbo?
+- #43 (repeat of #123): meat is which of these in Igbo?
+- #44 (repeat of #124): house is which of these in Igbo?
+- #45 (repeat of #125): market is which of these in Igbo?
+- #46 (repeat of #6): money is which of these in Igbo?
+- #47 (repeat of #7): child is which of these in Igbo?
+- #48 (repeat of #8): mother is which of these in Igbo?
+- #49 (repeat of #9): father is which of these in Igbo?
+- #50 (repeat of #10): woman is which of these in Igbo?
+- #51 (repeat of #11): man is which of these in Igbo?
+- #52 (repeat of #12): person is which of these in Igbo?
+- #53 (repeat of #13): thing is which of these in Igbo?
+- #54 (repeat of #14): word is which of these in Igbo?
+- #55 (repeat of #15): message is which of these in Igbo?
+- #56 (repeat of #16): news is which of these in Igbo?
+- #57 (repeat of #17): sun is which of these in Igbo?
+- #58 (repeat of #18): moon is which of these in Igbo?
+- #59 (repeat of #19): star is which of these in Igbo?
+- #60 (repeat of #20): cloud is which of these in Igbo?
+- #61 (repeat of #21): rain is which of these in Igbo?
+- #62 (repeat of #22): wind is which of these in Igbo?
+- #63 (repeat of #23): spirit is which of these in Igbo?
+- #64 (repeat of #24): fire is which of these in Igbo?
+- #65 (repeat of #25): land is which of these in Igbo?
+- #66 (repeat of #26): world is which of these in Igbo?
+- #67 (repeat of #27): place is which of these in Igbo?
+- #68 (repeat of #28): road is which of these in Igbo?
+- #69 (repeat of #29): country is which of these in Igbo?
+- #70 (repeat of #30): life is which of these in Igbo?
+- #71 (repeat of #31): death is which of these in Igbo?
+- #72 (repeat of #32): song is which of these in Igbo?
+- #73 (repeat of #33): fear is which of these in Igbo?
+- #74 (repeat of #34): tool is which of these in Igbo?
+- #75 (repeat of #35): work is which of these in Igbo?
+- #76 (repeat of #36): time is which of these in Igbo?
+- #77 (repeat of #37): name is which of these in Igbo?
+- #78 (repeat of #38): friend is which of these in Igbo?
+- #79 (repeat of #39): animal is which of these in Igbo?
+- #80 (repeat of #40): bird is which of these in Igbo?
+- #81 (repeat of #1): Select the Igbo word that means water.
+- #82 (repeat of #122): Select the Igbo word that means food.
+- #83 (repeat of #123): Select the Igbo word that means meat.
+- #84 (repeat of #124): Select the Igbo word that means house.
+- #85 (repeat of #125): Select the Igbo word that means market.
+- #86 (repeat of #6): Select the Igbo word that means money.
+- #87 (repeat of #7): Select the Igbo word that means child.
+- #88 (repeat of #8): Select the Igbo word that means mother.
+- #89 (repeat of #9): Select the Igbo word that means father.
+- #90 (repeat of #10): Select the Igbo word that means woman.
+- #91 (repeat of #11): Select the Igbo word that means man.
+- #92 (repeat of #12): Select the Igbo word that means person.
+- #93 (repeat of #13): Select the Igbo word that means thing.
+- #94 (repeat of #14): Select the Igbo word that means word.
+- #95 (repeat of #15): Select the Igbo word that means message.
+- #96 (repeat of #16): Select the Igbo word that means news.
+- #97 (repeat of #17): Select the Igbo word that means sun.
+- #98 (repeat of #18): Select the Igbo word that means moon.
+- #99 (repeat of #19): Select the Igbo word that means star.
+- #100 (repeat of #20): Select the Igbo word that means cloud.
+- #101 (repeat of #21): Select the Igbo word that means rain.
+- #102 (repeat of #22): Select the Igbo word that means wind.
+- #103 (repeat of #23): Select the Igbo word that means spirit.
+- #104 (repeat of #24): Select the Igbo word that means fire.
+- #105 (repeat of #25): Select the Igbo word that means land.
+- #106 (repeat of #26): Select the Igbo word that means world.
+- #107 (repeat of #27): Select the Igbo word that means place.
+- #108 (repeat of #28): Select the Igbo word that means road.
+- #109 (repeat of #29): Select the Igbo word that means country.
+- #110 (repeat of #30): Select the Igbo word that means life.
+- #111 (repeat of #31): Select the Igbo word that means death.
+- #112 (repeat of #32): Select the Igbo word that means song.
+- #113 (repeat of #33): Select the Igbo word that means fear.
+- #114 (repeat of #34): Select the Igbo word that means tool.
+- #115 (repeat of #35): Select the Igbo word that means work.
+- #116 (repeat of #36): Select the Igbo word that means time.
+- #117 (repeat of #37): Select the Igbo word that means name.
+- #118 (repeat of #38): Select the Igbo word that means friend.
+- #119 (repeat of #39): Select the Igbo word that means animal.
+- #120 (repeat of #40): Select the Igbo word that means bird.
+- #121 (repeat of #1): Which one is the Igbo word for water?
+- #126 (repeat of #6): Which one is the Igbo word for money?
+- #127 (repeat of #7): Which one is the Igbo word for child?
+- #128 (repeat of #8): Which one is the Igbo word for mother?
+- #129 (repeat of #9): Which one is the Igbo word for father?
+- #130 (repeat of #10): Which one is the Igbo word for woman?
+- #131 (repeat of #11): Which one is the Igbo word for man?
+- #132 (repeat of #12): Which one is the Igbo word for person?
+- #133 (repeat of #13): Which one is the Igbo word for thing?
+- #134 (repeat of #14): Which one is the Igbo word for word?
+- #135 (repeat of #15): Which one is the Igbo word for message?
+- #136 (repeat of #16): Which one is the Igbo word for news?
+- #137 (repeat of #17): Which one is the Igbo word for sun?
+- #138 (repeat of #18): Which one is the Igbo word for moon?
+- #139 (repeat of #19): Which one is the Igbo word for star?
+- #140 (repeat of #20): Which one is the Igbo word for cloud?
+- #141 (repeat of #21): Which one is the Igbo word for rain?
+- #142 (repeat of #22): Which one is the Igbo word for wind?
+- #143 (repeat of #23): Which one is the Igbo word for spirit?
+- #144 (repeat of #24): Which one is the Igbo word for fire?
+- #145 (repeat of #25): Which one is the Igbo word for land?
+- #146 (repeat of #26): Which one is the Igbo word for world?
+- #147 (repeat of #27): Which one is the Igbo word for place?
+- #148 (repeat of #28): Which one is the Igbo word for road?
+- #149 (repeat of #29): Which one is the Igbo word for country?
+- #150 (repeat of #30): Which one is the Igbo word for life?
+- #151 (repeat of #31): Which one is the Igbo word for death?
+- #152 (repeat of #32): Which one is the Igbo word for song?
+- #153 (repeat of #33): Which one is the Igbo word for fear?
+- #154 (repeat of #34): Which one is the Igbo word for tool?
+- #155 (repeat of #35): Which one is the Igbo word for work?
+- #156 (repeat of #36): Which one is the Igbo word for time?
+- #157 (repeat of #37): Which one is the Igbo word for name?
+- #158 (repeat of #38): Which one is the Igbo word for friend?
+- #159 (repeat of #39): Which one is the Igbo word for animal?
+- #160 (repeat of #40): Which one is the Igbo word for bird?
+- #161 (repeat of #1): Identify the Igbo word for water from the list.
+- #162 (repeat of #122): Identify the Igbo word for food from the list.
+- #163 (repeat of #123): Identify the Igbo word for meat from the list.
+- #164 (repeat of #124): Identify the Igbo word for house from the list.
+- #165 (repeat of #125): Identify the Igbo word for market from the list.
+- #166 (repeat of #6): Identify the Igbo word for money from the list.
+- #167 (repeat of #7): Identify the Igbo word for child from the list.
+- #168 (repeat of #8): Identify the Igbo word for mother from the list.
+- #169 (repeat of #9): Identify the Igbo word for father from the list.
+- #170 (repeat of #10): Identify the Igbo word for woman from the list.
+- #171 (repeat of #11): Identify the Igbo word for man from the list.
+- #172 (repeat of #12): Identify the Igbo word for person from the list.
+- #173 (repeat of #13): Identify the Igbo word for thing from the list.
+- #174 (repeat of #14): Identify the Igbo word for word from the list.
+- #175 (repeat of #15): Identify the Igbo word for message from the list.
+- #176 (repeat of #16): Identify the Igbo word for news from the list.
+- #177 (repeat of #17): Identify the Igbo word for sun from the list.
+- #178 (repeat of #18): Identify the Igbo word for moon from the list.
+- #179 (repeat of #19): Identify the Igbo word for star from the list.
+- #180 (repeat of #20): Identify the Igbo word for cloud from the list.
+- #181 (repeat of #21): Identify the Igbo word for rain from the list.
+- #182 (repeat of #22): Identify the Igbo word for wind from the list.
+- #183 (repeat of #23): Identify the Igbo word for spirit from the list.
+- #184 (repeat of #24): Identify the Igbo word for fire from the list.
+- #185 (repeat of #25): Identify the Igbo word for land from the list.
+- #186 (repeat of #26): Identify the Igbo word for world from the list.
+- #187 (repeat of #27): Identify the Igbo word for place from the list.
+- #188 (repeat of #28): Identify the Igbo word for road from the list.
+- #189 (repeat of #29): Identify the Igbo word for country from the list.
+- #190 (repeat of #30): Identify the Igbo word for life from the list.
+- #191 (repeat of #31): Identify the Igbo word for death from the list.
+- #192 (repeat of #32): Identify the Igbo word for song from the list.
+- #193 (repeat of #33): Identify the Igbo word for fear from the list.
+- #194 (repeat of #34): Identify the Igbo word for tool from the list.
+- #195 (repeat of #35): Identify the Igbo word for work from the list.
+- #196 (repeat of #36): Identify the Igbo word for time from the list.
+- #197 (repeat of #37): Identify the Igbo word for name from the list.
+- #198 (repeat of #38): Identify the Igbo word for friend from the list.
+- #199 (repeat of #39): Identify the Igbo word for animal from the list.
+- #200 (repeat of #40): Identify the Igbo word for bird from the list.
+- #201 (repeat of #1): Pick the Igbo meaning of water below.
+- #202 (repeat of #122): Pick the Igbo meaning of food below.
+- #203 (repeat of #123): Pick the Igbo meaning of meat below.
+- #204 (repeat of #124): Pick the Igbo meaning of house below.
+- #205 (repeat of #125): Pick the Igbo meaning of market below.
+- #206 (repeat of #6): Pick the Igbo meaning of money below.
+- #207 (repeat of #7): Pick the Igbo meaning of child below.
+- #208 (repeat of #8): Pick the Igbo meaning of mother below.
+- #209 (repeat of #9): Pick the Igbo meaning of father below.
+- #210 (repeat of #10): Pick the Igbo meaning of woman below.
+- #211 (repeat of #11): Pick the Igbo meaning of man below.
+- #212 (repeat of #12): Pick the Igbo meaning of person below.
+- #213 (repeat of #13): Pick the Igbo meaning of thing below.
+- #214 (repeat of #14): Pick the Igbo meaning of word below.
+- #215 (repeat of #15): Pick the Igbo meaning of message below.
+- #216 (repeat of #16): Pick the Igbo meaning of news below.
+- #217 (repeat of #17): Pick the Igbo meaning of sun below.
+- #218 (repeat of #18): Pick the Igbo meaning of moon below.
+- #219 (repeat of #19): Pick the Igbo meaning of star below.
+- #220 (repeat of #20): Pick the Igbo meaning of cloud below.
+- #221 (repeat of #21): Pick the Igbo meaning of rain below.
+- #222 (repeat of #22): Pick the Igbo meaning of wind below.
+- #223 (repeat of #23): Pick the Igbo meaning of spirit below.
+- #224 (repeat of #24): Pick the Igbo meaning of fire below.
+- #225 (repeat of #25): Pick the Igbo meaning of land below.
+- #226 (repeat of #26): Pick the Igbo meaning of world below.
+- #227 (repeat of #27): Pick the Igbo meaning of place below.
+- #228 (repeat of #28): Pick the Igbo meaning of road below.
+- #229 (repeat of #29): Pick the Igbo meaning of country below.
+- #230 (repeat of #30): Pick the Igbo meaning of life below.
+- #231 (repeat of #31): Pick the Igbo meaning of death below.
+- #232 (repeat of #32): Pick the Igbo meaning of song below.
+- #233 (repeat of #33): Pick the Igbo meaning of fear below.
+- #234 (repeat of #34): Pick the Igbo meaning of tool below.
+- #235 (repeat of #35): Pick the Igbo meaning of work below.
+- #236 (repeat of #36): Pick the Igbo meaning of time below.
+- #237 (repeat of #37): Pick the Igbo meaning of name below.
+- #238 (repeat of #38): Pick the Igbo meaning of friend below.
+- #239 (repeat of #39): Pick the Igbo meaning of animal below.
+- #240 (repeat of #40): Pick the Igbo meaning of bird below.
+- #241 (repeat of #1): In which option do you find the Igbo for water?
+- #288 (repeat of #287): Which of the following is I make in Igbo?
+- #291 (repeat of #251): to go is which Igbo form?
+- #292 (repeat of #252): to come is which Igbo form?
+- #293 (repeat of #253): to eat is which Igbo form?
+- #294 (repeat of #254): to drink is which Igbo form?
+- #295 (repeat of #255): to sleep is which Igbo form?
+- #296 (repeat of #256): to do is which Igbo form?
+- #297 (repeat of #257): to say is which Igbo form?
+- #298 (repeat of #258): to see is which Igbo form?
+- #299 (repeat of #259): to read is which Igbo form?
+- #300 (repeat of #260): to write is which Igbo form?
+- #301 (repeat of #261): to buy is which Igbo form?
+- #302 (repeat of #262): to sell is which Igbo form?
+- #303 (repeat of #263): to fear is which Igbo form?
+- #304 (repeat of #264): to teach is which Igbo form?
+- #305 (repeat of #265): to learn is which Igbo form?
+- #306 (repeat of #266): to strike is which Igbo form?
+- #307 (repeat of #267): to cut is which Igbo form?
+- #308 (repeat of #268): to fall is which Igbo form?
+- #309 (repeat of #269): to rise is which Igbo form?
+- #310 (repeat of #270): to be is which Igbo form?
+- #311 (repeat of #271): I is which Igbo form?
+- #312 (repeat of #272): you is which Igbo form?
+- #313 (repeat of #273): we is which Igbo form?
+- #314 (repeat of #274): they is which Igbo form?
+- #315 (repeat of #275): he/she is which Igbo form?
+- #316 (repeat of #276): my is which Igbo form?
+- #317 (repeat of #277): your is which Igbo form?
+- #318 (repeat of #278): our is which Igbo form?
+- #319 (repeat of #279): their is which Igbo form?
+- #320 (repeat of #280): I go is which Igbo form?
+- #321 (repeat of #281): I come is which Igbo form?
+- #322 (repeat of #282): I am is which Igbo form?
+- #323 (repeat of #283): you are is which Igbo form?
+- #324 (repeat of #284): we are is which Igbo form?
+- #325 (repeat of #285): they are is which Igbo form?
+- #326 (repeat of #286): he/she is is which Igbo form?
+- #327 (repeat of #287): I do is which Igbo form?
+- #328 (repeat of #287): I make is which Igbo form?
+- #329 (repeat of #289): I create is which Igbo form?
+- #330 (repeat of #290): I stop is which Igbo form?
+- #331 (repeat of #251): Select the Igbo word for to go.
+- #332 (repeat of #252): Select the Igbo word for to come.
+- #333 (repeat of #253): Select the Igbo word for to eat.
+- #334 (repeat of #254): Select the Igbo word for to drink.
+- #335 (repeat of #255): Select the Igbo word for to sleep.
+- #336 (repeat of #256): Select the Igbo word for to do.
+- #337 (repeat of #257): Select the Igbo word for to say.
+- #338 (repeat of #258): Select the Igbo word for to see.
+- #339 (repeat of #259): Select the Igbo word for to read.
+- #340 (repeat of #260): Select the Igbo word for to write.
+- #341 (repeat of #261): Select the Igbo word for to buy.
+- #342 (repeat of #262): Select the Igbo word for to sell.
+- #343 (repeat of #263): Select the Igbo word for to fear.
+- #344 (repeat of #264): Select the Igbo word for to teach.
+- #345 (repeat of #265): Select the Igbo word for to learn.
+- #346 (repeat of #266): Select the Igbo word for to strike.
+- #347 (repeat of #267): Select the Igbo word for to cut.
+- #348 (repeat of #268): Select the Igbo word for to fall.
+- #349 (repeat of #269): Select the Igbo word for to rise.
+- #350 (repeat of #270): Select the Igbo word for to be.
+- #351 (repeat of #271): Select the Igbo word for I.
+- #352 (repeat of #272): Select the Igbo word for you.
+- #353 (repeat of #273): Select the Igbo word for we.
+- #354 (repeat of #274): Select the Igbo word for they.
+- #355 (repeat of #275): Select the Igbo word for he/she.
+- #356 (repeat of #276): Select the Igbo word for my.
+- #357 (repeat of #277): Select the Igbo word for your.
+- #358 (repeat of #278): Select the Igbo word for our.
+- #359 (repeat of #279): Select the Igbo word for their.
+- #360 (repeat of #280): Select the Igbo word for I go.
+- #361 (repeat of #281): Select the Igbo word for I come.
+- #362 (repeat of #282): Select the Igbo word for I am.
+- #363 (repeat of #283): Select the Igbo word for you are.
+- #364 (repeat of #284): Select the Igbo word for we are.
+- #365 (repeat of #285): Select the Igbo word for they are.
+- #366 (repeat of #286): Select the Igbo word for he/she is.
+- #367 (repeat of #287): Select the Igbo word for I do.
+- #368 (repeat of #287): Select the Igbo word for I make.
+- #369 (repeat of #289): Select the Igbo word for I create.
+- #370 (repeat of #290): Select the Igbo word for I stop.
+- #371 (repeat of #251): Which one is the Igbo equivalent of to go?
+- #372 (repeat of #252): Which one is the Igbo equivalent of to come?
+- #373 (repeat of #253): Which one is the Igbo equivalent of to eat?
+- #374 (repeat of #254): Which one is the Igbo equivalent of to drink?
+- #375 (repeat of #255): Which one is the Igbo equivalent of to sleep?
+- #376 (repeat of #256): Which one is the Igbo equivalent of to do?
+- #377 (repeat of #257): Which one is the Igbo equivalent of to say?
+- #378 (repeat of #258): Which one is the Igbo equivalent of to see?
+- #379 (repeat of #259): Which one is the Igbo equivalent of to read?
+- #380 (repeat of #260): Which one is the Igbo equivalent of to write?
+- #381 (repeat of #261): Which one is the Igbo equivalent of to buy?
+- #382 (repeat of #262): Which one is the Igbo equivalent of to sell?
+- #383 (repeat of #263): Which one is the Igbo equivalent of to fear?
+- #384 (repeat of #264): Which one is the Igbo equivalent of to teach?
+- #385 (repeat of #265): Which one is the Igbo equivalent of to learn?
+- #386 (repeat of #266): Which one is the Igbo equivalent of to strike?
+- #387 (repeat of #267): Which one is the Igbo equivalent of to cut?
+- #388 (repeat of #268): Which one is the Igbo equivalent of to fall?
+- #389 (repeat of #269): Which one is the Igbo equivalent of to rise?
+- #390 (repeat of #270): Which one is the Igbo equivalent of to be?
+- #391 (repeat of #271): Which one is the Igbo equivalent of I?
+- #392 (repeat of #272): Which one is the Igbo equivalent of you?
+- #393 (repeat of #273): Which one is the Igbo equivalent of we?
+- #394 (repeat of #274): Which one is the Igbo equivalent of they?
+- #395 (repeat of #275): Which one is the Igbo equivalent of he/she?
+- #396 (repeat of #276): Which one is the Igbo equivalent of my?
+- #397 (repeat of #277): Which one is the Igbo equivalent of your?
+- #398 (repeat of #278): Which one is the Igbo equivalent of our?
+- #399 (repeat of #279): Which one is the Igbo equivalent of their?
+- #400 (repeat of #280): Which one is the Igbo equivalent of I go?
+- #401 (repeat of #281): Which one is the Igbo equivalent of I come?
+- #402 (repeat of #282): Which one is the Igbo equivalent of I am?
+- #404 (repeat of #284): Which one is the Igbo equivalent of we are?
+- #407 (repeat of #287): Which one is the Igbo equivalent of I do?
+- #408 (repeat of #287): Which one is the Igbo equivalent of I make?
+- #409 (repeat of #289): Which one is the Igbo equivalent of I create?
+- #410 (repeat of #290): Which one is the Igbo equivalent of I stop?
+- #411 (repeat of #251): Identify the Igbo form for to go from the list.
+- #412 (repeat of #252): Identify the Igbo form for to come from the list.
+- #413 (repeat of #253): Identify the Igbo form for to eat from the list.
+- #414 (repeat of #254): Identify the Igbo form for to drink from the list.
+- #415 (repeat of #255): Identify the Igbo form for to sleep from the list.
+- #416 (repeat of #256): Identify the Igbo form for to do from the list.
+- #417 (repeat of #257): Identify the Igbo form for to say from the list.
+- #418 (repeat of #258): Identify the Igbo form for to see from the list.
+- #419 (repeat of #259): Identify the Igbo form for to read from the list.
+- #420 (repeat of #260): Identify the Igbo form for to write from the list.
+- #421 (repeat of #261): Identify the Igbo form for to buy from the list.
+- #422 (repeat of #262): Identify the Igbo form for to sell from the list.
+- #423 (repeat of #263): Identify the Igbo form for to fear from the list.
+- #424 (repeat of #264): Identify the Igbo form for to teach from the list.
+- #425 (repeat of #265): Identify the Igbo form for to learn from the list.
+- #426 (repeat of #266): Identify the Igbo form for to strike from the list.
+- #427 (repeat of #267): Identify the Igbo form for to cut from the list.
+- #428 (repeat of #268): Identify the Igbo form for to fall from the list.
+- #429 (repeat of #269): Identify the Igbo form for to rise from the list.
+- #430 (repeat of #270): Identify the Igbo form for to be from the list.
+- #431 (repeat of #271): Identify the Igbo form for I from the list.
+- #432 (repeat of #272): Identify the Igbo form for you from the list.
+- #433 (repeat of #273): Identify the Igbo form for we from the list.
+- #434 (repeat of #274): Identify the Igbo form for they from the list.
+- #435 (repeat of #275): Identify the Igbo form for he/she from the list.
+- #436 (repeat of #276): Identify the Igbo form for my from the list.
+- #437 (repeat of #277): Identify the Igbo form for your from the list.
+- #438 (repeat of #278): Identify the Igbo form for our from the list.
+- #439 (repeat of #279): Identify the Igbo form for their from the list.
+- #440 (repeat of #280): Identify the Igbo form for I go from the list.
+- #441 (repeat of #281): Identify the Igbo form for I come from the list.
+- #442 (repeat of #282): Identify the Igbo form for I am from the list.
+- #443 (repeat of #283): Identify the Igbo form for you are from the list.
+- #444 (repeat of #284): Identify the Igbo form for we are from the list.
+- #445 (repeat of #285): Identify the Igbo form for they are from the list.
+- #446 (repeat of #286): Identify the Igbo form for he/she is from the list.
+- #447 (repeat of #287): Identify the Igbo form for I do from the list.
+- #448 (repeat of #287): Identify the Igbo form for I make from the list.
+- #449 (repeat of #289): Identify the Igbo form for I create from the list.
+- #450 (repeat of #290): Identify the Igbo form for I stop from the list.
+- #451 (repeat of #251): Pick the Igbo meaning of to go below.
+- #452 (repeat of #252): Pick the Igbo meaning of to come below.
+- #453 (repeat of #253): Pick the Igbo meaning of to eat below.
+- #454 (repeat of #254): Pick the Igbo meaning of to drink below.
+- #455 (repeat of #255): Pick the Igbo meaning of to sleep below.
+- #456 (repeat of #256): Pick the Igbo meaning of to do below.
+- #457 (repeat of #257): Pick the Igbo meaning of to say below.
+- #458 (repeat of #258): Pick the Igbo meaning of to see below.
+- #459 (repeat of #259): Pick the Igbo meaning of to read below.
+- #460 (repeat of #260): Pick the Igbo meaning of to write below.
+- #461 (repeat of #261): Pick the Igbo meaning of to buy below.
+- #462 (repeat of #262): Pick the Igbo meaning of to sell below.
+- #463 (repeat of #263): Pick the Igbo meaning of to fear below.
+- #464 (repeat of #264): Pick the Igbo meaning of to teach below.
+- #465 (repeat of #265): Pick the Igbo meaning of to learn below.
+- #466 (repeat of #266): Pick the Igbo meaning of to strike below.
+- #467 (repeat of #267): Pick the Igbo meaning of to cut below.
+- #468 (repeat of #268): Pick the Igbo meaning of to fall below.
+- #469 (repeat of #269): Pick the Igbo meaning of to rise below.
+- #470 (repeat of #270): Pick the Igbo meaning of to be below.
+- #471 (repeat of #271): Pick the Igbo meaning of I below.
+- #472 (repeat of #272): Pick the Igbo meaning of you below.
+- #473 (repeat of #273): Pick the Igbo meaning of we below.
+- #474 (repeat of #274): Pick the Igbo meaning of they below.
+- #475 (repeat of #275): Pick the Igbo meaning of he/she below.
+- #476 (repeat of #276): Pick the Igbo meaning of my below.
+- #477 (repeat of #277): Pick the Igbo meaning of your below.
+- #478 (repeat of #278): Pick the Igbo meaning of our below.
+- #479 (repeat of #279): Pick the Igbo meaning of their below.
+- #480 (repeat of #280): Pick the Igbo meaning of I go below.
+- #481 (repeat of #281): Pick the Igbo meaning of I come below.
+- #482 (repeat of #282): Pick the Igbo meaning of I am below.
+- #483 (repeat of #283): Pick the Igbo meaning of you are below.
+- #484 (repeat of #284): Pick the Igbo meaning of we are below.
+- #485 (repeat of #285): Pick the Igbo meaning of they are below.
+- #486 (repeat of #286): Pick the Igbo meaning of he/she is below.
+- #487 (repeat of #287): Pick the Igbo meaning of I do below.
+- #488 (repeat of #287): Pick the Igbo meaning of I make below.
+- #489 (repeat of #289): Pick the Igbo meaning of I create below.
+- #490 (repeat of #290): Pick the Igbo meaning of I stop below.
+- #491 (repeat of #251): In which option do you find the Igbo for to go?
+- #492 (repeat of #252): In which option do you find the Igbo for to come?
+- #493 (repeat of #253): In which option do you find the Igbo for to eat?
+- #494 (repeat of #254): In which option do you find the Igbo for to drink?
+- #495 (repeat of #255): In which option do you find the Igbo for to sleep?
+- #496 (repeat of #256): In which option do you find the Igbo for to do?
+- #497 (repeat of #257): In which option do you find the Igbo for to say?
+- #498 (repeat of #258): In which option do you find the Igbo for to see?
+- #499 (repeat of #259): In which option do you find the Igbo for to read?
+- #500 (repeat of #260): In which option do you find the Igbo for to write?
+- #534 (repeat of #18): Which of the following is month in Igbo?
+- #541 (repeat of #501): one is which Igbo number?
+- #542 (repeat of #502): two is which Igbo number?
+- #543 (repeat of #503): three is which Igbo number?
+- #544 (repeat of #504): four is which Igbo number?
+- #545 (repeat of #505): five is which Igbo number?
+- #546 (repeat of #506): six is which Igbo number?
+- #547 (repeat of #507): seven is which Igbo number?
+- #548 (repeat of #508): eight is which Igbo number?
+- #549 (repeat of #509): nine is which Igbo number?
+- #550 (repeat of #510): ten is which Igbo number?
+- #551 (repeat of #511): eleven is which Igbo number?
+- #552 (repeat of #512): twelve is which Igbo number?
+- #553 (repeat of #513): thirteen is which Igbo number?
+- #554 (repeat of #514): fourteen is which Igbo number?
+- #555 (repeat of #515): fifteen is which Igbo number?
+- #556 (repeat of #516): sixteen is which Igbo number?
+- #557 (repeat of #517): seventeen is which Igbo number?
+- #558 (repeat of #518): eighteen is which Igbo number?
+- #559 (repeat of #519): nineteen is which Igbo number?
+- #560 (repeat of #520): twenty is which Igbo number?
+- #561 (repeat of #521): first is which Igbo number?
+- #562 (repeat of #522): second is which Igbo number?
+- #563 (repeat of #523): third is which Igbo number?
+- #564 (repeat of #524): fourth is which Igbo number?
+- #565 (repeat of #525): today is which Igbo number?
+- #566 (repeat of #526): yesterday is which Igbo number?
+- #567 (repeat of #527): tomorrow is which Igbo number?
+- #568 (repeat of #528): now is which Igbo number?
+- #569 (repeat of #529): always is which Igbo number?
+- #570 (repeat of #530): never is which Igbo number?
+- #571 (repeat of #531): sometimes is which Igbo number?
+- #572 (repeat of #532): often is which Igbo number?
+- #573 (repeat of #533): day is which Igbo number?
+- #574 (repeat of #18): month is which Igbo number?
+- #575 (repeat of #535): year is which Igbo number?
+- #576 (repeat of #536): week is which Igbo number?
+- #577 (repeat of #537): hour is which Igbo number?
+- #578 (repeat of #538): minute is which Igbo number?
+- #579 (repeat of #539): midday is which Igbo number?
+- #580 (repeat of #540): night is which Igbo number?
+- #581 (repeat of #501): Select the Igbo word for one.
+- #582 (repeat of #502): Select the Igbo word for two.
+- #583 (repeat of #503): Select the Igbo word for three.
+- #584 (repeat of #504): Select the Igbo word for four.
+- #585 (repeat of #505): Select the Igbo word for five.
+- #586 (repeat of #506): Select the Igbo word for six.
+- #587 (repeat of #507): Select the Igbo word for seven.
+- #588 (repeat of #508): Select the Igbo word for eight.
+- #589 (repeat of #509): Select the Igbo word for nine.
+- #590 (repeat of #510): Select the Igbo word for ten.
+- #591 (repeat of #511): Select the Igbo word for eleven.
+- #592 (repeat of #512): Select the Igbo word for twelve.
+- #593 (repeat of #513): Select the Igbo word for thirteen.
+- #594 (repeat of #514): Select the Igbo word for fourteen.
+- #595 (repeat of #515): Select the Igbo word for fifteen.
+- #596 (repeat of #516): Select the Igbo word for sixteen.
+- #597 (repeat of #517): Select the Igbo word for seventeen.
+- #598 (repeat of #518): Select the Igbo word for eighteen.
+- #599 (repeat of #519): Select the Igbo word for nineteen.
+- #600 (repeat of #520): Select the Igbo word for twenty.
+- #601 (repeat of #521): Select the Igbo word for first.
+- #602 (repeat of #522): Select the Igbo word for second.
+- #603 (repeat of #523): Select the Igbo word for third.
+- #604 (repeat of #524): Select the Igbo word for fourth.
+- #605 (repeat of #525): Select the Igbo word for today.
+- #606 (repeat of #526): Select the Igbo word for yesterday.
+- #607 (repeat of #527): Select the Igbo word for tomorrow.
+- #608 (repeat of #528): Select the Igbo word for now.
+- #609 (repeat of #529): Select the Igbo word for always.
+- #610 (repeat of #530): Select the Igbo word for never.
+- #611 (repeat of #531): Select the Igbo word for sometimes.
+- #612 (repeat of #532): Select the Igbo word for often.
+- #613 (repeat of #533): Select the Igbo word for day.
+- #614 (repeat of #18): Select the Igbo word for month.
+- #615 (repeat of #535): Select the Igbo word for year.
+- #616 (repeat of #536): Select the Igbo word for week.
+- #617 (repeat of #537): Select the Igbo word for hour.
+- #618 (repeat of #538): Select the Igbo word for minute.
+- #619 (repeat of #539): Select the Igbo word for midday.
+- #620 (repeat of #540): Select the Igbo word for night.
+- #621 (repeat of #501): Which one is the Igbo equivalent of one?
+- #622 (repeat of #502): Which one is the Igbo equivalent of two?
+- #623 (repeat of #503): Which one is the Igbo equivalent of three?
+- #624 (repeat of #504): Which one is the Igbo equivalent of four?
+- #625 (repeat of #505): Which one is the Igbo equivalent of five?
+- #626 (repeat of #506): Which one is the Igbo equivalent of six?
+- #627 (repeat of #507): Which one is the Igbo equivalent of seven?
+- #628 (repeat of #508): Which one is the Igbo equivalent of eight?
+- #629 (repeat of #509): Which one is the Igbo equivalent of nine?
+- #630 (repeat of #510): Which one is the Igbo equivalent of ten?
+- #631 (repeat of #511): Which one is the Igbo equivalent of eleven?
+- #632 (repeat of #512): Which one is the Igbo equivalent of twelve?
+- #633 (repeat of #513): Which one is the Igbo equivalent of thirteen?
+- #635 (repeat of #515): Which one is the Igbo equivalent of fifteen?
+- #636 (repeat of #516): Which one is the Igbo equivalent of sixteen?
+- #640 (repeat of #520): Which one is the Igbo equivalent of twenty?
+- #641 (repeat of #521): Which one is the Igbo equivalent of first?
+- #642 (repeat of #522): Which one is the Igbo equivalent of second?
+- #645 (repeat of #525): Which one is the Igbo equivalent of today?
+- #646 (repeat of #526): Which one is the Igbo equivalent of yesterday?
+- #647 (repeat of #527): Which one is the Igbo equivalent of tomorrow?
+- #648 (repeat of #528): Which one is the Igbo equivalent of now?
+- #649 (repeat of #529): Which one is the Igbo equivalent of always?
+- #650 (repeat of #530): Which one is the Igbo equivalent of never?
+- #651 (repeat of #531): Which one is the Igbo equivalent of sometimes?
+- #652 (repeat of #532): Which one is the Igbo equivalent of often?
+- #653 (repeat of #533): Which one is the Igbo equivalent of day?
+- #654 (repeat of #18): Which one is the Igbo equivalent of month?
+- #655 (repeat of #535): Which one is the Igbo equivalent of year?
+- #656 (repeat of #536): Which one is the Igbo equivalent of week?
+- #657 (repeat of #537): Which one is the Igbo equivalent of hour?
+- #658 (repeat of #538): Which one is the Igbo equivalent of minute?
+- #659 (repeat of #539): Which one is the Igbo equivalent of midday?
+- #660 (repeat of #540): Which one is the Igbo equivalent of night?
+- #661 (repeat of #501): Identify the Igbo form for one from the list.
+- #662 (repeat of #502): Identify the Igbo form for two from the list.
+- #663 (repeat of #503): Identify the Igbo form for three from the list.
+- #664 (repeat of #504): Identify the Igbo form for four from the list.
+- #665 (repeat of #505): Identify the Igbo form for five from the list.
+- #666 (repeat of #506): Identify the Igbo form for six from the list.
+- #667 (repeat of #507): Identify the Igbo form for seven from the list.
+- #668 (repeat of #508): Identify the Igbo form for eight from the list.
+- #669 (repeat of #509): Identify the Igbo form for nine from the list.
+- #670 (repeat of #510): Identify the Igbo form for ten from the list.
+- #671 (repeat of #511): Identify the Igbo form for eleven from the list.
+- #672 (repeat of #512): Identify the Igbo form for twelve from the list.
+- #673 (repeat of #513): Identify the Igbo form for thirteen from the list.
+- #674 (repeat of #514): Identify the Igbo form for fourteen from the list.
+- #675 (repeat of #515): Identify the Igbo form for fifteen from the list.
+- #676 (repeat of #516): Identify the Igbo form for sixteen from the list.
+- #677 (repeat of #517): Identify the Igbo form for seventeen from the list.
+- #678 (repeat of #518): Identify the Igbo form for eighteen from the list.
+- #679 (repeat of #519): Identify the Igbo form for nineteen from the list.
+- #680 (repeat of #520): Identify the Igbo form for twenty from the list.
+- #681 (repeat of #521): Identify the Igbo form for first from the list.
+- #682 (repeat of #522): Identify the Igbo form for second from the list.
+- #683 (repeat of #523): Identify the Igbo form for third from the list.
+- #684 (repeat of #524): Identify the Igbo form for fourth from the list.
+- #685 (repeat of #525): Identify the Igbo form for today from the list.
+- #686 (repeat of #526): Identify the Igbo form for yesterday from the list.
+- #687 (repeat of #527): Identify the Igbo form for tomorrow from the list.
+- #688 (repeat of #528): Identify the Igbo form for now from the list.
+- #689 (repeat of #529): Identify the Igbo form for always from the list.
+- #690 (repeat of #530): Identify the Igbo form for never from the list.
+- #691 (repeat of #531): Identify the Igbo form for sometimes from the list.
+- #692 (repeat of #532): Identify the Igbo form for often from the list.
+- #693 (repeat of #533): Identify the Igbo form for day from the list.
+- #694 (repeat of #18): Identify the Igbo form for month from the list.
+- #695 (repeat of #535): Identify the Igbo form for year from the list.
+- #696 (repeat of #536): Identify the Igbo form for week from the list.
+- #697 (repeat of #537): Identify the Igbo form for hour from the list.
+- #698 (repeat of #538): Identify the Igbo form for minute from the list.
+- #699 (repeat of #539): Identify the Igbo form for midday from the list.
+- #700 (repeat of #540): Identify the Igbo form for night from the list.
+- #701 (repeat of #501): Pick the Igbo meaning of one below.
+- #702 (repeat of #502): Pick the Igbo meaning of two below.
+- #703 (repeat of #503): Pick the Igbo meaning of three below.
+- #704 (repeat of #504): Pick the Igbo meaning of four below.
+- #705 (repeat of #505): Pick the Igbo meaning of five below.
+- #706 (repeat of #506): Pick the Igbo meaning of six below.
+- #707 (repeat of #507): Pick the Igbo meaning of seven below.
+- #708 (repeat of #508): Pick the Igbo meaning of eight below.
+- #709 (repeat of #509): Pick the Igbo meaning of nine below.
+- #710 (repeat of #510): Pick the Igbo meaning of ten below.
+- #711 (repeat of #511): Pick the Igbo meaning of eleven below.
+- #712 (repeat of #512): Pick the Igbo meaning of twelve below.
+- #713 (repeat of #513): Pick the Igbo meaning of thirteen below.
+- #714 (repeat of #514): Pick the Igbo meaning of fourteen below.
+- #715 (repeat of #515): Pick the Igbo meaning of fifteen below.
+- #716 (repeat of #516): Pick the Igbo meaning of sixteen below.
+- #717 (repeat of #517): Pick the Igbo meaning of seventeen below.
+- #718 (repeat of #518): Pick the Igbo meaning of eighteen below.
+- #719 (repeat of #519): Pick the Igbo meaning of nineteen below.
+- #720 (repeat of #520): Pick the Igbo meaning of twenty below.
+- #721 (repeat of #521): Pick the Igbo meaning of first below.
+- #722 (repeat of #522): Pick the Igbo meaning of second below.
+- #723 (repeat of #523): Pick the Igbo meaning of third below.
+- #724 (repeat of #524): Pick the Igbo meaning of fourth below.
+- #725 (repeat of #525): Pick the Igbo meaning of today below.
+- #726 (repeat of #526): Pick the Igbo meaning of yesterday below.
+- #727 (repeat of #527): Pick the Igbo meaning of tomorrow below.
+- #728 (repeat of #528): Pick the Igbo meaning of now below.
+- #729 (repeat of #529): Pick the Igbo meaning of always below.
+- #730 (repeat of #530): Pick the Igbo meaning of never below.
+- #731 (repeat of #531): Pick the Igbo meaning of sometimes below.
+- #732 (repeat of #532): Pick the Igbo meaning of often below.
+- #733 (repeat of #533): Pick the Igbo meaning of day below.
+- #734 (repeat of #18): Pick the Igbo meaning of month below.
+- #735 (repeat of #535): Pick the Igbo meaning of year below.
+- #736 (repeat of #536): Pick the Igbo meaning of week below.
+- #737 (repeat of #537): Pick the Igbo meaning of hour below.
+- #738 (repeat of #538): Pick the Igbo meaning of minute below.
+- #739 (repeat of #539): Pick the Igbo meaning of midday below.
+- #740 (repeat of #540): Pick the Igbo meaning of night below.
+- #748 (repeat of #501): What is 'one' in Igbo?
+- #749 (repeat of #502): What is 'two' in Igbo?
+- #777 (repeat of #774): What is the correct Igbo for The knitters knit?
+- #780 (repeat of #767): What is the correct Igbo for The masons build?
+- #790 (repeat of #751): In Igbo, The child plays is said as which of these?
+- #791 (repeat of #752): In Igbo, The mother cooks is said as which of these?
+- #792 (repeat of #753): In Igbo, The father works is said as which of these?
+- #793 (repeat of #754): In Igbo, The students learn is said as which of these?
+- #794 (repeat of #755): In Igbo, The teacher instructs is said as which of these?
+- #795 (repeat of #756): In Igbo, The farmers harvest is said as which of these?
+- #796 (repeat of #757): In Igbo, The market sells is said as which of these?
+- #797 (repeat of #758): In Igbo, The doctors heal is said as which of these?
+- #798 (repeat of #759): In Igbo, The engineers build is said as which of these?
+- #799 (repeat of #760): In Igbo, The artists create is said as which of these?
+- #800 (repeat of #761): In Igbo, The musicians play is said as which of these?
+- #801 (repeat of #762): In Igbo, The athletes train is said as which of these?
+- #802 (repeat of #763): In Igbo, The scientists research is said as which of these?
+- #803 (repeat of #764): In Igbo, The authors write is said as which of these?
+- #804 (repeat of #765): In Igbo, The leaders guide is said as which of these?
+- #805 (repeat of #766): In Igbo, The helpers assist is said as which of these?
+- #806 (repeat of #767): In Igbo, The builders construct is said as which of these?
+- #807 (repeat of #768): In Igbo, The cooks prepare is said as which of these?
+- #808 (repeat of #769): In Igbo, The drivers drive is said as which of these?
+- #809 (repeat of #770): In Igbo, The traders trade is said as which of these?
+- #810 (repeat of #771): In Igbo, The farmers farm is said as which of these?
+- #811 (repeat of #772): In Igbo, The fishers fish is said as which of these?
+- #812 (repeat of #773): In Igbo, The gardeners garden is said as which of these?
+- #813 (repeat of #774): In Igbo, The weavers weave is said as which of these?
+- #814 (repeat of #775): In Igbo, The potters mold is said as which of these?
+- #815 (repeat of #776): In Igbo, The dyers dye is said as which of these?
+- #816 (repeat of #774): In Igbo, The knitters knit is said as which of these?
+- #817 (repeat of #778): In Igbo, The tailors sew is said as which of these?
+- #818 (repeat of #779): In Igbo, The carvers carve is said as which of these?
+- #819 (repeat of #767): In Igbo, The masons build is said as which of these?
+- #820 (repeat of #781): In Igbo, The cleaners clean is said as which of these?
+- #821 (repeat of #782): In Igbo, The painters paint is said as which of these?
+- #822 (repeat of #783): In Igbo, The decorators decorate is said as which of these?
+- #823 (repeat of #784): In Igbo, The designers design is said as which of these?
+- #824 (repeat of #785): In Igbo, The architects plan is said as which of these?
+- #825 (repeat of #786): In Igbo, The engineers work is said as which of these?
+- #826 (repeat of #787): In Igbo, The cooks boil is said as which of these?
+- #827 (repeat of #788): In Igbo, The farmers plant is said as which of these?
+- #828 (repeat of #789): In Igbo, The nurses help is said as which of these?
+- #829 (repeat of #751): Choose the Igbo translation of The child plays.
+- #830 (repeat of #752): Choose the Igbo translation of The mother cooks.
+- #831 (repeat of #753): Choose the Igbo translation of The father works.
+- #832 (repeat of #754): Choose the Igbo translation of The students learn.
+- #833 (repeat of #755): Choose the Igbo translation of The teacher instructs.
+- #834 (repeat of #756): Choose the Igbo translation of The farmers harvest.
+- #835 (repeat of #757): Choose the Igbo translation of The market sells.
+- #836 (repeat of #758): Choose the Igbo translation of The doctors heal.
+- #837 (repeat of #759): Choose the Igbo translation of The engineers build.
+- #838 (repeat of #760): Choose the Igbo translation of The artists create.
+- #839 (repeat of #761): Choose the Igbo translation of The musicians play.
+- #840 (repeat of #762): Choose the Igbo translation of The athletes train.
+- #841 (repeat of #763): Choose the Igbo translation of The scientists research.
+- #842 (repeat of #764): Choose the Igbo translation of The authors write.
+- #843 (repeat of #765): Choose the Igbo translation of The leaders guide.
+- #844 (repeat of #766): Choose the Igbo translation of The helpers assist.
+- #845 (repeat of #767): Choose the Igbo translation of The builders construct.
+- #846 (repeat of #768): Choose the Igbo translation of The cooks prepare.
+- #847 (repeat of #769): Choose the Igbo translation of The drivers drive.
+- #848 (repeat of #770): Choose the Igbo translation of The traders trade.
+- #850 (repeat of #772): Choose the Igbo translation of The fishers fish.
+- #851 (repeat of #773): Choose the Igbo translation of The gardeners garden.
+- #852 (repeat of #774): Choose the Igbo translation of The weavers weave.
+- #853 (repeat of #775): Choose the Igbo translation of The potters mold.
+- #854 (repeat of #776): Choose the Igbo translation of The dyers dye.
+- #855 (repeat of #774): Choose the Igbo translation of The knitters knit.
+- #856 (repeat of #778): Choose the Igbo translation of The tailors sew.
+- #857 (repeat of #779): Choose the Igbo translation of The carvers carve.
+- #858 (repeat of #767): Choose the Igbo translation of The masons build.
+- #859 (repeat of #781): Choose the Igbo translation of The cleaners clean.
+- #860 (repeat of #782): Choose the Igbo translation of The painters paint.
+- #861 (repeat of #783): Choose the Igbo translation of The decorators decorate.
+- #862 (repeat of #784): Choose the Igbo translation of The designers design.
+- #863 (repeat of #785): Choose the Igbo translation of The architects plan.
+- #867 (repeat of #789): Choose the Igbo translation of The nurses help.
+- #868 (repeat of #751): Which option is the Igbo meaning of The child plays?
+- #874 (repeat of #514): How do you say 'fourteen' in Igbo?
+- #886 (repeat of #769): Which option is the Igbo meaning of The drivers drive?
+- #887 (repeat of #770): Which option is the Igbo meaning of The traders trade?
+- #888 (repeat of #771): Which option is the Igbo meaning of The farmers farm?
+- #889 (repeat of #772): Which option is the Igbo meaning of The fishers fish?
+- #890 (repeat of #773): Which option is the Igbo meaning of The gardeners garden?
+- #907 (repeat of #751): The Igbo way of saying The child plays is which of these?
+- #908 (repeat of #752): The Igbo way of saying The mother cooks is which of these?
+- #909 (repeat of #753): The Igbo way of saying The father works is which of these?
+- #910 (repeat of #754): The Igbo way of saying The students learn is which of these?
+- #911 (repeat of #755): The Igbo way of saying The teacher instructs is which of these?
+- #912 (repeat of #756): The Igbo way of saying The farmers harvest is which of these?
+- #913 (repeat of #757): The Igbo way of saying The market sells is which of these?
+- #914 (repeat of #758): The Igbo way of saying The doctors heal is which of these?
+- #915 (repeat of #759): The Igbo way of saying The engineers build is which of these?
+- #916 (repeat of #760): The Igbo way of saying The artists create is which of these?
+- #917 (repeat of #761): The Igbo way of saying The musicians play is which of these?
+- #918 (repeat of #762): The Igbo way of saying The athletes train is which of these?
+- #919 (repeat of #763): The Igbo way of saying The scientists research is which of these?
+- #920 (repeat of #764): The Igbo way of saying The authors write is which of these?
+- #921 (repeat of #765): The Igbo way of saying The leaders guide is which of these?
+- #922 (repeat of #766): The Igbo way of saying The helpers assist is which of these?
+- #923 (repeat of #767): The Igbo way of saying The builders construct is which of these?
+- #924 (repeat of #768): The Igbo way of saying The cooks prepare is which of these?
+- #925 (repeat of #769): The Igbo way of saying The drivers drive is which of these?
+- #926 (repeat of #770): The Igbo way of saying The traders trade is which of these?
+- #927 (repeat of #771): The Igbo way of saying The farmers farm is which of these?
+- #928 (repeat of #772): The Igbo way of saying The fishers fish is which of these?
+- #929 (repeat of #773): The Igbo way of saying The gardeners garden is which of these?
+- #930 (repeat of #774): The Igbo way of saying The weavers weave is which of these?
+- #931 (repeat of #775): The Igbo way of saying The potters mold is which of these?
+- #932 (repeat of #776): The Igbo way of saying The dyers dye is which of these?
+- #933 (repeat of #774): The Igbo way of saying The knitters knit is which of these?
+- #934 (repeat of #778): The Igbo way of saying The tailors sew is which of these?
+- #935 (repeat of #779): The Igbo way of saying The carvers carve is which of these?
+- #936 (repeat of #767): The Igbo way of saying The masons build is which of these?
+- #937 (repeat of #781): The Igbo way of saying The cleaners clean is which of these?
+- #938 (repeat of #782): The Igbo way of saying The painters paint is which of these?
+- #939 (repeat of #783): The Igbo way of saying The decorators decorate is which of these?
+- #940 (repeat of #784): The Igbo way of saying The designers design is which of these?
+- #941 (repeat of #785): The Igbo way of saying The architects plan is which of these?
+- #942 (repeat of #786): The Igbo way of saying The engineers work is which of these?
+- #943 (repeat of #787): The Igbo way of saying The cooks boil is which of these?
+- #944 (repeat of #788): The Igbo way of saying The farmers plant is which of these?
+- #945 (repeat of #789): The Igbo way of saying The nurses help is which of these?
+- #946 (repeat of #751): Pick the correct Igbo sentence for The child plays.
+- #947 (repeat of #752): Pick the correct Igbo sentence for The mother cooks.
+- #948 (repeat of #753): Pick the correct Igbo sentence for The father works.
+- #949 (repeat of #754): Pick the correct Igbo sentence for The students learn.
+- #950 (repeat of #755): Pick the correct Igbo sentence for The teacher instructs.
+- #953 (repeat of #758): Pick the correct Igbo sentence for The doctors heal.
+- #954 (repeat of #759): Pick the correct Igbo sentence for The engineers build.
+- #955 (repeat of #760): Pick the correct Igbo sentence for The artists create.
+- #960 (repeat of #765): Pick the correct Igbo sentence for The leaders guide.
+- #961 (repeat of #766): Pick the correct Igbo sentence for The helpers assist.
+- #962 (repeat of #767): Pick the correct Igbo sentence for The builders construct.
+- #968 (repeat of #773): Pick the correct Igbo sentence for The gardeners garden.
+- #969 (repeat of #774): Pick the correct Igbo sentence for The weavers weave.
+- #970 (repeat of #775): Pick the correct Igbo sentence for The potters mold.
+- #971 (repeat of #776): Pick the correct Igbo sentence for The dyers dye.
+- #972 (repeat of #774): Pick the correct Igbo sentence for The knitters knit.
+- #973 (repeat of #778): Pick the correct Igbo sentence for The tailors sew.
+- #974 (repeat of #779): Pick the correct Igbo sentence for The carvers carve.
+- #975 (repeat of #767): Pick the correct Igbo sentence for The masons build.
+- #976 (repeat of #781): Pick the correct Igbo sentence for The cleaners clean.
+- #977 (repeat of #782): Pick the correct Igbo sentence for The painters paint.
+- #978 (repeat of #783): Pick the correct Igbo sentence for The decorators decorate.
+- #979 (repeat of #784): Pick the correct Igbo sentence for The designers design.
+- #980 (repeat of #785): Pick the correct Igbo sentence for The architects plan.
+- #981 (repeat of #786): Pick the correct Igbo sentence for The engineers work.
+- #982 (repeat of #787): Pick the correct Igbo sentence for The cooks boil.
+- #983 (repeat of #788): Pick the correct Igbo sentence for The farmers plant.
+- #984 (repeat of #789): Pick the correct Igbo sentence for The nurses help.
+- #985 (repeat of #751): Translate The child plays into Igbo.
+- #986 (repeat of #752): Translate The mother cooks into Igbo.
+- #987 (repeat of #753): Translate The father works into Igbo.
+- #988 (repeat of #754): Translate The students learn into Igbo.
+- #989 (repeat of #755): Translate The teacher instructs into Igbo.
+- #990 (repeat of #756): Translate The farmers harvest into Igbo.
+- #991 (repeat of #757): Translate The market sells into Igbo.
+- #992 (repeat of #758): Translate The doctors heal into Igbo.
+- #993 (repeat of #759): Translate The engineers build into Igbo.
+- #994 (repeat of #760): Translate The artists create into Igbo.
+- #995 (repeat of #761): Translate The musicians play into Igbo.
+- #996 (repeat of #762): Translate The athletes train into Igbo.
+- #997 (repeat of #763): Translate The scientists research into Igbo.
+- #998 (repeat of #764): Translate The authors write into Igbo.
+- #999 (repeat of #765): Translate The leaders guide into Igbo.
+- #1000 (repeat of #766): Translate The helpers assist into Igbo.
+
+## Mathematics: 1000 -> 364 (removed 636)
+
+- #41 (repeat of #1): Find the prime factors of 84.
+- #42 (repeat of #2): Find the HCF of 12 and 18.
+- #43 (repeat of #3): Find the LCM of 4 and 6.
+- #44 (repeat of #4): Find 15% of 200.
+- #45 (repeat of #5): Find the square root of 144.
+- #46 (repeat of #6): Find the cube of 3.
+- #47 (repeat of #7): Find the product of 7 and 8.
+- #48 (repeat of #8): Find the result of 48 divided by 6.
+- #49 (repeat of #9): Find 3.456 rounded to 2 decimal places.
+- #50 (repeat of #10): Find 3/4 as a decimal.
+- #51 (repeat of #11): Find 15% written as a fraction.
+- #52 (repeat of #12): Find the number of factors of 12.
+- #53 (repeat of #13): Find the smallest prime number.
+- #54 (repeat of #14): Find the classification of the number 17.
+- #55 (repeat of #15): Find 24 written in standard form.
+- #56 (repeat of #16): Find the value of 10 squared.
+- #57 (repeat of #17): Find the value of 2 cubed.
+- #58 (repeat of #18): Find the sum of 0.6 and 0.25.
+- #59 (repeat of #19): Find the result of 1 minus 0.48.
+- #60 (repeat of #20): Find 3/8 as a decimal.
+- #61 (repeat of #21): Find 25% of 40.
+- #62 (repeat of #22): Find 30% of 90.
+- #63 (repeat of #23): Find the selling price after a 20% discount on 50 naira.
+- #64 (repeat of #24): Find the value of 2 squared plus 3 squared.
+- #65 (repeat of #25): Find the result of 100 minus 37.
+- #66 (repeat of #26): Find the product of 14 and 12.
+- #67 (repeat of #27): Find the result of 81 divided by 9.
+- #68 (repeat of #28): Find the value of 5 x 5 x 5.
+- #69 (repeat of #29): Find the square of 7.
+- #70 (repeat of #30): Find the number of digits in 10000.
+- #72 (repeat of #32): Find two thirds of 9.
+- #73 (repeat of #33): Find the Roman numeral IX.
+- #74 (repeat of #34): Find the Roman numeral XLII.
+- #75 (repeat of #35): Find 760 written in standard form.
+- #77 (repeat of #37): Find the cube root of 64.
+- #78 (repeat of #38): Find the value of 12 plus 8 times 3.
+- #79 (repeat of #39): Find the result of 144 divided by 12.
+- #80 (repeat of #40): Find the value of 120 divided by 10.
+- #81 (repeat of #1): Determine the prime factors of 84.
+- #82 (repeat of #2): Determine the HCF of 12 and 18.
+- #83 (repeat of #3): Determine the LCM of 4 and 6.
+- #84 (repeat of #4): Determine 15% of 200.
+- #85 (repeat of #5): Determine the square root of 144.
+- #86 (repeat of #6): Determine the cube of 3.
+- #87 (repeat of #7): Determine the product of 7 and 8.
+- #88 (repeat of #8): Determine the result of 48 divided by 6.
+- #89 (repeat of #9): Determine 3.456 rounded to 2 decimal places.
+- #90 (repeat of #10): Determine 3/4 as a decimal.
+- #91 (repeat of #11): Determine 15% written as a fraction.
+- #92 (repeat of #12): Determine the number of factors of 12.
+- #93 (repeat of #13): Determine the smallest prime number.
+- #94 (repeat of #14): Determine the classification of the number 17.
+- #95 (repeat of #15): Determine 24 written in standard form.
+- #96 (repeat of #16): Determine the value of 10 squared.
+- #98 (repeat of #18): Determine the sum of 0.6 and 0.25.
+- #99 (repeat of #19): Determine the result of 1 minus 0.48.
+- #101 (repeat of #21): Determine 25% of 40.
+- #102 (repeat of #22): Determine 30% of 90.
+- #103 (repeat of #23): Determine the selling price after a 20% discount on 50 naira.
+- #104 (repeat of #24): Determine the value of 2 squared plus 3 squared.
+- #105 (repeat of #25): Determine the result of 100 minus 37.
+- #106 (repeat of #26): Determine the product of 14 and 12.
+- #107 (repeat of #27): Determine the result of 81 divided by 9.
+- #108 (repeat of #28): Determine the value of 5 x 5 x 5.
+- #109 (repeat of #29): Determine the square of 7.
+- #110 (repeat of #30): Determine the number of digits in 10000.
+- #111 (repeat of #31): Determine the sum of 3/5 and 1/5.
+- #112 (repeat of #32): Determine two thirds of 9.
+- #113 (repeat of #33): Determine the Roman numeral IX.
+- #114 (repeat of #34): Determine the Roman numeral XLII.
+- #115 (repeat of #35): Determine 760 written in standard form.
+- #116 (repeat of #36): Determine the square of 9.
+- #117 (repeat of #37): Determine the cube root of 64.
+- #118 (repeat of #38): Determine the value of 12 plus 8 times 3.
+- #119 (repeat of #39): Determine the result of 144 divided by 12.
+- #120 (repeat of #40): Determine the value of 120 divided by 10.
+- #121 (repeat of #1): Calculate the prime factors of 84.
+- #122 (repeat of #2): Calculate the HCF of 12 and 18.
+- #123 (repeat of #3): Calculate the LCM of 4 and 6.
+- #124 (repeat of #4): Calculate 15% of 200.
+- #125 (repeat of #5): Calculate the square root of 144.
+- #126 (repeat of #6): Calculate the cube of 3.
+- #127 (repeat of #7): Calculate the product of 7 and 8.
+- #128 (repeat of #8): Calculate the result of 48 divided by 6.
+- #129 (repeat of #9): Calculate 3.456 rounded to 2 decimal places.
+- #130 (repeat of #10): Calculate 3/4 as a decimal.
+- #131 (repeat of #11): Calculate 15% written as a fraction.
+- #132 (repeat of #12): Calculate the number of factors of 12.
+- #133 (repeat of #13): Calculate the smallest prime number.
+- #134 (repeat of #14): Calculate the classification of the number 17.
+- #135 (repeat of #15): Calculate 24 written in standard form.
+- #136 (repeat of #16): Calculate the value of 10 squared.
+- #137 (repeat of #17): Calculate the value of 2 cubed.
+- #138 (repeat of #18): Calculate the sum of 0.6 and 0.25.
+- #139 (repeat of #19): Calculate the result of 1 minus 0.48.
+- #140 (repeat of #20): Calculate 3/8 as a decimal.
+- #141 (repeat of #21): Calculate 25% of 40.
+- #142 (repeat of #22): Calculate 30% of 90.
+- #143 (repeat of #23): Calculate the selling price after a 20% discount on 50 naira.
+- #144 (repeat of #24): Calculate the value of 2 squared plus 3 squared.
+- #145 (repeat of #25): Calculate the result of 100 minus 37.
+- #146 (repeat of #26): Calculate the product of 14 and 12.
+- #147 (repeat of #27): Calculate the result of 81 divided by 9.
+- #148 (repeat of #28): Calculate the value of 5 x 5 x 5.
+- #149 (repeat of #29): Calculate the square of 7.
+- #150 (repeat of #30): Calculate the number of digits in 10000.
+- #151 (repeat of #31): Calculate the sum of 3/5 and 1/5.
+- #152 (repeat of #32): Calculate two thirds of 9.
+- #153 (repeat of #33): Calculate the Roman numeral IX.
+- #154 (repeat of #34): Calculate the Roman numeral XLII.
+- #155 (repeat of #35): Calculate 760 written in standard form.
+- #156 (repeat of #36): Calculate the square of 9.
+- #157 (repeat of #37): Calculate the cube root of 64.
+- #158 (repeat of #38): Calculate the value of 12 plus 8 times 3.
+- #159 (repeat of #39): Calculate the result of 144 divided by 12.
+- #160 (repeat of #40): Calculate the value of 120 divided by 10.
+- #161 (repeat of #1): Which option equals the prime factors of 84?
+- #162 (repeat of #2): Which option equals the HCF of 12 and 18?
+- #163 (repeat of #3): Which option equals the LCM of 4 and 6?
+- #164 (repeat of #4): Which option equals 15% of 200?
+- #165 (repeat of #5): Which option equals the square root of 144?
+- #166 (repeat of #6): Which option equals the cube of 3?
+- #167 (repeat of #7): Which option equals the product of 7 and 8?
+- #168 (repeat of #8): Which option equals the result of 48 divided by 6?
+- #169 (repeat of #9): Which option equals 3.456 rounded to 2 decimal places?
+- #170 (repeat of #10): Which option equals 3/4 as a decimal?
+- #186 (repeat of #26): Which option equals the product of 14 and 12?
+- #188 (repeat of #28): Which option equals the value of 5 x 5 x 5?
+- #189 (repeat of #29): Which option equals the square of 7?
+- #190 (repeat of #30): Which option equals the number of digits in 10000?
+- #201 (repeat of #1): Select the correct value of the prime factors of 84.
+- #202 (repeat of #2): Select the correct value of the HCF of 12 and 18.
+- #203 (repeat of #3): Select the correct value of the LCM of 4 and 6.
+- #204 (repeat of #4): Select the correct value of 15% of 200.
+- #205 (repeat of #5): Select the correct value of the square root of 144.
+- #206 (repeat of #6): Select the correct value of the cube of 3.
+- #207 (repeat of #7): Select the correct value of the product of 7 and 8.
+- #208 (repeat of #8): Select the correct value of the result of 48 divided by 6.
+- #209 (repeat of #9): Select the correct value of 3.456 rounded to 2 decimal places.
+- #210 (repeat of #10): Select the correct value of 3/4 as a decimal.
+- #211 (repeat of #11): Select the correct value of 15% written as a fraction.
+- #212 (repeat of #12): Select the correct value of the number of factors of 12.
+- #213 (repeat of #13): Select the correct value of the smallest prime number.
+- #214 (repeat of #14): Select the correct value of the classification of the number 17.
+- #215 (repeat of #15): Select the correct value of 24 written in standard form.
+- #216 (repeat of #16): Select the correct value of the value of 10 squared.
+- #218 (repeat of #18): Select the correct value of the sum of 0.6 and 0.25.
+- #219 (repeat of #19): Select the correct value of the result of 1 minus 0.48.
+- #220 (repeat of #20): Select the correct value of 3/8 as a decimal.
+- #221 (repeat of #21): Select the correct value of 25% of 40.
+- #222 (repeat of #22): Select the correct value of 30% of 90.
+- #223 (repeat of #23): Select the correct value of the selling price after a 20% discount on 50 naira.
+- #225 (repeat of #25): Select the correct value of the result of 100 minus 37.
+- #226 (repeat of #26): Select the correct value of the product of 14 and 12.
+- #227 (repeat of #27): Select the correct value of the result of 81 divided by 9.
+- #229 (repeat of #29): Select the correct value of the square of 7.
+- #231 (repeat of #31): Select the correct value of the sum of 3/5 and 1/5.
+- #232 (repeat of #32): Select the correct value of two thirds of 9.
+- #233 (repeat of #33): Select the correct value of the Roman numeral IX.
+- #234 (repeat of #34): Select the correct value of the Roman numeral XLII.
+- #235 (repeat of #35): Select the correct value of 760 written in standard form.
+- #236 (repeat of #36): Select the correct value of the square of 9.
+- #237 (repeat of #37): Select the correct value of the cube root of 64.
+- #239 (repeat of #39): Select the correct value of the result of 144 divided by 12.
+- #241 (repeat of #1): Pick the right answer for the prime factors of 84.
+- #242 (repeat of #2): Pick the right answer for the HCF of 12 and 18.
+- #243 (repeat of #3): Pick the right answer for the LCM of 4 and 6.
+- #244 (repeat of #4): Pick the right answer for 15% of 200.
+- #245 (repeat of #5): Pick the right answer for the square root of 144.
+- #246 (repeat of #6): Pick the right answer for the cube of 3.
+- #247 (repeat of #7): Pick the right answer for the product of 7 and 8.
+- #248 (repeat of #8): Pick the right answer for the result of 48 divided by 6.
+- #249 (repeat of #9): Pick the right answer for 3.456 rounded to 2 decimal places.
+- #250 (repeat of #10): Pick the right answer for 3/4 as a decimal.
+- #287 (repeat of #279): Factorize x² - 5x + 6
+- #292 (repeat of #251): Find the value of x in x + 5 = 12.
+- #293 (repeat of #252): Find the value of x in 3x = 21.
+- #295 (repeat of #254): Find the simplified form of 2a + 3a.
+- #296 (repeat of #255): Find the expansion of (x + 2)(x + 3).
+- #297 (repeat of #256): Find the value of 2x squared when x = 3.
+- #299 (repeat of #258): Find the next term in the pattern 2, 4, 6, 8.
+- #301 (repeat of #260): Find the common difference of 3, 7, 11, 15.
+- #302 (repeat of #261): Find the common ratio of 4, 12, 36.
+- #303 (repeat of #262): Find the value of y in y - 4 = 9.
+- #304 (repeat of #263): Find the expanded form of 4(x + 1).
+- #305 (repeat of #264): Find the value of x in 2x + 1 = 9.
+- #306 (repeat of #265): Find the value of x in x / 2 = 10.
+- #308 (repeat of #267): Find the value of x when 4x = x + 9.
+- #309 (repeat of #268): Find the simplified form of (x + 3) - (x - 3).
+- #310 (repeat of #269): Find the value of a squared + b when a = 2 and b = 3.
+- #311 (repeat of #270): Find the value of 2(x - 3) when x = 5.
+- #312 (repeat of #271): Find the value of x in 7 = x + 4.
+- #313 (repeat of #272): Find the first term of the pattern 3n.
+- #314 (repeat of #273): Find the value of x in 100 - x = 75.
+- #315 (repeat of #438): Find the value of x in 6x = 30.
+- #316 (repeat of #275): Find the value of x in x + x = 10.
+- #317 (repeat of #276): Find the simplified form of 3x + 2x - x.
+- #318 (repeat of #277): Find the value of x squared when x = 4.
+- #322 (repeat of #281): Find the value of a when 2a = 10.
+- #323 (repeat of #282): Find the value of x in 2(x + 3) = 10.
+- #324 (repeat of #283): Find the value of 3a - 1 when a = 4.
+- #325 (repeat of #284): Find the value of 15 - 2b when b = 4.
+- #326 (repeat of #285): Find the value of a in 5a + 10 = 25.
+- #327 (repeat of #286): Find the simplified form of a + a + a.
+- #329 (repeat of #288): Find the value of 2 cubed + x when x = 2.
+- #330 (repeat of #453): Find the value of x in x - 8 = 5.
+- #331 (repeat of #454): Find the value of x in 9x = 45.
+- #332 (repeat of #455): Find the value of x in 2x + 4 = 14.
+- #333 (repeat of #251): Determine the value of x in x + 5 = 12.
+- #334 (repeat of #252): Determine the value of x in 3x = 21.
+- #335 (repeat of #253): Determine the value of x in x / 4 = 6.
+- #336 (repeat of #254): Determine the simplified form of 2a + 3a.
+- #337 (repeat of #255): Determine the expansion of (x + 2)(x + 3).
+- #338 (repeat of #256): Determine the value of 2x squared when x = 3.
+- #339 (repeat of #257): Determine the value of x in 5x - 2 = 13.
+- #340 (repeat of #258): Determine the next term in the pattern 2, 4, 6, 8.
+- #342 (repeat of #260): Determine the common difference of 3, 7, 11, 15.
+- #343 (repeat of #261): Determine the common ratio of 4, 12, 36.
+- #344 (repeat of #262): Determine the value of y in y - 4 = 9.
+- #345 (repeat of #263): Determine the expanded form of 4(x + 1).
+- #346 (repeat of #264): Determine the value of x in 2x + 1 = 9.
+- #347 (repeat of #265): Determine the value of x in x / 2 = 10.
+- #349 (repeat of #267): Determine the value of x when 4x = x + 9.
+- #350 (repeat of #268): Determine the simplified form of (x + 3) - (x - 3).
+- #351 (repeat of #269): Determine the value of a squared + b when a = 2 and b = 3.
+- #352 (repeat of #270): Determine the value of 2(x - 3) when x = 5.
+- #353 (repeat of #271): Determine the value of x in 7 = x + 4.
+- #354 (repeat of #272): Determine the first term of the pattern 3n.
+- #355 (repeat of #273): Determine the value of x in 100 - x = 75.
+- #356 (repeat of #438): Determine the value of x in 6x = 30.
+- #357 (repeat of #275): Determine the value of x in x + x = 10.
+- #358 (repeat of #276): Determine the simplified form of 3x + 2x - x.
+- #359 (repeat of #277): Determine the value of x squared when x = 4.
+- #363 (repeat of #281): Determine the value of a when 2a = 10.
+- #364 (repeat of #282): Determine the value of x in 2(x + 3) = 10.
+- #365 (repeat of #283): Determine the value of 3a - 1 when a = 4.
+- #366 (repeat of #284): Determine the value of 15 - 2b when b = 4.
+- #367 (repeat of #285): Determine the value of a in 5a + 10 = 25.
+- #368 (repeat of #286): Determine the simplified form of a + a + a.
+- #370 (repeat of #288): Determine the value of 2 cubed + x when x = 2.
+- #374 (repeat of #251): Evaluate the value of x in x + 5 = 12.
+- #375 (repeat of #252): Evaluate the value of x in 3x = 21.
+- #377 (repeat of #254): Evaluate the simplified form of 2a + 3a.
+- #378 (repeat of #255): Evaluate the expansion of (x + 2)(x + 3).
+- #379 (repeat of #256): Evaluate the value of 2x squared when x = 3.
+- #381 (repeat of #258): Evaluate the next term in the pattern 2, 4, 6, 8.
+- #383 (repeat of #260): Evaluate the common difference of 3, 7, 11, 15.
+- #384 (repeat of #261): Evaluate the common ratio of 4, 12, 36.
+- #385 (repeat of #262): Evaluate the value of y in y - 4 = 9.
+- #386 (repeat of #263): Evaluate the expanded form of 4(x + 1).
+- #390 (repeat of #267): Evaluate the value of x when 4x = x + 9.
+- #391 (repeat of #268): Evaluate the simplified form of (x + 3) - (x - 3).
+- #394 (repeat of #271): Evaluate the value of x in 7 = x + 4.
+- #395 (repeat of #272): Evaluate the first term of the pattern 3n.
+- #396 (repeat of #273): Evaluate the value of x in 100 - x = 75.
+- #398 (repeat of #275): Evaluate the value of x in x + x = 10.
+- #399 (repeat of #276): Evaluate the simplified form of 3x + 2x - x.
+- #400 (repeat of #277): Evaluate the value of x squared when x = 4.
+- #404 (repeat of #281): Evaluate the value of a when 2a = 10.
+- #405 (repeat of #282): Evaluate the value of x in 2(x + 3) = 10.
+- #406 (repeat of #283): Evaluate the value of 3a - 1 when a = 4.
+- #407 (repeat of #284): Evaluate the value of 15 - 2b when b = 4.
+- #408 (repeat of #285): Evaluate the value of a in 5a + 10 = 25.
+- #409 (repeat of #286): Evaluate the simplified form of a + a + a.
+- #411 (repeat of #288): Evaluate the value of 2 cubed + x when x = 2.
+- #412 (repeat of #453): Evaluate the value of x in x - 8 = 5.
+- #413 (repeat of #454): Evaluate the value of x in 9x = 45.
+- #414 (repeat of #455): Evaluate the value of x in 2x + 4 = 14.
+- #415 (repeat of #251): Which option gives the value of x in x + 5 = 12?
+- #416 (repeat of #252): Which option gives the value of x in 3x = 21?
+- #417 (repeat of #253): Which option gives the value of x in x / 4 = 6?
+- #418 (repeat of #254): Which option gives the simplified form of 2a + 3a?
+- #419 (repeat of #255): Which option gives the expansion of (x + 2)(x + 3)?
+- #420 (repeat of #256): Which option gives the value of 2x squared when x = 3?
+- #421 (repeat of #257): Which option gives the value of x in 5x - 2 = 13?
+- #422 (repeat of #258): Which option gives the next term in the pattern 2, 4, 6, 8?
+- #424 (repeat of #260): Which option gives the common difference of 3, 7, 11, 15?
+- #425 (repeat of #261): Which option gives the common ratio of 4, 12, 36?
+- #426 (repeat of #262): Which option gives the value of y in y - 4 = 9?
+- #427 (repeat of #263): Which option gives the expanded form of 4(x + 1)?
+- #428 (repeat of #264): Which option gives the value of x in 2x + 1 = 9?
+- #429 (repeat of #265): Which option gives the value of x in x / 2 = 10?
+- #431 (repeat of #267): Which option gives the value of x when 4x = x + 9?
+- #432 (repeat of #268): Which option gives the simplified form of (x + 3) - (x - 3)?
+- #433 (repeat of #269): Which option gives the value of a squared + b when a = 2 and b = 3?
+- #434 (repeat of #270): Which option gives the value of 2(x - 3) when x = 5?
+- #435 (repeat of #271): Which option gives the value of x in 7 = x + 4?
+- #436 (repeat of #272): Which option gives the first term of the pattern 3n?
+- #437 (repeat of #273): Which option gives the value of x in 100 - x = 75?
+- #439 (repeat of #275): Which option gives the value of x in x + x = 10?
+- #440 (repeat of #276): Which option gives the simplified form of 3x + 2x - x?
+- #441 (repeat of #277): Which option gives the value of x squared when x = 4?
+- #445 (repeat of #281): Which option gives the value of a when 2a = 10?
+- #446 (repeat of #282): Which option gives the value of x in 2(x + 3) = 10?
+- #447 (repeat of #283): Which option gives the value of 3a - 1 when a = 4?
+- #448 (repeat of #284): Which option gives the value of 15 - 2b when b = 4?
+- #449 (repeat of #285): Which option gives the value of a in 5a + 10 = 25?
+- #450 (repeat of #286): Which option gives the simplified form of a + a + a?
+- #452 (repeat of #288): Which option gives the value of 2 cubed + x when x = 2?
+- #459 (repeat of #254): Select the correct value of the simplified form of 2a + 3a.
+- #460 (repeat of #255): Select the correct value of the expansion of (x + 2)(x + 3).
+- #463 (repeat of #258): Select the correct value of the next term in the pattern 2, 4, 6, 8.
+- #465 (repeat of #260): Select the correct value of the common difference of 3, 7, 11, 15.
+- #466 (repeat of #261): Select the correct value of the common ratio of 4, 12, 36.
+- #468 (repeat of #263): Select the correct value of the expanded form of 4(x + 1).
+- #541 (repeat of #501): Find the sum of the interior angles of a triangle.
+- #542 (repeat of #502): Find the sum of the interior angles of a quadrilateral.
+- #543 (repeat of #503): Find the number of sides of a pentagon.
+- #544 (repeat of #504): Find the number of sides of a hexagon.
+- #545 (repeat of #505): Find the name of an angle measuring 90 degrees.
+- #546 (repeat of #506): Find the name of an angle measuring 180 degrees.
+- #547 (repeat of #507): Find the name of an angle measuring 360 degrees.
+- #548 (repeat of #508): Find the type of angle measuring 45 degrees.
+- #549 (repeat of #509): Find the type of angle over 90 degrees but under 180 degrees.
+- #550 (repeat of #510): Find the circumference of a circle with radius 5.
+- #551 (repeat of #511): Find the area of a circle with radius 7 using pi = 22/7.
+- #552 (repeat of #512): Find the area of a rectangle 5 by 8.
+- #553 (repeat of #513): Find the perimeter of a square with side 6.
+- #554 (repeat of #514): Find the perimeter of a rectangle 4 by 7.
+- #555 (repeat of #515): Find the volume of a cube with side 3.
+- #556 (repeat of #516): Find the volume of a box 2 by 3 by 4.
+- #557 (repeat of #517): Find the area of a triangle with base 10 and height 6.
+- #558 (repeat of #518): Find the number of vertices of a cube.
+- #559 (repeat of #519): Find the number of faces of a cube.
+- #560 (repeat of #520): Find the number of edges of a cube.
+- #561 (repeat of #521): Find the number of faces of a triangular pyramid.
+- #562 (repeat of #522): Find the number of faces of a cylinder.
+- #563 (repeat of #523): Find a quarter of a full turn in degrees.
+- #564 (repeat of #524): Find 30 degrees expressed in radians.
+- #565 (repeat of #525): Find the angle supplementary to 40 degrees.
+- #566 (repeat of #526): Find the angle complementary to 35 degrees.
+- #567 (repeat of #527): Find the number of lines of symmetry of an equilateral triangle.
+- #568 (repeat of #528): Find the number of lines of symmetry of a square.
+- #569 (repeat of #529): Find the number of lines of symmetry of a rectangle.
+- #570 (repeat of #530): Find the number of lines of symmetry of a circle.
+- #571 (repeat of #531): Find the relationship of opposite angles in a parallelogram.
+- #572 (repeat of #532): Find the relationship of opposite sides in a rhombus.
+- #573 (repeat of #533): Find the property of the sides of a rhombus.
+- #574 (repeat of #534): Find the measure of each angle of an equilateral triangle.
+- #575 (repeat of #535): Find the measure of each angle of a square.
+- #578 (repeat of #538): Find the sum of the exterior angles of any polygon.
+- #579 (repeat of #539): Find the number of sides of a polygon whose interior angles add to 540 degrees.
+- #581 (repeat of #501): Determine the sum of the interior angles of a triangle.
+- #583 (repeat of #503): Determine the number of sides of a pentagon.
+- #584 (repeat of #504): Determine the number of sides of a hexagon.
+- #585 (repeat of #505): Determine the name of an angle measuring 90 degrees.
+- #588 (repeat of #508): Determine the type of angle measuring 45 degrees.
+- #589 (repeat of #509): Determine the type of angle over 90 degrees but under 180 degrees.
+- #590 (repeat of #510): Determine the circumference of a circle with radius 5.
+- #591 (repeat of #511): Determine the area of a circle with radius 7 using pi = 22/7.
+- #592 (repeat of #512): Determine the area of a rectangle 5 by 8.
+- #593 (repeat of #513): Determine the perimeter of a square with side 6.
+- #594 (repeat of #514): Determine the perimeter of a rectangle 4 by 7.
+- #595 (repeat of #515): Determine the volume of a cube with side 3.
+- #596 (repeat of #516): Determine the volume of a box 2 by 3 by 4.
+- #597 (repeat of #517): Determine the area of a triangle with base 10 and height 6.
+- #598 (repeat of #518): Determine the number of vertices of a cube.
+- #599 (repeat of #519): Determine the number of faces of a cube.
+- #600 (repeat of #520): Determine the number of edges of a cube.
+- #601 (repeat of #521): Determine the number of faces of a triangular pyramid.
+- #602 (repeat of #522): Determine the number of faces of a cylinder.
+- #603 (repeat of #523): Determine a quarter of a full turn in degrees.
+- #604 (repeat of #524): Determine 30 degrees expressed in radians.
+- #605 (repeat of #525): Determine the angle supplementary to 40 degrees.
+- #606 (repeat of #526): Determine the angle complementary to 35 degrees.
+- #607 (repeat of #527): Determine the number of lines of symmetry of an equilateral triangle.
+- #608 (repeat of #528): Determine the number of lines of symmetry of a square.
+- #609 (repeat of #529): Determine the number of lines of symmetry of a rectangle.
+- #610 (repeat of #530): Determine the number of lines of symmetry of a circle.
+- #611 (repeat of #531): Determine the relationship of opposite angles in a parallelogram.
+- #612 (repeat of #532): Determine the relationship of opposite sides in a rhombus.
+- #613 (repeat of #533): Determine the property of the sides of a rhombus.
+- #614 (repeat of #534): Determine the measure of each angle of an equilateral triangle.
+- #615 (repeat of #535): Determine the measure of each angle of a square.
+- #616 (repeat of #536): Determine the sum of the interior angles of a pentagon.
+- #617 (repeat of #537): Determine the sum of the interior angles of a hexagon.
+- #618 (repeat of #538): Determine the sum of the exterior angles of any polygon.
+- #619 (repeat of #539): Determine the number of sides of a polygon whose interior angles add to 540 degrees.
+- #620 (repeat of #540): Determine the area of a triangle with base 8 and height 5.
+- #621 (repeat of #501): Calculate the sum of the interior angles of a triangle.
+- #622 (repeat of #502): Calculate the sum of the interior angles of a quadrilateral.
+- #623 (repeat of #503): Calculate the number of sides of a pentagon.
+- #624 (repeat of #504): Calculate the number of sides of a hexagon.
+- #625 (repeat of #505): Calculate the name of an angle measuring 90 degrees.
+- #626 (repeat of #506): Calculate the name of an angle measuring 180 degrees.
+- #627 (repeat of #507): Calculate the name of an angle measuring 360 degrees.
+- #628 (repeat of #508): Calculate the type of angle measuring 45 degrees.
+- #629 (repeat of #509): Calculate the type of angle over 90 degrees but under 180 degrees.
+- #630 (repeat of #510): Calculate the circumference of a circle with radius 5.
+- #631 (repeat of #511): Calculate the area of a circle with radius 7 using pi = 22/7.
+- #632 (repeat of #512): Calculate the area of a rectangle 5 by 8.
+- #633 (repeat of #513): Calculate the perimeter of a square with side 6.
+- #634 (repeat of #514): Calculate the perimeter of a rectangle 4 by 7.
+- #635 (repeat of #515): Calculate the volume of a cube with side 3.
+- #636 (repeat of #516): Calculate the volume of a box 2 by 3 by 4.
+- #637 (repeat of #517): Calculate the area of a triangle with base 10 and height 6.
+- #638 (repeat of #518): Calculate the number of vertices of a cube.
+- #639 (repeat of #519): Calculate the number of faces of a cube.
+- #640 (repeat of #520): Calculate the number of edges of a cube.
+- #641 (repeat of #521): Calculate the number of faces of a triangular pyramid.
+- #642 (repeat of #522): Calculate the number of faces of a cylinder.
+- #643 (repeat of #523): Calculate a quarter of a full turn in degrees.
+- #644 (repeat of #524): Calculate 30 degrees expressed in radians.
+- #645 (repeat of #525): Calculate the angle supplementary to 40 degrees.
+- #646 (repeat of #526): Calculate the angle complementary to 35 degrees.
+- #647 (repeat of #527): Calculate the number of lines of symmetry of an equilateral triangle.
+- #648 (repeat of #528): Calculate the number of lines of symmetry of a square.
+- #649 (repeat of #529): Calculate the number of lines of symmetry of a rectangle.
+- #650 (repeat of #530): Calculate the number of lines of symmetry of a circle.
+- #651 (repeat of #531): Calculate the relationship of opposite angles in a parallelogram.
+- #652 (repeat of #532): Calculate the relationship of opposite sides in a rhombus.
+- #653 (repeat of #533): Calculate the property of the sides of a rhombus.
+- #654 (repeat of #534): Calculate the measure of each angle of an equilateral triangle.
+- #655 (repeat of #535): Calculate the measure of each angle of a square.
+- #656 (repeat of #536): Calculate the sum of the interior angles of a pentagon.
+- #657 (repeat of #537): Calculate the sum of the interior angles of a hexagon.
+- #658 (repeat of #538): Calculate the sum of the exterior angles of any polygon.
+- #659 (repeat of #539): Calculate the number of sides of a polygon whose interior angles add to 540 degrees.
+- #660 (repeat of #540): Calculate the area of a triangle with base 8 and height 5.
+- #661 (repeat of #501): Which option gives the sum of the interior angles of a triangle?
+- #662 (repeat of #502): Which option gives the sum of the interior angles of a quadrilateral?
+- #663 (repeat of #503): Which option gives the number of sides of a pentagon?
+- #664 (repeat of #504): Which option gives the number of sides of a hexagon?
+- #665 (repeat of #505): Which option gives the name of an angle measuring 90 degrees?
+- #666 (repeat of #506): Which option gives the name of an angle measuring 180 degrees?
+- #667 (repeat of #507): Which option gives the name of an angle measuring 360 degrees?
+- #668 (repeat of #508): Which option gives the type of angle measuring 45 degrees?
+- #669 (repeat of #509): Which option gives the type of angle over 90 degrees but under 180 degrees?
+- #670 (repeat of #510): Which option gives the circumference of a circle with radius 5?
+- #683 (repeat of #523): Which option gives a quarter of a full turn in degrees?
+- #684 (repeat of #524): Which option gives 30 degrees expressed in radians?
+- #701 (repeat of #501): Select the correct value of the sum of the interior angles of a triangle.
+- #702 (repeat of #502): Select the correct value of the sum of the interior angles of a quadrilateral.
+- #705 (repeat of #505): Select the correct value of the name of an angle measuring 90 degrees.
+- #708 (repeat of #508): Select the correct value of the type of angle measuring 45 degrees.
+- #709 (repeat of #509): Select the correct value of the type of angle over 90 degrees but under 180 degrees.
+- #710 (repeat of #510): Select the correct value of the circumference of a circle with radius 5.
+- #711 (repeat of #511): Select the correct value of the area of a circle with radius 7 using pi = 22/7.
+- #712 (repeat of #512): Select the correct value of the area of a rectangle 5 by 8.
+- #713 (repeat of #513): Select the correct value of the perimeter of a square with side 6.
+- #714 (repeat of #514): Select the correct value of the perimeter of a rectangle 4 by 7.
+- #715 (repeat of #515): Select the correct value of the volume of a cube with side 3.
+- #716 (repeat of #516): Select the correct value of the volume of a box 2 by 3 by 4.
+- #717 (repeat of #517): Select the correct value of the area of a triangle with base 10 and height 6.
+- #723 (repeat of #523): Select the correct value of a quarter of a full turn in degrees.
+- #724 (repeat of #524): Select the correct value of 30 degrees expressed in radians.
+- #725 (repeat of #525): Select the correct value of the angle supplementary to 40 degrees.
+- #726 (repeat of #526): Select the correct value of the angle complementary to 35 degrees.
+- #731 (repeat of #531): Select the correct value of the relationship of opposite angles in a parallelogram.
+- #732 (repeat of #532): Select the correct value of the relationship of opposite sides in a rhombus.
+- #733 (repeat of #533): Select the correct value of the property of the sides of a rhombus.
+- #734 (repeat of #534): Select the correct value of the measure of each angle of an equilateral triangle.
+- #735 (repeat of #535): Select the correct value of the measure of each angle of a square.
+- #736 (repeat of #536): Select the correct value of the sum of the interior angles of a pentagon.
+- #737 (repeat of #537): Select the correct value of the sum of the interior angles of a hexagon.
+- #738 (repeat of #538): Select the correct value of the sum of the exterior angles of any polygon.
+- #740 (repeat of #540): Select the correct value of the area of a triangle with base 8 and height 5.
+- #741 (repeat of #501): Pick the right answer for the sum of the interior angles of a triangle.
+- #742 (repeat of #502): Pick the right answer for the sum of the interior angles of a quadrilateral.
+- #743 (repeat of #503): Pick the right answer for the number of sides of a pentagon.
+- #744 (repeat of #504): Pick the right answer for the number of sides of a hexagon.
+- #745 (repeat of #505): Pick the right answer for the name of an angle measuring 90 degrees.
+- #746 (repeat of #506): Pick the right answer for the name of an angle measuring 180 degrees.
+- #747 (repeat of #507): Pick the right answer for the name of an angle measuring 360 degrees.
+- #748 (repeat of #508): Pick the right answer for the type of angle measuring 45 degrees.
+- #749 (repeat of #509): Pick the right answer for the type of angle over 90 degrees but under 180 degrees.
+- #750 (repeat of #510): Pick the right answer for the circumference of a circle with radius 5.
+- #759 (repeat of #519): What is the number of outcomes when one die is thrown?
+- #768 (repeat of #451): What is the probability of an impossible event?
+- #787 (repeat of #184): What is the probability of a certain event?
+- #791 (repeat of #751): Find the mean of 2, 4, 6.
+- #792 (repeat of #752): Find the median of 3, 1, 7.
+- #793 (repeat of #753): Find the mode of 4, 4, 7, 9.
+- #794 (repeat of #754): Find the range of 5, 9, 2.
+- #799 (repeat of #519): Find the number of outcomes when one die is thrown.
+- #800 (repeat of #760): Find the probability of heads on one coin toss.
+- #801 (repeat of #761): Find the probability of landing on a red face of a cube painted red on all sides.
+- #802 (repeat of #762): Find the probability of rolling a 6 on a die.
+- #803 (repeat of #763): Find the angle of a pie chart sector representing 25 percent.
+- #804 (repeat of #764): Find 100 percent as a fraction.
+- #805 (repeat of #765): Find 50 percent of 30.
+- #806 (repeat of #766): Find 10 percent of 80.
+- #807 (repeat of #767): Find the total of all probabilities in one experiment.
+- #808 (repeat of #451): Find the probability of an impossible event.
+- #809 (repeat of #769): Find the name of the most frequent value in a data set.
+- #810 (repeat of #770): Find the name of the middle value of ordered data.
+- #811 (repeat of #771): Find the name of the average of a set of numbers.
+- #812 (repeat of #772): Find the name of the difference between the largest and smallest values.
+- #813 (repeat of #773): Find the tally mark for 5.
+- #814 (repeat of #774): Find the meaning of the height of a bar on a frequency bar chart.
+- #815 (repeat of #775): Find the number of days in a week.
+- #816 (repeat of #776): Find the number of months in a year.
+- #817 (repeat of #777): Find the number of days in a leap year.
+- #818 (repeat of #778): Find the number of days in a common year.
+- #819 (repeat of #779): Find the number of hours in a day.
+- #820 (repeat of #780): Find the number of minutes in an hour.
+- #821 (repeat of #781): Find the name of a chart that uses bars to show frequencies.
+- #822 (repeat of #782): Find the chart type used to show change over time.
+- #823 (repeat of #783): Find the purpose of a pie chart.
+- #824 (repeat of #784): Find the number of outcomes when two coins are tossed.
+- #825 (repeat of #785): Find the probability of an even number on a die.
+- #826 (repeat of #786): Find the probability of drawing a red ball from 3 red and 7 blue.
+- #827 (repeat of #184): Find the probability of a certain event.
+- #828 (repeat of #948): Find the mean of 5, 5, 5.
+- #829 (repeat of #949): Find the median of 2, 2, 4, 4, 6.
+- #830 (repeat of #950): Find the median of 2, 2, 4, 4.
+- #831 (repeat of #751): Determine the mean of 2, 4, 6.
+- #832 (repeat of #752): Determine the median of 3, 1, 7.
+- #833 (repeat of #753): Determine the mode of 4, 4, 7, 9.
+- #834 (repeat of #754): Determine the range of 5, 9, 2.
+- #835 (repeat of #755): Determine the median of 1, 2, 3, 4, 5.
+- #836 (repeat of #756): Determine the mean of 10, 20, 30.
+- #837 (repeat of #757): Determine the mode of 2, 3, 3, 5.
+- #838 (repeat of #758): Determine the range of 1, 5, 9.
+- #839 (repeat of #519): Determine the number of outcomes when one die is thrown.
+- #840 (repeat of #760): Determine the probability of heads on one coin toss.
+- #841 (repeat of #761): Determine the probability of landing on a red face of a cube painted red on all sides.
+- #842 (repeat of #762): Determine the probability of rolling a 6 on a die.
+- #843 (repeat of #763): Determine the angle of a pie chart sector representing 25 percent.
+- #844 (repeat of #764): Determine 100 percent as a fraction.
+- #845 (repeat of #765): Determine 50 percent of 30.
+- #846 (repeat of #766): Determine 10 percent of 80.
+- #847 (repeat of #767): Determine the total of all probabilities in one experiment.
+- #848 (repeat of #451): Determine the probability of an impossible event.
+- #849 (repeat of #769): Determine the name of the most frequent value in a data set.
+- #850 (repeat of #770): Determine the name of the middle value of ordered data.
+- #851 (repeat of #771): Determine the name of the average of a set of numbers.
+- #852 (repeat of #772): Determine the name of the difference between the largest and smallest values.
+- #853 (repeat of #773): Determine the tally mark for 5.
+- #854 (repeat of #774): Determine the meaning of the height of a bar on a frequency bar chart.
+- #855 (repeat of #775): Determine the number of days in a week.
+- #856 (repeat of #776): Determine the number of months in a year.
+- #857 (repeat of #777): Determine the number of days in a leap year.
+- #858 (repeat of #778): Determine the number of days in a common year.
+- #859 (repeat of #779): Determine the number of hours in a day.
+- #860 (repeat of #780): Determine the number of minutes in an hour.
+- #861 (repeat of #781): Determine the name of a chart that uses bars to show frequencies.
+- #862 (repeat of #782): Determine the chart type used to show change over time.
+- #863 (repeat of #783): Determine the purpose of a pie chart.
+- #864 (repeat of #784): Determine the number of outcomes when two coins are tossed.
+- #865 (repeat of #785): Determine the probability of an even number on a die.
+- #866 (repeat of #786): Determine the probability of drawing a red ball from 3 red and 7 blue.
+- #867 (repeat of #184): Determine the probability of a certain event.
+- #868 (repeat of #948): Determine the mean of 5, 5, 5.
+- #869 (repeat of #949): Determine the median of 2, 2, 4, 4, 6.
+- #870 (repeat of #950): Determine the median of 2, 2, 4, 4.
+- #871 (repeat of #751): Calculate the mean of 2, 4, 6.
+- #872 (repeat of #752): Calculate the median of 3, 1, 7.
+- #873 (repeat of #753): Calculate the mode of 4, 4, 7, 9.
+- #874 (repeat of #754): Calculate the range of 5, 9, 2.
+- #879 (repeat of #519): Calculate the number of outcomes when one die is thrown.
+- #880 (repeat of #760): Calculate the probability of heads on one coin toss.
+- #881 (repeat of #761): Calculate the probability of landing on a red face of a cube painted red on all sides.
+- #882 (repeat of #762): Calculate the probability of rolling a 6 on a die.
+- #883 (repeat of #763): Calculate the angle of a pie chart sector representing 25 percent.
+- #884 (repeat of #764): Calculate 100 percent as a fraction.
+- #885 (repeat of #765): Calculate 50 percent of 30.
+- #887 (repeat of #767): Calculate the total of all probabilities in one experiment.
+- #888 (repeat of #451): Calculate the probability of an impossible event.
+- #889 (repeat of #769): Calculate the name of the most frequent value in a data set.
+- #890 (repeat of #770): Calculate the name of the middle value of ordered data.
+- #891 (repeat of #771): Calculate the name of the average of a set of numbers.
+- #892 (repeat of #772): Calculate the name of the difference between the largest and smallest values.
+- #893 (repeat of #773): Calculate the tally mark for 5.
+- #894 (repeat of #774): Calculate the meaning of the height of a bar on a frequency bar chart.
+- #895 (repeat of #775): Calculate the number of days in a week.
+- #896 (repeat of #776): Calculate the number of months in a year.
+- #897 (repeat of #777): Calculate the number of days in a leap year.
+- #898 (repeat of #778): Calculate the number of days in a common year.
+- #899 (repeat of #779): Calculate the number of hours in a day.
+- #900 (repeat of #780): Calculate the number of minutes in an hour.
+- #901 (repeat of #781): Calculate the name of a chart that uses bars to show frequencies.
+- #902 (repeat of #782): Calculate the chart type used to show change over time.
+- #903 (repeat of #783): Calculate the purpose of a pie chart.
+- #904 (repeat of #784): Calculate the number of outcomes when two coins are tossed.
+- #905 (repeat of #785): Calculate the probability of an even number on a die.
+- #906 (repeat of #786): Calculate the probability of drawing a red ball from 3 red and 7 blue.
+- #907 (repeat of #184): Calculate the probability of a certain event.
+- #908 (repeat of #948): Calculate the mean of 5, 5, 5.
+- #909 (repeat of #949): Calculate the median of 2, 2, 4, 4, 6.
+- #910 (repeat of #950): Calculate the median of 2, 2, 4, 4.
+- #911 (repeat of #751): Which option gives the mean of 2, 4, 6?
+- #912 (repeat of #752): Which option gives the median of 3, 1, 7?
+- #913 (repeat of #753): Which option gives the mode of 4, 4, 7, 9?
+- #914 (repeat of #754): Which option gives the range of 5, 9, 2?
+- #915 (repeat of #755): Which option gives the median of 1, 2, 3, 4, 5?
+- #916 (repeat of #756): Which option gives the mean of 10, 20, 30?
+- #917 (repeat of #757): Which option gives the mode of 2, 3, 3, 5?
+- #918 (repeat of #758): Which option gives the range of 1, 5, 9?
+- #919 (repeat of #519): Which option gives the number of outcomes when one die is thrown?
+- #920 (repeat of #760): Which option gives the probability of heads on one coin toss?
+- #921 (repeat of #761): Which option gives the probability of landing on a red face of a cube painted red on all sides?
+- #922 (repeat of #762): Which option gives the probability of rolling a 6 on a die?
+- #923 (repeat of #763): Which option gives the angle of a pie chart sector representing 25 percent?
+- #924 (repeat of #764): Which option gives 100 percent as a fraction?
+- #925 (repeat of #765): Which option gives 50 percent of 30?
+- #926 (repeat of #766): Which option gives 10 percent of 80?
+- #927 (repeat of #767): Which option gives the total of all probabilities in one experiment?
+- #928 (repeat of #451): Which option gives the probability of an impossible event?
+- #929 (repeat of #769): Which option gives the name of the most frequent value in a data set?
+- #930 (repeat of #770): Which option gives the name of the middle value of ordered data?
+- #931 (repeat of #771): Which option gives the name of the average of a set of numbers?
+- #932 (repeat of #772): Which option gives the name of the difference between the largest and smallest values?
+- #933 (repeat of #773): Which option gives the tally mark for 5?
+- #934 (repeat of #774): Which option gives the meaning of the height of a bar on a frequency bar chart?
+- #935 (repeat of #775): Which option gives the number of days in a week?
+- #936 (repeat of #776): Which option gives the number of months in a year?
+- #937 (repeat of #777): Which option gives the number of days in a leap year?
+- #938 (repeat of #778): Which option gives the number of days in a common year?
+- #939 (repeat of #779): Which option gives the number of hours in a day?
+- #940 (repeat of #780): Which option gives the number of minutes in an hour?
+- #941 (repeat of #781): Which option gives the name of a chart that uses bars to show frequencies?
+- #942 (repeat of #782): Which option gives the chart type used to show change over time?
+- #943 (repeat of #783): Which option gives the purpose of a pie chart?
+- #944 (repeat of #784): Which option gives the number of outcomes when two coins are tossed?
+- #945 (repeat of #785): Which option gives the probability of an even number on a die?
+- #946 (repeat of #786): Which option gives the probability of drawing a red ball from 3 red and 7 blue?
+- #947 (repeat of #184): Which option gives the probability of a certain event?
+- #951 (repeat of #751): Select the correct value of the mean of 2, 4, 6.
+- #952 (repeat of #752): Select the correct value of the median of 3, 1, 7.
+- #953 (repeat of #753): Select the correct value of the mode of 4, 4, 7, 9.
+- #954 (repeat of #754): Select the correct value of the range of 5, 9, 2.
+- #955 (repeat of #755): Select the correct value of the median of 1, 2, 3, 4, 5.
+- #956 (repeat of #756): Select the correct value of the mean of 10, 20, 30.
+- #957 (repeat of #757): Select the correct value of the mode of 2, 3, 3, 5.
+- #958 (repeat of #758): Select the correct value of the range of 1, 5, 9.
+- #960 (repeat of #760): Select the correct value of the probability of heads on one coin toss.
+- #961 (repeat of #761): Select the correct value of the probability of landing on a red face of a cube painted red on all sides.
+- #962 (repeat of #762): Select the correct value of the probability of rolling a 6 on a die.
+- #963 (repeat of #763): Select the correct value of the angle of a pie chart sector representing 25 percent.
+- #964 (repeat of #764): Select the correct value of 100 percent as a fraction.
+- #965 (repeat of #765): Select the correct value of 50 percent of 30.
+- #966 (repeat of #766): Select the correct value of 10 percent of 80.
+- #967 (repeat of #767): Select the correct value of the total of all probabilities in one experiment.
+- #968 (repeat of #451): Select the correct value of the probability of an impossible event.
+- #980 (repeat of #470): Solve 5 - x > 2
+
+## National Values Education: 1000 -> 938 (removed 62)
+
+- #112 (repeat of #688): What is the "supreme law" of Nigeria?
+- #126 (repeat of #81): What is the capital of Nigeria?
+- #128 (repeat of #22): What is the currency of Nigeria?
+- #151 (repeat of #23): What is the first book of the Bible?
+- #170 (repeat of #75): How many suras are in the Quran?
+- #178 (repeat of #122): The "National Security Council (NSC)" advises?
+- #182 (repeat of #180): When was the "Nigeria-Border Watch (NIBOR)" established?
+- #195 (repeat of #122): A "national emergency" in Nigeria is declared by?
+- #206 (repeat of #81): The capital of Nigeria is
+- #217 (repeat of #140): The largest state in Nigeria by land area is
+- #230 (repeat of #91): The first caliph after the Prophet's death was
+- #258 (repeat of #168): The first surah of the Quran is
+- #266 (repeat of #75): The number of surahs in the Quran is
+- #302 (repeat of #83): Who was the first man according to the Bible?
+- #305 (repeat of #38): Which of these is a secondary activity?
+- #346 (repeat of #301): Which of these is a rural activity?
+- #363 (repeat of #75): How many surahs are in the Quran?
+- #367 (repeat of #11): Which surah is the first in the Quran?
+- #372 (repeat of #300): How many senatorial districts are in each state?
+- #400 (repeat of #81): Which city is the Federal Capital Territory?
+- #411 (repeat of #81): Where is the National Assembly Complex located?
+- #414 (repeat of #93): Which branch of government does the President head?
+- #446 (repeat of #156): Where was Jesus born?
+- #452 (repeat of #374): Which king built the first temple at Jerusalem?
+- #456 (repeat of #203): How many are the pillars of Islam?
+- #469 (repeat of #323): Who is the Commander-in-Chief of the Armed Forces of Nigeria?
+- #479 (repeat of #81): Where is the Defence Headquarters of Nigeria?
+- #491 (repeat of #300): How many branches of government are there in Nigeria
+- #492 (repeat of #205): The branch of government that makes the laws is the
+- #498 (repeat of #361): The body that organizes elections in Nigeria is
+- #505 (repeat of #271): The number of states in Nigeria today is
+- #521 (repeat of #515): The Mediterranean Sea lies between Europe and
+- #539 (repeat of #153): According to the Bible, the number of books in the Old Testament is
+- #549 (repeat of #11): The first chapter of the Qur'an is
+- #554 (repeat of #75): The number of surahs in the Qur'an is
+- #556 (repeat of #458): The Islamic month of fasting is
+- #582 (repeat of #568): The agency that controls entry into Nigeria is the
+- #611 (repeat of #81): What is the name of the capital territory of Nigeria?
+- #650 (repeat of #458): What is the name of the Islamic month of fasting?
+- #678 (repeat of #335): In Islam, how many times a day are the prescribed prayers performed?
+- #681 (repeat of #551): The Islamic pillar that requires giving a fixed portion of wealth to the poor is called what?
+- #690 (repeat of #81): What is the name of the FCT?
+- #691 (repeat of #135): What is the national motto of Nigeria?
+- #701 (repeat of #398): Fundamental rights are found in which chapter of the 1999 Constitution?
+- #745 (repeat of #156): Jesus was born in?
+- #755 (repeat of #75): How many surahs are in the Qur'an?
+- #756 (repeat of #276): The longest surah in the Qur'an is?
+- #757 (repeat of #168): The first surah of the Qur'an is?
+- #761 (repeat of #458): The month of fasting in Islam is?
+- #776 (repeat of #689): The National Security Council is chaired by?
+- #781 (repeat of #163): The holiest city in Islam is
+- #785 (repeat of #458): The holy month of fasting in Islam is
+- #786 (repeat of #49): The head of the executive arm of government in Nigeria is
+- #795 (repeat of #127): The longest river in Nigeria is
+- #818 (repeat of #45): The Fundamental Human Rights are found in
+- #830 (repeat of #125): The Vice President is elected
+- #832 (repeat of #310): How many books are there in the Bible?
+- #880 (repeat of #300): How many arms of government are there in Nigeria?
+- #899 (repeat of #210): The Nigerian currency is the?
+- #901 (repeat of #458): The Islamic month of fasting?
+- #927 (repeat of #81): The federal capital territory of Nigeria is?
+- #974 (repeat of #547): The day of the week Christians keep holy for worship is called
+
+## Physical & Health Education: 1000 -> 975 (removed 25)
+
+- #223 (repeat of #174): The organ that stores the bile and helps to digest the fat in the food is the
+- #224 (repeat of #132): The nutrient that helps to build the body is called:
+- #286 (repeat of #249): The habit of washing the hands with soap after using the toilet is called:
+- #294 (repeat of #249): Brushing the teeth every day is a habit of:
+- #301 (repeat of #233): The reason for the athlete to keep the body light before the competition is that
+- #476 (repeat of #439): What mineral deficiency causes muscle cramps and heart irregularities
+- #489 (repeat of #429): What is the primary mineral in the thyroid hormone
+- #500 (repeat of #442): Which mineral is required to prevent bone weakness along with vitamin D
+- #515 (repeat of #429): Which mineral deficiency can lead to an enlarged neck
+- #518 (repeat of #453): Which vitamin assists in the absorption of iron
+- #520 (repeat of #498): Which mineral helps to transport oxygen as part of enzymes
+- #624 (repeat of #563): The muscle that separates the chest from the organs below, helping the person to breathe, is the
+- #760 (repeat of #741): In netball, the position that may move into the shooting circle to shoot is the
+- #765 (repeat of #756): In football, when the ball leaves the play over the goal line and the last touch is by the attacking side, the defending side gets a
+- #783 (repeat of #771): The fitness skill that lets a player start the movement quickly from a signal is
+- #795 (repeat of #779): The fitness skill that lets a player move the hands and the eyes together in a smooth action is
+- #796 (repeat of #750): In a football match, the player who is in the position to stop the shot at the goal is the
+- #798 (repeat of #781): A medium distance run on a steady pace is a standard way to build which component?
+- #801 (repeat of #789): The fitness component that is the combination of strength and the speed of the movement is
+- #804 (repeat of #249): The habit of brushing the teeth after eating is a habit of:
+- #807 (repeat of #797): The easy movement done after the hard work to let the heart rate drop slowly is the
+- #814 (repeat of #774): The ability to keep the body in control while moving is the definition of which fitness component?
+- #815 (repeat of #789): The fitness skill that lets a player strike the ball with the full force of the quick swing is
+- #831 (repeat of #830): LSD is classified as which type of drug?
+- #832 (repeat of #828): Amphetamines are classified as which type of drug?
+
+## Pre-Vocational Studies: 1000 -> 201 (removed 799)
+
+- #24 (repeat of #1): Which of the following is fibre obtained by shearing the fleece of sheep?
+- #25 (repeat of #4): Which of the following is fibre taken from the stem of the jute plant?
+- #118 (repeat of #1): fibre from sheep fleece is which of these?
+- #119 (repeat of #2): fibre from silkworm cocoon is which of these?
+- #120 (repeat of #3): fibre from the cotton boll is which of these?
+- #121 (repeat of #4): fibre from the jute plant stem is which of these?
+- #122 (repeat of #5): plant from which linen is made is which of these?
+- #123 (repeat of #6): synthetic fibre made from chemicals is which of these?
+- #124 (repeat of #7): fibre called the queen of fibres is which of these?
+- #125 (repeat of #8): fibre best for keeping the body warm in cold weather is which of these?
+- #140 (repeat of #46): Which of the following is process of separating grain from chaff using wind?
+- #142 (repeat of #26): farm tool used for making furrows in the soil is which of these?
+- #143 (repeat of #27): cash crop grown in Nigeria is which of these?
+- #144 (repeat of #28): cereal crop grown for its grain is which of these?
+- #145 (repeat of #29): farm animal is which of these?
+- #146 (repeat of #30): main source of energy for plant growth is which of these?
+- #147 (repeat of #31): tool used for removing weeds on the farm is which of these?
+- #148 (repeat of #32): legume crop that improves soil nitrogen is which of these?
+- #149 (repeat of #33): fruiting crop is which of these?
+- #150 (repeat of #34): type of farming done on land for crops is which of these?
+- #166 (repeat of #51): medium of exchange accepted in a country is which of these?
+- #167 (repeat of #52): place where many different goods are brought together for sale is which of these?
+- #168 (repeat of #53): what is used to pay for goods at a shop is which of these?
+- #169 (repeat of #54): written order to a bank to pay a specific sum is which of these?
+- #170 (repeat of #55): person who owns a business is which of these?
+- #171 (repeat of #56): person who buys goods with the aim of selling them for profit is which of these?
+- #172 (repeat of #57): form of money used for paying for goods and services is which of these?
+- #173 (repeat of #58): service, not a good is which of these?
+- #174 (repeat of #59): tangible good, not a service is which of these?
+- #175 (repeat of #60): money left after all expenses are paid from sales is which of these?
+- #192 (repeat of #499): tool used for measuring wood in the workshop is which of these?
+- #193 (repeat of #77): building material is which of these?
+- #194 (repeat of #78): hand tool for cutting metal bars and plates is which of these?
+- #195 (repeat of #79): hand tool found in the workshop is which of these?
+- #196 (repeat of #578): tool used for cutting wood into shape is which of these?
+- #197 (repeat of #81): material used for building the walls of a house is which of these?
+- #198 (repeat of #82): what is used to fasten or join two pieces of wood together is which of these?
+- #199 (repeat of #83): type of wood used in construction is which of these?
+- #200 (repeat of #84): non-renewable source of energy is which of these?
+- #201 (repeat of #9): test used to check whether cotton fabric is pure is which of these?
+- #202 (repeat of #10): light, breathable fabric best for summer in Nigeria is which of these?
+- #203 (repeat of #11): tool used to remove loose threads from finished seams is which of these?
+- #204 (repeat of #12): needle used for hand-sewing on thick fabric is which of these?
+- #205 (repeat of #13): function of the thimble in hand-sewing is which of these?
+- #206 (repeat of #14): stitch used to hide raw edges of two pieces of fabric is which of these?
+- #207 (repeat of #15): stitch used to prevent fabric fraying at a raw edge is which of these?
+- #208 (repeat of #16): correct way to store a sewing machine is which of these?
+- #209 (repeat of #17): fabric most likely to shrink when washed in hot water is which of these?
+- #210 (repeat of #18): part of the sewing machine that holds the top thread is which of these?
+- #211 (repeat of #19): protein fibre is which of these?
+- #212 (repeat of #20): best fabric for making warm winter clothing is which of these?
+- #213 (repeat of #21): smallest standard unit of fabric measurement is which of these?
+- #214 (repeat of #22): natural protein fibre from silkworms is which of these?
+- #215 (repeat of #23): fabric type that absorbs water most readily is which of these?
+- #216 (repeat of #1): fibre obtained by shearing the fleece of sheep is which of these?
+- #217 (repeat of #4): fibre taken from the stem of the jute plant is which of these?
+- #218 (repeat of #101): the part of the plant from which hemp fibre is obtained is which of these?
+- #219 (repeat of #102): characteristic of a good sewing thread is which of these?
+- #220 (repeat of #103): use of a pincushion in sewing is which of these?
+- #221 (repeat of #104): tool used to check that a stitch line is straight is which of these?
+- #222 (repeat of #105): distance between two consecutive stitches is which of these?
+- #223 (repeat of #106): method of temporarily joining two pieces of fabric together is which of these?
+- #224 (repeat of #107): a fold sewn at the edge of a fabric to finish it is which of these?
+- #225 (repeat of #108): tool used to fasten a garment so it can be opened and closed is which of these?
+- #226 (repeat of #35): poultry bird raised on farms is which of these?
+- #227 (repeat of #36): unwanted plants that compete with crops for nutrients is which of these?
+- #228 (repeat of #37): best season for planting in most of Nigeria is which of these?
+- #229 (repeat of #38): process of putting seeds into the soil is which of these?
+- #230 (repeat of #39): farm tool used for carrying water is which of these?
+- #231 (repeat of #40): animal kept on farms for milk production is which of these?
+- #232 (repeat of #41): root crop that grows underground is which of these?
+- #233 (repeat of #42): tree crop is which of these?
+- #234 (repeat of #43): purpose of harvesting is which of these?
+- #235 (repeat of #44): legume that is rich in protein and improves soil fertility is which of these?
+- #236 (repeat of #45): soil type that holds water best is which of these?
+- #237 (repeat of #46): process of removing chaff from grains using wind is which of these?
+- #238 (repeat of #47): loamy soil is a mixture of is which of these?
+- #239 (repeat of #48): practice of alternating different crops on the same field is which of these?
+- #240 (repeat of #49): cause of soil erosion in Nigeria is which of these?
+- #241 (repeat of #50): animal that chews the cud is which of these?
+- #242 (repeat of #126): method of pest control on the farm is which of these?
+- #243 (repeat of #127): crop used for producing vegetable oil in Nigeria is which of these?
+- #244 (repeat of #128): common symptom of malaria is which of these?
+- #245 (repeat of #129): curved blade used for cutting tall grass and crops is which of these?
+- #246 (repeat of #130): farming done on a very large scale with machines is which of these?
+- #247 (repeat of #131): farming for the farmer's own food and small surplus is which of these?
+- #248 (repeat of #132): farming that combines crops and animals on the same land is which of these?
+- #249 (repeat of #133): use of organic manure on the farm is which of these?
+- #250 (repeat of #134): chemical fertilizer is mainly made from which nutrients is which of these?
+- #251 (repeat of #61): goods brought into a country from abroad is which of these?
+- #252 (repeat of #62): locally produced goods that are sold in another country is which of these?
+- #253 (repeat of #63): main service offered by banks is which of these?
+- #254 (repeat of #64): term for the price at which goods are bought for resale is which of these?
+- #255 (repeat of #65): document issued to show that payment for goods has been made is which of these?
+- #256 (repeat of #66): good way of saving money is which of these?
+- #257 (repeat of #67): form of business owned by one person is which of these?
+- #258 (repeat of #68): advantage of a sole proprietorship is which of these?
+- #259 (repeat of #69): general and continuous rise in the prices of goods is which of these?
+- #260 (repeat of #70): business entity where two or more people share ownership is which of these?
+- #261 (repeat of #71): electronic form of payment using a mobile device is which of these?
+- #262 (repeat of #72): money owed by one party to another is which of these?
+- #263 (repeat of #73): buying goods now and paying later is which of these?
+- #264 (repeat of #74): money paid by a business to workers for their work is which of these?
+- #265 (repeat of #75): document listing goods and their prices for a purchase is which of these?
+- #266 (repeat of #151): document demanding payment for goods that have been sold is which of these?
+- #267 (repeat of #152): business owned by members who share profits and losses is which of these?
+- #268 (repeat of #153): business formed by a group of people with separate legal status is which of these?
+- #269 (repeat of #154): money set aside for future use is which of these?
+- #270 (repeat of #155): money borrowed that must be repaid with interest is which of these?
+- #271 (repeat of #156): business that buys and sells goods without processing them is which of these?
+- #272 (repeat of #157): business that sells directly to the final consumer is which of these?
+- #273 (repeat of #158): difference between selling price and cost price is which of these?
+- #274 (repeat of #159): money invested in a business to start or expand it is which of these?
+- #275 (repeat of #160): money earned from investing capital is which of these?
+- #276 (repeat of #583): tool used for tightening and loosening bolts and nuts is which of these?
+- #277 (repeat of #86): appliance that works with electricity is which of these?
+- #278 (repeat of #87): rule of safety in the workshop is which of these?
+- #279 (repeat of #88): metal material is which of these?
+- #280 (repeat of #89): the main use of cement and sand mixed with water is which of these?
+- #281 (repeat of #90): machine used in the workshop to turn and shape work is which of these?
+- #282 (repeat of #91): simple machine that helps apply force easily is which of these?
+- #283 (repeat of #92): natural building material is which of these?
+- #284 (repeat of #93): tool used for smoothing and finishing wood surfaces is which of these?
+- #285 (repeat of #94): closed path through which electricity flows is which of these?
+- #286 (repeat of #95): hard wood used in construction is which of these?
+- #287 (repeat of #96): strong joint used in joining wood pieces is which of these?
+- #288 (repeat of #97): unit of electrical resistance is which of these?
+- #289 (repeat of #98): property of a good building material is which of these?
+- #290 (repeat of #99): natural defect in wood that weakens it is which of these?
+- #291 (repeat of #100): non-metal material is which of these?
+- #292 (repeat of #176): hand tool used to hold or grip work in the workshop is which of these?
+- #293 (repeat of #177): tool for drilling holes in metal is which of these?
+- #294 (repeat of #676): unit of electrical current is which of these?
+- #295 (repeat of #179): unit of electrical voltage is which of these?
+- #296 (repeat of #180): unit of electrical power is which of these?
+- #297 (repeat of #181): saw with fine teeth used for cutting metal is which of these?
+- #298 (repeat of #182): hand tool used to tap a chisel is which of these?
+- #299 (repeat of #183): tool used to cut notches or grooves in wood is which of these?
+- #300 (repeat of #682): tool used for splitting wood is which of these?
+- #301 (repeat of #109): function of the presser foot on a sewing machine is which of these?
+- #302 (repeat of #110): a fibre that is NOT natural is which of these?
+- #303 (repeat of #111): calico is is which of these?
+- #304 (repeat of #112): fabric colour that fades most quickly in the sun is which of these?
+- #305 (repeat of #113): dry cleaning is a method of is which of these?
+- #306 (repeat of #114): natural dye source is which of these?
+- #307 (repeat of #115): main purpose of washing new fabric before sewing is which of these?
+- #308 (repeat of #116): correct way to store clothes in a wardrobe is which of these?
+- #309 (repeat of #117): opening in a garment designed to receive a button is which of these?
+- #310 (repeat of #1): Select the option that describes fibre from sheep fleece.
+- #314 (repeat of #5): Select the option that describes plant from which linen is made.
+- #315 (repeat of #6): Select the option that describes synthetic fibre made from chemicals.
+- #316 (repeat of #7): Select the option that describes fibre called the queen of fibres.
+- #317 (repeat of #8): Select the option that describes fibre best for keeping the body warm in cold weather.
+- #318 (repeat of #9): Select the option that describes test used to check whether cotton fabric is pure.
+- #319 (repeat of #10): Select the option that describes light, breathable fabric best for summer in Nigeria.
+- #320 (repeat of #11): Select the option that describes tool used to remove loose threads from finished seams.
+- #321 (repeat of #12): Select the option that describes needle used for hand-sewing on thick fabric.
+- #322 (repeat of #13): Select the option that describes function of the thimble in hand-sewing.
+- #323 (repeat of #14): Select the option that describes stitch used to hide raw edges of two pieces of fabric.
+- #324 (repeat of #15): Select the option that describes stitch used to prevent fabric fraying at a raw edge.
+- #325 (repeat of #16): Select the option that describes correct way to store a sewing machine.
+- #326 (repeat of #135): irrigation method that uses a channel to bring water to crops is which of these?
+- #327 (repeat of #634): tool used for measuring land on the farm is which of these?
+- #328 (repeat of #137): young plant that has just germinated is which of these?
+- #329 (repeat of #138): process of gradually exposing seedlings to field conditions is which of these?
+- #330 (repeat of #139): crop grown for its leaves as food is which of these?
+- #331 (repeat of #46): process of separating grain from chaff using wind is which of these?
+- #332 (repeat of #639): tool used for opening and turning over soil is which of these?
+- #333 (repeat of #26): Select the option that describes farm tool used for making furrows in the soil.
+- #334 (repeat of #27): Select the option that describes cash crop grown in Nigeria.
+- #335 (repeat of #28): Select the option that describes cereal crop grown for its grain.
+- #336 (repeat of #29): Select the option that describes farm animal.
+- #337 (repeat of #30): Select the option that describes main source of energy for plant growth.
+- #339 (repeat of #32): Select the option that describes legume crop that improves soil nitrogen.
+- #340 (repeat of #33): Select the option that describes fruiting crop.
+- #341 (repeat of #34): Select the option that describes type of farming done on land for crops.
+- #342 (repeat of #35): Select the option that describes poultry bird raised on farms.
+- #343 (repeat of #36): Select the option that describes unwanted plants that compete with crops for nutrients.
+- #344 (repeat of #37): Select the option that describes best season for planting in most of Nigeria.
+- #345 (repeat of #38): Select the option that describes process of putting seeds into the soil.
+- #346 (repeat of #39): Select the option that describes farm tool used for carrying water.
+- #347 (repeat of #40): Select the option that describes animal kept on farms for milk production.
+- #348 (repeat of #41): Select the option that describes root crop that grows underground.
+- #349 (repeat of #42): Select the option that describes tree crop.
+- #350 (repeat of #43): Select the option that describes purpose of harvesting.
+- #351 (repeat of #161): person who manages a business on behalf of its owner is which of these?
+- #352 (repeat of #162): document showing how much money came in and went out of a business is which of these?
+- #353 (repeat of #163): document listing all goods currently in a store is which of these?
+- #354 (repeat of #164): process of comparing prices to find the best deal is which of these?
+- #355 (repeat of #165): exchange of goods for goods without using money is which of these?
+- #356 (repeat of #51): Select the option that describes medium of exchange accepted in a country.
+- #357 (repeat of #52): Select the option that describes place where many different goods are brought together for sale.
+- #358 (repeat of #53): Select the option that describes what is used to pay for goods at a shop.
+- #359 (repeat of #54): Select the option that describes written order to a bank to pay a specific sum.
+- #360 (repeat of #55): Select the option that describes person who owns a business.
+- #362 (repeat of #57): Select the option that describes form of money used for paying for goods and services.
+- #363 (repeat of #58): Select the option that describes service, not a good.
+- #364 (repeat of #59): Select the option that describes tangible good, not a service.
+- #365 (repeat of #60): Select the option that describes money left after all expenses are paid from sales.
+- #366 (repeat of #61): Select the option that describes goods brought into a country from abroad.
+- #367 (repeat of #62): Select the option that describes locally produced goods that are sold in another country.
+- #368 (repeat of #63): Select the option that describes main service offered by banks.
+- #369 (repeat of #64): Select the option that describes term for the price at which goods are bought for resale.
+- #370 (repeat of #65): Select the option that describes document issued to show that payment for goods has been made.
+- #371 (repeat of #66): Select the option that describes good way of saving money.
+- #372 (repeat of #67): Select the option that describes form of business owned by one person.
+- #373 (repeat of #68): Select the option that describes advantage of a sole proprietorship.
+- #374 (repeat of #69): Select the option that describes general and continuous rise in the prices of goods.
+- #375 (repeat of #70): Select the option that describes business entity where two or more people share ownership.
+- #376 (repeat of #185): tool used to measure short distances in the workshop is which of these?
+- #377 (repeat of #684): tool used for cutting paper or thin materials in the workshop is which of these?
+- #378 (repeat of #685): tool used for bending wire or sheet metal is which of these?
+- #379 (repeat of #188): tool used to cut wood along the grain is which of these?
+- #380 (repeat of #189): tool used to cut wood across the grain is which of these?
+- #381 (repeat of #190): simple machine made of an inclined plane is which of these?
+- #382 (repeat of #191): simple machine made of a wheel and axle is which of these?
+- #384 (repeat of #77): Select the option that describes building material.
+- #385 (repeat of #78): Select the option that describes hand tool for cutting metal bars and plates.
+- #386 (repeat of #79): Select the option that describes hand tool found in the workshop.
+- #388 (repeat of #81): Select the option that describes material used for building the walls of a house.
+- #389 (repeat of #82): Select the option that describes what is used to fasten or join two pieces of wood together.
+- #390 (repeat of #83): Select the option that describes type of wood used in construction.
+- #391 (repeat of #84): Select the option that describes non-renewable source of energy.
+- #393 (repeat of #86): Select the option that describes appliance that works with electricity.
+- #394 (repeat of #87): Select the option that describes rule of safety in the workshop.
+- #395 (repeat of #88): Select the option that describes metal material.
+- #396 (repeat of #89): Select the option that describes the main use of cement and sand mixed with water.
+- #397 (repeat of #90): Select the option that describes machine used in the workshop to turn and shape work.
+- #398 (repeat of #91): Select the option that describes simple machine that helps apply force easily.
+- #399 (repeat of #92): Select the option that describes natural building material.
+- #401 (repeat of #17): Select the option that describes fabric most likely to shrink when washed in hot water.
+- #402 (repeat of #18): Select the option that describes part of the sewing machine that holds the top thread.
+- #403 (repeat of #19): Select the option that describes protein fibre.
+- #404 (repeat of #20): Select the option that describes best fabric for making warm winter clothing.
+- #405 (repeat of #21): Select the option that describes smallest standard unit of fabric measurement.
+- #407 (repeat of #23): Select the option that describes fabric type that absorbs water most readily.
+- #408 (repeat of #1): Select the option that describes fibre obtained by shearing the fleece of sheep.
+- #409 (repeat of #4): Select the option that describes fibre taken from the stem of the jute plant.
+- #410 (repeat of #101): Select the option that describes the part of the plant from which hemp fibre is obtained.
+- #411 (repeat of #102): Select the option that describes characteristic of a good sewing thread.
+- #412 (repeat of #103): Select the option that describes use of a pincushion in sewing.
+- #414 (repeat of #105): Select the option that describes distance between two consecutive stitches.
+- #415 (repeat of #106): Select the option that describes method of temporarily joining two pieces of fabric together.
+- #416 (repeat of #107): Select the option that describes a fold sewn at the edge of a fabric to finish it.
+- #418 (repeat of #109): Select the option that describes function of the presser foot on a sewing machine.
+- #419 (repeat of #110): Select the option that describes a fibre that is NOT natural.
+- #420 (repeat of #111): Select the option that describes calico is.
+- #421 (repeat of #112): Select the option that describes fabric colour that fades most quickly in the sun.
+- #422 (repeat of #113): Select the option that describes dry cleaning is a method of.
+- #424 (repeat of #115): Select the option that describes main purpose of washing new fabric before sewing.
+- #425 (repeat of #116): Select the option that describes correct way to store clothes in a wardrobe.
+- #426 (repeat of #44): Select the option that describes legume that is rich in protein and improves soil fertility.
+- #427 (repeat of #45): Select the option that describes soil type that holds water best.
+- #429 (repeat of #47): Select the option that describes loamy soil is a mixture of.
+- #430 (repeat of #48): Select the option that describes practice of alternating different crops on the same field.
+- #431 (repeat of #49): Select the option that describes cause of soil erosion in Nigeria.
+- #432 (repeat of #50): Select the option that describes animal that chews the cud.
+- #433 (repeat of #126): Select the option that describes method of pest control on the farm.
+- #434 (repeat of #127): Select the option that describes crop used for producing vegetable oil in Nigeria.
+- #435 (repeat of #128): Select the option that describes common symptom of malaria.
+- #436 (repeat of #129): Select the option that describes curved blade used for cutting tall grass and crops.
+- #437 (repeat of #130): Select the option that describes farming done on a very large scale with machines.
+- #438 (repeat of #131): Select the option that describes farming for the farmer's own food and small surplus.
+- #439 (repeat of #132): Select the option that describes farming that combines crops and animals on the same land.
+- #440 (repeat of #133): Select the option that describes use of organic manure on the farm.
+- #441 (repeat of #134): Select the option that describes chemical fertilizer is mainly made from which nutrients.
+- #442 (repeat of #135): Select the option that describes irrigation method that uses a channel to bring water to crops.
+- #444 (repeat of #137): Select the option that describes young plant that has just germinated.
+- #446 (repeat of #139): Select the option that describes crop grown for its leaves as food.
+- #449 (repeat of #26): Which one is farm tool used for making furrows in the soil?
+- #450 (repeat of #27): Which one is cash crop grown in Nigeria?
+- #451 (repeat of #71): Select the option that describes electronic form of payment using a mobile device.
+- #452 (repeat of #72): Select the option that describes money owed by one party to another.
+- #453 (repeat of #73): Select the option that describes buying goods now and paying later.
+- #454 (repeat of #74): Select the option that describes money paid by a business to workers for their work.
+- #459 (repeat of #154): Select the option that describes money set aside for future use.
+- #460 (repeat of #155): Select the option that describes money borrowed that must be repaid with interest.
+- #463 (repeat of #158): Select the option that describes difference between selling price and cost price.
+- #464 (repeat of #159): Select the option that describes money invested in a business to start or expand it.
+- #465 (repeat of #160): Select the option that describes money earned from investing capital.
+- #466 (repeat of #161): Select the option that describes person who manages a business on behalf of its owner.
+- #470 (repeat of #165): Select the option that describes exchange of goods for goods without using money.
+- #471 (repeat of #51): Which one is medium of exchange accepted in a country?
+- #472 (repeat of #52): Which one is place where many different goods are brought together for sale?
+- #473 (repeat of #53): Which one is what is used to pay for goods at a shop?
+- #474 (repeat of #54): Which one is written order to a bank to pay a specific sum?
+- #475 (repeat of #55): Which one is person who owns a business?
+- #476 (repeat of #94): Select the option that describes closed path through which electricity flows.
+- #477 (repeat of #95): Select the option that describes hard wood used in construction.
+- #478 (repeat of #96): Select the option that describes strong joint used in joining wood pieces.
+- #479 (repeat of #97): Select the option that describes unit of electrical resistance.
+- #480 (repeat of #98): Select the option that describes property of a good building material.
+- #481 (repeat of #99): Select the option that describes natural defect in wood that weakens it.
+- #482 (repeat of #100): Select the option that describes non-metal material.
+- #483 (repeat of #176): Select the option that describes hand tool used to hold or grip work in the workshop.
+- #484 (repeat of #177): Select the option that describes tool for drilling holes in metal.
+- #485 (repeat of #676): Select the option that describes unit of electrical current.
+- #486 (repeat of #179): Select the option that describes unit of electrical voltage.
+- #487 (repeat of #180): Select the option that describes unit of electrical power.
+- #488 (repeat of #181): Select the option that describes saw with fine teeth used for cutting metal.
+- #489 (repeat of #182): Select the option that describes hand tool used to tap a chisel.
+- #494 (repeat of #685): Select the option that describes tool used for bending wire or sheet metal.
+- #495 (repeat of #188): Select the option that describes tool used to cut wood along the grain.
+- #496 (repeat of #189): Select the option that describes tool used to cut wood across the grain.
+- #497 (repeat of #190): Select the option that describes simple machine made of an inclined plane.
+- #498 (repeat of #191): Select the option that describes simple machine made of a wheel and axle.
+- #500 (repeat of #77): Which one is building material?
+- #501 (repeat of #117): Select the option that describes opening in a garment designed to receive a button.
+- #502 (repeat of #1): Which one is fibre from sheep fleece?
+- #503 (repeat of #2): Which one is fibre from silkworm cocoon?
+- #504 (repeat of #3): Which one is fibre from the cotton boll?
+- #505 (repeat of #4): Which one is fibre from the jute plant stem?
+- #506 (repeat of #5): Which one is plant from which linen is made?
+- #507 (repeat of #6): Which one is synthetic fibre made from chemicals?
+- #508 (repeat of #7): Which one is fibre called the queen of fibres?
+- #509 (repeat of #8): Which one is fibre best for keeping the body warm in cold weather?
+- #510 (repeat of #9): Which one is test used to check whether cotton fabric is pure?
+- #511 (repeat of #10): Which one is light, breathable fabric best for summer in Nigeria?
+- #512 (repeat of #11): Which one is tool used to remove loose threads from finished seams?
+- #513 (repeat of #12): Which one is needle used for hand-sewing on thick fabric?
+- #514 (repeat of #13): Which one is function of the thimble in hand-sewing?
+- #515 (repeat of #14): Which one is stitch used to hide raw edges of two pieces of fabric?
+- #516 (repeat of #15): Which one is stitch used to prevent fabric fraying at a raw edge?
+- #517 (repeat of #16): Which one is correct way to store a sewing machine?
+- #518 (repeat of #17): Which one is fabric most likely to shrink when washed in hot water?
+- #519 (repeat of #18): Which one is part of the sewing machine that holds the top thread?
+- #520 (repeat of #19): Which one is protein fibre?
+- #521 (repeat of #20): Which one is best fabric for making warm winter clothing?
+- #522 (repeat of #21): Which one is smallest standard unit of fabric measurement?
+- #523 (repeat of #22): Which one is natural protein fibre from silkworms?
+- #524 (repeat of #23): Which one is fabric type that absorbs water most readily?
+- #525 (repeat of #1): Which one is fibre obtained by shearing the fleece of sheep?
+- #526 (repeat of #28): Which one is cereal crop grown for its grain?
+- #527 (repeat of #29): Which one is farm animal?
+- #528 (repeat of #30): Which one is main source of energy for plant growth?
+- #529 (repeat of #31): Which one is tool used for removing weeds on the farm?
+- #530 (repeat of #32): Which one is legume crop that improves soil nitrogen?
+- #531 (repeat of #33): Which one is fruiting crop?
+- #532 (repeat of #34): Which one is type of farming done on land for crops?
+- #533 (repeat of #35): Which one is poultry bird raised on farms?
+- #534 (repeat of #36): Which one is unwanted plants that compete with crops for nutrients?
+- #535 (repeat of #37): Which one is best season for planting in most of Nigeria?
+- #536 (repeat of #38): Which one is process of putting seeds into the soil?
+- #537 (repeat of #39): Which one is farm tool used for carrying water?
+- #538 (repeat of #40): Which one is animal kept on farms for milk production?
+- #539 (repeat of #41): Which one is root crop that grows underground?
+- #540 (repeat of #42): Which one is tree crop?
+- #541 (repeat of #43): Which one is purpose of harvesting?
+- #542 (repeat of #44): Which one is legume that is rich in protein and improves soil fertility?
+- #543 (repeat of #45): Which one is soil type that holds water best?
+- #544 (repeat of #46): Which one is process of removing chaff from grains using wind?
+- #545 (repeat of #47): Which one is loamy soil is a mixture of?
+- #546 (repeat of #48): Which one is practice of alternating different crops on the same field?
+- #547 (repeat of #49): Which one is cause of soil erosion in Nigeria?
+- #548 (repeat of #50): Which one is animal that chews the cud?
+- #549 (repeat of #126): Which one is method of pest control on the farm?
+- #550 (repeat of #127): Which one is crop used for producing vegetable oil in Nigeria?
+- #551 (repeat of #56): Which one is person who buys goods with the aim of selling them for profit?
+- #552 (repeat of #57): Which one is form of money used for paying for goods and services?
+- #553 (repeat of #58): Which one is service, not a good?
+- #554 (repeat of #59): Which one is tangible good, not a service?
+- #555 (repeat of #60): Which one is money left after all expenses are paid from sales?
+- #556 (repeat of #61): Which one is goods brought into a country from abroad?
+- #557 (repeat of #62): Which one is locally produced goods that are sold in another country?
+- #558 (repeat of #63): Which one is main service offered by banks?
+- #559 (repeat of #64): Which one is term for the price at which goods are bought for resale?
+- #560 (repeat of #65): Which one is document issued to show that payment for goods has been made?
+- #561 (repeat of #66): Which one is good way of saving money?
+- #562 (repeat of #67): Which one is form of business owned by one person?
+- #563 (repeat of #68): Which one is advantage of a sole proprietorship?
+- #564 (repeat of #69): Which one is general and continuous rise in the prices of goods?
+- #565 (repeat of #70): Which one is business entity where two or more people share ownership?
+- #566 (repeat of #71): Which one is electronic form of payment using a mobile device?
+- #567 (repeat of #72): Which one is money owed by one party to another?
+- #568 (repeat of #73): Which one is buying goods now and paying later?
+- #569 (repeat of #74): Which one is money paid by a business to workers for their work?
+- #570 (repeat of #75): Which one is document listing goods and their prices for a purchase?
+- #571 (repeat of #151): Which one is document demanding payment for goods that have been sold?
+- #572 (repeat of #152): Which one is business owned by members who share profits and losses?
+- #573 (repeat of #153): Which one is business formed by a group of people with separate legal status?
+- #574 (repeat of #154): Which one is money set aside for future use?
+- #575 (repeat of #155): Which one is money borrowed that must be repaid with interest?
+- #576 (repeat of #78): Which one is hand tool for cutting metal bars and plates?
+- #577 (repeat of #79): Which one is hand tool found in the workshop?
+- #579 (repeat of #81): Which one is material used for building the walls of a house?
+- #580 (repeat of #82): Which one is what is used to fasten or join two pieces of wood together?
+- #581 (repeat of #83): Which one is type of wood used in construction?
+- #582 (repeat of #84): Which one is non-renewable source of energy?
+- #584 (repeat of #86): Which one is appliance that works with electricity?
+- #585 (repeat of #87): Which one is rule of safety in the workshop?
+- #586 (repeat of #88): Which one is metal material?
+- #587 (repeat of #89): Which one is the main use of cement and sand mixed with water?
+- #588 (repeat of #90): Which one is machine used in the workshop to turn and shape work?
+- #589 (repeat of #91): Which one is simple machine that helps apply force easily?
+- #590 (repeat of #92): Which one is natural building material?
+- #591 (repeat of #93): Which one is tool used for smoothing and finishing wood surfaces?
+- #592 (repeat of #94): Which one is closed path through which electricity flows?
+- #593 (repeat of #95): Which one is hard wood used in construction?
+- #594 (repeat of #96): Which one is strong joint used in joining wood pieces?
+- #595 (repeat of #97): Which one is unit of electrical resistance?
+- #596 (repeat of #98): Which one is property of a good building material?
+- #597 (repeat of #99): Which one is natural defect in wood that weakens it?
+- #598 (repeat of #100): Which one is non-metal material?
+- #599 (repeat of #176): Which one is hand tool used to hold or grip work in the workshop?
+- #600 (repeat of #177): Which one is tool for drilling holes in metal?
+- #601 (repeat of #4): Which one is fibre taken from the stem of the jute plant?
+- #602 (repeat of #101): Which one is the part of the plant from which hemp fibre is obtained?
+- #603 (repeat of #102): Which one is characteristic of a good sewing thread?
+- #604 (repeat of #103): Which one is use of a pincushion in sewing?
+- #605 (repeat of #104): Which one is tool used to check that a stitch line is straight?
+- #606 (repeat of #105): Which one is distance between two consecutive stitches?
+- #607 (repeat of #106): Which one is method of temporarily joining two pieces of fabric together?
+- #608 (repeat of #107): Which one is a fold sewn at the edge of a fabric to finish it?
+- #609 (repeat of #108): Which one is tool used to fasten a garment so it can be opened and closed?
+- #610 (repeat of #109): Which one is function of the presser foot on a sewing machine?
+- #611 (repeat of #110): Which one is a fibre that is NOT natural?
+- #612 (repeat of #111): Which one is calico is?
+- #613 (repeat of #112): Which one is fabric colour that fades most quickly in the sun?
+- #614 (repeat of #113): Which one is dry cleaning is a method of?
+- #615 (repeat of #114): Which one is natural dye source?
+- #616 (repeat of #115): Which one is main purpose of washing new fabric before sewing?
+- #617 (repeat of #116): Which one is correct way to store clothes in a wardrobe?
+- #618 (repeat of #117): Which one is opening in a garment designed to receive a button?
+- #619 (repeat of #1): Identify fibre from sheep fleece from the list.
+- #620 (repeat of #2): Identify fibre from silkworm cocoon from the list.
+- #621 (repeat of #3): Identify fibre from the cotton boll from the list.
+- #622 (repeat of #4): Identify fibre from the jute plant stem from the list.
+- #623 (repeat of #5): Identify plant from which linen is made from the list.
+- #624 (repeat of #6): Identify synthetic fibre made from chemicals from the list.
+- #625 (repeat of #7): Identify fibre called the queen of fibres from the list.
+- #626 (repeat of #128): Which one is common symptom of malaria?
+- #627 (repeat of #129): Which one is curved blade used for cutting tall grass and crops?
+- #628 (repeat of #130): Which one is farming done on a very large scale with machines?
+- #629 (repeat of #131): Which one is farming for the farmer's own food and small surplus?
+- #630 (repeat of #132): Which one is farming that combines crops and animals on the same land?
+- #631 (repeat of #133): Which one is use of organic manure on the farm?
+- #632 (repeat of #134): Which one is chemical fertilizer is mainly made from which nutrients?
+- #633 (repeat of #135): Which one is irrigation method that uses a channel to bring water to crops?
+- #635 (repeat of #137): Which one is young plant that has just germinated?
+- #636 (repeat of #138): Which one is process of gradually exposing seedlings to field conditions?
+- #637 (repeat of #139): Which one is crop grown for its leaves as food?
+- #638 (repeat of #46): Which one is process of separating grain from chaff using wind?
+- #640 (repeat of #26): Identify farm tool used for making furrows in the soil from the list.
+- #641 (repeat of #27): Identify cash crop grown in Nigeria from the list.
+- #642 (repeat of #28): Identify cereal crop grown for its grain from the list.
+- #643 (repeat of #29): Identify farm animal from the list.
+- #644 (repeat of #30): Identify main source of energy for plant growth from the list.
+- #645 (repeat of #31): Identify tool used for removing weeds on the farm from the list.
+- #646 (repeat of #32): Identify legume crop that improves soil nitrogen from the list.
+- #647 (repeat of #33): Identify fruiting crop from the list.
+- #648 (repeat of #34): Identify type of farming done on land for crops from the list.
+- #649 (repeat of #35): Identify poultry bird raised on farms from the list.
+- #650 (repeat of #36): Identify unwanted plants that compete with crops for nutrients from the list.
+- #651 (repeat of #156): Which one is business that buys and sells goods without processing them?
+- #652 (repeat of #157): Which one is business that sells directly to the final consumer?
+- #653 (repeat of #158): Which one is difference between selling price and cost price?
+- #654 (repeat of #159): Which one is money invested in a business to start or expand it?
+- #655 (repeat of #160): Which one is money earned from investing capital?
+- #656 (repeat of #161): Which one is person who manages a business on behalf of its owner?
+- #657 (repeat of #162): Which one is document showing how much money came in and went out of a business?
+- #658 (repeat of #163): Which one is document listing all goods currently in a store?
+- #659 (repeat of #164): Which one is process of comparing prices to find the best deal?
+- #660 (repeat of #165): Which one is exchange of goods for goods without using money?
+- #661 (repeat of #51): Identify medium of exchange accepted in a country from the list.
+- #662 (repeat of #52): Identify place where many different goods are brought together for sale from the list.
+- #663 (repeat of #53): Identify what is used to pay for goods at a shop from the list.
+- #664 (repeat of #54): Identify written order to a bank to pay a specific sum from the list.
+- #665 (repeat of #55): Identify person who owns a business from the list.
+- #666 (repeat of #56): Identify person who buys goods with the aim of selling them for profit from the list.
+- #667 (repeat of #57): Identify form of money used for paying for goods and services from the list.
+- #668 (repeat of #58): Identify service, not a good from the list.
+- #669 (repeat of #59): Identify tangible good, not a service from the list.
+- #670 (repeat of #60): Identify money left after all expenses are paid from sales from the list.
+- #671 (repeat of #61): Identify goods brought into a country from abroad from the list.
+- #672 (repeat of #62): Identify locally produced goods that are sold in another country from the list.
+- #673 (repeat of #63): Identify main service offered by banks from the list.
+- #674 (repeat of #64): Identify term for the price at which goods are bought for resale from the list.
+- #675 (repeat of #65): Identify document issued to show that payment for goods has been made from the list.
+- #677 (repeat of #179): Which one is unit of electrical voltage?
+- #678 (repeat of #180): Which one is unit of electrical power?
+- #679 (repeat of #181): Which one is saw with fine teeth used for cutting metal?
+- #680 (repeat of #182): Which one is hand tool used to tap a chisel?
+- #681 (repeat of #183): Which one is tool used to cut notches or grooves in wood?
+- #683 (repeat of #185): Which one is tool used to measure short distances in the workshop?
+- #686 (repeat of #188): Which one is tool used to cut wood along the grain?
+- #687 (repeat of #189): Which one is tool used to cut wood across the grain?
+- #688 (repeat of #190): Which one is simple machine made of an inclined plane?
+- #689 (repeat of #191): Which one is simple machine made of a wheel and axle?
+- #690 (repeat of #499): Identify tool used for measuring wood in the workshop from the list.
+- #691 (repeat of #77): Identify building material from the list.
+- #692 (repeat of #78): Identify hand tool for cutting metal bars and plates from the list.
+- #693 (repeat of #79): Identify hand tool found in the workshop from the list.
+- #694 (repeat of #578): Identify tool used for cutting wood into shape from the list.
+- #695 (repeat of #81): Identify material used for building the walls of a house from the list.
+- #696 (repeat of #82): Identify what is used to fasten or join two pieces of wood together from the list.
+- #697 (repeat of #83): Identify type of wood used in construction from the list.
+- #698 (repeat of #84): Identify non-renewable source of energy from the list.
+- #699 (repeat of #583): Identify tool used for tightening and loosening bolts and nuts from the list.
+- #700 (repeat of #86): Identify appliance that works with electricity from the list.
+- #701 (repeat of #8): Identify fibre best for keeping the body warm in cold weather from the list.
+- #702 (repeat of #9): Identify test used to check whether cotton fabric is pure from the list.
+- #703 (repeat of #10): Identify light, breathable fabric best for summer in Nigeria from the list.
+- #704 (repeat of #11): Identify tool used to remove loose threads from finished seams from the list.
+- #705 (repeat of #12): Identify needle used for hand-sewing on thick fabric from the list.
+- #706 (repeat of #13): Identify function of the thimble in hand-sewing from the list.
+- #707 (repeat of #14): Identify stitch used to hide raw edges of two pieces of fabric from the list.
+- #708 (repeat of #15): Identify stitch used to prevent fabric fraying at a raw edge from the list.
+- #709 (repeat of #16): Identify correct way to store a sewing machine from the list.
+- #710 (repeat of #17): Identify fabric most likely to shrink when washed in hot water from the list.
+- #711 (repeat of #18): Identify part of the sewing machine that holds the top thread from the list.
+- #712 (repeat of #19): Identify protein fibre from the list.
+- #713 (repeat of #20): Identify best fabric for making warm winter clothing from the list.
+- #714 (repeat of #21): Identify smallest standard unit of fabric measurement from the list.
+- #715 (repeat of #22): Identify natural protein fibre from silkworms from the list.
+- #716 (repeat of #23): Identify fabric type that absorbs water most readily from the list.
+- #717 (repeat of #1): Identify fibre obtained by shearing the fleece of sheep from the list.
+- #718 (repeat of #4): Identify fibre taken from the stem of the jute plant from the list.
+- #719 (repeat of #101): Identify the part of the plant from which hemp fibre is obtained from the list.
+- #720 (repeat of #102): Identify characteristic of a good sewing thread from the list.
+- #721 (repeat of #103): Identify use of a pincushion in sewing from the list.
+- #722 (repeat of #104): Identify tool used to check that a stitch line is straight from the list.
+- #723 (repeat of #105): Identify distance between two consecutive stitches from the list.
+- #724 (repeat of #106): Identify method of temporarily joining two pieces of fabric together from the list.
+- #725 (repeat of #107): Identify a fold sewn at the edge of a fabric to finish it from the list.
+- #726 (repeat of #37): Identify best season for planting in most of Nigeria from the list.
+- #727 (repeat of #38): Identify process of putting seeds into the soil from the list.
+- #728 (repeat of #39): Identify farm tool used for carrying water from the list.
+- #729 (repeat of #40): Identify animal kept on farms for milk production from the list.
+- #730 (repeat of #41): Identify root crop that grows underground from the list.
+- #731 (repeat of #42): Identify tree crop from the list.
+- #732 (repeat of #43): Identify purpose of harvesting from the list.
+- #733 (repeat of #44): Identify legume that is rich in protein and improves soil fertility from the list.
+- #734 (repeat of #45): Identify soil type that holds water best from the list.
+- #735 (repeat of #46): Identify process of removing chaff from grains using wind from the list.
+- #736 (repeat of #47): Identify loamy soil is a mixture of from the list.
+- #737 (repeat of #48): Identify practice of alternating different crops on the same field from the list.
+- #738 (repeat of #49): Identify cause of soil erosion in Nigeria from the list.
+- #739 (repeat of #50): Identify animal that chews the cud from the list.
+- #740 (repeat of #126): Identify method of pest control on the farm from the list.
+- #741 (repeat of #127): Identify crop used for producing vegetable oil in Nigeria from the list.
+- #742 (repeat of #128): Identify common symptom of malaria from the list.
+- #743 (repeat of #129): Identify curved blade used for cutting tall grass and crops from the list.
+- #744 (repeat of #130): Identify farming done on a very large scale with machines from the list.
+- #745 (repeat of #131): Identify farming for the farmer's own food and small surplus from the list.
+- #746 (repeat of #132): Identify farming that combines crops and animals on the same land from the list.
+- #747 (repeat of #133): Identify use of organic manure on the farm from the list.
+- #748 (repeat of #134): Identify chemical fertilizer is mainly made from which nutrients from the list.
+- #749 (repeat of #135): Identify irrigation method that uses a channel to bring water to crops from the list.
+- #750 (repeat of #634): Identify tool used for measuring land on the farm from the list.
+- #751 (repeat of #66): Identify good way of saving money from the list.
+- #752 (repeat of #67): Identify form of business owned by one person from the list.
+- #753 (repeat of #68): Identify advantage of a sole proprietorship from the list.
+- #754 (repeat of #69): Identify general and continuous rise in the prices of goods from the list.
+- #755 (repeat of #70): Identify business entity where two or more people share ownership from the list.
+- #756 (repeat of #71): Identify electronic form of payment using a mobile device from the list.
+- #757 (repeat of #72): Identify money owed by one party to another from the list.
+- #758 (repeat of #73): Identify buying goods now and paying later from the list.
+- #759 (repeat of #74): Identify money paid by a business to workers for their work from the list.
+- #760 (repeat of #75): Identify document listing goods and their prices for a purchase from the list.
+- #761 (repeat of #151): Identify document demanding payment for goods that have been sold from the list.
+- #762 (repeat of #152): Identify business owned by members who share profits and losses from the list.
+- #763 (repeat of #153): Identify business formed by a group of people with separate legal status from the list.
+- #764 (repeat of #154): Identify money set aside for future use from the list.
+- #765 (repeat of #155): Identify money borrowed that must be repaid with interest from the list.
+- #766 (repeat of #156): Identify business that buys and sells goods without processing them from the list.
+- #767 (repeat of #157): Identify business that sells directly to the final consumer from the list.
+- #768 (repeat of #158): Identify difference between selling price and cost price from the list.
+- #769 (repeat of #159): Identify money invested in a business to start or expand it from the list.
+- #770 (repeat of #160): Identify money earned from investing capital from the list.
+- #771 (repeat of #161): Identify person who manages a business on behalf of its owner from the list.
+- #772 (repeat of #162): Identify document showing how much money came in and went out of a business from the list.
+- #773 (repeat of #163): Identify document listing all goods currently in a store from the list.
+- #774 (repeat of #164): Identify process of comparing prices to find the best deal from the list.
+- #775 (repeat of #165): Identify exchange of goods for goods without using money from the list.
+- #776 (repeat of #87): Identify rule of safety in the workshop from the list.
+- #777 (repeat of #88): Identify metal material from the list.
+- #778 (repeat of #89): Identify the main use of cement and sand mixed with water from the list.
+- #779 (repeat of #90): Identify machine used in the workshop to turn and shape work from the list.
+- #780 (repeat of #91): Identify simple machine that helps apply force easily from the list.
+- #781 (repeat of #92): Identify natural building material from the list.
+- #782 (repeat of #93): Identify tool used for smoothing and finishing wood surfaces from the list.
+- #783 (repeat of #94): Identify closed path through which electricity flows from the list.
+- #784 (repeat of #95): Identify hard wood used in construction from the list.
+- #785 (repeat of #96): Identify strong joint used in joining wood pieces from the list.
+- #786 (repeat of #97): Identify unit of electrical resistance from the list.
+- #787 (repeat of #98): Identify property of a good building material from the list.
+- #788 (repeat of #99): Identify natural defect in wood that weakens it from the list.
+- #789 (repeat of #100): Identify non-metal material from the list.
+- #790 (repeat of #176): Identify hand tool used to hold or grip work in the workshop from the list.
+- #791 (repeat of #177): Identify tool for drilling holes in metal from the list.
+- #792 (repeat of #676): Identify unit of electrical current from the list.
+- #793 (repeat of #179): Identify unit of electrical voltage from the list.
+- #794 (repeat of #180): Identify unit of electrical power from the list.
+- #795 (repeat of #181): Identify saw with fine teeth used for cutting metal from the list.
+- #796 (repeat of #182): Identify hand tool used to tap a chisel from the list.
+- #797 (repeat of #183): Identify tool used to cut notches or grooves in wood from the list.
+- #798 (repeat of #682): Identify tool used for splitting wood from the list.
+- #799 (repeat of #185): Identify tool used to measure short distances in the workshop from the list.
+- #800 (repeat of #684): Identify tool used for cutting paper or thin materials in the workshop from the list.
+- #801 (repeat of #108): Identify tool used to fasten a garment so it can be opened and closed from the list.
+- #802 (repeat of #109): Identify function of the presser foot on a sewing machine from the list.
+- #803 (repeat of #110): Identify a fibre that is NOT natural from the list.
+- #804 (repeat of #111): Identify calico is from the list.
+- #805 (repeat of #112): Identify fabric colour that fades most quickly in the sun from the list.
+- #806 (repeat of #113): Identify dry cleaning is a method of from the list.
+- #807 (repeat of #114): Identify natural dye source from the list.
+- #808 (repeat of #115): Identify main purpose of washing new fabric before sewing from the list.
+- #809 (repeat of #116): Identify correct way to store clothes in a wardrobe from the list.
+- #810 (repeat of #117): Identify opening in a garment designed to receive a button from the list.
+- #811 (repeat of #1): Pick fibre from sheep fleece from the options below.
+- #812 (repeat of #2): Pick fibre from silkworm cocoon from the options below.
+- #813 (repeat of #3): Pick fibre from the cotton boll from the options below.
+- #814 (repeat of #4): Pick fibre from the jute plant stem from the options below.
+- #815 (repeat of #5): Pick plant from which linen is made from the options below.
+- #816 (repeat of #6): Pick synthetic fibre made from chemicals from the options below.
+- #817 (repeat of #7): Pick fibre called the queen of fibres from the options below.
+- #818 (repeat of #8): Pick fibre best for keeping the body warm in cold weather from the options below.
+- #819 (repeat of #9): Pick test used to check whether cotton fabric is pure from the options below.
+- #820 (repeat of #10): Pick light, breathable fabric best for summer in Nigeria from the options below.
+- #821 (repeat of #11): Pick tool used to remove loose threads from finished seams from the options below.
+- #822 (repeat of #12): Pick needle used for hand-sewing on thick fabric from the options below.
+- #823 (repeat of #13): Pick function of the thimble in hand-sewing from the options below.
+- #824 (repeat of #14): Pick stitch used to hide raw edges of two pieces of fabric from the options below.
+- #825 (repeat of #15): Pick stitch used to prevent fabric fraying at a raw edge from the options below.
+- #826 (repeat of #137): Identify young plant that has just germinated from the list.
+- #827 (repeat of #138): Identify process of gradually exposing seedlings to field conditions from the list.
+- #828 (repeat of #139): Identify crop grown for its leaves as food from the list.
+- #829 (repeat of #46): Identify process of separating grain from chaff using wind from the list.
+- #830 (repeat of #639): Identify tool used for opening and turning over soil from the list.
+- #831 (repeat of #26): Pick farm tool used for making furrows in the soil from the options below.
+- #832 (repeat of #27): Pick cash crop grown in Nigeria from the options below.
+- #833 (repeat of #28): Pick cereal crop grown for its grain from the options below.
+- #834 (repeat of #29): Pick farm animal from the options below.
+- #835 (repeat of #30): Pick main source of energy for plant growth from the options below.
+- #836 (repeat of #31): Pick tool used for removing weeds on the farm from the options below.
+- #837 (repeat of #32): Pick legume crop that improves soil nitrogen from the options below.
+- #838 (repeat of #33): Pick fruiting crop from the options below.
+- #839 (repeat of #34): Pick type of farming done on land for crops from the options below.
+- #840 (repeat of #35): Pick poultry bird raised on farms from the options below.
+- #841 (repeat of #36): Pick unwanted plants that compete with crops for nutrients from the options below.
+- #842 (repeat of #37): Pick best season for planting in most of Nigeria from the options below.
+- #843 (repeat of #38): Pick process of putting seeds into the soil from the options below.
+- #844 (repeat of #39): Pick farm tool used for carrying water from the options below.
+- #845 (repeat of #40): Pick animal kept on farms for milk production from the options below.
+- #846 (repeat of #41): Pick root crop that grows underground from the options below.
+- #847 (repeat of #42): Pick tree crop from the options below.
+- #848 (repeat of #43): Pick purpose of harvesting from the options below.
+- #849 (repeat of #44): Pick legume that is rich in protein and improves soil fertility from the options below.
+- #850 (repeat of #45): Pick soil type that holds water best from the options below.
+- #851 (repeat of #51): Pick medium of exchange accepted in a country from the options below.
+- #852 (repeat of #52): Pick place where many different goods are brought together for sale from the options below.
+- #853 (repeat of #53): Pick what is used to pay for goods at a shop from the options below.
+- #854 (repeat of #54): Pick written order to a bank to pay a specific sum from the options below.
+- #855 (repeat of #55): Pick person who owns a business from the options below.
+- #856 (repeat of #56): Pick person who buys goods with the aim of selling them for profit from the options below.
+- #857 (repeat of #57): Pick form of money used for paying for goods and services from the options below.
+- #858 (repeat of #58): Pick service, not a good from the options below.
+- #859 (repeat of #59): Pick tangible good, not a service from the options below.
+- #860 (repeat of #60): Pick money left after all expenses are paid from sales from the options below.
+- #861 (repeat of #61): Pick goods brought into a country from abroad from the options below.
+- #862 (repeat of #62): Pick locally produced goods that are sold in another country from the options below.
+- #863 (repeat of #63): Pick main service offered by banks from the options below.
+- #864 (repeat of #64): Pick term for the price at which goods are bought for resale from the options below.
+- #865 (repeat of #65): Pick document issued to show that payment for goods has been made from the options below.
+- #866 (repeat of #66): Pick good way of saving money from the options below.
+- #867 (repeat of #67): Pick form of business owned by one person from the options below.
+- #868 (repeat of #68): Pick advantage of a sole proprietorship from the options below.
+- #869 (repeat of #69): Pick general and continuous rise in the prices of goods from the options below.
+- #870 (repeat of #70): Pick business entity where two or more people share ownership from the options below.
+- #871 (repeat of #71): Pick electronic form of payment using a mobile device from the options below.
+- #872 (repeat of #72): Pick money owed by one party to another from the options below.
+- #873 (repeat of #73): Pick buying goods now and paying later from the options below.
+- #874 (repeat of #74): Pick money paid by a business to workers for their work from the options below.
+- #875 (repeat of #75): Pick document listing goods and their prices for a purchase from the options below.
+- #876 (repeat of #685): Identify tool used for bending wire or sheet metal from the list.
+- #877 (repeat of #188): Identify tool used to cut wood along the grain from the list.
+- #878 (repeat of #189): Identify tool used to cut wood across the grain from the list.
+- #879 (repeat of #190): Identify simple machine made of an inclined plane from the list.
+- #880 (repeat of #191): Identify simple machine made of a wheel and axle from the list.
+- #881 (repeat of #499): Pick tool used for measuring wood in the workshop from the options below.
+- #882 (repeat of #77): Pick building material from the options below.
+- #883 (repeat of #78): Pick hand tool for cutting metal bars and plates from the options below.
+- #884 (repeat of #79): Pick hand tool found in the workshop from the options below.
+- #885 (repeat of #578): Pick tool used for cutting wood into shape from the options below.
+- #886 (repeat of #81): Pick material used for building the walls of a house from the options below.
+- #887 (repeat of #82): Pick what is used to fasten or join two pieces of wood together from the options below.
+- #888 (repeat of #83): Pick type of wood used in construction from the options below.
+- #889 (repeat of #84): Pick non-renewable source of energy from the options below.
+- #890 (repeat of #583): Pick tool used for tightening and loosening bolts and nuts from the options below.
+- #891 (repeat of #86): Pick appliance that works with electricity from the options below.
+- #892 (repeat of #87): Pick rule of safety in the workshop from the options below.
+- #893 (repeat of #88): Pick metal material from the options below.
+- #894 (repeat of #89): Pick the main use of cement and sand mixed with water from the options below.
+- #895 (repeat of #90): Pick machine used in the workshop to turn and shape work from the options below.
+- #896 (repeat of #91): Pick simple machine that helps apply force easily from the options below.
+- #897 (repeat of #92): Pick natural building material from the options below.
+- #898 (repeat of #93): Pick tool used for smoothing and finishing wood surfaces from the options below.
+- #899 (repeat of #94): Pick closed path through which electricity flows from the options below.
+- #900 (repeat of #95): Pick hard wood used in construction from the options below.
+- #901 (repeat of #16): Pick correct way to store a sewing machine from the options below.
+- #902 (repeat of #17): Pick fabric most likely to shrink when washed in hot water from the options below.
+- #903 (repeat of #18): Pick part of the sewing machine that holds the top thread from the options below.
+- #904 (repeat of #19): Pick protein fibre from the options below.
+- #905 (repeat of #20): Pick best fabric for making warm winter clothing from the options below.
+- #906 (repeat of #21): Pick smallest standard unit of fabric measurement from the options below.
+- #907 (repeat of #22): Pick natural protein fibre from silkworms from the options below.
+- #908 (repeat of #23): Pick fabric type that absorbs water most readily from the options below.
+- #909 (repeat of #1): Pick fibre obtained by shearing the fleece of sheep from the options below.
+- #910 (repeat of #4): Pick fibre taken from the stem of the jute plant from the options below.
+- #911 (repeat of #101): Pick the part of the plant from which hemp fibre is obtained from the options below.
+- #912 (repeat of #102): Pick characteristic of a good sewing thread from the options below.
+- #913 (repeat of #103): Pick use of a pincushion in sewing from the options below.
+- #914 (repeat of #104): Pick tool used to check that a stitch line is straight from the options below.
+- #915 (repeat of #105): Pick distance between two consecutive stitches from the options below.
+- #916 (repeat of #106): Pick method of temporarily joining two pieces of fabric together from the options below.
+- #917 (repeat of #107): Pick a fold sewn at the edge of a fabric to finish it from the options below.
+- #918 (repeat of #108): Pick tool used to fasten a garment so it can be opened and closed from the options below.
+- #919 (repeat of #109): Pick function of the presser foot on a sewing machine from the options below.
+- #920 (repeat of #110): Pick a fibre that is NOT natural from the options below.
+- #921 (repeat of #111): Pick calico is from the options below.
+- #922 (repeat of #112): Pick fabric colour that fades most quickly in the sun from the options below.
+- #923 (repeat of #113): Pick dry cleaning is a method of from the options below.
+- #924 (repeat of #114): Pick natural dye source from the options below.
+- #925 (repeat of #115): Pick main purpose of washing new fabric before sewing from the options below.
+- #926 (repeat of #46): Pick process of removing chaff from grains using wind from the options below.
+- #927 (repeat of #47): Pick loamy soil is a mixture of from the options below.
+- #928 (repeat of #48): Pick practice of alternating different crops on the same field from the options below.
+- #929 (repeat of #49): Pick cause of soil erosion in Nigeria from the options below.
+- #930 (repeat of #50): Pick animal that chews the cud from the options below.
+- #931 (repeat of #126): Pick method of pest control on the farm from the options below.
+- #932 (repeat of #127): Pick crop used for producing vegetable oil in Nigeria from the options below.
+- #933 (repeat of #128): Pick common symptom of malaria from the options below.
+- #934 (repeat of #129): Pick curved blade used for cutting tall grass and crops from the options below.
+- #935 (repeat of #130): Pick farming done on a very large scale with machines from the options below.
+- #936 (repeat of #131): Pick farming for the farmer's own food and small surplus from the options below.
+- #937 (repeat of #132): Pick farming that combines crops and animals on the same land from the options below.
+- #938 (repeat of #133): Pick use of organic manure on the farm from the options below.
+- #939 (repeat of #134): Pick chemical fertilizer is mainly made from which nutrients from the options below.
+- #940 (repeat of #135): Pick irrigation method that uses a channel to bring water to crops from the options below.
+- #941 (repeat of #634): Pick tool used for measuring land on the farm from the options below.
+- #942 (repeat of #137): Pick young plant that has just germinated from the options below.
+- #943 (repeat of #138): Pick process of gradually exposing seedlings to field conditions from the options below.
+- #944 (repeat of #139): Pick crop grown for its leaves as food from the options below.
+- #945 (repeat of #46): Pick process of separating grain from chaff using wind from the options below.
+- #946 (repeat of #639): Pick tool used for opening and turning over soil from the options below.
+- #947 (repeat of #26): In which option do you find farm tool used for making furrows in the soil?
+- #948 (repeat of #27): In which option do you find cash crop grown in Nigeria?
+- #949 (repeat of #28): In which option do you find cereal crop grown for its grain?
+- #950 (repeat of #29): In which option do you find farm animal?
+- #951 (repeat of #151): Pick document demanding payment for goods that have been sold from the options below.
+- #952 (repeat of #152): Pick business owned by members who share profits and losses from the options below.
+- #953 (repeat of #153): Pick business formed by a group of people with separate legal status from the options below.
+- #954 (repeat of #154): Pick money set aside for future use from the options below.
+- #955 (repeat of #155): Pick money borrowed that must be repaid with interest from the options below.
+- #956 (repeat of #156): Pick business that buys and sells goods without processing them from the options below.
+- #957 (repeat of #157): Pick business that sells directly to the final consumer from the options below.
+- #958 (repeat of #158): Pick difference between selling price and cost price from the options below.
+- #959 (repeat of #159): Pick money invested in a business to start or expand it from the options below.
+- #960 (repeat of #160): Pick money earned from investing capital from the options below.
+- #961 (repeat of #161): Pick person who manages a business on behalf of its owner from the options below.
+- #962 (repeat of #162): Pick document showing how much money came in and went out of a business from the options below.
+- #963 (repeat of #163): Pick document listing all goods currently in a store from the options below.
+- #964 (repeat of #164): Pick process of comparing prices to find the best deal from the options below.
+- #965 (repeat of #165): Pick exchange of goods for goods without using money from the options below.
+- #966 (repeat of #51): In which option do you find medium of exchange accepted in a country?
+- #967 (repeat of #52): In which option do you find place where many different goods are brought together for sale?
+- #968 (repeat of #53): In which option do you find what is used to pay for goods at a shop?
+- #969 (repeat of #54): In which option do you find written order to a bank to pay a specific sum?
+- #970 (repeat of #55): In which option do you find person who owns a business?
+- #971 (repeat of #56): In which option do you find person who buys goods with the aim of selling them for profit?
+- #972 (repeat of #57): In which option do you find form of money used for paying for goods and services?
+- #973 (repeat of #58): In which option do you find service, not a good?
+- #974 (repeat of #59): In which option do you find tangible good, not a service?
+- #975 (repeat of #60): In which option do you find money left after all expenses are paid from sales?
+- #976 (repeat of #96): Pick strong joint used in joining wood pieces from the options below.
+- #977 (repeat of #97): Pick unit of electrical resistance from the options below.
+- #978 (repeat of #98): Pick property of a good building material from the options below.
+- #979 (repeat of #99): Pick natural defect in wood that weakens it from the options below.
+- #980 (repeat of #100): Pick non-metal material from the options below.
+- #981 (repeat of #176): Pick hand tool used to hold or grip work in the workshop from the options below.
+- #982 (repeat of #177): Pick tool for drilling holes in metal from the options below.
+- #983 (repeat of #676): Pick unit of electrical current from the options below.
+- #984 (repeat of #179): Pick unit of electrical voltage from the options below.
+- #985 (repeat of #180): Pick unit of electrical power from the options below.
+- #986 (repeat of #181): Pick saw with fine teeth used for cutting metal from the options below.
+- #987 (repeat of #182): Pick hand tool used to tap a chisel from the options below.
+- #988 (repeat of #183): Pick tool used to cut notches or grooves in wood from the options below.
+- #989 (repeat of #682): Pick tool used for splitting wood from the options below.
+- #990 (repeat of #185): Pick tool used to measure short distances in the workshop from the options below.
+- #991 (repeat of #684): Pick tool used for cutting paper or thin materials in the workshop from the options below.
+- #992 (repeat of #685): Pick tool used for bending wire or sheet metal from the options below.
+- #993 (repeat of #188): Pick tool used to cut wood along the grain from the options below.
+- #994 (repeat of #189): Pick tool used to cut wood across the grain from the options below.
+- #995 (repeat of #190): Pick simple machine made of an inclined plane from the options below.
+- #996 (repeat of #191): Pick simple machine made of a wheel and axle from the options below.
+- #997 (repeat of #499): In which option do you find tool used for measuring wood in the workshop?
+- #998 (repeat of #77): In which option do you find building material?
+- #999 (repeat of #78): In which option do you find hand tool for cutting metal bars and plates?
+- #1000 (repeat of #79): In which option do you find hand tool found in the workshop?

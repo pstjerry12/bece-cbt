@@ -6,14 +6,14 @@ import 'package:examready_junior_waec/models/question_model.dart';
 /// Loads the 10 subject banks from assets/data/*.json.
 ///
 /// index.json holds the subject list (slug/display/count/topics).
-/// Each subject file holds that subject's 1000 questions.
+/// Each subject file holds that subject's questions.
 class QuestionsData {
   QuestionsData._();
 
   static Map<String, SubjectBank>? _banks;
   static List<Map<String, dynamic>> _index = const [];
 
-  /// Load index + all subject banks (10 files, each 1000 questions).
+  /// Load index + all subject banks (10 files, one per subject).
   static Future<void> loadAll() async {
     if (_banks != null) return;
     final String indexJson =

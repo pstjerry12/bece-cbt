@@ -1,11 +1,9 @@
 ﻿No,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty
 1,JSS3,Cultural & Creative Arts,Music,Which element of music refers to the pattern of beats in time?,Melody,Timbre,Harmony,Rhythm,D,Rhythm is the pattern of long and short sounds that creates the pulse of music.,Easy
-2,JSS3,Cultural & Creative Arts,Music,A high or low sound quality is known as pitch.,Tempo,Dynamics,Timbre,Pitch,D,Pitch describes how high or low a sound is.,Easy
 3,JSS3,Cultural & Creative Arts,Music,Which element controls the loudness or softness of the music?,Tempo,Pitch,Harmony,Dynamics,D,Dynamics show how loud or soft the music is played.,Easy
 4,JSS3,Cultural & Creative Arts,Music,The speed at which a piece of music is played is called tempo.,Rhythm,Dynamics,Melody,Tempo,D,Tempo means the speed or pace of the music.,Easy
 5,JSS3,Cultural & Creative Arts,Music,A sequence of musical notes played one after another is called a melody.,Harmony,Melody,Rhythm,Timbre,B,A melody is the main tune of a piece of music.,Easy
 6,JSS3,Cultural & Creative Arts,Music,Which term means to play the music softly?,Forte,Staccato,Legato,Piano,D,Piano is the Italian word for soft playing.,Easy
-7,JSS3,Cultural & Creative Arts,Music,Forte is an Italian word meaning to play the music loudly.,Soft,Loud,Slow,Fast,B,Forte means loud in musical terms.,Easy
 8,JSS3,Cultural & Creative Arts,Music,The family of instruments that are struck to make sound is percussion.,Strings,Brass,Percussion,Woodwind,C,Percussion instruments make sound when they are hit or shaken.,Easy
 9,JSS3,Cultural & Creative Arts,Music,A violin belongs to which instrument family?,Brass,Woodwind,Strings,Percussion,C,The violin is a string instrument played with a bow.,Easy
 10,JSS3,Cultural & Creative Arts,Music,Which instrument is a type of African drum?,Guitar,Piano,Djembe,Trumpet,C,The djembe is a well-known West African hand drum.,Easy
@@ -14,7 +12,6 @@
 13,JSS3,Cultural & Creative Arts,Music,The symbol at the start of the staff that shows the pitch is the clef.,Sharp,Flat,Clef,Rest,C,The clef tells you which notes go on the lines and spaces.,Easy
 14,JSS3,Cultural & Creative Arts,Music,A note held for one beat in 4/4 time is a quarter note.,Whole note,Half note,Quarter note,Eighth note,C,A quarter note lasts for one beat.,Easy
 15,JSS3,Cultural & Creative Arts,Music,Which time signature means four beats in each measure?,4/4,3/4,2/4,6/8,A,In 4/4 time there are four quarter-note beats per measure.,Easy
-16,JSS3,Cultural & Creative Arts,Music,Soprano is the highest voice type.,Bass,Soprano,Tenor,Alto,B,The soprano voice is the highest of the main voice types.,Easy
 17,JSS3,Cultural & Creative Arts,Music,The lowest voice type in a choir is the bass.,Soprano,Tenor,Bass,Alto,C,The bass voice is the lowest singing voice.,Easy
 18,JSS3,Cultural & Creative Arts,Music,Which symbol raises a note by a half step?,Flat,Sharp,Natural,Rest,B,A sharp raises the pitch of a note by one half step.,Easy
 19,JSS3,Cultural & Creative Arts,Music,A natural sign returns a note to its original pitch.,Natural,Sharp,Flat,Clef,A,The natural sign cancels a sharp or flat.,Easy
@@ -32,7 +29,6 @@
 31,JSS3,Cultural & Creative Arts,Music,A major scale often sounds bright and happy.,Minor,Chromatic,Whole tone,Major,D,"The major scale has a bright, cheerful character.",Easy
 32,JSS3,Cultural & Creative Arts,Music,A minor scale often sounds sad or darker.,Major,Chromatic,Minor,Whole tone,C,"The minor scale has a darker, sadder character.",Easy
 33,JSS3,Cultural & Creative Arts,Music,The rest symbol means to be silent for a moment.,Note,Clef,Rest,Bar,C,A rest tells the musician to stay quiet for that length of time.,Easy
-34,JSS3,Cultural & Creative Arts,Music,A whole note is held for four beats in 4/4 time.,Half note,Whole note,Quarter note,Eighth note,B,A whole note lasts for four beats.,Easy
 35,JSS3,Cultural & Creative Arts,Music,Harmony is the combination of different notes played at the same time.,Melody,Rhythm,Timbre,Harmony,D,Harmony is made when several notes sound together as a chord.,Easy
 36,JSS3,Cultural & Creative Arts,Music,Timbre is the unique tone quality or colour of a sound.,Tempo,Timbre,Pitch,Dynamics,B,Timbre is the sound quality that makes each instrument distinct.,Easy
 37,JSS3,Cultural & Creative Arts,Music,Staccato means playing the notes short and detached.,Legato,Piano,Staccato,Forte,C,Staccato notes are played short with a gap between them.,Easy
@@ -45,7 +41,6 @@
 44,JSS3,Cultural & Creative Arts,Music,An ensemble is a small group of musicians who perform together.,Audience,Ensemble,Composer,Listener,B,An ensemble is a small group of players or singers.,Easy
 45,JSS3,Cultural & Creative Arts,Music,"A large group of musicians playing string, brass, woodwind and percussion instruments is an orchestra.",Orchestra,Choir,Duo,Soloist,A,An orchestra is a large mixed instrumental group.,Easy
 46,JSS3,Cultural & Creative Arts,Music,A choir is a group of singers who perform together.,Band,Choir,Orchestra,Duet,B,A choir is made up of singers who perform as a group.,Easy
-47,JSS3,Cultural & Creative Arts,Music,The beat is the steady pulse that you can clap along to.,Melody,Beat,Pitch,Timbre,B,The beat is the regular pulse underneath the music.,Easy
 48,JSS3,Cultural & Creative Arts,Music,"In many cultures, music is played at celebrations and rituals such as weddings and funerals. These events are called ceremonies.",Competitions,Drills,Meetings,Ceremonies,D,Ceremonies are formal events where music marks an occasion.,Easy
 49,JSS3,Cultural & Creative Arts,Music,Which instrument makes sound with vibrating strings?,Flute,Drum,Bell,Guitar,D,The guitar makes sound when its strings vibrate.,Easy
 50,JSS3,Cultural & Creative Arts,Music,What is the basic unit of rhythm?,Beat,Pitch,Timbre,Melody,A,The beat is the basic unit of rhythm in time.,Easy
@@ -74,11 +69,9 @@
 73,JSS3,Cultural & Creative Arts,Music,A rest tells the musician to be silent for that duration.,Note,Rest,Clef,Beat,B,A rest marks a period of silence in the music.,Easy
 74,JSS3,Cultural & Creative Arts,Music,What is the speed at which a piece of music is performed?,Pitch,Key,Chord,Tempo,D,Tempo is the speed or pace of a musical piece.,Easy
 75,JSS3,Cultural & Creative Arts,Music,Talking drums are used to imitate the tone patterns of speech.,Gongs,Shekere,Talking drums,Balafon,C,Talking drums bend their pitch to match the tones of speech.,Medium
-76,JSS3,Cultural & Creative Arts,Music,The gong is often used in Nigerian ceremonies.,Flute,Violin,Gong,Harp,C,Gongs are commonly heard at traditional Nigerian events.,Easy
 77,JSS3,Cultural & Creative Arts,Music,Burna Boy is a famous Nigerian artist known for Afrobeats.,Highlife,Juju,Afrobeats,Folk,C,Burna Boy is a leading Afrobeats musician.,Medium
 78,JSS3,Cultural & Creative Arts,Music,Ebo Taylor is a famous Nigerian highlife musician.,Afrobeat,Rock,Highlife,Pop,C,Ebo Taylor is a celebrated highlife singer.,Medium
 79,JSS3,Cultural & Creative Arts,Music,Which famous drummer worked with Fela Kuti?,Bill Evans,Ringo Starr,Tony Allen,Max Roach,C,"Tony Allen was the famous drummer in Fela Kuti's band, Africa 70.",Hard
-80,JSS3,Cultural & Creative Arts,Music,The Fuà style of Nigerian music took influence from dancehall and hip-hop.,Opera,Fuà,Waltz,Tango,B,Fuà blends traditional and modern influences.,Hard
 81,JSS3,Cultural & Creative Arts,Music,Highlife music developed from which region of Africa?,North Africa,East Africa,Southern Africa,West Africa,D,Highlife grew out of West African cities in the early 1900s.,Hard
 82,JSS3,Cultural & Creative Arts,Music,Juju music is named after traditional healers in Nigeria.,Modern composers,Foreign artists,Traditional healers,Dance teams,C,Juju takes its name from the juju healers of Yoruba culture.,Hard
 83,JSS3,Cultural & Creative Arts,Music,Afrobeat is a blend of traditional African rhythms and Western music styles.,Reggae,Samba,Afrobeat,Hiphop,C,"Afrobeat mixes African rhythms with jazz, funk and highlife.",Hard
@@ -91,9 +84,6 @@
 90,JSS3,Cultural & Creative Arts,Music,The composer is the person who writes or creates the music.,Composer,Performer,Listener,Conductor,A,The composer creates and notates the music.,Easy
 91,JSS3,Cultural & Creative Arts,Music,The conductor leads the musicians during an orchestra performance.,Composer,Drummer,Guitarist,Conductor,D,The conductor directs the players with hand gestures.,Easy
 92,JSS3,Cultural & Creative Arts,Music,Which of these is a traditional West African drum?,Violin,Piano,Harpsichord,Djembe,D,The djembe is a traditional West African hand drum.,Easy
-93,JSS3,Cultural & Creative Arts,Music,The clarinet is a woodwind instrument.,Brass,Percussion,Woodwind,String,C,The clarinet is played with a single reed and is a woodwind.,Easy
-94,JSS3,Cultural & Creative Arts,Music,The trombone is a brass instrument.,Woodwind,Brass,String,Percussion,B,The trombone is a long brass instrument with a slide.,Easy
-95,JSS3,Cultural & Creative Arts,Music,The French horn is a brass instrument.,Woodwind,String,Brass,Percussion,C,The French horn is a coiled brass instrument.,Easy
 96,JSS3,Cultural & Creative Arts,Music,"Music can express feelings such as joy, sadness and pride.",Feelings,Measurements,Directions,Shapes,A,Music is a powerful way to express feelings.,Easy
 97,JSS3,Cultural & Creative Arts,Music,Which musical interval spans five scale degrees?,Fifth,Third,Sixth,Second,A,A fifth covers five scale degrees (e.g. C to G).,Medium
 98,JSS3,Cultural & Creative Arts,Music,The oboe is a woodwind instrument with a reed.,Trumpet,Drum,Harp,Oboe,D,The oboe uses a double reed and is a woodwind instrument.,Medium
@@ -192,7 +182,6 @@
 191,JSS3,Cultural & Creative Arts,Music,The element of music that adds extra sounds to support the melody,Tempo,Pitch,Rest,Harmony,D,Harmony is the way chords support the main tune,Easy
 192,JSS3,Cultural & Creative Arts,Music,A set of notes that stack together to make a harmony,Chord,Scale,Melody,Beat,A,A chord is a group of notes that form a harmony,Easy
 193,JSS3,Cultural & Creative Arts,Music,The steady heartbeat that a piece of music runs on,Beat,Chord,Clef,Rest,A,The beat is the steady pulse of a piece of music,Easy
-194,JSS3,Cultural & Creative Arts,Music,A measure that holds four quarter notes is written in which signature,4/4,3/4,2/4,6/8,A,4/4 means four quarter-note beats inside each bar,Medium
 195,JSS3,Cultural & Creative Arts,Music,The gap on a stave between two of the lines is called a,Rest,Bar,Clef,Space,D,Each gap between two stave lines is a space for a note,Easy
 196,JSS3,Cultural & Creative Arts,Music,The short vertical line at the very start of a stave,Fermata,Clef,Rest,Initial bar line,D,The initial bar line opens the stave before the first measure,Easy
 197,JSS3,Cultural & Creative Arts,Music,A time signature of 3/4 is known as which type of metre,Compound duple,Mixed metre,Simple triple metre,Quadruple,C,"3/4 has three beats each split in two, so it is simple triple",Hard
@@ -260,7 +249,6 @@
 259,JSS3,Cultural & Creative Arts,Dance,Which of these best shows emotion in a dance?,"A flat, still face only",A quiet book,A parked car,"Strong, wide arm movements",D,Expressive arm and body movements show emotion.,Medium
 260,JSS3,Cultural & Creative Arts,Dance,Which famous figure is known as a great ballet dancer?,A farmer,A driver,Rudolf Nureyev,A pilot,C,Rudolf Nureyev was a celebrated ballet dancer.,Hard
 261,JSS3,Cultural & Creative Arts,Dance,"A ""pause"" in dance means what?",A long break,A short stop in the movement,A car crash,A loud shout,B,A pause is a brief hold in the dance.,Easy
-262,JSS3,Cultural & Creative Arts,Dance,Which element of dance is about the force of movement?,Cooking,Energy,Driving,Reading,B,Energy shows the force and power of the movement.,Easy
 263,JSS3,Cultural & Creative Arts,Dance,Which part of a costume can cover the head?,A book,A car key,A mask or hat,A song lyric,C,A mask or hat covers the head in a costume.,Easy
 264,JSS3,Cultural & Creative Arts,Dance,Dance can be used to show which of these?,A car part,A math symbol,Joy or sadness,A weather sign,C,Dance expresses feelings like joy and sadness.,Easy
 265,JSS3,Cultural & Creative Arts,Dance,"A ""line"" on stage means what?",A broken drum,A car line,A row of dancers,A book line,C,A line is a row of dancers placed together.,Easy
@@ -302,7 +290,6 @@
 301,JSS3,Cultural & Creative Arts,Dance,"In dance, the body moves in rhythm to which of the following?",Prose,Paint,Music,Poetry,C,Dance movement follows the rhythm of the music.,Easy
 302,JSS3,Cultural & Creative Arts,Dance,Which is a traditional dance of the Hausa people of Nigeria?,Ballet,Waltz,Zankale,Foxtrot,C,Zankale is a traditional Hausa dance from northern Nigeria.,Easy
 303,JSS3,Cultural & Creative Arts,Dance,A person who plans and arranges the steps of a dance is called?,Painter,Sculptor,Driver,Choreographer,D,A choreographer arranges the steps and movements of a dance.,Easy
-304,JSS3,Cultural & Creative Arts,Dance,Which of the following is not an element of dance?,Cooking,Body,Space,Time,A,"Body, space, time and energy are elements of dance; cooking is not.",Easy
 305,JSS3,Cultural & Creative Arts,Dance,The element of dance that controls speed is called?,Color,Time,Sound,Scent,B,"Time gives dance its tempo, or speed, through rhythm.",Easy
 306,JSS3,Cultural & Creative Arts,Dance,The area in which a dancer moves is called?,Beat,Chord,Space,Lyric,C,Space is the area around the body that a dancer uses.,Easy
 307,JSS3,Cultural & Creative Arts,Dance,Which is a ceremonial masquerade dance of the Yoruba people?,Jazz,Eyo,Tap,Ballet,B,Eyo is a Yoruba masquerade dance performed during festivals.,Easy
@@ -324,7 +311,6 @@
 323,JSS3,Cultural & Creative Arts,Dance,A dance performed by one person only is called a?,Pair,Solo,Circle,Duet,B,A solo is danced by a single dancer.,Easy
 324,JSS3,Cultural & Creative Arts,Dance,Which prop makes a sound to guide a traditional African dance?,Brush,Comb,Scissors,Drum,D,Drums and bells set the rhythm of a traditional dance.,Easy
 325,JSS3,Cultural & Creative Arts,Dance,"In a masquerade dance, a mask is worn to represent?",A hat,A spirit or ancestor,A tool,A toy,B,Masks in masquerade dances stand for spirits or ancestors.,Easy
-326,JSS3,Cultural & Creative Arts,Music,What term refers to the highness or lowness of a sound?,Pitch,Tempo,Dynamics,Timbre,A,Pitch describes how high or low a sound is.,Easy
 327,JSS3,Cultural & Creative Arts,Visual Arts,What art is built from small pieces of stone or glass?,Sculpture,Mosaic,Collage,Weaving,B,A mosaic is built from small pieces called tesserae.,Easy
 328,JSS3,Cultural & Creative Arts,Dance,"In ballet, the term port de bras refers to?",Footwork,Turns,Leaps,Arm positions,D,"Port de bras is French for carrying the arms, that is, arm positions.",Medium
 329,JSS3,Cultural & Creative Arts,Dance,A slow tempo in a dance is shown by which word?,Adagio,Staccato,Forte,Legato,A,"Adagio means a slow, smooth tempo in a dance.",Medium
@@ -414,33 +400,22 @@
 413,JSS3,Cultural & Creative Arts,Visual Arts,Primary colours cannot be mixed from other colours,Green Orange Purple,Red Yellow Blue,Secondary colours,Tertiary colours,B,Primary colours are red yellow blue,Medium
 414,JSS3,Cultural & Creative Arts,Visual Arts,Green orange and purple are examples of,Secondary colours,Primary colours,Tertiary colours,Complementary colours,A,Secondary colours are made by mixing two primaries,Medium
 415,JSS3,Cultural & Creative Arts,Visual Arts,Tertiary colours are made by mixing a primary and a secondary colour,Tertiary,Secondary,Primary,Complementary,A,Tertiary colours have three components,Medium
-416,JSS3,Cultural & Creative Arts,Visual Arts,Yellow mixed with blue creates this secondary colour,Orange,Purple,Green,Brown,C,Yellow and blue make green,Medium
 417,JSS3,Cultural & Creative Arts,Visual Arts,Red mixed with blue creates this secondary colour,Orange,Green,Purple,Brown,C,Red and blue make purple,Medium
-418,JSS3,Cultural & Creative Arts,Visual Arts,Blue mixed with red creates this secondary colour,Purple,Green,Orange,Brown,A,Blue and red make purple,Medium
-419,JSS3,Cultural & Creative Arts,Visual Arts,Adding white to a colour creates this,Shade,Tone,Tint,Hue,C,Tint lightens a colour by adding white,Medium
-420,JSS3,Cultural & Creative Arts,Visual Arts,Adding black to a colour creates this,Tint,Tone,Hue,Shade,D,Shade darkens a colour by adding black,Medium
 421,JSS3,Cultural & Creative Arts,Visual Arts,The original colour before mixing or adding,Tint,Shade,Tone,Hue,D,Hue is the pure spectrum colour,Hard
 422,JSS3,Cultural & Creative Arts,Visual Arts,Colours opposite each other on the colour wheel,Analogous,Complementary,Primary,Secondary,B,Complementary colours create strong contrast,Hard
 423,JSS3,Cultural & Creative Arts,Visual Arts,Colours side by side on the colour wheel,Analogous,Complementary,Primary,Secondary,A,Analogous colours share a common hue,Hard
 424,JSS3,Cultural & Creative Arts,Visual Arts,Red and green are this type of colour scheme,Complementary,Analogous,Primary,Tertiary,A,Red and green are complementary colours,Hard
-425,JSS3,Cultural & Creative Arts,Visual Arts,Blue and orange are this type of colour scheme,Complementary,Primary,Tertiary,Analogous,A,Blue and orange are complementary colours,Hard
-426,JSS3,Cultural & Creative Arts,Visual Arts,Yellow and purple are this type of colour scheme,Complementary,Analogous,Primary,Tertiary,A,Yellow and purple are complementary colours,Hard
 427,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool used for sketching and shading,Pencil,Charcoal,Crayon,Oil pastel,A,Pencil is most common for sketching,Easy
 428,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool that creates dark bold lines,Crayon,Charcoal,Pencil,Oil pastel,B,Charcoal creates dark expressive lines,Easy
-429,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool used for smudging and blending,Crayon,Charcoal,Pencil,Oil pastel,B,Charcoal is good for blending tones,Easy
 430,JSS3,Cultural & Creative Arts,Visual Arts,A drawing tool that adds colour in wax-based form,Crayon,Pencil,Charcoal,Oil pastel,D,Oil pastel adds rich colour in wax form,Easy
 431,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using water-based pigments,Pencil,Charcoal,Crayon,Water colour,D,Water colour is transparent and fluid,Easy
 432,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool using plastic-based pigments,Crayon,Charcoal,Acrylic,Pencil,C,Acrylic is opaque and versatile,Easy
 433,JSS3,Cultural & Creative Arts,Visual Arts,A painting tool made from pigment and binder,Crayon,Charcoal,Pencil,Ink,D,Ink creates permanent marks,Easy
-434,JSS3,Cultural & Creative Arts,Visual Arts,Liquid pigment used for writing and drawing,Crayon,Pencil,Ink,Charcoal,C,Ink can be black or coloured,Easy
 435,JSS3,Cultural & Creative Arts,Visual Arts,Traditional Nigerian textile made with resist-dyeing technique,Indigo,Adire,Batik,tie-dye,B,Adire is Yoruba traditional fabric,Easy
 436,JSS3,Cultural & Creative Arts,Visual Arts,Natural dye produced from indigo plant,Adire,Indigo,Batik,tie-dye,B,Indigo gives deep blue colour,Easy
 437,JSS3,Cultural & Creative Arts,Visual Arts,A wax-resistant dyeing technique,Adire,Batik,Indigo,tie-dye,B,Batik uses wax to resist dye,Easy
 438,JSS3,Cultural & Creative Arts,Visual Arts,A stitching technique to create patterns on fabric,tie-dye,Adire,Indigo,Batik,A,Tie-dye uses folding and tying,Easy
 439,JSS3,Cultural & Creative Arts,Visual Arts,Decorative beads used for adornment,Weaving,Beadwork,Embroidery,Carving,B,Beadwork decorates clothing and objects,Easy
-440,JSS3,Cultural & Creative Arts,Visual Arts,Beads made from animal shells and bones,Beadwork,Embroidery,Carving,Weaving,A,Traditional beadwork uses natural materials,Easy
-441,JSS3,Cultural & Creative Arts,Visual Arts,Beads arranged in geometric patterns,Embroidery,Beadwork,Weaving,Carving,B,Beadwork can form pictures and designs,Easy
-442,JSS3,Cultural & Creative Arts,Visual Arts,Beads used in masquerade regalia,Carving,Beadwork,Weaving,Embroidery,B,Beadwork decorates mask costumes,Easy
 443,JSS3,Cultural & Creative Arts,Visual Arts,Worn during traditional ceremonies and performances,Pottery,Basketry,Masquerade mask,Sculpture,C,Masquerade masks represent spirits and ancestors,Easy
 444,JSS3,Cultural & Creative Arts,Visual Arts,Masquerade masks often have exaggerated features,Masquerade mask,Basketry,Sculpture,Pottery,D,Exaggerated features convey meaning,Easy
 445,JSS3,Cultural & Creative Arts,Visual Arts,Masquerade masks are carved from wood,Masquerade mask,Pottery,Sculpture,Basketry,D,Wood is common material for masks,Easy
@@ -449,26 +424,16 @@
 448,JSS3,Cultural & Creative Arts,Visual Arts,Ceramic ware used for serving food,Ceramics,Pottery,Basketry,Sculpture,A,Ceramics includes decorative pieces,Easy
 449,JSS3,Cultural & Creative Arts,Visual Arts,Pottery decorated with incised patterns,Basketry,Pottery,Ceramics,Sculpture,A,Incised patterns carve into wet clay,Easy
 450,JSS3,Cultural & Creative Arts,Visual Arts,Pottery fired in open kiln,Pottery,Sculpture,Ceramics,Basketry,B,Open firing creates unique surface effects,Easy
-451,JSS3,Cultural & Creative Arts,Visual Arts,Woven container made from straw or grass,Ceramics,Basketry,Sculpture,Pottery,B,Basketry weaves plant materials,Easy
-452,JSS3,Cultural & Creative Arts,Visual Arts,Basket with geometric woven pattern,Ceramics,Pottery,Basketry,Sculpture,C,Basketry creates functional containers,Easy
-453,JSS3,Cultural & Creative Arts,Visual Arts,Basket used for carrying markets,Pottery,Basketry,Ceramics,Sculpture,B,Market baskets are woven strong,Easy
-454,JSS3,Cultural & Creative Arts,Visual Arts,Basketry made from raffia palm strands,Pottery,Ceramics,Basketry,Sculpture,D,Raffia palm is common material,Easy
 455,JSS3,Cultural & Creative Arts,Visual Arts,Creating three-dimensional forms from wood and stone,Pottery,Basketry,Carving,Sculpture,C,Carving removes material to form shape,Easy
-456,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture carved from ivory,Carving,Basketry,Sculpture,Pottery,A,Ivory carving requires skill and patience,Easy
 457,JSS3,Cultural & Creative Arts,Visual Arts,Sculpture in the round is viewed from all sides,Carving,Basketry,Pottery,Sculpture,D,Sculpture in the round is 360 degrees,Easy
-458,JSS3,Cultural & Creative Arts,Visual Arts,Relief sculpture attached to a flat surface,Sculpture,Carving,Pottery,Basketry,A,Relief projects from a background,Easy
 459,JSS3,Cultural & Creative Arts,Visual Arts,Large-scale painting on wall surface,Sculpture,Printing,Mural,Collage,C,Murals decorate public walls and buildings,Easy
 460,JSS3,Cultural & Creative Arts,Visual Arts,Mural depicting historical events,Mural,Printing,Collage,Sculpture,D,Historical murals teach community history,Easy
 461,JSS3,Cultural & Creative Arts,Visual Arts,Mural uses bright colours and symbols,Printing,Mural,Sculpture,Collage,A,Symbols convey meaning in murals,Easy
 462,JSS3,Cultural & Creative Arts,Visual Arts,Mural created by multiple artists,Mural,Sculpture,Collage,Printing,C,Collaborative murals unite communities,Easy
-463,JSS3,Cultural & Creative Arts,Visual Arts,Three-dimensional art form expressing ideas,Sculpture,Mural,Printing,Collage,A,Sculpture uses clay metal wood stone,Easy
-464,JSS3,Cultural & Creative Arts,Visual Arts,Bronze sculpture from ancient Benin,Sculpture,Printing,Mural,Collage,C,Benin bronze works show royal power,Easy
-465,JSS3,Cultural & Creative Arts,Visual Arts,Uli wall drawing by Nigerian artists,Printing,Sculpture,Mural,Collage,A,Uli uses body paints and wall art,Easy
 466,JSS3,Cultural & Creative Arts,Visual Arts,A flat picture that is drawn or painted on paper,Sculpture,Mural,Pottery,Painting,D,Paintings are two-dimensional flat works,Easy
 467,JSS3,Cultural & Creative Arts,Visual Arts,Still life arranges objects for drawing,2D vs 3D,Nigerian traditional,Drawing shading,Art tools,C,Still life helps practice observation skills,Easy
 468,JSS3,Cultural & Creative Arts,Visual Arts,2D artwork has length and width only,Drawing shading,2D vs 3D,Nigerian traditional,Art tools,B,2D examples include drawings and paintings,Easy
 469,JSS3,Cultural & Creative Arts,Visual Arts,3D artwork has length width and height,Drawing shading,2D vs 3D,Art tools,Nigerian traditional,D,3D examples include sculpture and pottery,Easy
-470,JSS3,Cultural & Creative Arts,Visual Arts,Shading creates illusion of form and volume,2D vs 3D,Drawing shading,Nigerian traditional,Art tools,B,Shading uses light and dark values,Easy
 471,JSS3,Cultural & Creative Arts,Visual Arts,H pencil produces lighter marks than 2B,2B,4B,6B,8B,A,H pencil is hard and gives light lines,Medium
 472,JSS3,Cultural & Creative Arts,Visual Arts,B pencil produces medium darkness,2B,4B,6B,8B,B,B pencil is softer than H,Medium
 473,JSS3,Cultural & Creative Arts,Visual Arts,6B pencil produces very dark marks,2B,6B,4B,8B,B,6B is soft dark good for shading,Medium
@@ -480,9 +445,6 @@
 479,JSS3,Cultural & Creative Arts,Visual Arts,Adire cloth uses indigo dye,Art techniques,Nigerian traditional,Modern visual arts,Colour theory,D,Adire is resist-dyed Yoruba fabric,Medium
 480,JSS3,Cultural & Creative Arts,Visual Arts,Indigo dye produces blue colour,Colour theory,Nigerian traditional,Art techniques,Modern visual arts,C,Indigo is natural plant dye,Medium
 481,JSS3,Cultural & Creative Arts,Visual Arts,Adire patterns have symbolic meanings,Colour theory,Art techniques,Modern visual arts,Nigerian traditional,D,Symbols in adire tell stories,Medium
-482,JSS3,Cultural & Creative Arts,Visual Arts,Beadwork uses seed and glass beads,Colour theory,Art techniques,Nigerian traditional,Modern visual arts,A,Beadwork creates decorative patterns,Medium
-483,JSS3,Cultural & Creative Arts,Visual Arts,Masquerade masks represent cultural spirits,Colour theory,Art techniques,Nigerian traditional,Modern visual arts,B,Masks perform in festivals,Medium
-484,JSS3,Cultural & Creative Arts,Visual Arts,Pottery forms functional and decorative vessels,Colour theory,Nigerian traditional,Art techniques,Modern visual arts,B,Pottery is ancient Nigerian craft,Medium
 485,JSS3,Cultural & Creative Arts,Visual Arts,Basketry woven from plant fibers,Colour theory,Art techniques,Nigerian traditional,Modern visual arts,D,Basketry serves daily needs,Medium
 486,JSS3,Cultural & Creative Arts,Visual Arts,Carving shapes wood stone and ivory,Principles of art,Elements of art,2D vs 3D,Art tools,B,Carving creates sculpture and artefacts,Easy
 487,JSS3,Cultural & Creative Arts,Visual Arts,Mural paintings decorate community buildings,Elements of art,Principles of art,2D vs 3D,Art tools,B,Murals express community identity,Easy
@@ -799,7 +761,6 @@
 798,JSS3,Cultural & Creative Arts,Drama,What is the main goal of theatrical improvisation exercises in training?,To memorize classical scripts word-for-word,To develop quick thinking trust and spontaneity in actors,To construct heavy wooden stage platforms,To sew elaborate velvet stage curtains,B,Improvisation exercises build responsive acting skills and ensemble trust.,Hard
 799,JSS3,Cultural & Creative Arts,Drama,Which role is in charge of running the production?,Actor,Stage manager,Choreographer,Painter,B,The stage manager coordinates the production.,Medium
 800,JSS3,Cultural & Creative Arts,Drama,What is the clothing worn by actors in a play called?,Set,Prop,Costume,Script,C,Costumes are the clothes actors wear.,Easy
-801,JSS3,Cultural & Creative Arts,Music,What is the element of music that refers to the pattern of strong and weak beats?,Rhythm,Melody,Harmony,Timbre,A,Rhythm is the pattern of strong and weak beats that gives music its pulse.,Medium
 802,JSS3,Cultural & Creative Arts,Dance,Which of the following is a Nigerian traditional dance?,Salsa,Tango,Waltz,Afo,D,Afo is a traditional Igbo dance from the south-east of Nigeria.,Easy
 803,JSS3,Cultural & Creative Arts,Visual Arts,What are the three primary colours of paint?,"Red, green, blue","Orange, yellow, purple","White, black, grey","Red, yellow, blue",D,"Red, yellow and blue are the primary colours of paint.",Medium
 804,JSS3,Cultural & Creative Arts,Drama,What do we call a person who acts in a play?,Actor,Painter,Musician,Dancer,A,An actor performs a role in a play.,Easy
@@ -807,7 +768,6 @@
 806,JSS3,Cultural & Creative Arts,Dance,What do dancers use to move their bodies to music?,Paint,Clay,Script,Rhythm,D,Dancers move to the rhythm of the music.,Easy
 807,JSS3,Cultural & Creative Arts,Visual Arts,Which of the following is a fine art?,Painting,Cooking,Farming,Driving,A,"Painting is one of the fine arts, along with sculpture and drawing.",Easy
 808,JSS3,Cultural & Creative Arts,Drama,What do we call a short dramatic performance on a stage?,A painting,A song,A poem,A play,D,A play is a dramatic performance that is acted on a stage.,Medium
-809,JSS3,Cultural & Creative Arts,Music,Which instrument makes sound when its strings are plucked?,Guitar,Flute,Trumpet,Drum,A,Guitar strings vibrate when they are plucked to make sound.,Easy
 810,JSS3,Cultural & Creative Arts,Drama,What is a short play in a single act called?,Pantomime,Choreography,Ballad,One-act play,D,A one-act play is performed in a single act.,Easy
 811,JSS3,Cultural & Creative Arts,Visual Arts,"Paintings and drawings are flat, so they belong to which art category?",Three-dimensional art,Two-dimensional art,Performing art,Applied art,B,"Paintings and drawings are flat, so they are two-dimensional works.",Easy
 812,JSS3,Cultural & Creative Arts,Drama,What is comic relief in a play?,The saddest scene,The end of the play,A funny scene that lightens the tension,A type of costume,C,Comic relief is a funny moment that relieves the tension of a serious scene.,Easy
@@ -818,14 +778,12 @@
 817,JSS3,Cultural & Creative Arts,Music,The length of time a musical sound lasts is its,Duration,Pitch,Volume,Quality,A,Duration refers to the length of sound.,Easy
 818,JSS3,Cultural & Creative Arts,Music,Which solfa note is the first degree of the scale?,Do,Re,Mi,Sol,A,Do is the first degree (tonic) of the scale.,Easy
 819,JSS3,Cultural & Creative Arts,Music,The highness or lowness of a musical sound,Duration,Pitch,Volume,Texture,B,Pitch is determined by the frequency of vibration.,Easy
-820,JSS3,Cultural & Creative Arts,Music,The degree of loudness or softness in music,Tempo,Dynamics,Pitch,Harmony,B,Dynamics refer to volume levels in music.,Easy
 821,JSS3,Cultural & Creative Arts,Music,The first note of a major scale is called,Re,Mi,Do,Fa,C,Do is the tonic or first note of the scale.,Easy
 822,JSS3,Cultural & Creative Arts,Music,A symbol used to indicate the pitch of written notes,Bar,Staff,Rest,Clef,D,Clefs like treble and bass define note names.,Easy
 823,JSS3,Cultural & Creative Arts,Music,The five horizontal lines and four spaces for writing music,Scale,Clef,Chord,Staff,D,Music is written on a five-line staff.,Easy
 824,JSS3,Cultural & Creative Arts,Music,Short lines used for notes above or below the staff,Bar lines,Ledger lines,Double bars,Slurs,B,Ledger lines extend the range of the staff.,Easy
 825,JSS3,Cultural & Creative Arts,Music,A vertical line that divides the staff into measures,Double bar,Staff,Bar line,Clef,C,Bar lines group beats into measures.,Easy
 826,JSS3,Cultural & Creative Arts,Music,A musical symbol that represents silence,Rest,Note,Clef,Sharp,A,Rests indicate periods of silence in music.,Easy
-827,JSS3,Cultural & Creative Arts,Music,A note that lasts for four beats in 4/4 time,Minim,Crotchet,Semibreve,Quaver,C,A semibreve is a whole note lasting four beats.,Easy
 828,JSS3,Cultural & Creative Arts,Music,A note that lasts for two beats in 4/4 time,Semibreve,Crotchet,Minim,Quaver,C,A minim is a half note lasting two beats.,Easy
 829,JSS3,Cultural & Creative Arts,Music,A note that lasts for one beat in 4/4 time,Minim,Semibreve,Crotchet,Quaver,C,A crotchet is a quarter note lasting one beat.,Easy
 830,JSS3,Cultural & Creative Arts,Music,Two dots at the end of a section of music mean,Repeat,Stop,Pause,Faster,A,The repeat sign tells you to play the section again.,Easy
@@ -904,12 +862,10 @@
 903,JSS3,Cultural & Creative Arts,Visual Arts,Which element of art is formed by a moving point?,Shape,Space,Value,Line,D,A line is the path traced by a moving point.,Medium
 904,JSS3,Cultural & Creative Arts,Drama,Which theatre practitioner interprets the script and guides the actors?,Playwright,Prompter,Director,Usher,C,The director interprets the script and guides the actors in performance.,Medium
 905,JSS3,Cultural & Creative Arts,Visual Arts,What art is displayed and sold at an exhibition?,Painting,Crochet,Weaving,Singing,A,Paintings and artworks are shown at exhibitions.,Easy
-906,JSS3,Cultural & Creative Arts,Dance,The Bata dance accompanied by talking drums is associated with which people?,Igbo,Hausa,Yoruba,Tiv,C,Bata drumming and dance are strongly associated with Yoruba culture.,Easy
 907,JSS3,Cultural & Creative Arts,Visual Arts,Mixing blue and yellow paint gives which colour?,Green,Orange,Purple,Brown,A,Blue and yellow are primary colours whose mixture gives green.,Easy
 908,JSS3,Cultural & Creative Arts,Drama,Which character opposes the protagonist in a play?,Narrator,Chorus leader,Prompter,Antagonist,D,The antagonist creates conflict by opposing the protagonist.,Easy
 909,JSS3,Cultural & Creative Arts,Music,To which family does the trumpet belong?,String,Percussion,Brass,Woodwind,C,The trumpet is a brass instrument played by buzzing the lips.,Easy
 910,JSS3,Cultural & Creative Arts,Dance,The Eyo masquerade festival in white garments is famously held in which city?,Lagos,Kano,Enugu,Jos,A,The Eyo festival is a famous Lagos Island masquerade celebration.,Hard
-911,JSS3,Cultural & Creative Arts,Visual Arts,Which of these colours is a primary colour?,Green,Orange,Purple,Red,D,Red is one of the three primary colours with blue and yellow.,Easy
 912,JSS3,Cultural & Creative Arts,Drama,Which part of a theatre building seats the audience?,Auditorium,Stage,Wing,Green room,A,The audience sits in the auditorium to watch the performance.,Easy
 913,JSS3,Cultural & Creative Arts,Music,The talking drum belongs to which instrument family?,Brass,Percussion,String,Woodwind,B,The talking drum is struck and squeezed to produce sound so it is percussion.,Easy
 914,JSS3,Cultural & Creative Arts,Dance,Egungun ancestral masquerade appearances are mainly associated with which people?,Igbo,Efik,Jukun,Yoruba,D,Egungun represents ancestral spirits in Yoruba communities.,Medium
@@ -943,7 +899,6 @@
 942,JSS3,Cultural & Creative Arts,Dance,Traditional dances primarily help to preserve what?,Modern fashion,Foreign games,Written records,Cultural heritage,D,Traditional dance passes customs and values to younger generations.,Easy
 943,JSS3,Cultural & Creative Arts,Visual Arts,Art made by sticking paper cloth and other materials onto a surface is called what?,Collage,Etching,Fresco,Engraving,A,Collage means pasting found materials onto a flat surface.,Easy
 944,JSS3,Cultural & Creative Arts,Drama,What is a short remark spoken by an actor quietly to the audience?,Aside,Soliloquy,Dialogue,Prologue,A,An aside is spoken quietly so other characters do not hear it.,Medium
-945,JSS3,Cultural & Creative Arts,Music,The regular recurrent pulse felt in music is called what?,Melody,Rhythm,Harmony,Timbre,B,Rhythm is the regular pattern of beats in music.,Easy
 946,JSS3,Cultural & Creative Arts,Dance,Why do dancers wear traditional costume in a cultural performance?,To hide the steps,To express character and culture,To make drumming louder,To replace music,B,Costume helps to express the character and cultural identity.,Easy
 947,JSS3,Cultural & Creative Arts,Visual Arts,Which Nigerian artist painted the famous work Anyaguwu in 1952?,Yusuf Grillo,Bruce Onobrakpeya,Demas Nwoko,Ben Enwonwu,D,Ben Enwonwu painted Anyaguwu also called Mother and Child.,Medium
 948,JSS3,Cultural & Creative Arts,Drama,Which group of performers comments on the action in a traditional play?,Audience,Ushers,Singers only,Chorus,D,The chorus comments on events and guides the audience understanding.,Easy

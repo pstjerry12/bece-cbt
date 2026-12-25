@@ -39,207 +39,10 @@
 38,JSS3,Igbo Language,Vocabulary,Which of the following is friend in Igbo?,onye,nwa,enyi,ebe,C,Friend is 'enyi' in Igbo.,Easy
 39,JSS3,Igbo Language,Vocabulary,Which of the following is animal in Igbo?,nwa,ihe,ebe,anụmanụ,D,Animal is 'anụmanụ' in Igbo.,Easy
 40,JSS3,Igbo Language,Vocabulary,Which of the following is bird in Igbo?,nnụnụ,anụ,ọhịa,anụmanụ,A,Bird is 'nnụnụ' in Igbo.,Easy
-41,JSS3,Igbo Language,Vocabulary,water is which of these in Igbo?,nri,mmiri,ego,ụlọ,B,Water is 'mmiri' in Igbo.,Easy
-42,JSS3,Igbo Language,Vocabulary,food is which of these in Igbo?,mmiri,anụ,nri,ihe,C,Food is 'nri' in Igbo.,Easy
-43,JSS3,Igbo Language,Vocabulary,meat is which of these in Igbo?,nri,mmiri,ego,anụ,D,Meat is 'anụ' in Igbo.,Easy
-44,JSS3,Igbo Language,Vocabulary,house is which of these in Igbo?,ụlọ,nwa,ahịa,ụzọ,A,House is 'ụlọ' in Igbo.,Easy
-45,JSS3,Igbo Language,Vocabulary,market is which of these in Igbo?,ụlọ,ahịa,ụzọ,onye,B,Market is 'ahịa' in Igbo.,Easy
-46,JSS3,Igbo Language,Vocabulary,money is which of these in Igbo?,nri,mmiri,ego,ụlọ,C,Money is 'ego' in Igbo.,Easy
-47,JSS3,Igbo Language,Vocabulary,child is which of these in Igbo?,nna,nne,ụzọ,nwa,D,Child is 'nwa' in Igbo.,Easy
-48,JSS3,Igbo Language,Vocabulary,mother is which of these in Igbo?,nne,nna,nwanyị,onye,A,Mother is 'nne' in Igbo.,Easy
-49,JSS3,Igbo Language,Vocabulary,father is which of these in Igbo?,nne,nna,nwoke,onye,B,Father is 'nna' in Igbo.,Easy
-50,JSS3,Igbo Language,Vocabulary,woman is which of these in Igbo?,nwoke,nwa,nwanyị,onye,C,Woman is 'nwanyị' in Igbo.,Easy
-51,JSS3,Igbo Language,Vocabulary,man is which of these in Igbo?,nwa,nne,onye,nwoke,D,Man is 'nwoke' in Igbo.,Easy
-52,JSS3,Igbo Language,Vocabulary,person is which of these in Igbo?,onye,nwa,ụlọ,ebe,A,Person is 'onye' in Igbo.,Easy
-53,JSS3,Igbo Language,Vocabulary,thing is which of these in Igbo?,okwu,ihe,nri,onye,B,Thing is 'ihe' in Igbo.,Easy
-54,JSS3,Igbo Language,Vocabulary,word is which of these in Igbo?,ihe,ozi,okwu,nwa,C,Word is 'okwu' in Igbo.,Easy
-55,JSS3,Igbo Language,Vocabulary,message is which of these in Igbo?,akụkọ,ihe,onye,ozi,D,Message is 'ozi' in Igbo.,Easy
-56,JSS3,Igbo Language,Vocabulary,news is which of these in Igbo?,akụkọ,ozi,ihe,ebe,A,News is 'akụkọ' in Igbo.,Easy
-57,JSS3,Igbo Language,Vocabulary,sun is which of these in Igbo?,mwụda,anyanwụ,kpakpando,okwukwo,B,Sun is 'anyanwụ' in Igbo.,Easy
-58,JSS3,Igbo Language,Vocabulary,moon is which of these in Igbo?,anyanwụ,kpakpando,ọnwa,okwukwo,C,Moon is 'ọnwa' in Igbo.,Easy
-59,JSS3,Igbo Language,Vocabulary,star is which of these in Igbo?,anyanwụ,mwụda,okwukwo,kpakpando,D,Star is 'kpakpando' in Igbo.,Easy
-60,JSS3,Igbo Language,Vocabulary,cloud is which of these in Igbo?,igwe ojii,anyanwụ,mwụda,mmiri,A,Cloud is 'igwe ojii' in Igbo.,Easy
-61,JSS3,Igbo Language,Vocabulary,rain is which of these in Igbo?,mmiri,mmiri ozuzo,anwụ,okwukwo,B,Rain is 'mmiri ozuzo' in Igbo.,Easy
-62,JSS3,Igbo Language,Vocabulary,wind is which of these in Igbo?,mmiri,okwukwo,ikuku,mmụọ,C,Wind is 'ikuku' in Igbo.,Easy
-63,JSS3,Igbo Language,Vocabulary,spirit is which of these in Igbo?,mmiri,ikuku,anwụ,mmụọ,D,Spirit is 'mmụọ' in Igbo.,Easy
-64,JSS3,Igbo Language,Vocabulary,fire is which of these in Igbo?,ọkụ,mmiri,nri,ụlọ,A,Fire is 'ọkụ' in Igbo.,Easy
-65,JSS3,Igbo Language,Vocabulary,land is which of these in Igbo?,ụwa,ala,ebe,ahịa,B,Land is 'ala' in Igbo.,Easy
-66,JSS3,Igbo Language,Vocabulary,world is which of these in Igbo?,ala,ahịa,ụwa,onye,C,World is 'ụwa' in Igbo.,Easy
-67,JSS3,Igbo Language,Vocabulary,place is which of these in Igbo?,ala,ụzọ,ihe,ebe,D,Place is 'ebe' in Igbo.,Easy
-68,JSS3,Igbo Language,Vocabulary,road is which of these in Igbo?,ụzọ,ebe,ahịa,onye,A,Road is 'ụzọ' in Igbo.,Easy
-69,JSS3,Igbo Language,Vocabulary,country is which of these in Igbo?,ụwa,mba,ala,nwa,B,Country is 'mba' in Igbo.,Easy
-70,JSS3,Igbo Language,Vocabulary,life is which of these in Igbo?,anwụ,ihe,ndụ,onye,C,Life is 'ndụ' in Igbo.,Easy
-71,JSS3,Igbo Language,Vocabulary,death is which of these in Igbo?,ndụ,nwa,ụlọ,ọnwụ,D,Death is 'ọnwụ' in Igbo.,Medium
-72,JSS3,Igbo Language,Vocabulary,song is which of these in Igbo?,abụ,egwu,ihe,onye,A,Song is 'abụ' in Igbo.,Medium
-73,JSS3,Igbo Language,Vocabulary,fear is which of these in Igbo?,abụ,egwu,ihe,onye,B,Fear is 'egwu' in Igbo.,Medium
-74,JSS3,Igbo Language,Vocabulary,tool is which of these in Igbo?,ihe,ụzọ,ngwa ọrụ,ebe,C,Tool is 'ngwa ọrụ' in Igbo.,Medium
-75,JSS3,Igbo Language,Vocabulary,work is which of these in Igbo?,oge,ihe,ebe,ọrụ,D,Work is 'ọrụ' in Igbo.,Medium
-76,JSS3,Igbo Language,Vocabulary,time is which of these in Igbo?,oge,aha,ego,ụlọ,A,Time is 'oge' in Igbo.,Medium
-77,JSS3,Igbo Language,Vocabulary,name is which of these in Igbo?,oge,aha,ihe,ụzọ,B,Name is 'aha' in Igbo.,Medium
-78,JSS3,Igbo Language,Vocabulary,friend is which of these in Igbo?,onye,nwa,enyi,ebe,C,Friend is 'enyi' in Igbo.,Medium
-79,JSS3,Igbo Language,Vocabulary,animal is which of these in Igbo?,nwa,ihe,ebe,anụmanụ,D,Animal is 'anụmanụ' in Igbo.,Medium
-80,JSS3,Igbo Language,Vocabulary,bird is which of these in Igbo?,nnụnụ,anụ,ọhịa,anụmanụ,A,Bird is 'nnụnụ' in Igbo.,Medium
-81,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means water.,nri,mmiri,ego,ụlọ,B,Water is 'mmiri' in Igbo.,Medium
-82,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means food.,mmiri,anụ,nri,ihe,C,Food is 'nri' in Igbo.,Medium
-83,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means meat.,nri,mmiri,ego,anụ,D,Meat is 'anụ' in Igbo.,Medium
-84,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means house.,ụlọ,nwa,ahịa,ụzọ,A,House is 'ụlọ' in Igbo.,Medium
-85,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means market.,ụlọ,ahịa,ụzọ,onye,B,Market is 'ahịa' in Igbo.,Medium
-86,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means money.,nri,mmiri,ego,ụlọ,C,Money is 'ego' in Igbo.,Medium
-87,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means child.,nna,nne,ụzọ,nwa,D,Child is 'nwa' in Igbo.,Medium
-88,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means mother.,nne,nna,nwanyị,onye,A,Mother is 'nne' in Igbo.,Medium
-89,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means father.,nne,nna,nwoke,onye,B,Father is 'nna' in Igbo.,Medium
-90,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means woman.,nwoke,nwa,nwanyị,onye,C,Woman is 'nwanyị' in Igbo.,Medium
-91,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means man.,nwa,nne,onye,nwoke,D,Man is 'nwoke' in Igbo.,Hard
-92,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means person.,onye,nwa,ụlọ,ebe,A,Person is 'onye' in Igbo.,Hard
-93,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means thing.,okwu,ihe,nri,onye,B,Thing is 'ihe' in Igbo.,Hard
-94,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means word.,ihe,ozi,okwu,nwa,C,Word is 'okwu' in Igbo.,Hard
-95,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means message.,akụkọ,ihe,onye,ozi,D,Message is 'ozi' in Igbo.,Hard
-96,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means news.,akụkọ,ozi,ihe,ebe,A,News is 'akụkọ' in Igbo.,Hard
-97,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means sun.,mwụda,anyanwụ,kpakpando,okwukwo,B,Sun is 'anyanwụ' in Igbo.,Hard
-98,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means moon.,anyanwụ,kpakpando,ọnwa,okwukwo,C,Moon is 'ọnwa' in Igbo.,Hard
-99,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means star.,anyanwụ,mwụda,okwukwo,kpakpando,D,Star is 'kpakpando' in Igbo.,Hard
-100,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means cloud.,igwe ojii,anyanwụ,mwụda,mmiri,A,Cloud is 'igwe ojii' in Igbo.,Hard
-101,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means rain.,mmiri,mmiri ozuzo,anwụ,okwukwo,B,Rain is 'mmiri ozuzo' in Igbo.,Easy
-102,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means wind.,mmiri,okwukwo,ikuku,mmụọ,C,Wind is 'ikuku' in Igbo.,Easy
-103,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means spirit.,mmiri,ikuku,anwụ,mmụọ,D,Spirit is 'mmụọ' in Igbo.,Easy
-104,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means fire.,ọkụ,mmiri,nri,ụlọ,A,Fire is 'ọkụ' in Igbo.,Easy
-105,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means land.,ụwa,ala,ebe,ahịa,B,Land is 'ala' in Igbo.,Easy
-106,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means world.,ala,ahịa,ụwa,onye,C,World is 'ụwa' in Igbo.,Easy
-107,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means place.,ala,ụzọ,ihe,ebe,D,Place is 'ebe' in Igbo.,Easy
-108,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means road.,ụzọ,ebe,ahịa,onye,A,Road is 'ụzọ' in Igbo.,Easy
-109,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means country.,ụwa,mba,ala,nwa,B,Country is 'mba' in Igbo.,Easy
-110,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means life.,anwụ,ihe,ndụ,onye,C,Life is 'ndụ' in Igbo.,Easy
-111,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means death.,ndụ,nwa,ụlọ,ọnwụ,D,Death is 'ọnwụ' in Igbo.,Easy
-112,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means song.,abụ,egwu,ihe,onye,A,Song is 'abụ' in Igbo.,Easy
-113,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means fear.,abụ,egwu,ihe,onye,B,Fear is 'egwu' in Igbo.,Easy
-114,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means tool.,ihe,ụzọ,ngwa ọrụ,ebe,C,Tool is 'ngwa ọrụ' in Igbo.,Easy
-115,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means work.,oge,ihe,ebe,ọrụ,D,Work is 'ọrụ' in Igbo.,Easy
-116,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means time.,oge,aha,ego,ụlọ,A,Time is 'oge' in Igbo.,Easy
-117,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means name.,oge,aha,ihe,ụzọ,B,Name is 'aha' in Igbo.,Easy
-118,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means friend.,onye,nwa,enyi,ebe,C,Friend is 'enyi' in Igbo.,Easy
-119,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means animal.,nwa,ihe,ebe,anụmanụ,D,Animal is 'anụmanụ' in Igbo.,Easy
-120,JSS3,Igbo Language,Vocabulary,Select the Igbo word that means bird.,nnụnụ,anụ,ọhịa,anụmanụ,A,Bird is 'nnụnụ' in Igbo.,Easy
-121,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for water?,nri,mmiri,ego,ụlọ,B,Water is 'mmiri' in Igbo.,Easy
 122,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for food?,mmiri,anụ,nri,ihe,C,Food is 'nri' in Igbo.,Easy
 123,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for meat?,nri,mmiri,ego,anụ,D,Meat is 'anụ' in Igbo.,Easy
 124,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for house?,ụlọ,nwa,ahịa,ụzọ,A,House is 'ụlọ' in Igbo.,Easy
 125,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for market?,ụlọ,ahịa,ụzọ,onye,B,Market is 'ahịa' in Igbo.,Easy
-126,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for money?,nri,mmiri,ego,ụlọ,C,Money is 'ego' in Igbo.,Easy
-127,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for child?,nna,nne,ụzọ,nwa,D,Child is 'nwa' in Igbo.,Easy
-128,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for mother?,nne,nna,nwanyị,onye,A,Mother is 'nne' in Igbo.,Easy
-129,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for father?,nne,nna,nwoke,onye,B,Father is 'nna' in Igbo.,Easy
-130,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for woman?,nwoke,nwa,nwanyị,onye,C,Woman is 'nwanyị' in Igbo.,Easy
-131,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for man?,nwa,nne,onye,nwoke,D,Man is 'nwoke' in Igbo.,Easy
-132,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for person?,onye,nwa,ụlọ,ebe,A,Person is 'onye' in Igbo.,Easy
-133,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for thing?,okwu,ihe,nri,onye,B,Thing is 'ihe' in Igbo.,Easy
-134,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for word?,ihe,ozi,okwu,nwa,C,Word is 'okwu' in Igbo.,Easy
-135,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for message?,akụkọ,ihe,onye,ozi,D,Message is 'ozi' in Igbo.,Easy
-136,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for news?,akụkọ,ozi,ihe,ebe,A,News is 'akụkọ' in Igbo.,Easy
-137,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for sun?,mwụda,anyanwụ,kpakpando,okwukwo,B,Sun is 'anyanwụ' in Igbo.,Easy
-138,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for moon?,anyanwụ,kpakpando,ọnwa,okwukwo,C,Moon is 'ọnwa' in Igbo.,Easy
-139,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for star?,anyanwụ,mwụda,okwukwo,kpakpando,D,Star is 'kpakpando' in Igbo.,Easy
-140,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for cloud?,igwe ojii,anyanwụ,mwụda,mmiri,A,Cloud is 'igwe ojii' in Igbo.,Easy
-141,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for rain?,mmiri,mmiri ozuzo,anwụ,okwukwo,B,Rain is 'mmiri ozuzo' in Igbo.,Easy
-142,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for wind?,mmiri,okwukwo,ikuku,mmụọ,C,Wind is 'ikuku' in Igbo.,Easy
-143,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for spirit?,mmiri,ikuku,anwụ,mmụọ,D,Spirit is 'mmụọ' in Igbo.,Easy
-144,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for fire?,ọkụ,mmiri,nri,ụlọ,A,Fire is 'ọkụ' in Igbo.,Easy
-145,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for land?,ụwa,ala,ebe,ahịa,B,Land is 'ala' in Igbo.,Easy
-146,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for world?,ala,ahịa,ụwa,onye,C,World is 'ụwa' in Igbo.,Easy
-147,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for place?,ala,ụzọ,ihe,ebe,D,Place is 'ebe' in Igbo.,Easy
-148,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for road?,ụzọ,ebe,ahịa,onye,A,Road is 'ụzọ' in Igbo.,Easy
-149,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for country?,ụwa,mba,ala,nwa,B,Country is 'mba' in Igbo.,Easy
-150,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for life?,anwụ,ihe,ndụ,onye,C,Life is 'ndụ' in Igbo.,Easy
-151,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for death?,ndụ,nwa,ụlọ,ọnwụ,D,Death is 'ọnwụ' in Igbo.,Easy
-152,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for song?,abụ,egwu,ihe,onye,A,Song is 'abụ' in Igbo.,Easy
-153,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for fear?,abụ,egwu,ihe,onye,B,Fear is 'egwu' in Igbo.,Easy
-154,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for tool?,ihe,ụzọ,ngwa ọrụ,ebe,C,Tool is 'ngwa ọrụ' in Igbo.,Easy
-155,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for work?,oge,ihe,ebe,ọrụ,D,Work is 'ọrụ' in Igbo.,Easy
-156,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for time?,oge,aha,ego,ụlọ,A,Time is 'oge' in Igbo.,Easy
-157,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for name?,oge,aha,ihe,ụzọ,B,Name is 'aha' in Igbo.,Easy
-158,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for friend?,onye,nwa,enyi,ebe,C,Friend is 'enyi' in Igbo.,Easy
-159,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for animal?,nwa,ihe,ebe,anụmanụ,D,Animal is 'anụmanụ' in Igbo.,Easy
-160,JSS3,Igbo Language,Vocabulary,Which one is the Igbo word for bird?,nnụnụ,anụ,ọhịa,anụmanụ,A,Bird is 'nnụnụ' in Igbo.,Easy
-161,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for water from the list.,nri,mmiri,ego,ụlọ,B,Water is 'mmiri' in Igbo.,Easy
-162,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for food from the list.,mmiri,anụ,nri,ihe,C,Food is 'nri' in Igbo.,Easy
-163,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for meat from the list.,nri,mmiri,ego,anụ,D,Meat is 'anụ' in Igbo.,Easy
-164,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for house from the list.,ụlọ,nwa,ahịa,ụzọ,A,House is 'ụlọ' in Igbo.,Easy
-165,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for market from the list.,ụlọ,ahịa,ụzọ,onye,B,Market is 'ahịa' in Igbo.,Easy
-166,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for money from the list.,nri,mmiri,ego,ụlọ,C,Money is 'ego' in Igbo.,Easy
-167,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for child from the list.,nna,nne,ụzọ,nwa,D,Child is 'nwa' in Igbo.,Easy
-168,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for mother from the list.,nne,nna,nwanyị,onye,A,Mother is 'nne' in Igbo.,Easy
-169,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for father from the list.,nne,nna,nwoke,onye,B,Father is 'nna' in Igbo.,Easy
-170,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for woman from the list.,nwoke,nwa,nwanyị,onye,C,Woman is 'nwanyị' in Igbo.,Easy
-171,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for man from the list.,nwa,nne,onye,nwoke,D,Man is 'nwoke' in Igbo.,Medium
-172,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for person from the list.,onye,nwa,ụlọ,ebe,A,Person is 'onye' in Igbo.,Medium
-173,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for thing from the list.,okwu,ihe,nri,onye,B,Thing is 'ihe' in Igbo.,Medium
-174,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for word from the list.,ihe,ozi,okwu,nwa,C,Word is 'okwu' in Igbo.,Medium
-175,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for message from the list.,akụkọ,ihe,onye,ozi,D,Message is 'ozi' in Igbo.,Medium
-176,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for news from the list.,akụkọ,ozi,ihe,ebe,A,News is 'akụkọ' in Igbo.,Medium
-177,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for sun from the list.,mwụda,anyanwụ,kpakpando,okwukwo,B,Sun is 'anyanwụ' in Igbo.,Medium
-178,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for moon from the list.,anyanwụ,kpakpando,ọnwa,okwukwo,C,Moon is 'ọnwa' in Igbo.,Medium
-179,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for star from the list.,anyanwụ,mwụda,okwukwo,kpakpando,D,Star is 'kpakpando' in Igbo.,Medium
-180,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for cloud from the list.,igwe ojii,anyanwụ,mwụda,mmiri,A,Cloud is 'igwe ojii' in Igbo.,Medium
-181,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for rain from the list.,mmiri,mmiri ozuzo,anwụ,okwukwo,B,Rain is 'mmiri ozuzo' in Igbo.,Medium
-182,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for wind from the list.,mmiri,okwukwo,ikuku,mmụọ,C,Wind is 'ikuku' in Igbo.,Medium
-183,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for spirit from the list.,mmiri,ikuku,anwụ,mmụọ,D,Spirit is 'mmụọ' in Igbo.,Medium
-184,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for fire from the list.,ọkụ,mmiri,nri,ụlọ,A,Fire is 'ọkụ' in Igbo.,Medium
-185,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for land from the list.,ụwa,ala,ebe,ahịa,B,Land is 'ala' in Igbo.,Medium
-186,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for world from the list.,ala,ahịa,ụwa,onye,C,World is 'ụwa' in Igbo.,Medium
-187,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for place from the list.,ala,ụzọ,ihe,ebe,D,Place is 'ebe' in Igbo.,Medium
-188,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for road from the list.,ụzọ,ebe,ahịa,onye,A,Road is 'ụzọ' in Igbo.,Medium
-189,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for country from the list.,ụwa,mba,ala,nwa,B,Country is 'mba' in Igbo.,Medium
-190,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for life from the list.,anwụ,ihe,ndụ,onye,C,Life is 'ndụ' in Igbo.,Medium
-191,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for death from the list.,ndụ,nwa,ụlọ,ọnwụ,D,Death is 'ọnwụ' in Igbo.,Hard
-192,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for song from the list.,abụ,egwu,ihe,onye,A,Song is 'abụ' in Igbo.,Hard
-193,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for fear from the list.,abụ,egwu,ihe,onye,B,Fear is 'egwu' in Igbo.,Hard
-194,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for tool from the list.,ihe,ụzọ,ngwa ọrụ,ebe,C,Tool is 'ngwa ọrụ' in Igbo.,Hard
-195,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for work from the list.,oge,ihe,ebe,ọrụ,D,Work is 'ọrụ' in Igbo.,Hard
-196,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for time from the list.,oge,aha,ego,ụlọ,A,Time is 'oge' in Igbo.,Hard
-197,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for name from the list.,oge,aha,ihe,ụzọ,B,Name is 'aha' in Igbo.,Hard
-198,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for friend from the list.,onye,nwa,enyi,ebe,C,Friend is 'enyi' in Igbo.,Hard
-199,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for animal from the list.,nwa,ihe,ebe,anụmanụ,D,Animal is 'anụmanụ' in Igbo.,Hard
-200,JSS3,Igbo Language,Vocabulary,Identify the Igbo word for bird from the list.,nnụnụ,anụ,ọhịa,anụmanụ,A,Bird is 'nnụnụ' in Igbo.,Hard
-201,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of water below.,nri,mmiri,ego,ụlọ,B,Water is 'mmiri' in Igbo.,Easy
-202,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of food below.,mmiri,anụ,nri,ihe,C,Food is 'nri' in Igbo.,Easy
-203,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of meat below.,nri,mmiri,ego,anụ,D,Meat is 'anụ' in Igbo.,Easy
-204,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of house below.,ụlọ,nwa,ahịa,ụzọ,A,House is 'ụlọ' in Igbo.,Easy
-205,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of market below.,ụlọ,ahịa,ụzọ,onye,B,Market is 'ahịa' in Igbo.,Easy
-206,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of money below.,nri,mmiri,ego,ụlọ,C,Money is 'ego' in Igbo.,Easy
-207,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of child below.,nna,nne,ụzọ,nwa,D,Child is 'nwa' in Igbo.,Easy
-208,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of mother below.,nne,nna,nwanyị,onye,A,Mother is 'nne' in Igbo.,Easy
-209,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of father below.,nne,nna,nwoke,onye,B,Father is 'nna' in Igbo.,Easy
-210,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of woman below.,nwoke,nwa,nwanyị,onye,C,Woman is 'nwanyị' in Igbo.,Easy
-211,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of man below.,nwa,nne,onye,nwoke,D,Man is 'nwoke' in Igbo.,Easy
-212,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of person below.,onye,nwa,ụlọ,ebe,A,Person is 'onye' in Igbo.,Easy
-213,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of thing below.,okwu,ihe,nri,onye,B,Thing is 'ihe' in Igbo.,Easy
-214,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of word below.,ihe,ozi,okwu,nwa,C,Word is 'okwu' in Igbo.,Easy
-215,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of message below.,akụkọ,ihe,onye,ozi,D,Message is 'ozi' in Igbo.,Easy
-216,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of news below.,akụkọ,ozi,ihe,ebe,A,News is 'akụkọ' in Igbo.,Easy
-217,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of sun below.,mwụda,anyanwụ,kpakpando,okwukwo,B,Sun is 'anyanwụ' in Igbo.,Easy
-218,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of moon below.,anyanwụ,kpakpando,ọnwa,okwukwo,C,Moon is 'ọnwa' in Igbo.,Easy
-219,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of star below.,anyanwụ,mwụda,okwukwo,kpakpando,D,Star is 'kpakpando' in Igbo.,Easy
-220,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of cloud below.,igwe ojii,anyanwụ,mwụda,mmiri,A,Cloud is 'igwe ojii' in Igbo.,Easy
-221,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of rain below.,mmiri,mmiri ozuzo,anwụ,okwukwo,B,Rain is 'mmiri ozuzo' in Igbo.,Easy
-222,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of wind below.,mmiri,okwukwo,ikuku,mmụọ,C,Wind is 'ikuku' in Igbo.,Easy
-223,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of spirit below.,mmiri,ikuku,anwụ,mmụọ,D,Spirit is 'mmụọ' in Igbo.,Easy
-224,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of fire below.,ọkụ,mmiri,nri,ụlọ,A,Fire is 'ọkụ' in Igbo.,Easy
-225,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of land below.,ụwa,ala,ebe,ahịa,B,Land is 'ala' in Igbo.,Easy
-226,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of world below.,ala,ahịa,ụwa,onye,C,World is 'ụwa' in Igbo.,Easy
-227,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of place below.,ala,ụzọ,ihe,ebe,D,Place is 'ebe' in Igbo.,Easy
-228,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of road below.,ụzọ,ebe,ahịa,onye,A,Road is 'ụzọ' in Igbo.,Easy
-229,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of country below.,ụwa,mba,ala,nwa,B,Country is 'mba' in Igbo.,Easy
-230,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of life below.,anwụ,ihe,ndụ,onye,C,Life is 'ndụ' in Igbo.,Easy
-231,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of death below.,ndụ,nwa,ụlọ,ọnwụ,D,Death is 'ọnwụ' in Igbo.,Easy
-232,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of song below.,abụ,egwu,ihe,onye,A,Song is 'abụ' in Igbo.,Easy
-233,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of fear below.,abụ,egwu,ihe,onye,B,Fear is 'egwu' in Igbo.,Easy
-234,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of tool below.,ihe,ụzọ,ngwa ọrụ,ebe,C,Tool is 'ngwa ọrụ' in Igbo.,Easy
-235,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of work below.,oge,ihe,ebe,ọrụ,D,Work is 'ọrụ' in Igbo.,Easy
-236,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of time below.,oge,aha,ego,ụlọ,A,Time is 'oge' in Igbo.,Easy
-237,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of name below.,oge,aha,ihe,ụzọ,B,Name is 'aha' in Igbo.,Easy
-238,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of friend below.,onye,nwa,enyi,ebe,C,Friend is 'enyi' in Igbo.,Easy
-239,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of animal below.,nwa,ihe,ebe,anụmanụ,D,Animal is 'anụmanụ' in Igbo.,Easy
-240,JSS3,Igbo Language,Vocabulary,Pick the Igbo meaning of bird below.,nnụnụ,anụ,ọhịa,anụmanụ,A,Bird is 'nnụnụ' in Igbo.,Easy
-241,JSS3,Igbo Language,Vocabulary,In which option do you find the Igbo for water?,nri,mmiri,ego,ụlọ,B,Water is 'mmiri' in Igbo.,Easy
 242,JSS3,Igbo Language,Vocabulary,What is 'fire' called in Igbo?,mmiri,ọkụ,ikuku,anyanwụ,B,'Fire' is 'ọkụ' in Igbo.,Easy
 243,JSS3,Igbo Language,Vocabulary,What is 'bird' called in Igbo?,anụmanụ,ụwa,ego,nnụnụ,D,'Bird' is 'nnụnụ' in Igbo.,Easy
 244,JSS3,Igbo Language,Vocabulary,What is 'animal' called in Igbo?,nnụnụ,ụwa,anụmanụ,okwu,C,'Animal' is 'anụmanụ' in Igbo.,Easy
@@ -286,219 +89,11 @@
 285,JSS3,Igbo Language,Verbs & Tenses,Which of the following is they are in Igbo?,a bụ,gị bụ,anyị bụ,ha bụ,D,'They are' is 'ha bụ' in Igbo.,Medium
 286,JSS3,Igbo Language,Verbs & Tenses,Which of the following is he/she is in Igbo?,ọ bụ,a bụ,gị bụ,anyị bụ,A,'He/she is' is 'ọ bụ' in Igbo.,Medium
 287,JSS3,Igbo Language,Verbs & Tenses,Which of the following is I do in Igbo?,a ga,a na-eme,a bịa,a na,B,'I do' is 'a na-eme' in Igbo.,Medium
-288,JSS3,Igbo Language,Verbs & Tenses,Which of the following is I make in Igbo?,a ga,a bịa,a na-eme,a na,C,'I make' is 'a na-eme' in Igbo.,Medium
 289,JSS3,Igbo Language,Verbs & Tenses,Which of the following is I create in Igbo?,a ga,a bịa,a na,a na-emepụta,D,'I create' is 'a na-emepụta' in Igbo.,Medium
 290,JSS3,Igbo Language,Verbs & Tenses,Which of the following is I stop in Igbo?,a na-akwụsị,a ga,a bịa,a na,A,'I stop' is 'a na-akwụsị' in Igbo.,Medium
-291,JSS3,Igbo Language,Verbs & Tenses,to go is which Igbo form?,ịbịa,ịga,ịna,ịme,B,'Go' is 'ịga' in Igbo.,Hard
-292,JSS3,Igbo Language,Verbs & Tenses,to come is which Igbo form?,ịga,ịna,ịbịa,ịme,C,'Come' is 'ịbịa' in Igbo.,Hard
-293,JSS3,Igbo Language,Verbs & Tenses,to eat is which Igbo form?,ịmị,ịga,ịme,iri nri,D,'Eat' is 'iri nri' in Igbo.,Hard
-294,JSS3,Igbo Language,Verbs & Tenses,to drink is which Igbo form?,ịṅụ mmiri,iri nri,ịga,ịme,A,'Drink' is 'ịṅụ mmiri' in Igbo.,Hard
-295,JSS3,Igbo Language,Verbs & Tenses,to sleep is which Igbo form?,ịga,ịrahụ ụra,iri nri,ịme,B,'Sleep' is 'ịrahụ ụra' in Igbo.,Hard
-296,JSS3,Igbo Language,Verbs & Tenses,to do is which Igbo form?,ịga,iri nri,ịme,ịṅụ,C,'Do' is 'ịme' in Igbo.,Hard
-297,JSS3,Igbo Language,Verbs & Tenses,to say is which Igbo form?,ịga,iri nri,ịṅụ,ikwu,D,'Say' is 'ikwu' in Igbo.,Hard
-298,JSS3,Igbo Language,Verbs & Tenses,to see is which Igbo form?,ịhụ,ịga,iri nri,ịme,A,'See' is 'ịhụ' in Igbo.,Hard
-299,JSS3,Igbo Language,Verbs & Tenses,to read is which Igbo form?,ịdee,ịgụ akwụkwọ,ịga,iri nri,B,'Read' is 'ịgụ akwụkwọ' in Igbo.,Hard
-300,JSS3,Igbo Language,Verbs & Tenses,to write is which Igbo form?,ịgụ,ịga,ịdee,iri nri,C,'Write' is 'ịdee' in Igbo.,Hard
-301,JSS3,Igbo Language,Verbs & Tenses,to buy is which Igbo form?,ịre,ịga,iri nri,ịzụ,D,'Buy' is 'ịzụ' in Igbo.,Easy
-302,JSS3,Igbo Language,Verbs & Tenses,to sell is which Igbo form?,ịre,ịzụ,ịga,iri nri,A,'Sell' is 'ịre' in Igbo.,Easy
-303,JSS3,Igbo Language,Verbs & Tenses,to fear is which Igbo form?,ịga,ịtụ egwu,iri nri,ịme,B,'Fear' is 'ịtụ egwu' in Igbo.,Easy
-304,JSS3,Igbo Language,Verbs & Tenses,to teach is which Igbo form?,ịmụta,ịga,ịkụzi,ịme,C,'Teach' is 'ịkụzi' in Igbo.,Easy
-305,JSS3,Igbo Language,Verbs & Tenses,to learn is which Igbo form?,ịkụzi,ịga,ịme,ịmụta,D,'Learn' is 'ịmụta' in Igbo.,Easy
-306,JSS3,Igbo Language,Verbs & Tenses,to strike is which Igbo form?,ịkụ,ịga,iri nri,ịme,A,'Strike' is 'ịkụ' in Igbo.,Easy
-307,JSS3,Igbo Language,Verbs & Tenses,to cut is which Igbo form?,ịga,ịcha,iri nri,ịme,B,'Cut' is 'ịcha' in Igbo.,Easy
-308,JSS3,Igbo Language,Verbs & Tenses,to fall is which Igbo form?,ịga,iri nri,ịda,ịme,C,'Fall' is 'ịda' in Igbo.,Easy
-309,JSS3,Igbo Language,Verbs & Tenses,to rise is which Igbo form?,ịda,ịga,iri nri,ịrịgo,D,'Rise' is 'ịrịgo' in Igbo.,Easy
-310,JSS3,Igbo Language,Verbs & Tenses,to be is which Igbo form?,ịbụ,ịga,iri nri,ịme,A,'Be' is 'ịbụ' in Igbo.,Easy
-311,JSS3,Igbo Language,Verbs & Tenses,I is which Igbo form?,anyị,m,gị,ha,B,'I' (as suffix) is 'm' in Igbo.,Easy
-312,JSS3,Igbo Language,Verbs & Tenses,you is which Igbo form?,m,anyị,gị,ha,C,'You' is 'gị' in Igbo.,Easy
-313,JSS3,Igbo Language,Verbs & Tenses,we is which Igbo form?,m,gị,ha,anyị,D,'We' is 'anyị' in Igbo.,Easy
-314,JSS3,Igbo Language,Verbs & Tenses,they is which Igbo form?,ha,m,gị,anyị,A,'They' is 'ha' in Igbo.,Easy
-315,JSS3,Igbo Language,Verbs & Tenses,he/she is which Igbo form?,m,ya,gị,anyị,B,'He/she' is 'ya' in Igbo.,Easy
-316,JSS3,Igbo Language,Verbs & Tenses,my is which Igbo form?,nke gị,nke anyị,nke m,nke ha,C,'My' is 'nke m' in Igbo.,Easy
-317,JSS3,Igbo Language,Verbs & Tenses,your is which Igbo form?,nke m,nke anyị,nke ha,nke gị,D,'Your' is 'nke gị' in Igbo.,Easy
-318,JSS3,Igbo Language,Verbs & Tenses,our is which Igbo form?,nke anyị,nke m,nke gị,nke ha,A,'Our' is 'nke anyị' in Igbo.,Easy
-319,JSS3,Igbo Language,Verbs & Tenses,their is which Igbo form?,nke m,nke ha,nke gị,nke anyị,B,'Their' is 'nke ha' in Igbo.,Easy
-320,JSS3,Igbo Language,Verbs & Tenses,I go is which Igbo form?,abịa m,eme m,aga m,ana m,C,'I go' is 'aga m' in Igbo.,Easy
-321,JSS3,Igbo Language,Verbs & Tenses,I come is which Igbo form?,aga m,eme m,ana m,abịa m,D,'I come' is 'abịa m' in Igbo.,Easy
-322,JSS3,Igbo Language,Verbs & Tenses,I am is which Igbo form?,abụ m,aga m,abịa m,eme m,A,'I am' is 'abụ m' in Igbo.,Easy
-323,JSS3,Igbo Language,Verbs & Tenses,you are is which Igbo form?,a bụ,ị bụ,anyị bụ,ha bụ,B,'You are' is 'ị bụ' in Igbo.,Easy
-324,JSS3,Igbo Language,Verbs & Tenses,we are is which Igbo form?,a bụ,gị bụ,anyị bụ,ha bụ,C,'We are' is 'anyị bụ' in Igbo.,Easy
-325,JSS3,Igbo Language,Verbs & Tenses,they are is which Igbo form?,a bụ,gị bụ,anyị bụ,ha bụ,D,'They are' is 'ha bụ' in Igbo.,Easy
-326,JSS3,Igbo Language,Verbs & Tenses,he/she is is which Igbo form?,ọ bụ,a bụ,gị bụ,anyị bụ,A,'He/she is' is 'ọ bụ' in Igbo.,Easy
-327,JSS3,Igbo Language,Verbs & Tenses,I do is which Igbo form?,a ga,a na-eme,a bịa,a na,B,'I do' is 'a na-eme' in Igbo.,Easy
-328,JSS3,Igbo Language,Verbs & Tenses,I make is which Igbo form?,a ga,a bịa,a na-eme,a na,C,'I make' is 'a na-eme' in Igbo.,Easy
-329,JSS3,Igbo Language,Verbs & Tenses,I create is which Igbo form?,a ga,a bịa,a na,a na-emepụta,D,'I create' is 'a na-emepụta' in Igbo.,Easy
-330,JSS3,Igbo Language,Verbs & Tenses,I stop is which Igbo form?,a na-akwụsị,a ga,a bịa,a na,A,'I stop' is 'a na-akwụsị' in Igbo.,Easy
-331,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to go.,ịbịa,ịga,ịna,ịme,B,'Go' is 'ịga' in Igbo.,Easy
-332,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to come.,ịga,ịna,ịbịa,ịme,C,'Come' is 'ịbịa' in Igbo.,Easy
-333,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to eat.,ịmị,ịga,ịme,iri nri,D,'Eat' is 'iri nri' in Igbo.,Easy
-334,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to drink.,ịṅụ mmiri,iri nri,ịga,ịme,A,'Drink' is 'ịṅụ mmiri' in Igbo.,Easy
-335,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to sleep.,ịga,ịrahụ ụra,iri nri,ịme,B,'Sleep' is 'ịrahụ ụra' in Igbo.,Easy
-336,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to do.,ịga,iri nri,ịme,ịṅụ,C,'Do' is 'ịme' in Igbo.,Easy
-337,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to say.,ịga,iri nri,ịṅụ,ikwu,D,'Say' is 'ikwu' in Igbo.,Easy
-338,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to see.,ịhụ,ịga,iri nri,ịme,A,'See' is 'ịhụ' in Igbo.,Easy
-339,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to read.,ịdee,ịgụ akwụkwọ,ịga,iri nri,B,'Read' is 'ịgụ akwụkwọ' in Igbo.,Easy
-340,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to write.,ịgụ,ịga,ịdee,iri nri,C,'Write' is 'ịdee' in Igbo.,Easy
-341,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to buy.,ịre,ịga,iri nri,ịzụ,D,'Buy' is 'ịzụ' in Igbo.,Easy
-342,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to sell.,ịre,ịzụ,ịga,iri nri,A,'Sell' is 'ịre' in Igbo.,Easy
-343,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to fear.,ịga,ịtụ egwu,iri nri,ịme,B,'Fear' is 'ịtụ egwu' in Igbo.,Easy
-344,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to teach.,ịmụta,ịga,ịkụzi,ịme,C,'Teach' is 'ịkụzi' in Igbo.,Easy
-345,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to learn.,ịkụzi,ịga,ịme,ịmụta,D,'Learn' is 'ịmụta' in Igbo.,Easy
-346,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to strike.,ịkụ,ịga,iri nri,ịme,A,'Strike' is 'ịkụ' in Igbo.,Easy
-347,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to cut.,ịga,ịcha,iri nri,ịme,B,'Cut' is 'ịcha' in Igbo.,Easy
-348,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to fall.,ịga,iri nri,ịda,ịme,C,'Fall' is 'ịda' in Igbo.,Easy
-349,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to rise.,ịda,ịga,iri nri,ịrịgo,D,'Rise' is 'ịrịgo' in Igbo.,Easy
-350,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for to be.,ịbụ,ịga,iri nri,ịme,A,'Be' is 'ịbụ' in Igbo.,Easy
-351,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for I.,anyị,m,gị,ha,B,'I' (as suffix) is 'm' in Igbo.,Easy
-352,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for you.,m,anyị,gị,ha,C,'You' is 'gị' in Igbo.,Easy
-353,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for we.,m,gị,ha,anyị,D,'We' is 'anyị' in Igbo.,Easy
-354,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for they.,ha,m,gị,anyị,A,'They' is 'ha' in Igbo.,Easy
-355,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for he/she.,m,ya,gị,anyị,B,'He/she' is 'ya' in Igbo.,Easy
-356,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for my.,nke gị,nke anyị,nke m,nke ha,C,'My' is 'nke m' in Igbo.,Easy
-357,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for your.,nke m,nke anyị,nke ha,nke gị,D,'Your' is 'nke gị' in Igbo.,Easy
-358,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for our.,nke anyị,nke m,nke gị,nke ha,A,'Our' is 'nke anyị' in Igbo.,Easy
-359,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for their.,nke m,nke ha,nke gị,nke anyị,B,'Their' is 'nke ha' in Igbo.,Easy
-360,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for I go.,abịa m,eme m,aga m,ana m,C,'I go' is 'aga m' in Igbo.,Easy
-361,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for I come.,aga m,eme m,ana m,abịa m,D,'I come' is 'abịa m' in Igbo.,Easy
-362,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for I am.,abụ m,aga m,abịa m,eme m,A,'I am' is 'abụ m' in Igbo.,Easy
-363,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for you are.,a bụ,ị bụ,anyị bụ,ha bụ,B,'You are' is 'ị bụ' in Igbo.,Easy
-364,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for we are.,a bụ,gị bụ,anyị bụ,ha bụ,C,'We are' is 'anyị bụ' in Igbo.,Easy
-365,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for they are.,a bụ,gị bụ,anyị bụ,ha bụ,D,'They are' is 'ha bụ' in Igbo.,Easy
-366,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for he/she is.,ọ bụ,a bụ,gị bụ,anyị bụ,A,'He/she is' is 'ọ bụ' in Igbo.,Easy
-367,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for I do.,a ga,a na-eme,a bịa,a na,B,'I do' is 'a na-eme' in Igbo.,Easy
-368,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for I make.,a ga,a bịa,a na-eme,a na,C,'I make' is 'a na-eme' in Igbo.,Easy
-369,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for I create.,a ga,a bịa,a na,a na-emepụta,D,'I create' is 'a na-emepụta' in Igbo.,Easy
-370,JSS3,Igbo Language,Verbs & Tenses,Select the Igbo word for I stop.,a na-akwụsị,a ga,a bịa,a na,A,'I stop' is 'a na-akwụsị' in Igbo.,Easy
-371,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to go?,ịbịa,ịga,ịna,ịme,B,'Go' is 'ịga' in Igbo.,Medium
-372,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to come?,ịga,ịna,ịbịa,ịme,C,'Come' is 'ịbịa' in Igbo.,Medium
-373,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to eat?,ịmị,ịga,ịme,iri nri,D,'Eat' is 'iri nri' in Igbo.,Medium
-374,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to drink?,ịṅụ mmiri,iri nri,ịga,ịme,A,'Drink' is 'ịṅụ mmiri' in Igbo.,Medium
-375,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to sleep?,ịga,ịrahụ ụra,iri nri,ịme,B,'Sleep' is 'ịrahụ ụra' in Igbo.,Medium
-376,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to do?,ịga,iri nri,ịme,ịṅụ,C,'Do' is 'ịme' in Igbo.,Medium
-377,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to say?,ịga,iri nri,ịṅụ,ikwu,D,'Say' is 'ikwu' in Igbo.,Medium
-378,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to see?,ịhụ,ịga,iri nri,ịme,A,'See' is 'ịhụ' in Igbo.,Medium
-379,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to read?,ịdee,ịgụ akwụkwọ,ịga,iri nri,B,'Read' is 'ịgụ akwụkwọ' in Igbo.,Medium
-380,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to write?,ịgụ,ịga,ịdee,iri nri,C,'Write' is 'ịdee' in Igbo.,Medium
-381,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to buy?,ịre,ịga,iri nri,ịzụ,D,'Buy' is 'ịzụ' in Igbo.,Medium
-382,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to sell?,ịre,ịzụ,ịga,iri nri,A,'Sell' is 'ịre' in Igbo.,Medium
-383,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to fear?,ịga,ịtụ egwu,iri nri,ịme,B,'Fear' is 'ịtụ egwu' in Igbo.,Medium
-384,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to teach?,ịmụta,ịga,ịkụzi,ịme,C,'Teach' is 'ịkụzi' in Igbo.,Medium
-385,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to learn?,ịkụzi,ịga,ịme,ịmụta,D,'Learn' is 'ịmụta' in Igbo.,Medium
-386,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to strike?,ịkụ,ịga,iri nri,ịme,A,'Strike' is 'ịkụ' in Igbo.,Medium
-387,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to cut?,ịga,ịcha,iri nri,ịme,B,'Cut' is 'ịcha' in Igbo.,Medium
-388,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to fall?,ịga,iri nri,ịda,ịme,C,'Fall' is 'ịda' in Igbo.,Medium
-389,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to rise?,ịda,ịga,iri nri,ịrịgo,D,'Rise' is 'ịrịgo' in Igbo.,Medium
-390,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of to be?,ịbụ,ịga,iri nri,ịme,A,'Be' is 'ịbụ' in Igbo.,Medium
-391,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of I?,anyị,m,gị,ha,B,'I' (as suffix) is 'm' in Igbo.,Hard
-392,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of you?,m,anyị,gị,ha,C,'You' is 'gị' in Igbo.,Hard
-393,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of we?,m,gị,ha,anyị,D,'We' is 'anyị' in Igbo.,Hard
-394,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of they?,ha,m,gị,anyị,A,'They' is 'ha' in Igbo.,Hard
-395,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of he/she?,m,ya,gị,anyị,B,'He/she' is 'ya' in Igbo.,Hard
-396,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of my?,nke gị,nke anyị,nke m,nke ha,C,'My' is 'nke m' in Igbo.,Hard
-397,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of your?,nke m,nke anyị,nke ha,nke gị,D,'Your' is 'nke gị' in Igbo.,Hard
-398,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of our?,nke anyị,nke m,nke gị,nke ha,A,'Our' is 'nke anyị' in Igbo.,Hard
-399,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of their?,nke m,nke ha,nke gị,nke anyị,B,'Their' is 'nke ha' in Igbo.,Hard
-400,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of I go?,abịa m,eme m,aga m,ana m,C,'I go' is 'aga m' in Igbo.,Hard
-401,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of I come?,aga m,eme m,ana m,abịa m,D,'I come' is 'abịa m' in Igbo.,Easy
-402,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of I am?,abụ m,aga m,abịa m,eme m,A,'I am' is 'abụ m' in Igbo.,Easy
 403,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to sell'?,ịzụ,ịga,ịbịa,ịre,D,'To sell' is 'ịre' in Igbo.,Easy
-404,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of we are?,a bụ,gị bụ,anyị bụ,ha bụ,C,'We are' is 'anyị bụ' in Igbo.,Easy
 405,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to buy'?,ịzụ,ịre,iri nri,ịṅụ mmiri,A,'To buy' is 'ịzụ' in Igbo.,Easy
 406,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to sleep'?,ịkụzi,ịrahụ ụra,ịmụta,ịdee,B,'To sleep' is 'ịrahụ ụra' in Igbo.,Easy
-407,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of I do?,a ga,a na-eme,a bịa,a na,B,'I do' is 'a na-eme' in Igbo.,Easy
-408,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of I make?,a ga,a bịa,a na-eme,a na,C,'I make' is 'a na-eme' in Igbo.,Easy
-409,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of I create?,a ga,a bịa,a na,a na-emepụta,D,'I create' is 'a na-emepụta' in Igbo.,Easy
-410,JSS3,Igbo Language,Verbs & Tenses,Which one is the Igbo equivalent of I stop?,a na-akwụsị,a ga,a bịa,a na,A,'I stop' is 'a na-akwụsị' in Igbo.,Easy
-411,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to go from the list.,ịbịa,ịga,ịna,ịme,B,'Go' is 'ịga' in Igbo.,Easy
-412,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to come from the list.,ịga,ịna,ịbịa,ịme,C,'Come' is 'ịbịa' in Igbo.,Easy
-413,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to eat from the list.,ịmị,ịga,ịme,iri nri,D,'Eat' is 'iri nri' in Igbo.,Easy
-414,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to drink from the list.,ịṅụ mmiri,iri nri,ịga,ịme,A,'Drink' is 'ịṅụ mmiri' in Igbo.,Easy
-415,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to sleep from the list.,ịga,ịrahụ ụra,iri nri,ịme,B,'Sleep' is 'ịrahụ ụra' in Igbo.,Easy
-416,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to do from the list.,ịga,iri nri,ịme,ịṅụ,C,'Do' is 'ịme' in Igbo.,Easy
-417,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to say from the list.,ịga,iri nri,ịṅụ,ikwu,D,'Say' is 'ikwu' in Igbo.,Easy
-418,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to see from the list.,ịhụ,ịga,iri nri,ịme,A,'See' is 'ịhụ' in Igbo.,Easy
-419,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to read from the list.,ịdee,ịgụ akwụkwọ,ịga,iri nri,B,'Read' is 'ịgụ akwụkwọ' in Igbo.,Easy
-420,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to write from the list.,ịgụ,ịga,ịdee,iri nri,C,'Write' is 'ịdee' in Igbo.,Easy
-421,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to buy from the list.,ịre,ịga,iri nri,ịzụ,D,'Buy' is 'ịzụ' in Igbo.,Easy
-422,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to sell from the list.,ịre,ịzụ,ịga,iri nri,A,'Sell' is 'ịre' in Igbo.,Easy
-423,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to fear from the list.,ịga,ịtụ egwu,iri nri,ịme,B,'Fear' is 'ịtụ egwu' in Igbo.,Easy
-424,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to teach from the list.,ịmụta,ịga,ịkụzi,ịme,C,'Teach' is 'ịkụzi' in Igbo.,Easy
-425,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to learn from the list.,ịkụzi,ịga,ịme,ịmụta,D,'Learn' is 'ịmụta' in Igbo.,Easy
-426,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to strike from the list.,ịkụ,ịga,iri nri,ịme,A,'Strike' is 'ịkụ' in Igbo.,Easy
-427,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to cut from the list.,ịga,ịcha,iri nri,ịme,B,'Cut' is 'ịcha' in Igbo.,Easy
-428,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to fall from the list.,ịga,iri nri,ịda,ịme,C,'Fall' is 'ịda' in Igbo.,Easy
-429,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to rise from the list.,ịda,ịga,iri nri,ịrịgo,D,'Rise' is 'ịrịgo' in Igbo.,Easy
-430,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for to be from the list.,ịbụ,ịga,iri nri,ịme,A,'Be' is 'ịbụ' in Igbo.,Easy
-431,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for I from the list.,anyị,m,gị,ha,B,'I' (as suffix) is 'm' in Igbo.,Easy
-432,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for you from the list.,m,anyị,gị,ha,C,'You' is 'gị' in Igbo.,Easy
-433,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for we from the list.,m,gị,ha,anyị,D,'We' is 'anyị' in Igbo.,Easy
-434,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for they from the list.,ha,m,gị,anyị,A,'They' is 'ha' in Igbo.,Easy
-435,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for he/she from the list.,m,ya,gị,anyị,B,'He/she' is 'ya' in Igbo.,Easy
-436,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for my from the list.,nke gị,nke anyị,nke m,nke ha,C,'My' is 'nke m' in Igbo.,Easy
-437,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for your from the list.,nke m,nke anyị,nke ha,nke gị,D,'Your' is 'nke gị' in Igbo.,Easy
-438,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for our from the list.,nke anyị,nke m,nke gị,nke ha,A,'Our' is 'nke anyị' in Igbo.,Easy
-439,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for their from the list.,nke m,nke ha,nke gị,nke anyị,B,'Their' is 'nke ha' in Igbo.,Easy
-440,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for I go from the list.,abịa m,eme m,aga m,ana m,C,'I go' is 'aga m' in Igbo.,Easy
-441,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for I come from the list.,aga m,eme m,ana m,abịa m,D,'I come' is 'abịa m' in Igbo.,Easy
-442,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for I am from the list.,abụ m,aga m,abịa m,eme m,A,'I am' is 'abụ m' in Igbo.,Easy
-443,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for you are from the list.,a bụ,ị bụ,anyị bụ,ha bụ,B,'You are' is 'ị bụ' in Igbo.,Easy
-444,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for we are from the list.,a bụ,gị bụ,anyị bụ,ha bụ,C,'We are' is 'anyị bụ' in Igbo.,Easy
-445,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for they are from the list.,a bụ,gị bụ,anyị bụ,ha bụ,D,'They are' is 'ha bụ' in Igbo.,Easy
-446,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for he/she is from the list.,ọ bụ,a bụ,gị bụ,anyị bụ,A,'He/she is' is 'ọ bụ' in Igbo.,Easy
-447,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for I do from the list.,a ga,a na-eme,a bịa,a na,B,'I do' is 'a na-eme' in Igbo.,Easy
-448,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for I make from the list.,a ga,a bịa,a na-eme,a na,C,'I make' is 'a na-eme' in Igbo.,Easy
-449,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for I create from the list.,a ga,a bịa,a na,a na-emepụta,D,'I create' is 'a na-emepụta' in Igbo.,Easy
-450,JSS3,Igbo Language,Verbs & Tenses,Identify the Igbo form for I stop from the list.,a na-akwụsị,a ga,a bịa,a na,A,'I stop' is 'a na-akwụsị' in Igbo.,Easy
-451,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to go below.,ịbịa,ịga,ịna,ịme,B,'Go' is 'ịga' in Igbo.,Easy
-452,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to come below.,ịga,ịna,ịbịa,ịme,C,'Come' is 'ịbịa' in Igbo.,Easy
-453,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to eat below.,ịmị,ịga,ịme,iri nri,D,'Eat' is 'iri nri' in Igbo.,Easy
-454,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to drink below.,ịṅụ mmiri,iri nri,ịga,ịme,A,'Drink' is 'ịṅụ mmiri' in Igbo.,Easy
-455,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to sleep below.,ịga,ịrahụ ụra,iri nri,ịme,B,'Sleep' is 'ịrahụ ụra' in Igbo.,Easy
-456,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to do below.,ịga,iri nri,ịme,ịṅụ,C,'Do' is 'ịme' in Igbo.,Easy
-457,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to say below.,ịga,iri nri,ịṅụ,ikwu,D,'Say' is 'ikwu' in Igbo.,Easy
-458,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to see below.,ịhụ,ịga,iri nri,ịme,A,'See' is 'ịhụ' in Igbo.,Easy
-459,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to read below.,ịdee,ịgụ akwụkwọ,ịga,iri nri,B,'Read' is 'ịgụ akwụkwọ' in Igbo.,Easy
-460,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to write below.,ịgụ,ịga,ịdee,iri nri,C,'Write' is 'ịdee' in Igbo.,Easy
-461,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to buy below.,ịre,ịga,iri nri,ịzụ,D,'Buy' is 'ịzụ' in Igbo.,Easy
-462,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to sell below.,ịre,ịzụ,ịga,iri nri,A,'Sell' is 'ịre' in Igbo.,Easy
-463,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to fear below.,ịga,ịtụ egwu,iri nri,ịme,B,'Fear' is 'ịtụ egwu' in Igbo.,Easy
-464,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to teach below.,ịmụta,ịga,ịkụzi,ịme,C,'Teach' is 'ịkụzi' in Igbo.,Easy
-465,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to learn below.,ịkụzi,ịga,ịme,ịmụta,D,'Learn' is 'ịmụta' in Igbo.,Easy
-466,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to strike below.,ịkụ,ịga,iri nri,ịme,A,'Strike' is 'ịkụ' in Igbo.,Easy
-467,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to cut below.,ịga,ịcha,iri nri,ịme,B,'Cut' is 'ịcha' in Igbo.,Easy
-468,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to fall below.,ịga,iri nri,ịda,ịme,C,'Fall' is 'ịda' in Igbo.,Easy
-469,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to rise below.,ịda,ịga,iri nri,ịrịgo,D,'Rise' is 'ịrịgo' in Igbo.,Easy
-470,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of to be below.,ịbụ,ịga,iri nri,ịme,A,'Be' is 'ịbụ' in Igbo.,Easy
-471,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of I below.,anyị,m,gị,ha,B,'I' (as suffix) is 'm' in Igbo.,Medium
-472,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of you below.,m,anyị,gị,ha,C,'You' is 'gị' in Igbo.,Medium
-473,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of we below.,m,gị,ha,anyị,D,'We' is 'anyị' in Igbo.,Medium
-474,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of they below.,ha,m,gị,anyị,A,'They' is 'ha' in Igbo.,Medium
-475,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of he/she below.,m,ya,gị,anyị,B,'He/she' is 'ya' in Igbo.,Medium
-476,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of my below.,nke gị,nke anyị,nke m,nke ha,C,'My' is 'nke m' in Igbo.,Medium
-477,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of your below.,nke m,nke anyị,nke ha,nke gị,D,'Your' is 'nke gị' in Igbo.,Medium
-478,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of our below.,nke anyị,nke m,nke gị,nke ha,A,'Our' is 'nke anyị' in Igbo.,Medium
-479,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of their below.,nke m,nke ha,nke gị,nke anyị,B,'Their' is 'nke ha' in Igbo.,Medium
-480,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of I go below.,abịa m,eme m,aga m,ana m,C,'I go' is 'aga m' in Igbo.,Medium
-481,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of I come below.,aga m,eme m,ana m,abịa m,D,'I come' is 'abịa m' in Igbo.,Medium
-482,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of I am below.,abụ m,aga m,abịa m,eme m,A,'I am' is 'abụ m' in Igbo.,Medium
-483,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of you are below.,a bụ,ị bụ,anyị bụ,ha bụ,B,'You are' is 'ị bụ' in Igbo.,Medium
-484,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of we are below.,a bụ,gị bụ,anyị bụ,ha bụ,C,'We are' is 'anyị bụ' in Igbo.,Medium
-485,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of they are below.,a bụ,gị bụ,anyị bụ,ha bụ,D,'They are' is 'ha bụ' in Igbo.,Medium
-486,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of he/she is below.,ọ bụ,a bụ,gị bụ,anyị bụ,A,'He/she is' is 'ọ bụ' in Igbo.,Medium
-487,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of I do below.,a ga,a na-eme,a bịa,a na,B,'I do' is 'a na-eme' in Igbo.,Medium
-488,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of I make below.,a ga,a bịa,a na-eme,a na,C,'I make' is 'a na-eme' in Igbo.,Medium
-489,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of I create below.,a ga,a bịa,a na,a na-emepụta,D,'I create' is 'a na-emepụta' in Igbo.,Medium
-490,JSS3,Igbo Language,Verbs & Tenses,Pick the Igbo meaning of I stop below.,a na-akwụsị,a ga,a bịa,a na,A,'I stop' is 'a na-akwụsị' in Igbo.,Medium
-491,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to go?,ịbịa,ịga,ịna,ịme,B,'Go' is 'ịga' in Igbo.,Hard
-492,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to come?,ịga,ịna,ịbịa,ịme,C,'Come' is 'ịbịa' in Igbo.,Hard
-493,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to eat?,ịmị,ịga,ịme,iri nri,D,'Eat' is 'iri nri' in Igbo.,Hard
-494,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to drink?,ịṅụ mmiri,iri nri,ịga,ịme,A,'Drink' is 'ịṅụ mmiri' in Igbo.,Hard
-495,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to sleep?,ịga,ịrahụ ụra,iri nri,ịme,B,'Sleep' is 'ịrahụ ụra' in Igbo.,Hard
-496,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to do?,ịga,iri nri,ịme,ịṅụ,C,'Do' is 'ịme' in Igbo.,Hard
-497,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to say?,ịga,iri nri,ịṅụ,ikwu,D,'Say' is 'ikwu' in Igbo.,Hard
-498,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to see?,ịhụ,ịga,iri nri,ịme,A,'See' is 'ịhụ' in Igbo.,Hard
-499,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to read?,ịdee,ịgụ akwụkwọ,ịga,iri nri,B,'Read' is 'ịgụ akwụkwọ' in Igbo.,Hard
-500,JSS3,Igbo Language,Verbs & Tenses,In which option do you find the Igbo for to write?,ịgụ,ịga,ịdee,iri nri,C,'Write' is 'ịdee' in Igbo.,Hard
 501,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is one in Igbo?,abụọ,otu,atọ,anọ,B,One is 'otu' in Igbo.,Easy
 502,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is two in Igbo?,otu,atọ,abụọ,anọ,C,Two is 'abụọ' in Igbo.,Easy
 503,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is three in Igbo?,otu,abụọ,anọ,atọ,D,Three is 'atọ' in Igbo.,Easy
@@ -532,213 +127,18 @@
 531,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is sometimes in Igbo?,oge,ma,ụnyaahụ,mgbe ụfọdụ,D,Sometimes is 'mgbe ụfọdụ' in Igbo.,Easy
 532,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is often in Igbo?,mgbe ọtụtụ,ihe,ma,ụnyaahụ,A,Often is 'mgbe ọtụtụ' in Igbo.,Easy
 533,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is day in Igbo?,oge,ubochi,ma,ụnyaahụ,B,Day is 'ubochi' in Igbo.,Easy
-534,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is month in Igbo?,oge,ma,ọnwa,ụnyaahụ,C,Month is 'ọnwa' in Igbo.,Easy
 535,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is year in Igbo?,oge,ma,ụnyaahụ,afọ,D,Year is 'afọ' in Igbo.,Easy
 536,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is week in Igbo?,izu,oge,ma,ụnyaahụ,A,Week is 'izu' in Igbo.,Easy
 537,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is hour in Igbo?,oge,awa,ma,ụnyaahụ,B,Hour is 'awa' in Igbo.,Easy
 538,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is minute in Igbo?,oge,ma,nkeji,ụnyaahụ,C,Minute is 'nkeji' in Igbo.,Easy
 539,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is midday in Igbo?,oge,ma,ụnyaahụ,etiti ubochi,D,Midday is 'etiti ubochi' in Igbo.,Easy
 540,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is night in Igbo?,abalị,oge,ma,ụnyaahụ,A,Night is 'abalị' in Igbo.,Easy
-541,JSS3,Igbo Language,"Numbers, Days & Months",one is which Igbo number?,abụọ,otu,atọ,anọ,B,One is 'otu' in Igbo.,Easy
-542,JSS3,Igbo Language,"Numbers, Days & Months",two is which Igbo number?,otu,atọ,abụọ,anọ,C,Two is 'abụọ' in Igbo.,Easy
-543,JSS3,Igbo Language,"Numbers, Days & Months",three is which Igbo number?,otu,abụọ,anọ,atọ,D,Three is 'atọ' in Igbo.,Easy
-544,JSS3,Igbo Language,"Numbers, Days & Months",four is which Igbo number?,anọ,otu,abụọ,atọ,A,Four is 'anọ' in Igbo.,Easy
-545,JSS3,Igbo Language,"Numbers, Days & Months",five is which Igbo number?,otu,ise,abụọ,atọ,B,Five is 'ise' in Igbo.,Easy
-546,JSS3,Igbo Language,"Numbers, Days & Months",six is which Igbo number?,otu,abụọ,isii,ise,C,Six is 'isii' in Igbo.,Easy
-547,JSS3,Igbo Language,"Numbers, Days & Months",seven is which Igbo number?,isii,otu,ise,asaa,D,Seven is 'asaa' in Igbo.,Easy
-548,JSS3,Igbo Language,"Numbers, Days & Months",eight is which Igbo number?,asato,asaa,itolu,ise,A,Eight is 'asato' in Igbo.,Easy
-549,JSS3,Igbo Language,"Numbers, Days & Months",nine is which Igbo number?,asato,itolu,iri,ise,B,Nine is 'itolu' in Igbo.,Easy
-550,JSS3,Igbo Language,"Numbers, Days & Months",ten is which Igbo number?,itolu,ise,iri,anọ,C,Ten is 'iri' in Igbo.,Easy
-551,JSS3,Igbo Language,"Numbers, Days & Months",eleven is which Igbo number?,iri,ise,anọ,iri na otu,D,11 = 10 and 1.,Easy
-552,JSS3,Igbo Language,"Numbers, Days & Months",twelve is which Igbo number?,iri na abụọ,iri,ise,anọ,A,12 = 10 and 2.,Easy
-553,JSS3,Igbo Language,"Numbers, Days & Months",thirteen is which Igbo number?,iri,iri na atọ,ise,anọ,B,13 = 10 and 3.,Easy
-554,JSS3,Igbo Language,"Numbers, Days & Months",fourteen is which Igbo number?,iri,ise,iri na anọ,anọ,C,14 = 10 and 4.,Easy
-555,JSS3,Igbo Language,"Numbers, Days & Months",fifteen is which Igbo number?,iri,ise,anọ,iri na ise,D,15 = 10 and 5.,Easy
-556,JSS3,Igbo Language,"Numbers, Days & Months",sixteen is which Igbo number?,iri na isii,iri,ise,anọ,A,16 = 10 and 6.,Easy
-557,JSS3,Igbo Language,"Numbers, Days & Months",seventeen is which Igbo number?,iri,iri na asaa,ise,anọ,B,17 = 10 and 7.,Easy
-558,JSS3,Igbo Language,"Numbers, Days & Months",eighteen is which Igbo number?,iri,ise,iri na asato,anọ,C,18 = 10 and 8.,Easy
-559,JSS3,Igbo Language,"Numbers, Days & Months",nineteen is which Igbo number?,iri,ise,anọ,iri na itolu,D,19 = 10 and 9.,Easy
-560,JSS3,Igbo Language,"Numbers, Days & Months",twenty is which Igbo number?,iri abụọ,iri,ise,anọ,A,Twenty is 'iri abụọ' in Igbo.,Easy
-561,JSS3,Igbo Language,"Numbers, Days & Months",first is which Igbo number?,nke abuo,mbu,nke ato,nke ano,B,First is 'mbu' in Igbo.,Easy
-562,JSS3,Igbo Language,"Numbers, Days & Months",second is which Igbo number?,mbu,nke ato,nke abụọ,nke ano,C,Second is 'nke abụọ' in Igbo.,Easy
-563,JSS3,Igbo Language,"Numbers, Days & Months",third is which Igbo number?,mbu,nke abuo,nke ano,nke atọ,D,Third is 'nke atọ' in Igbo.,Easy
-564,JSS3,Igbo Language,"Numbers, Days & Months",fourth is which Igbo number?,nke anọ,mbu,nke abuo,nke ato,A,Fourth is 'nke anọ' in Igbo.,Easy
-565,JSS3,Igbo Language,"Numbers, Days & Months",today is which Igbo number?,ma,tupu,ụnyaahụ,oge,B,Today is 'tupu' in Igbo.,Easy
-566,JSS3,Igbo Language,"Numbers, Days & Months",yesterday is which Igbo number?,ma,tupu,ụnyaahụ,oge,C,Yesterday is 'ụnyaahụ' in Igbo.,Easy
-567,JSS3,Igbo Language,"Numbers, Days & Months",tomorrow is which Igbo number?,ụnyaahụ,tupu,oge,ma,D,Tomorrow is 'ma' in Igbo.,Easy
-568,JSS3,Igbo Language,"Numbers, Days & Months",now is which Igbo number?,ugbu a,oge,ma,ụnyaahụ,A,Now is 'ugbu a' in Igbo.,Easy
-569,JSS3,Igbo Language,"Numbers, Days & Months",always is which Igbo number?,oge,n'oge niile,ma,ụnyaahụ,B,Always is 'n'oge niile' in Igbo.,Easy
-570,JSS3,Igbo Language,"Numbers, Days & Months",never is which Igbo number?,ihe,ma,n'ozuzu,ụnyaahụ,C,Never is 'n'ozuzu' in Igbo.,Easy
-571,JSS3,Igbo Language,"Numbers, Days & Months",sometimes is which Igbo number?,oge,ma,ụnyaahụ,mgbe ụfọdụ,D,Sometimes is 'mgbe ụfọdụ' in Igbo.,Medium
-572,JSS3,Igbo Language,"Numbers, Days & Months",often is which Igbo number?,mgbe ọtụtụ,ihe,ma,ụnyaahụ,A,Often is 'mgbe ọtụtụ' in Igbo.,Medium
-573,JSS3,Igbo Language,"Numbers, Days & Months",day is which Igbo number?,oge,ubochi,ma,ụnyaahụ,B,Day is 'ubochi' in Igbo.,Medium
-574,JSS3,Igbo Language,"Numbers, Days & Months",month is which Igbo number?,oge,ma,ọnwa,ụnyaahụ,C,Month is 'ọnwa' in Igbo.,Medium
-575,JSS3,Igbo Language,"Numbers, Days & Months",year is which Igbo number?,oge,ma,ụnyaahụ,afọ,D,Year is 'afọ' in Igbo.,Medium
-576,JSS3,Igbo Language,"Numbers, Days & Months",week is which Igbo number?,izu,oge,ma,ụnyaahụ,A,Week is 'izu' in Igbo.,Medium
-577,JSS3,Igbo Language,"Numbers, Days & Months",hour is which Igbo number?,oge,awa,ma,ụnyaahụ,B,Hour is 'awa' in Igbo.,Medium
-578,JSS3,Igbo Language,"Numbers, Days & Months",minute is which Igbo number?,oge,ma,nkeji,ụnyaahụ,C,Minute is 'nkeji' in Igbo.,Medium
-579,JSS3,Igbo Language,"Numbers, Days & Months",midday is which Igbo number?,oge,ma,ụnyaahụ,etiti ubochi,D,Midday is 'etiti ubochi' in Igbo.,Medium
-580,JSS3,Igbo Language,"Numbers, Days & Months",night is which Igbo number?,abalị,oge,ma,ụnyaahụ,A,Night is 'abalị' in Igbo.,Medium
-581,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for one.,abụọ,otu,atọ,anọ,B,One is 'otu' in Igbo.,Medium
-582,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for two.,otu,atọ,abụọ,anọ,C,Two is 'abụọ' in Igbo.,Medium
-583,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for three.,otu,abụọ,anọ,atọ,D,Three is 'atọ' in Igbo.,Medium
-584,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for four.,anọ,otu,abụọ,atọ,A,Four is 'anọ' in Igbo.,Medium
-585,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for five.,otu,ise,abụọ,atọ,B,Five is 'ise' in Igbo.,Medium
-586,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for six.,otu,abụọ,isii,ise,C,Six is 'isii' in Igbo.,Medium
-587,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for seven.,isii,otu,ise,asaa,D,Seven is 'asaa' in Igbo.,Medium
-588,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for eight.,asato,asaa,itolu,ise,A,Eight is 'asato' in Igbo.,Medium
-589,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for nine.,asato,itolu,iri,ise,B,Nine is 'itolu' in Igbo.,Medium
-590,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for ten.,itolu,ise,iri,anọ,C,Ten is 'iri' in Igbo.,Medium
-591,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for eleven.,iri,ise,anọ,iri na otu,D,11 = 10 and 1.,Hard
-592,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for twelve.,iri na abụọ,iri,ise,anọ,A,12 = 10 and 2.,Hard
-593,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for thirteen.,iri,iri na atọ,ise,anọ,B,13 = 10 and 3.,Hard
-594,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for fourteen.,iri,ise,iri na anọ,anọ,C,14 = 10 and 4.,Hard
-595,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for fifteen.,iri,ise,anọ,iri na ise,D,15 = 10 and 5.,Hard
-596,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for sixteen.,iri na isii,iri,ise,anọ,A,16 = 10 and 6.,Hard
-597,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for seventeen.,iri,iri na asaa,ise,anọ,B,17 = 10 and 7.,Hard
-598,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for eighteen.,iri,ise,iri na asato,anọ,C,18 = 10 and 8.,Hard
-599,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for nineteen.,iri,ise,anọ,iri na itolu,D,19 = 10 and 9.,Hard
-600,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for twenty.,iri abụọ,iri,ise,anọ,A,Twenty is 'iri abụọ' in Igbo.,Hard
-601,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for first.,nke abuo,mbu,nke ato,nke ano,B,First is 'mbu' in Igbo.,Easy
-602,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for second.,mbu,nke ato,nke abụọ,nke ano,C,Second is 'nke abụọ' in Igbo.,Easy
-603,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for third.,mbu,nke abuo,nke ano,nke atọ,D,Third is 'nke atọ' in Igbo.,Easy
-604,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for fourth.,nke anọ,mbu,nke abuo,nke ato,A,Fourth is 'nke anọ' in Igbo.,Easy
-605,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for today.,ma,tupu,ụnyaahụ,oge,B,Today is 'tupu' in Igbo.,Easy
-606,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for yesterday.,ma,tupu,ụnyaahụ,oge,C,Yesterday is 'ụnyaahụ' in Igbo.,Easy
-607,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for tomorrow.,ụnyaahụ,tupu,oge,ma,D,Tomorrow is 'ma' in Igbo.,Easy
-608,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for now.,ugbu a,oge,ma,ụnyaahụ,A,Now is 'ugbu a' in Igbo.,Easy
-609,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for always.,oge,n'oge niile,ma,ụnyaahụ,B,Always is 'n'oge niile' in Igbo.,Easy
-610,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for never.,ihe,ma,n'ozuzu,ụnyaahụ,C,Never is 'n'ozuzu' in Igbo.,Easy
-611,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for sometimes.,oge,ma,ụnyaahụ,mgbe ụfọdụ,D,Sometimes is 'mgbe ụfọdụ' in Igbo.,Easy
-612,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for often.,mgbe ọtụtụ,ihe,ma,ụnyaahụ,A,Often is 'mgbe ọtụtụ' in Igbo.,Easy
-613,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for day.,oge,ubochi,ma,ụnyaahụ,B,Day is 'ubochi' in Igbo.,Easy
-614,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for month.,oge,ma,ọnwa,ụnyaahụ,C,Month is 'ọnwa' in Igbo.,Easy
-615,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for year.,oge,ma,ụnyaahụ,afọ,D,Year is 'afọ' in Igbo.,Easy
-616,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for week.,izu,oge,ma,ụnyaahụ,A,Week is 'izu' in Igbo.,Easy
-617,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for hour.,oge,awa,ma,ụnyaahụ,B,Hour is 'awa' in Igbo.,Easy
-618,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for minute.,oge,ma,nkeji,ụnyaahụ,C,Minute is 'nkeji' in Igbo.,Easy
-619,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for midday.,oge,ma,ụnyaahụ,etiti ubochi,D,Midday is 'etiti ubochi' in Igbo.,Easy
-620,JSS3,Igbo Language,"Numbers, Days & Months",Select the Igbo word for night.,abalị,oge,ma,ụnyaahụ,A,Night is 'abalị' in Igbo.,Easy
-621,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of one?,abụọ,otu,atọ,anọ,B,One is 'otu' in Igbo.,Easy
-622,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of two?,otu,atọ,abụọ,anọ,C,Two is 'abụọ' in Igbo.,Easy
-623,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of three?,otu,abụọ,anọ,atọ,D,Three is 'atọ' in Igbo.,Easy
-624,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of four?,anọ,otu,abụọ,atọ,A,Four is 'anọ' in Igbo.,Easy
-625,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of five?,otu,ise,abụọ,atọ,B,Five is 'ise' in Igbo.,Easy
-626,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of six?,otu,abụọ,isii,ise,C,Six is 'isii' in Igbo.,Easy
-627,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of seven?,isii,otu,ise,asaa,D,Seven is 'asaa' in Igbo.,Easy
-628,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of eight?,asato,asaa,itolu,ise,A,Eight is 'asato' in Igbo.,Easy
-629,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of nine?,asato,itolu,iri,ise,B,Nine is 'itolu' in Igbo.,Easy
-630,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of ten?,itolu,ise,iri,anọ,C,Ten is 'iri' in Igbo.,Easy
-631,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of eleven?,iri,ise,anọ,iri na otu,D,11 = 10 and 1.,Easy
-632,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of twelve?,iri na abụọ,iri,ise,anọ,A,12 = 10 and 2.,Easy
-633,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of thirteen?,iri,iri na atọ,ise,anọ,B,13 = 10 and 3.,Easy
 634,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to eat'?,ịṅụ mmiri,ịga,ịme,iri nri,D,'To eat' is 'iri nri' in Igbo.,Easy
-635,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of fifteen?,iri,ise,anọ,iri na ise,D,15 = 10 and 5.,Easy
-636,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of sixteen?,iri na isii,iri,ise,anọ,A,16 = 10 and 6.,Easy
 637,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to teach'?,ịmụta,ịdee,ịhụ,ịkụzi,D,'To teach' is 'ịkụzi' in Igbo.,Easy
 638,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to learn'?,ịkụzi,ịga,ịmụta,ịbịa,C,'To learn' is 'ịmụta' in Igbo.,Easy
 639,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to write'?,ịgụ akwụkwọ,ịdee,ịme,ịhụ,B,'To write' is 'ịdee' in Igbo.,Easy
-640,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of twenty?,iri abụọ,iri,ise,anọ,A,Twenty is 'iri abụọ' in Igbo.,Easy
-641,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of first?,nke abuo,mbu,nke ato,nke ano,B,First is 'mbu' in Igbo.,Easy
-642,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of second?,mbu,nke ato,nke abụọ,nke ano,C,Second is 'nke abụọ' in Igbo.,Easy
 643,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to read'?,ịdee,ịme,ikuwu,ịgụ akwụkwọ,D,'To read' is 'ịgụ akwụkwọ' in Igbo.,Easy
 644,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to drink'?,iri nri,ịre,ịzụ,ịṅụ mmiri,D,'To drink' is 'ịṅụ mmiri' in Igbo.,Easy
-645,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of today?,ma,tupu,ụnyaahụ,oge,B,Today is 'tupu' in Igbo.,Easy
-646,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of yesterday?,ma,tupu,ụnyaahụ,oge,C,Yesterday is 'ụnyaahụ' in Igbo.,Easy
-647,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of tomorrow?,ụnyaahụ,tupu,oge,ma,D,Tomorrow is 'ma' in Igbo.,Easy
-648,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of now?,ugbu a,oge,ma,ụnyaahụ,A,Now is 'ugbu a' in Igbo.,Easy
-649,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of always?,oge,n'oge niile,ma,ụnyaahụ,B,Always is 'n'oge niile' in Igbo.,Easy
-650,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of never?,ihe,ma,n'ozuzu,ụnyaahụ,C,Never is 'n'ozuzu' in Igbo.,Easy
-651,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of sometimes?,oge,ma,ụnyaahụ,mgbe ụfọdụ,D,Sometimes is 'mgbe ụfọdụ' in Igbo.,Easy
-652,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of often?,mgbe ọtụtụ,ihe,ma,ụnyaahụ,A,Often is 'mgbe ọtụtụ' in Igbo.,Easy
-653,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of day?,oge,ubochi,ma,ụnyaahụ,B,Day is 'ubochi' in Igbo.,Easy
-654,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of month?,oge,ma,ọnwa,ụnyaahụ,C,Month is 'ọnwa' in Igbo.,Easy
-655,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of year?,oge,ma,ụnyaahụ,afọ,D,Year is 'afọ' in Igbo.,Easy
-656,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of week?,izu,oge,ma,ụnyaahụ,A,Week is 'izu' in Igbo.,Easy
-657,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of hour?,oge,awa,ma,ụnyaahụ,B,Hour is 'awa' in Igbo.,Easy
-658,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of minute?,oge,ma,nkeji,ụnyaahụ,C,Minute is 'nkeji' in Igbo.,Easy
-659,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of midday?,oge,ma,ụnyaahụ,etiti ubochi,D,Midday is 'etiti ubochi' in Igbo.,Easy
-660,JSS3,Igbo Language,"Numbers, Days & Months",Which one is the Igbo equivalent of night?,abalị,oge,ma,ụnyaahụ,A,Night is 'abalị' in Igbo.,Easy
-661,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for one from the list.,abụọ,otu,atọ,anọ,B,One is 'otu' in Igbo.,Easy
-662,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for two from the list.,otu,atọ,abụọ,anọ,C,Two is 'abụọ' in Igbo.,Easy
-663,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for three from the list.,otu,abụọ,anọ,atọ,D,Three is 'atọ' in Igbo.,Easy
-664,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for four from the list.,anọ,otu,abụọ,atọ,A,Four is 'anọ' in Igbo.,Easy
-665,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for five from the list.,otu,ise,abụọ,atọ,B,Five is 'ise' in Igbo.,Easy
-666,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for six from the list.,otu,abụọ,isii,ise,C,Six is 'isii' in Igbo.,Easy
-667,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for seven from the list.,isii,otu,ise,asaa,D,Seven is 'asaa' in Igbo.,Easy
-668,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for eight from the list.,asato,asaa,itolu,ise,A,Eight is 'asato' in Igbo.,Easy
-669,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for nine from the list.,asato,itolu,iri,ise,B,Nine is 'itolu' in Igbo.,Easy
-670,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for ten from the list.,itolu,ise,iri,anọ,C,Ten is 'iri' in Igbo.,Easy
-671,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for eleven from the list.,iri,ise,anọ,iri na otu,D,11 = 10 and 1.,Medium
-672,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for twelve from the list.,iri na abụọ,iri,ise,anọ,A,12 = 10 and 2.,Medium
-673,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for thirteen from the list.,iri,iri na atọ,ise,anọ,B,13 = 10 and 3.,Medium
-674,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for fourteen from the list.,iri,ise,iri na anọ,anọ,C,14 = 10 and 4.,Medium
-675,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for fifteen from the list.,iri,ise,anọ,iri na ise,D,15 = 10 and 5.,Medium
-676,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for sixteen from the list.,iri na isii,iri,ise,anọ,A,16 = 10 and 6.,Medium
-677,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for seventeen from the list.,iri,iri na asaa,ise,anọ,B,17 = 10 and 7.,Medium
-678,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for eighteen from the list.,iri,ise,iri na asato,anọ,C,18 = 10 and 8.,Medium
-679,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for nineteen from the list.,iri,ise,anọ,iri na itolu,D,19 = 10 and 9.,Medium
-680,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for twenty from the list.,iri abụọ,iri,ise,anọ,A,Twenty is 'iri abụọ' in Igbo.,Medium
-681,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for first from the list.,nke abuo,mbu,nke ato,nke ano,B,First is 'mbu' in Igbo.,Medium
-682,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for second from the list.,mbu,nke ato,nke abụọ,nke ano,C,Second is 'nke abụọ' in Igbo.,Medium
-683,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for third from the list.,mbu,nke abuo,nke ano,nke atọ,D,Third is 'nke atọ' in Igbo.,Medium
-684,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for fourth from the list.,nke anọ,mbu,nke abuo,nke ato,A,Fourth is 'nke anọ' in Igbo.,Medium
-685,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for today from the list.,ma,tupu,ụnyaahụ,oge,B,Today is 'tupu' in Igbo.,Medium
-686,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for yesterday from the list.,ma,tupu,ụnyaahụ,oge,C,Yesterday is 'ụnyaahụ' in Igbo.,Medium
-687,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for tomorrow from the list.,ụnyaahụ,tupu,oge,ma,D,Tomorrow is 'ma' in Igbo.,Medium
-688,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for now from the list.,ugbu a,oge,ma,ụnyaahụ,A,Now is 'ugbu a' in Igbo.,Medium
-689,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for always from the list.,oge,n'oge niile,ma,ụnyaahụ,B,Always is 'n'oge niile' in Igbo.,Medium
-690,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for never from the list.,ihe,ma,n'ozuzu,ụnyaahụ,C,Never is 'n'ozuzu' in Igbo.,Medium
-691,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for sometimes from the list.,oge,ma,ụnyaahụ,mgbe ụfọdụ,D,Sometimes is 'mgbe ụfọdụ' in Igbo.,Hard
-692,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for often from the list.,mgbe ọtụtụ,ihe,ma,ụnyaahụ,A,Often is 'mgbe ọtụtụ' in Igbo.,Hard
-693,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for day from the list.,oge,ubochi,ma,ụnyaahụ,B,Day is 'ubochi' in Igbo.,Hard
-694,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for month from the list.,oge,ma,ọnwa,ụnyaahụ,C,Month is 'ọnwa' in Igbo.,Hard
-695,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for year from the list.,oge,ma,ụnyaahụ,afọ,D,Year is 'afọ' in Igbo.,Hard
-696,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for week from the list.,izu,oge,ma,ụnyaahụ,A,Week is 'izu' in Igbo.,Hard
-697,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for hour from the list.,oge,awa,ma,ụnyaahụ,B,Hour is 'awa' in Igbo.,Hard
-698,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for minute from the list.,oge,ma,nkeji,ụnyaahụ,C,Minute is 'nkeji' in Igbo.,Hard
-699,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for midday from the list.,oge,ma,ụnyaahụ,etiti ubochi,D,Midday is 'etiti ubochi' in Igbo.,Hard
-700,JSS3,Igbo Language,"Numbers, Days & Months",Identify the Igbo form for night from the list.,abalị,oge,ma,ụnyaahụ,A,Night is 'abalị' in Igbo.,Hard
-701,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of one below.,abụọ,otu,atọ,anọ,B,One is 'otu' in Igbo.,Easy
-702,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of two below.,otu,atọ,abụọ,anọ,C,Two is 'abụọ' in Igbo.,Easy
-703,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of three below.,otu,abụọ,anọ,atọ,D,Three is 'atọ' in Igbo.,Easy
-704,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of four below.,anọ,otu,abụọ,atọ,A,Four is 'anọ' in Igbo.,Easy
-705,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of five below.,otu,ise,abụọ,atọ,B,Five is 'ise' in Igbo.,Easy
-706,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of six below.,otu,abụọ,isii,ise,C,Six is 'isii' in Igbo.,Easy
-707,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of seven below.,isii,otu,ise,asaa,D,Seven is 'asaa' in Igbo.,Easy
-708,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of eight below.,asato,asaa,itolu,ise,A,Eight is 'asato' in Igbo.,Easy
-709,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of nine below.,asato,itolu,iri,ise,B,Nine is 'itolu' in Igbo.,Easy
-710,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of ten below.,itolu,ise,iri,anọ,C,Ten is 'iri' in Igbo.,Easy
-711,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of eleven below.,iri,ise,anọ,iri na otu,D,11 = 10 and 1.,Easy
-712,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of twelve below.,iri na abụọ,iri,ise,anọ,A,12 = 10 and 2.,Easy
-713,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of thirteen below.,iri,iri na atọ,ise,anọ,B,13 = 10 and 3.,Easy
-714,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of fourteen below.,iri,ise,iri na anọ,anọ,C,14 = 10 and 4.,Easy
-715,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of fifteen below.,iri,ise,anọ,iri na ise,D,15 = 10 and 5.,Easy
-716,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of sixteen below.,iri na isii,iri,ise,anọ,A,16 = 10 and 6.,Easy
-717,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of seventeen below.,iri,iri na asaa,ise,anọ,B,17 = 10 and 7.,Easy
-718,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of eighteen below.,iri,ise,iri na asato,anọ,C,18 = 10 and 8.,Easy
-719,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of nineteen below.,iri,ise,anọ,iri na itolu,D,19 = 10 and 9.,Easy
-720,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of twenty below.,iri abụọ,iri,ise,anọ,A,Twenty is 'iri abụọ' in Igbo.,Easy
-721,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of first below.,nke abuo,mbu,nke ato,nke ano,B,First is 'mbu' in Igbo.,Easy
-722,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of second below.,mbu,nke ato,nke abụọ,nke ano,C,Second is 'nke abụọ' in Igbo.,Easy
-723,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of third below.,mbu,nke abuo,nke ano,nke atọ,D,Third is 'nke atọ' in Igbo.,Easy
-724,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of fourth below.,nke anọ,mbu,nke abuo,nke ato,A,Fourth is 'nke anọ' in Igbo.,Easy
-725,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of today below.,ma,tupu,ụnyaahụ,oge,B,Today is 'tupu' in Igbo.,Easy
-726,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of yesterday below.,ma,tupu,ụnyaahụ,oge,C,Yesterday is 'ụnyaahụ' in Igbo.,Easy
-727,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of tomorrow below.,ụnyaahụ,tupu,oge,ma,D,Tomorrow is 'ma' in Igbo.,Easy
-728,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of now below.,ugbu a,oge,ma,ụnyaahụ,A,Now is 'ugbu a' in Igbo.,Easy
-729,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of always below.,oge,n'oge niile,ma,ụnyaahụ,B,Always is 'n'oge niile' in Igbo.,Easy
-730,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of never below.,ihe,ma,n'ozuzu,ụnyaahụ,C,Never is 'n'ozuzu' in Igbo.,Easy
-731,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of sometimes below.,oge,ma,ụnyaahụ,mgbe ụfọdụ,D,Sometimes is 'mgbe ụfọdụ' in Igbo.,Easy
-732,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of often below.,mgbe ọtụtụ,ihe,ma,ụnyaahụ,A,Often is 'mgbe ọtụtụ' in Igbo.,Easy
-733,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of day below.,oge,ubochi,ma,ụnyaahụ,B,Day is 'ubochi' in Igbo.,Easy
-734,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of month below.,oge,ma,ọnwa,ụnyaahụ,C,Month is 'ọnwa' in Igbo.,Easy
-735,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of year below.,oge,ma,ụnyaahụ,afọ,D,Year is 'afọ' in Igbo.,Easy
-736,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of week below.,izu,oge,ma,ụnyaahụ,A,Week is 'izu' in Igbo.,Easy
-737,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of hour below.,oge,awa,ma,ụnyaahụ,B,Hour is 'awa' in Igbo.,Easy
-738,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of minute below.,oge,ma,nkeji,ụnyaahụ,C,Minute is 'nkeji' in Igbo.,Easy
-739,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of midday below.,oge,ma,ụnyaahụ,etiti ubochi,D,Midday is 'etiti ubochi' in Igbo.,Easy
-740,JSS3,Igbo Language,"Numbers, Days & Months",Pick the Igbo meaning of night below.,abalị,oge,ma,ụnyaahụ,A,Night is 'abalị' in Igbo.,Easy
 741,JSS3,Igbo Language,Vocabulary,What is 'friend' called in Igbo?,nwa,enyi,ụwa,okwu,B,'Friend' is 'enyi' in Igbo.,Easy
 742,JSS3,Igbo Language,Vocabulary,What is 'song' called in Igbo?,okwu,ụwa,ego,abụ,D,'Song' is 'abụ' in Igbo.,Easy
 743,JSS3,Igbo Language,Vocabulary,What is 'world' called in Igbo?,ụwa,mba,ụzọ,ego,A,'World' is 'ụwa' in Igbo.,Easy
@@ -746,8 +146,6 @@
 745,JSS3,Igbo Language,Vocabulary,What is 'word' called in Igbo?,abụ,ọrụ,ego,okwu,D,'Word' is 'okwu' in Igbo.,Easy
 746,JSS3,Igbo Language,Vocabulary,What is 'cloud' called in Igbo?,mmiri,igwe ojii,ikuku,ọkụ,B,'Cloud' is 'igwe ojii' in Igbo.,Easy
 747,JSS3,Igbo Language,Vocabulary,What is 'country' called in Igbo?,mba,ụwa,ahịa,ụzọ,A,'Country' is 'mba' in Igbo.,Easy
-748,JSS3,Igbo Language,"Numbers, Days & Months",What is 'one' in Igbo?,abụọ,atọ,otu,anọ,C,'One' is 'otu' in Igbo.,Easy
-749,JSS3,Igbo Language,"Numbers, Days & Months",What is 'two' in Igbo?,otu,atọ,abụọ,anọ,C,'Two' is 'abụọ' in Igbo.,Easy
 750,JSS3,Igbo Language,"Numbers, Days & Months",What is 'three' in Igbo?,abụọ,atọ,anọ,ise,B,'Three' is 'atọ' in Igbo.,Easy
 751,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The child plays?,nwa na-erịa,nwa na-egwu egwu,nwa na-anọ,nwa na-ehụ,B,The child is playing.,Easy
 752,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The mother cooks?,nne na-erịa,nne na-anọ,nne na-esi nri,nne na-ehụ,C,The mother is cooking.,Easy
@@ -775,10 +173,8 @@
 774,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The weavers weave?,ndị na-akpa akwa na-akpa,ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,A,The weavers are weaving.,Medium
 775,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The potters mold?,ndị na-eme ite na-erịa,ndị na-eme ite na-eme ite,ndị na-eme ite na-anọ,ndị na-eme ite na-ehụ,B,The potters are making pots.,Medium
 776,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The dyers dye?,ndị na-agba agba na-erịa,ndị na-agba agba na-anọ,ndị na-agba agba na-agba,ndị na-agba agba na-ehụ,C,The dyers are adding color.,Medium
-777,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The knitters knit?,ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,ndị na-akpa akwa na-akpa,D,The knitters are knitting.,Medium
 778,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The tailors sew?,ndị na-akwa akwa na-akwa,ndị na-akwa akwa na-erịa,ndị na-akwa akwa na-anọ,ndị na-akwa akwa na-ehụ,A,The tailors are sewing.,Medium
 779,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The carvers carve?,ndị na-akpụ ihe na-erịa,ndị na-akpụ ihe na-akpụ,ndị na-akpụ ihe na-anọ,ndị na-akpụ ihe na-ehụ,B,The carvers are shaping wood.,Medium
-780,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The masons build?,ndị na-ewu ụlọ na-erịa,ndị na-ewu ụlọ na-anọ,ndị na-ewu ụlọ na-ewu,ndị na-ewu ụlọ na-ehụ,C,The masons are building.,Medium
 781,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The cleaners clean?,ndị na-ehicha ụlọ na-erịa,ndị na-ehicha ụlọ na-anọ,ndị na-ehicha ụlọ na-ehụ,ndị na-ehicha ụlọ na-ehicha,D,The cleaners are cleaning.,Medium
 782,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The painters paint?,ndị na-ese ihe na-ese,ndị na-ese ihe na-erịa,ndị na-ese ihe na-anọ,ndị na-ese ihe na-ehụ,A,The painters are adding color.,Medium
 783,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The decorators decorate?,ndị na-achọ ụlọ mma na-erịa,ndị na-achọ ụlọ mma na-achọ,ndị na-achọ ụlọ mma na-anọ,ndị na-achọ ụlọ mma na-ehụ,B,The decorators are beautifying.,Medium
@@ -788,91 +184,15 @@
 787,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The cooks boil?,ndị na-esi nri na-erịa,ndị na-esi nri na-anọ,ndị na-esi nri na-esi,ndị na-esi nri na-ehụ,C,The cooks are boiling.,Medium
 788,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The farmers plant?,ndị ọrụ ugbo na-erịa,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-ehụ,ndị ọrụ ugbo na-akọ,D,The farmers are planting.,Medium
 789,JSS3,Igbo Language,Reading & Comprehension,What is the correct Igbo for The nurses help?,ndị nọọsụ na-enyere,ndị nọọsụ na-erịa,ndị nọọsụ na-anọ,ndị nọọsụ na-ehụ,A,The nurses are helping.,Medium
-790,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The child plays is said as which of these?",nwa na-erịa,nwa na-egwu egwu,nwa na-anọ,nwa na-ehụ,B,The child is playing.,Medium
-791,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The mother cooks is said as which of these?",nne na-erịa,nne na-anọ,nne na-esi nri,nne na-ehụ,C,The mother is cooking.,Hard
-792,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The father works is said as which of these?",nna na-erịa,nna na-anọ,nna na-ehụ,nna na-arụ ọrụ,D,The father is working.,Hard
-793,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The students learn is said as which of these?",ụmụ akwụkwọ na-amụta,ụmụ akwụkwọ na-egwu,ụmụ akwụkwọ na-erịa,ụmụ akwụkwọ na-ehụ,A,The students are learning.,Hard
-794,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The teacher instructs is said as which of these?",onye nkuzi na-erịa,onye nkuzi na-akụzi,onye nkuzi na-anọ,onye nkuzi na-ehụ,B,The teacher is guiding.,Hard
-795,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The farmers harvest is said as which of these?",ndị ọrụ ugbo na-eme,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-eweta,ndị ọrụ ugbo na-ehụ,C,The farmers are reaping.,Hard
-796,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The market sells is said as which of these?",ahịa na-zụ,ahịa na-eme,ahịa na-ehụ,ahịa na-ere,D,The market is selling.,Hard
-797,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The doctors heal is said as which of these?",ndị dọktọ na-agwọ,ndị dọktọ na-erịa,ndị dọktọ na-anọ,ndị dọktọ na-ehụ,A,The doctors are healing.,Hard
-798,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The engineers build is said as which of these?",ndị injinia na-erịa,ndị injinia na-ewu,ndị injinia na-anọ,ndị injinia na-ehụ,B,The engineers are building.,Hard
-799,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The artists create is said as which of these?",ndị nka na-erịa,ndị nka na-anọ,ndị nka na-eke,ndị nka na-ehụ,C,The artists are creating.,Hard
-800,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The musicians play is said as which of these?",ndị egwu na-erịa,ndị egwu na-anọ,ndị egwu na-ehụ,ndị egwu na-akụ egwu,D,The musicians are making music.,Hard
-801,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The athletes train is said as which of these?",ndị egwuregwu na-azụ,ndị egwuregwu na-erịa,ndị egwuregwu na-anọ,ndị egwuregwu na-ehụ,A,The athletes are training.,Easy
-802,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The scientists research is said as which of these?",ndị sayensị na-erịa,ndị sayensị na-eme nnyocha,ndị sayensị na-anọ,ndị sayensị na-ehụ,B,The scientists are researching.,Easy
-803,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The authors write is said as which of these?",ndị edemede na-erịa,ndị edemede na-anọ,ndị edemede na-ede,ndị edemede na-ehụ,C,The authors are writing.,Easy
-804,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The leaders guide is said as which of these?",ndị ndu na-erịa,ndị ndu na-anọ,ndị ndu na-ehụ,ndị ndu na-eduzi,D,The leaders are guiding.,Easy
-805,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The helpers assist is said as which of these?",ndị enyemaka na-enyere,ndị enyemaka na-erịa,ndị enyemaka na-anọ,ndị enyemaka na-ehụ,A,The helpers are assisting.,Easy
-806,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The builders construct is said as which of these?",ndị na-ewu ụlọ na-erịa,ndị na-ewu ụlọ na-ewu,ndị na-ewu ụlọ na-anọ,ndị na-ewu ụlọ na-ehụ,B,The builders are constructing.,Easy
-807,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The cooks prepare is said as which of these?",ndị na-esi nri na-erịa,ndị na-esi nri na-anọ,ndị na-esi nri na-esi nri,ndị na-esi nri na-ehụ,C,The cooks are preparing food.,Easy
-808,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The drivers drive is said as which of these?",ndị ọkwọ ụgbọ ala na-erịa,ndị ọkwọ ụgbọ ala na-anọ,ndị ọkwọ ụgbọ ala na-ehụ,ndị ọkwọ ụgbọ ala na-anya,D,The drivers are driving.,Easy
-809,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The traders trade is said as which of these?",ndị ahịa na-azụ ahịa,ndị ahịa na-erịa,ndị ahịa na-anọ,ndị ahịa na-ehụ,A,The traders are trading.,Easy
-810,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The farmers farm is said as which of these?",ndị ọrụ ugbo na-erịa,ndị ọrụ ugbo na-akọ ugbo,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-ehụ,B,The farmers are farming.,Easy
-811,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The fishers fish is said as which of these?",ndị ọkụ azụ na-erịa,ndị ọkụ azụ na-anọ,ndị ọkụ azụ na-akụ azụ,ndị ọkụ azụ na-ehụ,C,The fishers are fishing.,Easy
-812,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The gardeners garden is said as which of these?",ndị na-elekọta ubi na-erịa,ndị na-elekọta ubi na-anọ,ndị na-elekọta ubi na-ehụ,ndị na-elekọta ubi na-elekọta,D,The gardeners are tending plants.,Easy
-813,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The weavers weave is said as which of these?",ndị na-akpa akwa na-akpa,ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,A,The weavers are weaving.,Easy
-814,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The potters mold is said as which of these?",ndị na-eme ite na-erịa,ndị na-eme ite na-eme ite,ndị na-eme ite na-anọ,ndị na-eme ite na-ehụ,B,The potters are making pots.,Easy
-815,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The dyers dye is said as which of these?",ndị na-agba agba na-erịa,ndị na-agba agba na-anọ,ndị na-agba agba na-agba,ndị na-agba agba na-ehụ,C,The dyers are adding color.,Easy
-816,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The knitters knit is said as which of these?",ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,ndị na-akpa akwa na-akpa,D,The knitters are knitting.,Easy
-817,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The tailors sew is said as which of these?",ndị na-akwa akwa na-akwa,ndị na-akwa akwa na-erịa,ndị na-akwa akwa na-anọ,ndị na-akwa akwa na-ehụ,A,The tailors are sewing.,Easy
-818,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The carvers carve is said as which of these?",ndị na-akpụ ihe na-erịa,ndị na-akpụ ihe na-akpụ,ndị na-akpụ ihe na-anọ,ndị na-akpụ ihe na-ehụ,B,The carvers are shaping wood.,Easy
-819,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The masons build is said as which of these?",ndị na-ewu ụlọ na-erịa,ndị na-ewu ụlọ na-anọ,ndị na-ewu ụlọ na-ewu,ndị na-ewu ụlọ na-ehụ,C,The masons are building.,Easy
-820,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The cleaners clean is said as which of these?",ndị na-ehicha ụlọ na-erịa,ndị na-ehicha ụlọ na-anọ,ndị na-ehicha ụlọ na-ehụ,ndị na-ehicha ụlọ na-ehicha,D,The cleaners are cleaning.,Easy
-821,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The painters paint is said as which of these?",ndị na-ese ihe na-ese,ndị na-ese ihe na-erịa,ndị na-ese ihe na-anọ,ndị na-ese ihe na-ehụ,A,The painters are adding color.,Easy
-822,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The decorators decorate is said as which of these?",ndị na-achọ ụlọ mma na-erịa,ndị na-achọ ụlọ mma na-achọ,ndị na-achọ ụlọ mma na-anọ,ndị na-achọ ụlọ mma na-ehụ,B,The decorators are beautifying.,Easy
-823,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The designers design is said as which of these?",ndị na-eme atụmatụ na-erịa,ndị na-eme atụmatụ na-anọ,ndị na-eme atụmatụ na-eme,ndị na-eme atụmatụ na-ehụ,C,The designers are planning.,Easy
-824,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The architects plan is said as which of these?",ndị injinia na-erịa,ndị injinia na-anọ,ndị injinia na-ehụ,ndị injinia na-eme atụmatụ,D,The architects are planning.,Easy
-825,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The engineers work is said as which of these?",ndị injinia na-arụ ọrụ,ndị injinia na-erịa,ndị injinia na-anọ,ndị injinia na-ehụ,A,The engineers are working.,Easy
-826,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The cooks boil is said as which of these?",ndị na-esi nri na-erịa,ndị na-esi nri na-anọ,ndị na-esi nri na-esi,ndị na-esi nri na-ehụ,C,The cooks are boiling.,Easy
-827,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The farmers plant is said as which of these?",ndị ọrụ ugbo na-erịa,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-ehụ,ndị ọrụ ugbo na-akọ,D,The farmers are planting.,Easy
-828,JSS3,Igbo Language,Reading & Comprehension,"In Igbo, The nurses help is said as which of these?",ndị nọọsụ na-enyere,ndị nọọsụ na-erịa,ndị nọọsụ na-anọ,ndị nọọsụ na-ehụ,A,The nurses are helping.,Easy
-829,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The child plays.,nwa na-erịa,nwa na-egwu egwu,nwa na-anọ,nwa na-ehụ,B,The child is playing.,Easy
-830,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The mother cooks.,nne na-erịa,nne na-anọ,nne na-esi nri,nne na-ehụ,C,The mother is cooking.,Easy
-831,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The father works.,nna na-erịa,nna na-anọ,nna na-ehụ,nna na-arụ ọrụ,D,The father is working.,Easy
-832,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The students learn.,ụmụ akwụkwọ na-amụta,ụmụ akwụkwọ na-egwu,ụmụ akwụkwọ na-erịa,ụmụ akwụkwọ na-ehụ,A,The students are learning.,Easy
-833,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The teacher instructs.,onye nkuzi na-erịa,onye nkuzi na-akụzi,onye nkuzi na-anọ,onye nkuzi na-ehụ,B,The teacher is guiding.,Easy
-834,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The farmers harvest.,ndị ọrụ ugbo na-eme,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-eweta,ndị ọrụ ugbo na-ehụ,C,The farmers are reaping.,Easy
-835,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The market sells.,ahịa na-zụ,ahịa na-eme,ahịa na-ehụ,ahịa na-ere,D,The market is selling.,Easy
-836,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The doctors heal.,ndị dọktọ na-agwọ,ndị dọktọ na-erịa,ndị dọktọ na-anọ,ndị dọktọ na-ehụ,A,The doctors are healing.,Easy
-837,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The engineers build.,ndị injinia na-erịa,ndị injinia na-ewu,ndị injinia na-anọ,ndị injinia na-ehụ,B,The engineers are building.,Easy
-838,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The artists create.,ndị nka na-erịa,ndị nka na-anọ,ndị nka na-eke,ndị nka na-ehụ,C,The artists are creating.,Easy
-839,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The musicians play.,ndị egwu na-erịa,ndị egwu na-anọ,ndị egwu na-ehụ,ndị egwu na-akụ egwu,D,The musicians are making music.,Easy
-840,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The athletes train.,ndị egwuregwu na-azụ,ndị egwuregwu na-erịa,ndị egwuregwu na-anọ,ndị egwuregwu na-ehụ,A,The athletes are training.,Easy
-841,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The scientists research.,ndị sayensị na-erịa,ndị sayensị na-eme nnyocha,ndị sayensị na-anọ,ndị sayensị na-ehụ,B,The scientists are researching.,Easy
-842,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The authors write.,ndị edemede na-erịa,ndị edemede na-anọ,ndị edemede na-ede,ndị edemede na-ehụ,C,The authors are writing.,Easy
-843,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The leaders guide.,ndị ndu na-erịa,ndị ndu na-anọ,ndị ndu na-ehụ,ndị ndu na-eduzi,D,The leaders are guiding.,Easy
-844,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The helpers assist.,ndị enyemaka na-enyere,ndị enyemaka na-erịa,ndị enyemaka na-anọ,ndị enyemaka na-ehụ,A,The helpers are assisting.,Easy
-845,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The builders construct.,ndị na-ewu ụlọ na-erịa,ndị na-ewu ụlọ na-ewu,ndị na-ewu ụlọ na-anọ,ndị na-ewu ụlọ na-ehụ,B,The builders are constructing.,Easy
-846,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The cooks prepare.,ndị na-esi nri na-erịa,ndị na-esi nri na-anọ,ndị na-esi nri na-esi nri,ndị na-esi nri na-ehụ,C,The cooks are preparing food.,Easy
-847,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The drivers drive.,ndị ọkwọ ụgbọ ala na-erịa,ndị ọkwọ ụgbọ ala na-anọ,ndị ọkwọ ụgbọ ala na-ehụ,ndị ọkwọ ụgbọ ala na-anya,D,The drivers are driving.,Easy
-848,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The traders trade.,ndị ahịa na-azụ ahịa,ndị ahịa na-erịa,ndị ahịa na-anọ,ndị ahịa na-ehụ,A,The traders are trading.,Easy
 849,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to do'?,ịhụ,ikuwu,ịme,ịre,C,'To do' is 'ịme' in Igbo.,Easy
-850,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The fishers fish.,ndị ọkụ azụ na-erịa,ndị ọkụ azụ na-anọ,ndị ọkụ azụ na-akụ azụ,ndị ọkụ azụ na-ehụ,C,The fishers are fishing.,Easy
-851,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The gardeners garden.,ndị na-elekọta ubi na-erịa,ndị na-elekọta ubi na-anọ,ndị na-elekọta ubi na-ehụ,ndị na-elekọta ubi na-elekọta,D,The gardeners are tending plants.,Easy
-852,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The weavers weave.,ndị na-akpa akwa na-akpa,ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,A,The weavers are weaving.,Easy
-853,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The potters mold.,ndị na-eme ite na-erịa,ndị na-eme ite na-eme ite,ndị na-eme ite na-anọ,ndị na-eme ite na-ehụ,B,The potters are making pots.,Easy
-854,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The dyers dye.,ndị na-agba agba na-erịa,ndị na-agba agba na-anọ,ndị na-agba agba na-agba,ndị na-agba agba na-ehụ,C,The dyers are adding color.,Easy
-855,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The knitters knit.,ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,ndị na-akpa akwa na-akpa,D,The knitters are knitting.,Easy
-856,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The tailors sew.,ndị na-akwa akwa na-akwa,ndị na-akwa akwa na-erịa,ndị na-akwa akwa na-anọ,ndị na-akwa akwa na-ehụ,A,The tailors are sewing.,Easy
-857,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The carvers carve.,ndị na-akpụ ihe na-erịa,ndị na-akpụ ihe na-akpụ,ndị na-akpụ ihe na-anọ,ndị na-akpụ ihe na-ehụ,B,The carvers are shaping wood.,Easy
-858,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The masons build.,ndị na-ewu ụlọ na-erịa,ndị na-ewu ụlọ na-anọ,ndị na-ewu ụlọ na-ewu,ndị na-ewu ụlọ na-ehụ,C,The masons are building.,Easy
-859,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The cleaners clean.,ndị na-ehicha ụlọ na-erịa,ndị na-ehicha ụlọ na-anọ,ndị na-ehicha ụlọ na-ehụ,ndị na-ehicha ụlọ na-ehicha,D,The cleaners are cleaning.,Easy
-860,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The painters paint.,ndị na-ese ihe na-ese,ndị na-ese ihe na-erịa,ndị na-ese ihe na-anọ,ndị na-ese ihe na-ehụ,A,The painters are adding color.,Easy
-861,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The decorators decorate.,ndị na-achọ ụlọ mma na-erịa,ndị na-achọ ụlọ mma na-achọ,ndị na-achọ ụlọ mma na-anọ,ndị na-achọ ụlọ mma na-ehụ,B,The decorators are beautifying.,Easy
-862,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The designers design.,ndị na-eme atụmatụ na-erịa,ndị na-eme atụmatụ na-anọ,ndị na-eme atụmatụ na-eme,ndị na-eme atụmatụ na-ehụ,C,The designers are planning.,Easy
-863,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The architects plan.,ndị injinia na-erịa,ndị injinia na-anọ,ndị injinia na-ehụ,ndị injinia na-eme atụmatụ,D,The architects are planning.,Easy
 864,JSS3,Igbo Language,Verbs & Tenses,How do you say 'I go' in Igbo?,abịa m,ịga,ịbịa,aga m,D,'I go' is 'aga m' in Igbo.,Easy
 865,JSS3,Igbo Language,Verbs & Tenses,How do you say 'I come' in Igbo?,aga m,ịbịa,abịa m,ịga,C,'I come' is 'abịa m' in Igbo.,Easy
 866,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to see'?,ịme,ịhụ,ịzụ,ịre,B,'To see' is 'ịhụ' in Igbo.,Easy
-867,JSS3,Igbo Language,Reading & Comprehension,Choose the Igbo translation of The nurses help.,ndị nọọsụ na-enyere,ndị nọọsụ na-erịa,ndị nọọsụ na-anọ,ndị nọọsụ na-ehụ,A,The nurses are helping.,Easy
-868,JSS3,Igbo Language,Reading & Comprehension,Which option is the Igbo meaning of The child plays?,nwa na-erịa,nwa na-egwu egwu,nwa na-anọ,nwa na-ehụ,B,The child is playing.,Easy
 869,JSS3,Igbo Language,Vocabulary,What is 'child' called in Igbo?,nwa,nwanyị,ụlọ,anụ,A,'Child' is 'nwa' in Igbo.,Easy
 870,JSS3,Igbo Language,Vocabulary,What is 'man' called in Igbo?,nwa,ụlọ,ego,nwoke,D,'Man' is 'nwoke' in Igbo.,Easy
 871,JSS3,Igbo Language,"Numbers, Days & Months",How do you say 'eleven' in Igbo?,iri na otu,otu,iri,abụọ,A,"In Igbo, eleven means ten and one.",Medium
 872,JSS3,Igbo Language,"Numbers, Days & Months",How do you say 'twelve' in Igbo?,abụọ,iri,iri na abụọ,atọ,C,"In Igbo, twelve means ten and two.",Medium
 873,JSS3,Igbo Language,"Numbers, Days & Months",How do you say 'thirteen' in Igbo?,atọ,iri,iri na atọ,anọ,C,"In Igbo, thirteen means ten and three.",Medium
-874,JSS3,Igbo Language,"Numbers, Days & Months",How do you say 'fourteen' in Igbo?,iri na anọ,anọ,iri,ise,A,"In Igbo, fourteen means ten and four.",Medium
 875,JSS3,Igbo Language,"Numbers, Days & Months",How do you say 'fifteen' in Igbo?,iri na ise,ise,iri,isii,A,"In Igbo, fifteen means ten and five.",Medium
 876,JSS3,Igbo Language,"Numbers, Days & Months",How do you say 'sixteen' in Igbo?,isii,iri,asaa,iri na isii,D,"In Igbo, sixteen means ten and six.",Medium
 877,JSS3,Igbo Language,"Numbers, Days & Months",How do you say 'seventeen' in Igbo?,asaa,iri,iri na asaa,asato,C,"In Igbo, seventeen means ten and seven.",Medium
@@ -884,11 +204,6 @@
 883,JSS3,Igbo Language,Vocabulary,What is 'time' called in Igbo?,oge,awa,nkeji,ubochi,A,'Time' is 'oge' in Igbo.,Medium
 884,JSS3,Igbo Language,Vocabulary,What is 'day' called in Igbo?,afọ,nkeji,oge,ubochi,D,'Day' is 'ubochi' in Igbo.,Medium
 885,JSS3,Igbo Language,Vocabulary,What is 'minute' called in Igbo?,awa,nkeji,oge,afọ,B,'Minute' is 'nkeji' in Igbo.,Medium
-886,JSS3,Igbo Language,Reading & Comprehension,Which option is the Igbo meaning of The drivers drive?,ndị ọkwọ ụgbọ ala na-erịa,ndị ọkwọ ụgbọ ala na-anọ,ndị ọkwọ ụgbọ ala na-ehụ,ndị ọkwọ ụgbọ ala na-anya,D,The drivers are driving.,Medium
-887,JSS3,Igbo Language,Reading & Comprehension,Which option is the Igbo meaning of The traders trade?,ndị ahịa na-azụ ahịa,ndị ahịa na-erịa,ndị ahịa na-anọ,ndị ahịa na-ehụ,A,The traders are trading.,Medium
-888,JSS3,Igbo Language,Reading & Comprehension,Which option is the Igbo meaning of The farmers farm?,ndị ọrụ ugbo na-erịa,ndị ọrụ ugbo na-akọ ugbo,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-ehụ,B,The farmers are farming.,Medium
-889,JSS3,Igbo Language,Reading & Comprehension,Which option is the Igbo meaning of The fishers fish?,ndị ọkụ azụ na-erịa,ndị ọkụ azụ na-anọ,ndị ọkụ azụ na-akụ azụ,ndị ọkụ azụ na-ehụ,C,The fishers are fishing.,Medium
-890,JSS3,Igbo Language,Reading & Comprehension,Which option is the Igbo meaning of The gardeners garden?,ndị na-elekọta ubi na-erịa,ndị na-elekọta ubi na-anọ,ndị na-elekọta ubi na-ehụ,ndị na-elekọta ubi na-elekọta,D,The gardeners are tending plants.,Medium
 891,JSS3,Igbo Language,Vocabulary,What is 'fear' called in Igbo?,ọnwụ,egwu,akụkọ,nri,B,'Fear' is 'egwu' in Igbo.,Hard
 892,JSS3,Igbo Language,Vocabulary,What is 'news' called in Igbo?,egwu,ọrụ,ụwa,akụkọ,D,'News' is 'akụkọ' in Igbo.,Hard
 893,JSS3,Igbo Language,Vocabulary,What is 'life' called in Igbo?,ọnwụ,nri,ndụ,ọkụ,C,'Life' is 'ndụ' in Igbo.,Hard
@@ -905,97 +220,14 @@
 904,JSS3,Igbo Language,Vocabulary,What is 'food' called in Igbo?,nri,mmiri,ego,ụzọ,A,'Food' is 'nri' in Igbo.,Easy
 905,JSS3,Igbo Language,Vocabulary,What is 'water' called in Igbo?,nri,mmiri,akụkọ,ụzọ,B,'Water' is 'mmiri' in Igbo.,Easy
 906,JSS3,Igbo Language,Vocabulary,What is 'rain' called in Igbo?,mmiri ozuzo,ọkụ,ikuku,anyanwụ,A,'Rain' is 'mmiri ozuzo' in Igbo.,Easy
-907,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The child plays is which of these?,nwa na-erịa,nwa na-egwu egwu,nwa na-anọ,nwa na-ehụ,B,The child is playing.,Easy
-908,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The mother cooks is which of these?,nne na-erịa,nne na-anọ,nne na-esi nri,nne na-ehụ,C,The mother is cooking.,Easy
-909,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The father works is which of these?,nna na-erịa,nna na-anọ,nna na-ehụ,nna na-arụ ọrụ,D,The father is working.,Easy
-910,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The students learn is which of these?,ụmụ akwụkwọ na-amụta,ụmụ akwụkwọ na-egwu,ụmụ akwụkwọ na-erịa,ụmụ akwụkwọ na-ehụ,A,The students are learning.,Easy
-911,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The teacher instructs is which of these?,onye nkuzi na-erịa,onye nkuzi na-akụzi,onye nkuzi na-anọ,onye nkuzi na-ehụ,B,The teacher is guiding.,Easy
-912,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The farmers harvest is which of these?,ndị ọrụ ugbo na-eme,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-eweta,ndị ọrụ ugbo na-ehụ,C,The farmers are reaping.,Easy
-913,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The market sells is which of these?,ahịa na-zụ,ahịa na-eme,ahịa na-ehụ,ahịa na-ere,D,The market is selling.,Easy
-914,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The doctors heal is which of these?,ndị dọktọ na-agwọ,ndị dọktọ na-erịa,ndị dọktọ na-anọ,ndị dọktọ na-ehụ,A,The doctors are healing.,Easy
-915,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The engineers build is which of these?,ndị injinia na-erịa,ndị injinia na-ewu,ndị injinia na-anọ,ndị injinia na-ehụ,B,The engineers are building.,Easy
-916,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The artists create is which of these?,ndị nka na-erịa,ndị nka na-anọ,ndị nka na-eke,ndị nka na-ehụ,C,The artists are creating.,Easy
-917,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The musicians play is which of these?,ndị egwu na-erịa,ndị egwu na-anọ,ndị egwu na-ehụ,ndị egwu na-akụ egwu,D,The musicians are making music.,Easy
-918,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The athletes train is which of these?,ndị egwuregwu na-azụ,ndị egwuregwu na-erịa,ndị egwuregwu na-anọ,ndị egwuregwu na-ehụ,A,The athletes are training.,Easy
-919,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The scientists research is which of these?,ndị sayensị na-erịa,ndị sayensị na-eme nnyocha,ndị sayensị na-anọ,ndị sayensị na-ehụ,B,The scientists are researching.,Easy
-920,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The authors write is which of these?,ndị edemede na-erịa,ndị edemede na-anọ,ndị edemede na-ede,ndị edemede na-ehụ,C,The authors are writing.,Easy
-921,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The leaders guide is which of these?,ndị ndu na-erịa,ndị ndu na-anọ,ndị ndu na-ehụ,ndị ndu na-eduzi,D,The leaders are guiding.,Easy
-922,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The helpers assist is which of these?,ndị enyemaka na-enyere,ndị enyemaka na-erịa,ndị enyemaka na-anọ,ndị enyemaka na-ehụ,A,The helpers are assisting.,Easy
-923,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The builders construct is which of these?,ndị na-ewu ụlọ na-erịa,ndị na-ewu ụlọ na-ewu,ndị na-ewu ụlọ na-anọ,ndị na-ewu ụlọ na-ehụ,B,The builders are constructing.,Easy
-924,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The cooks prepare is which of these?,ndị na-esi nri na-erịa,ndị na-esi nri na-anọ,ndị na-esi nri na-esi nri,ndị na-esi nri na-ehụ,C,The cooks are preparing food.,Easy
-925,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The drivers drive is which of these?,ndị ọkwọ ụgbọ ala na-erịa,ndị ọkwọ ụgbọ ala na-anọ,ndị ọkwọ ụgbọ ala na-ehụ,ndị ọkwọ ụgbọ ala na-anya,D,The drivers are driving.,Easy
-926,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The traders trade is which of these?,ndị ahịa na-azụ ahịa,ndị ahịa na-erịa,ndị ahịa na-anọ,ndị ahịa na-ehụ,A,The traders are trading.,Easy
-927,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The farmers farm is which of these?,ndị ọrụ ugbo na-erịa,ndị ọrụ ugbo na-akọ ugbo,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-ehụ,B,The farmers are farming.,Easy
-928,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The fishers fish is which of these?,ndị ọkụ azụ na-erịa,ndị ọkụ azụ na-anọ,ndị ọkụ azụ na-akụ azụ,ndị ọkụ azụ na-ehụ,C,The fishers are fishing.,Easy
-929,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The gardeners garden is which of these?,ndị na-elekọta ubi na-erịa,ndị na-elekọta ubi na-anọ,ndị na-elekọta ubi na-ehụ,ndị na-elekọta ubi na-elekọta,D,The gardeners are tending plants.,Easy
-930,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The weavers weave is which of these?,ndị na-akpa akwa na-akpa,ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,A,The weavers are weaving.,Easy
-931,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The potters mold is which of these?,ndị na-eme ite na-erịa,ndị na-eme ite na-eme ite,ndị na-eme ite na-anọ,ndị na-eme ite na-ehụ,B,The potters are making pots.,Easy
-932,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The dyers dye is which of these?,ndị na-agba agba na-erịa,ndị na-agba agba na-anọ,ndị na-agba agba na-agba,ndị na-agba agba na-ehụ,C,The dyers are adding color.,Easy
-933,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The knitters knit is which of these?,ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,ndị na-akpa akwa na-akpa,D,The knitters are knitting.,Easy
-934,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The tailors sew is which of these?,ndị na-akwa akwa na-akwa,ndị na-akwa akwa na-erịa,ndị na-akwa akwa na-anọ,ndị na-akwa akwa na-ehụ,A,The tailors are sewing.,Easy
-935,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The carvers carve is which of these?,ndị na-akpụ ihe na-erịa,ndị na-akpụ ihe na-akpụ,ndị na-akpụ ihe na-anọ,ndị na-akpụ ihe na-ehụ,B,The carvers are shaping wood.,Easy
-936,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The masons build is which of these?,ndị na-ewu ụlọ na-erịa,ndị na-ewu ụlọ na-anọ,ndị na-ewu ụlọ na-ewu,ndị na-ewu ụlọ na-ehụ,C,The masons are building.,Easy
-937,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The cleaners clean is which of these?,ndị na-ehicha ụlọ na-erịa,ndị na-ehicha ụlọ na-anọ,ndị na-ehicha ụlọ na-ehụ,ndị na-ehicha ụlọ na-ehicha,D,The cleaners are cleaning.,Easy
-938,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The painters paint is which of these?,ndị na-ese ihe na-ese,ndị na-ese ihe na-erịa,ndị na-ese ihe na-anọ,ndị na-ese ihe na-ehụ,A,The painters are adding color.,Easy
-939,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The decorators decorate is which of these?,ndị na-achọ ụlọ mma na-erịa,ndị na-achọ ụlọ mma na-achọ,ndị na-achọ ụlọ mma na-anọ,ndị na-achọ ụlọ mma na-ehụ,B,The decorators are beautifying.,Easy
-940,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The designers design is which of these?,ndị na-eme atụmatụ na-erịa,ndị na-eme atụmatụ na-anọ,ndị na-eme atụmatụ na-eme,ndị na-eme atụmatụ na-ehụ,C,The designers are planning.,Easy
-941,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The architects plan is which of these?,ndị injinia na-erịa,ndị injinia na-anọ,ndị injinia na-ehụ,ndị injinia na-eme atụmatụ,D,The architects are planning.,Easy
-942,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The engineers work is which of these?,ndị injinia na-arụ ọrụ,ndị injinia na-erịa,ndị injinia na-anọ,ndị injinia na-ehụ,A,The engineers are working.,Easy
-943,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The cooks boil is which of these?,ndị na-esi nri na-erịa,ndị na-esi nri na-anọ,ndị na-esi nri na-esi,ndị na-esi nri na-ehụ,C,The cooks are boiling.,Easy
-944,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The farmers plant is which of these?,ndị ọrụ ugbo na-erịa,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-ehụ,ndị ọrụ ugbo na-akọ,D,The farmers are planting.,Easy
-945,JSS3,Igbo Language,Reading & Comprehension,The Igbo way of saying The nurses help is which of these?,ndị nọọsụ na-enyere,ndị nọọsụ na-erịa,ndị nọọsụ na-anọ,ndị nọọsụ na-ehụ,A,The nurses are helping.,Easy
-946,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The child plays.,nwa na-erịa,nwa na-egwu egwu,nwa na-anọ,nwa na-ehụ,B,The child is playing.,Easy
-947,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The mother cooks.,nne na-erịa,nne na-anọ,nne na-esi nri,nne na-ehụ,C,The mother is cooking.,Easy
-948,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The father works.,nna na-erịa,nna na-anọ,nna na-ehụ,nna na-arụ ọrụ,D,The father is working.,Easy
-949,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The students learn.,ụmụ akwụkwọ na-amụta,ụmụ akwụkwọ na-egwu,ụmụ akwụkwọ na-erịa,ụmụ akwụkwọ na-ehụ,A,The students are learning.,Easy
-950,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The teacher instructs.,onye nkuzi na-erịa,onye nkuzi na-akụzi,onye nkuzi na-anọ,onye nkuzi na-ehụ,B,The teacher is guiding.,Easy
 951,JSS3,Igbo Language,"Numbers, Days & Months",What is 'five' in Igbo?,anọ,ise,isii,asaa,B,'Five' is 'ise' in Igbo.,Easy
 952,JSS3,Igbo Language,"Numbers, Days & Months",What is 'nine' in Igbo?,asato,itolu,iri,asaa,B,'Nine' is 'itolu' in Igbo.,Easy
-953,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The doctors heal.,ndị dọktọ na-agwọ,ndị dọktọ na-erịa,ndị dọktọ na-anọ,ndị dọktọ na-ehụ,A,The doctors are healing.,Easy
-954,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The engineers build.,ndị injinia na-erịa,ndị injinia na-ewu,ndị injinia na-anọ,ndị injinia na-ehụ,B,The engineers are building.,Easy
-955,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The artists create.,ndị nka na-erịa,ndị nka na-anọ,ndị nka na-eke,ndị nka na-ehụ,C,The artists are creating.,Easy
 956,JSS3,Igbo Language,"Numbers, Days & Months",What is 'ten' in Igbo?,itolu,iri,abụọ,asaa,B,'Ten' is 'iri' in Igbo.,Easy
 957,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to go'?,ịga,ịbịa,iri nri,ịhụ,A,'To go' is 'ịga' in Igbo.,Easy
 958,JSS3,Igbo Language,Reading & Comprehension,What does the Igbo sentence 'nwa na-egwu egwu' mean in English?,The child eats,The child plays,The child sleeps,The child sings,B,'nwa na-egwu egwu' means 'The child plays'.,Easy
 959,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to come'?,ịga,ịme,ịhụ,ịbịa,D,'To come' is 'ịbịa' in Igbo.,Easy
-960,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The leaders guide.,ndị ndu na-erịa,ndị ndu na-anọ,ndị ndu na-ehụ,ndị ndu na-eduzi,D,The leaders are guiding.,Easy
-961,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The helpers assist.,ndị enyemaka na-enyere,ndị enyemaka na-erịa,ndị enyemaka na-anọ,ndị enyemaka na-ehụ,A,The helpers are assisting.,Easy
-962,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The builders construct.,ndị na-ewu ụlọ na-erịa,ndị na-ewu ụlọ na-ewu,ndị na-ewu ụlọ na-anọ,ndị na-ewu ụlọ na-ehụ,B,The builders are constructing.,Easy
 963,JSS3,Igbo Language,"Numbers, Days & Months",What is 'four' in Igbo?,anọ,atọ,ise,isii,A,'Four' is 'anọ' in Igbo.,Easy
 964,JSS3,Igbo Language,"Numbers, Days & Months",What is 'eight' in Igbo?,asato,asaa,itolu,iri,A,'Eight' is 'asato' in Igbo.,Easy
 965,JSS3,Igbo Language,Verbs & Tenses,What is the Igbo verb for 'to say'?,ịhụ,ịga,ikuwu,ịbịa,C,'To say' is 'ikuwu' in Igbo.,Easy
 966,JSS3,Igbo Language,"Numbers, Days & Months",What is 'six' in Igbo?,isii,ise,asaa,asato,A,'Six' is 'isii' in Igbo.,Easy
 967,JSS3,Igbo Language,"Numbers, Days & Months",What is 'seven' in Igbo?,isii,asato,asaa,itolu,C,'Seven' is 'asaa' in Igbo.,Easy
-968,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The gardeners garden.,ndị na-elekọta ubi na-erịa,ndị na-elekọta ubi na-anọ,ndị na-elekọta ubi na-ehụ,ndị na-elekọta ubi na-elekọta,D,The gardeners are tending plants.,Easy
-969,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The weavers weave.,ndị na-akpa akwa na-akpa,ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,A,The weavers are weaving.,Easy
-970,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The potters mold.,ndị na-eme ite na-erịa,ndị na-eme ite na-eme ite,ndị na-eme ite na-anọ,ndị na-eme ite na-ehụ,B,The potters are making pots.,Easy
-971,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The dyers dye.,ndị na-agba agba na-erịa,ndị na-agba agba na-anọ,ndị na-agba agba na-agba,ndị na-agba agba na-ehụ,C,The dyers are adding color.,Medium
-972,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The knitters knit.,ndị na-akpa akwa na-erịa,ndị na-akpa akwa na-anọ,ndị na-akpa akwa na-ehụ,ndị na-akpa akwa na-akpa,D,The knitters are knitting.,Medium
-973,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The tailors sew.,ndị na-akwa akwa na-akwa,ndị na-akwa akwa na-erịa,ndị na-akwa akwa na-anọ,ndị na-akwa akwa na-ehụ,A,The tailors are sewing.,Medium
-974,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The carvers carve.,ndị na-akpụ ihe na-erịa,ndị na-akpụ ihe na-akpụ,ndị na-akpụ ihe na-anọ,ndị na-akpụ ihe na-ehụ,B,The carvers are shaping wood.,Medium
-975,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The masons build.,ndị na-ewu ụlọ na-erịa,ndị na-ewu ụlọ na-anọ,ndị na-ewu ụlọ na-ewu,ndị na-ewu ụlọ na-ehụ,C,The masons are building.,Medium
-976,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The cleaners clean.,ndị na-ehicha ụlọ na-erịa,ndị na-ehicha ụlọ na-anọ,ndị na-ehicha ụlọ na-ehụ,ndị na-ehicha ụlọ na-ehicha,D,The cleaners are cleaning.,Medium
-977,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The painters paint.,ndị na-ese ihe na-ese,ndị na-ese ihe na-erịa,ndị na-ese ihe na-anọ,ndị na-ese ihe na-ehụ,A,The painters are adding color.,Medium
-978,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The decorators decorate.,ndị na-achọ ụlọ mma na-erịa,ndị na-achọ ụlọ mma na-achọ,ndị na-achọ ụlọ mma na-anọ,ndị na-achọ ụlọ mma na-ehụ,B,The decorators are beautifying.,Medium
-979,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The designers design.,ndị na-eme atụmatụ na-erịa,ndị na-eme atụmatụ na-anọ,ndị na-eme atụmatụ na-eme,ndị na-eme atụmatụ na-ehụ,C,The designers are planning.,Medium
-980,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The architects plan.,ndị injinia na-erịa,ndị injinia na-anọ,ndị injinia na-ehụ,ndị injinia na-eme atụmatụ,D,The architects are planning.,Medium
-981,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The engineers work.,ndị injinia na-arụ ọrụ,ndị injinia na-erịa,ndị injinia na-anọ,ndị injinia na-ehụ,A,The engineers are working.,Medium
-982,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The cooks boil.,ndị na-esi nri na-erịa,ndị na-esi nri na-anọ,ndị na-esi nri na-esi,ndị na-esi nri na-ehụ,C,The cooks are boiling.,Medium
-983,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The farmers plant.,ndị ọrụ ugbo na-erịa,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-ehụ,ndị ọrụ ugbo na-akọ,D,The farmers are planting.,Medium
-984,JSS3,Igbo Language,Reading & Comprehension,Pick the correct Igbo sentence for The nurses help.,ndị nọọsụ na-enyere,ndị nọọsụ na-erịa,ndị nọọsụ na-anọ,ndị nọọsụ na-ehụ,A,The nurses are helping.,Medium
-985,JSS3,Igbo Language,Reading & Comprehension,Translate The child plays into Igbo.,nwa na-erịa,nwa na-egwu egwu,nwa na-anọ,nwa na-ehụ,B,The child is playing.,Medium
-986,JSS3,Igbo Language,Reading & Comprehension,Translate The mother cooks into Igbo.,nne na-erịa,nne na-anọ,nne na-esi nri,nne na-ehụ,C,The mother is cooking.,Medium
-987,JSS3,Igbo Language,Reading & Comprehension,Translate The father works into Igbo.,nna na-erịa,nna na-anọ,nna na-ehụ,nna na-arụ ọrụ,D,The father is working.,Medium
-988,JSS3,Igbo Language,Reading & Comprehension,Translate The students learn into Igbo.,ụmụ akwụkwọ na-amụta,ụmụ akwụkwọ na-egwu,ụmụ akwụkwọ na-erịa,ụmụ akwụkwọ na-ehụ,A,The students are learning.,Medium
-989,JSS3,Igbo Language,Reading & Comprehension,Translate The teacher instructs into Igbo.,onye nkuzi na-erịa,onye nkuzi na-akụzi,onye nkuzi na-anọ,onye nkuzi na-ehụ,B,The teacher is guiding.,Medium
-990,JSS3,Igbo Language,Reading & Comprehension,Translate The farmers harvest into Igbo.,ndị ọrụ ugbo na-eme,ndị ọrụ ugbo na-anọ,ndị ọrụ ugbo na-eweta,ndị ọrụ ugbo na-ehụ,C,The farmers are reaping.,Medium
-991,JSS3,Igbo Language,Reading & Comprehension,Translate The market sells into Igbo.,ahịa na-zụ,ahịa na-eme,ahịa na-ehụ,ahịa na-ere,D,The market is selling.,Hard
-992,JSS3,Igbo Language,Reading & Comprehension,Translate The doctors heal into Igbo.,ndị dọktọ na-agwọ,ndị dọktọ na-erịa,ndị dọktọ na-anọ,ndị dọktọ na-ehụ,A,The doctors are healing.,Hard
-993,JSS3,Igbo Language,Reading & Comprehension,Translate The engineers build into Igbo.,ndị injinia na-erịa,ndị injinia na-ewu,ndị injinia na-anọ,ndị injinia na-ehụ,B,The engineers are building.,Hard
-994,JSS3,Igbo Language,Reading & Comprehension,Translate The artists create into Igbo.,ndị nka na-erịa,ndị nka na-anọ,ndị nka na-eke,ndị nka na-ehụ,C,The artists are creating.,Hard
-995,JSS3,Igbo Language,Reading & Comprehension,Translate The musicians play into Igbo.,ndị egwu na-erịa,ndị egwu na-anọ,ndị egwu na-ehụ,ndị egwu na-akụ egwu,D,The musicians are making music.,Hard
-996,JSS3,Igbo Language,Reading & Comprehension,Translate The athletes train into Igbo.,ndị egwuregwu na-azụ,ndị egwuregwu na-erịa,ndị egwuregwu na-anọ,ndị egwuregwu na-ehụ,A,The athletes are training.,Hard
-997,JSS3,Igbo Language,Reading & Comprehension,Translate The scientists research into Igbo.,ndị sayensị na-erịa,ndị sayensị na-eme nnyocha,ndị sayensị na-anọ,ndị sayensị na-ehụ,B,The scientists are researching.,Hard
-998,JSS3,Igbo Language,Reading & Comprehension,Translate The authors write into Igbo.,ndị edemede na-erịa,ndị edemede na-anọ,ndị edemede na-ede,ndị edemede na-ehụ,C,The authors are writing.,Hard
-999,JSS3,Igbo Language,Reading & Comprehension,Translate The leaders guide into Igbo.,ndị ndu na-erịa,ndị ndu na-anọ,ndị ndu na-ehụ,ndị ndu na-eduzi,D,The leaders are guiding.,Hard
-1000,JSS3,Igbo Language,Reading & Comprehension,Translate The helpers assist into Igbo.,ndị enyemaka na-enyere,ndị enyemaka na-erịa,ndị enyemaka na-anọ,ndị enyemaka na-ehụ,A,The helpers are assisting.,Hard
