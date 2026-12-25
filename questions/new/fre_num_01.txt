@@ -1,0 +1,50 @@
+Numbers, Days and Months|Easy|What is the French word for the cardinal number 'seventeen'?|dix-sept|dix-huit|dix-neuf|seizième|Dix-sept is formed by combining dix (ten) and sept (seven).
+Numbers, Days and Months|Easy|What is the French word for the number 'twenty'?|vingt|trente|quarante|cinquante|Vingt is the French word for the cardinal number 20.
+Numbers, Days and Months|Medium|How do you write the number 'seventy' in standard French?|soixante-dix|soixante-huit|soixante-neuf|septante-un|In standard French, 70 is expressed as soixante-dix (60 + 10).
+Numbers, Days and Months|Medium|What is the French word for the number 'eighty'?|quatre-vingts|soixante-vingts|quatre-vingt-dix|huit-dix|Eighty is expressed as quatre-vingts (four twenties) in French.
+Numbers, Days and Months|Hard|How do you write the number 'ninety-nine' in French?|quatre-vingt-dix-neuf|quatre-vingt-neuf|soixante-dix-neuf|cent-moins-un|Ninety-nine is written as quatre-vingt-dix-neuf (80 + 19).
+Numbers, Days and Months|Easy|What is the French word for the number 'one hundred'?|cent|mille|dix|million|Cent is the French word for one hundred.
+Numbers, Days and Months|Easy|How do you write 'one thousand' in French?|mille|cent|million|milliard|Mille is the French word for one thousand.
+Numbers, Days and Months|Medium|What is the French phrase for 'two hundred'?|deux cents|deux centes|deux mille|deux dix|Deux cents takes an 's' when it stands as a whole hundred without following digits.
+Numbers, Days and Months|Medium|How do you express 'five hundred' in French?|cinq cents|cinq mille|cinquante|cinq dix|Cinq cents is the French translation for 500.
+Numbers, Days and Months|Hard|What is the French translation for the number 'three hundred and fifty'?|trois cent cinquante|trois mille cinquante|trois cents cinquante|trois cent quarante|Trois cent cinquante drops the plural 's' on cent because it is followed by another number.
+Numbers, Days and Months|Easy|What is the masculine French word for 'first'?|premier|deuxième|troisième|quatrième|Premier is the masculine ordinal number for first.
+Numbers, Days and Months|Easy|What is the feminine form of the ordinal number 'first' in French?|première|premier|seconde|deuxième|Première is the feminine form of premier.
+Numbers, Days and Months|Medium|How do you write 'second' as an ordinal number in French?|deuxième|deux|douzième|deuxtième|Deuxième is formed by adding -ième to deux.
+Numbers, Days and Months|Medium|What is the French word for 'third'?|troisième|trente|treizième|troisièmement|Troisième is the ordinal number for third in French.
+Numbers, Days and Months|Hard|How do you express 'fifth' in French?|cinquième|cinqième|cinquantième|cinquante|Cinquième inserts a 'u' after 'q' before adding -ième.
+Numbers, Days and Months|Easy|What is the French term for the 'dry season' in tropical climates?|la saison sèche|la saison des pluies|le grand froid|le bel été|La saison sèche refers to the dry season in tropical climates.
+Numbers, Days and Months|Easy|What is the French term for the 'rainy season'?|la saison des pluies|la saison sèche|le vent chaud|la belle saison|La saison des pluies translates to the rainy season.
+Numbers, Days and Months|Medium|What is the French word for the season 'summer'?|l'été|l'hiver|l'automne|le printemps|L'été is the French word for summer.
+Numbers, Days and Months|Medium|What is the French word for the season 'winter'?|l'hiver|l'été|le printemps|l'automne|L'hiver is the French noun for winter.
+Numbers, Days and Months|Hard|Which French word represents the season 'spring'?|le printemps|l'automne|l'été|l'hiver|Le printemps is the French term for spring.
+Numbers, Days and Months|Easy|How do you ask 'What time is it?' in French?|Quelle heure est-il ?|Quel jour sommes-nous ?|Combien ça coûte ?|Quel temps fait-il ?|Quelle heure est-il ? is the standard question used to ask for the time.
+Numbers, Days and Months|Easy|How do you say 'It is one o'clock' in French?|Il est une heure.|Il est un heure.|Il est deux heures.|C'est premier heure.|Heure is feminine, so une heure is used with singular heure.
+Numbers, Days and Months|Medium|How do you say 'It is four o'clock' in French?|Il est quatre heures.|Il est quatre heure.|C'est quatre heures.|Il a quatre heures.|Heures takes a plural 's' for numbers greater than one.
+Numbers, Days and Months|Medium|What French phrase means 'It is seven o'clock in the morning'?|Il est sept heures du matin.|Il est sept heures du soir.|Il est sept heures de l'après-midi.|Il est sept heures de la nuit.|Du matin indicates that the time is in the morning.
+Numbers, Days and Months|Hard|How do you say 'It is eight o'clock in the evening' in French?|Il est huit heures du soir.|Il est huit heures du matin.|Il est huit heures de midi.|Il est huit heures de la nuit.|Du soir is used to specify evening hours in French time-telling.
+Numbers, Days and Months|Easy|What is the French word for 'noon' or 'midday'?|midi|minuit|matin|soir|Midi is the French term for 12:00 pm (noon).
+Numbers, Days and Months|Easy|What is the French word for 'midnight'?|minuit|midi|nuit|soirée|Minuit refers to 12:00 am (midnight).
+Numbers, Days and Months|Medium|How do you express 'half past' when telling time in French?|et demie|et demi|et quart|moins le quart|Et demie (feminine matching heure) expresses half past the hour.
+Numbers, Days and Months|Medium|How do you say 'quarter past' when telling time in French?|et quart|moins le quart|et demi|quinze heures|Et quart means quarter past the hour.
+Numbers, Days and Months|Hard|How do you say 'quarter to five' (4:45) in French?|Il est cinq heures moins le quart.|Il est quatre heures et quart.|Il est cinq heures et demie.|Il est quatre heures moins le quart.|Moins le quart expresses quarter to the upcoming hour (5 o'clock minus a quarter).
+Numbers, Days and Months|Easy|How do you write 'the first of October' in French?|le premier octobre|le un octobre|la première octobre|le premier d'octobre|The first day of any month uses the ordinal number premier.
+Numbers, Days and Months|Easy|How do you say 'today' in French?|aujourd'hui|demain|hier|maintenant|Aujourd'hui means today in French.
+Numbers, Days and Months|Medium|How do you express 'May 27th' (Children's Day) in French?|le vingt-sept mai|le vingt-septième mai|la vingt-sept mai|le mai vingt-sept|For dates other than the 1st, cardinal numbers (vingt-sept) are used before the month name.
+Numbers, Days and Months|Medium|What French question asks 'What is today's date?'?|Quelle est la date d'aujourd'hui ?|Quelle heure est-il ?|Quel âge as-tu ?|Combien ça coûte ?|Quelle est la date d'aujourd'hui ? asks for today's date.
+Numbers, Days and Months|Hard|How do you write 'December 25th' (Christmas Day) in French?|le vingt-cinq décembre|le vingt-cinquième décembre|la vingt-cinq décembre|le décembre vingt-cinq|Dates in French take the masculine article le followed by the cardinal number and month.
+Numbers, Days and Months|Easy|Which French verb is used to express a person's age?|avoir|être|faire|aller|In French, the verb avoir (to have) is used when stating age.
+Numbers, Days and Months|Easy|How do you say 'I am twelve years old' in French?|J'ai douze ans.|Je suis douze ans.|J'ai douze années.|Je fais douze ans.|J'ai (I have) is paired with the number and ans to express age.
+Numbers, Days and Months|Medium|How do you ask 'How old are you?' informally in French?|Quel âge as-tu ?|Quel âge es-tu ?|Comment vas-tu ?|Combien d'ans as-tu ?|Quel âge as-tu ? is the standard informal question for age.
+Numbers, Days and Months|Medium|How do you say 'She is fifteen years old' in French?|Elle a quinze ans.|Elle est quinze ans.|Elle a quinze années.|Elle fait quinze ans.|Third person singular uses elle a followed by the number of years.
+Numbers, Days and Months|Hard|How do you ask 'How old are you?' formally or to a group in French?|Quel âge avez-vous ?|Quel âge êtes-vous ?|Quel âge as-tu ?|Comment vous appelez-vous ?|Avez-vous (from avoir) is used for formal or plural age questions.
+Numbers, Days and Months|Easy|How do you ask 'How much does it cost?' in French?|Combien ça coûte ?|Quelle heure est-il ?|Comment ça va ?|Où est le marché ?|Combien ça coûte ? is the common question used to inquire about price.
+Numbers, Days and Months|Easy|How do you say 'fifty naira' in French?|cinquante nairas|quarante nairas|soixante nairas|trente nairas|Cinquante is 50, paired with nairas.
+Numbers, Days and Months|Medium|How do you write 'one hundred naira' in French?|cent nairas|mille nairas|dix nairas|vingt nairas|Cent nairas means 100 naira.
+Numbers, Days and Months|Medium|How do you say 'That costs five hundred naira' in French?|Ça coûte cinq cents nairas.|Ça coûte cinq mille nairas.|Ça coûte cinquante nairas.|Ça coûte cinq nairas.|Cinq cents nairas represents 500 naira.
+Numbers, Days and Months|Hard|How do you write 'one thousand naira' in French?|mille nairas|cent nairas|dix mille nairas|un million nairas|Mille nairas is the French translation for 1,000 naira.
+Numbers, Days and Months|Easy|What is the French expression for 'every day'?|tous les jours|tous les mois|toutes les semaines|tous les ans|Tous les jours translates to every day or daily.
+Numbers, Days and Months|Easy|What is the French expression for 'every week'?|toutes les semaines|tous les jours|tous les mois|tous les ans|Toutes les semaines translates to every week or weekly.
+Numbers, Days and Months|Medium|What is the French expression for 'every month'?|tous les mois|tous les jours|toutes les années|toutes les heures|Tous les mois means every month or monthly.
+Numbers, Days and Months|Medium|What French phrase means 'every year'?|tous les ans|tous les jours|toutes les semaines|toutes les heures|Tous les ans means every year or annually.
+Numbers, Days and Months|Hard|What French phrase means 'once a week'?|une fois par semaine|deux fois par jour|une fois par mois|tous les jours|Une fois par semaine means once a week.
