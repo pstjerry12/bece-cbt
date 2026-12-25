@@ -1,0 +1,50 @@
+Numbers & Computation|Easy|What is the place value of the digit 4 in the number 8,452,109?|4 hundred thousands|4 ten thousands|4 millions|4 thousands|In 8,452,109, 9 is units, 0 is tens, 1 is hundreds, 2 is thousands, 5 is ten thousands, 4 is hundred thousands, and 8 is millions.
+Numbers & Computation|Easy|Find the highest common factor of 16, 24, and 40.|8|4|12|16|Factors of 16: 1, 2, 4, 8, 16. Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24. Factors of 40: 1, 2, 4, 5, 8, 10, 20, 40. The highest common factor is 8.
+Numbers & Computation|Medium|Find the lowest common multiple of 9, 12, and 15.|180|90|360|60|Multiples of 9: 9, 18, 27, 36... 180. Multiples of 12: 12, 24... 180. Multiples of 15: 15, 30... 180. The smallest common multiple is 180.
+Numbers & Computation|Medium|Express 180 as a product of its prime factors in index form.|2² × 3² × 5|2³ × 3 × 5|2 × 3³ × 5|2² × 3 × 5²|Dividing 180: 180 ÷ 2 = 90, 90 ÷ 2 = 45, 45 ÷ 3 = 15, 15 ÷ 3 = 5, 5 ÷ 5 = 1. So 180 = 2² × 3² × 5.
+Numbers & Computation|Hard|Two alarm clocks ring at intervals of 15 minutes and 20 minutes respectively. If they ring together at 8:00 am, at what time will they next ring together?|9:00 am|8:35 am|8:45 am|9:20 am|The next simultaneous ring occurs at the LCM of 15 and 20 minutes. LCM(15, 20) = 60 minutes = 1 hour. 8:00 am + 1 hour = 9:00 am.
+Numbers & Computation|Easy|Simplify 3/7 + 2/5.|29/35|5/12|5/35|26/35|LCM of 7 and 5 is 35. 3/7 = 15/35 and 2/5 = 14/35. Adding numerators gives (15 + 14)/35 = 29/35.
+Numbers & Computation|Easy|Evaluate 4/9 - 1/6.|5/18|3/3|3/18|7/18|LCM of 9 and 6 is 18. 4/9 = 8/18 and 1/6 = 3/18. Subtracting numerators gives (8 - 3)/18 = 5/18.
+Numbers & Computation|Medium|Simplify 2 1/4 × 1 3/5.|3 3/5|2 3/20|3 1/5|2 4/9|Convert to improper fractions: 9/4 × 8/5 = 72/20 = 18/5 = 3 3/5.
+Numbers & Computation|Medium|Evaluate 5/12 ÷ 2/3.|5/8|5/18|10/36|1 1/5|Invert second fraction: (5/12) × (3/2) = 15/24 = 5/8.
+Numbers & Computation|Hard|Simplify (3/4 - 1/3) ÷ 5/6.|1/2|5/12|2/5|7/10|First subtract in parentheses: 3/4 - 1/3 = 9/12 - 4/12 = 5/12. Then divide by 5/6: (5/12) ÷ (5/6) = (5/12) × (6/5) = 6/12 = 1/2.
+Numbers & Computation|Easy|Subtract 5.76 from 16.30.|10.54|10.64|11.54|11.46|Align decimal points: 16.30 - 5.76 = 10.54.
+Numbers & Computation|Easy|What is the product of 0.8 and 0.07?|0.056|0.56|0.0056|5.6|8 × 7 = 56. Total decimal places = 1 + 2 = 3. Shifting 3 places left gives 0.056.
+Numbers & Computation|Medium|Evaluate 0.96 ÷ 0.12.|8|0.8|80|0.08|Multiply numerator and denominator by 100: 96 ÷ 12 = 8.
+Numbers & Computation|Medium|Convert the fraction 9/16 into a decimal number.|0.5625|0.525|0.625|0.5825|Dividing numerator 9 by denominator 16 gives 0.5625.
+Numbers & Computation|Hard|Convert 0.444... (recurring decimal) into a simple fraction in its lowest terms.|4/9|4/10|2/5|4/99|Let x = 0.444... Then 10x = 4.444... Subtracting gives 9x = 4, so x = 4/9.
+Numbers & Computation|Easy|Calculate 25% of 360.|90|72|80|100|25% of 360 = (25 / 100) × 360 = (1 / 4) × 360 = 90.
+Numbers & Computation|Easy|Express 7/20 as a percentage.|35%|30%|40%|25%|(7 / 20) × 100% = 7 × 5% = 35%.
+Numbers & Computation|Medium|A town population of 40,000 increases by 5%. What is the new population?|42,000|40,500|45,000|41,000|Increase = (5 / 100) × 40,000 = 2,000. New population = 40,000 + 2,000 = 42,000.
+Numbers & Computation|Medium|A coat originally priced at 16,000 naira is reduced by 20% in a clearance sale. What is the sale price?|12,800 naira|13,200 naira|14,000 naira|12,000 naira|Discount = (20 / 100) × 16,000 = 3,200 naira. Sale price = 16,000 - 3,200 = 12,800 naira.
+Numbers & Computation|Hard|A merchant bought a generator for 80,000 naira and sold it for 100,000 naira. Calculate the percentage profit.|25%|20%|15%|30%|Profit = 100,000 - 80,000 = 20,000 naira. Percentage profit = (20,000 / 80,000) × 100% = 25%.
+Numbers & Computation|Easy|Simplify 4⁵ × 4³.|4⁸|4¹⁵|16⁸|16¹⁵|By the first law of indices aᵐ × aⁿ = aᵐ⁺ⁿ, so 4⁵ × 4³ = 4⁵⁺³ = 4⁸.
+Numbers & Computation|Easy|Simplify 6⁸ ÷ 6².|6⁶|6⁴|6¹⁰|6¹⁶|By the division law of indices aᵐ ÷ aⁿ = aᵐ⁻ⁿ, so 6⁸ ÷ 6² = 6⁸⁻² = 6⁶.
+Numbers & Computation|Medium|Evaluate (9⁰ + 4⁰) × 3³.|54|0|27|81|Any non-zero number raised to power 0 equals 1. So (1 + 1) × 27 = 2 × 27 = 54.
+Numbers & Computation|Medium|Evaluate 5⁻³.|1/125|-125|-15|1/15|a⁻ⁿ = 1 / aⁿ. So 5⁻³ = 1 / 5³ = 1/125.
+Numbers & Computation|Hard|Solve for x in the index equation 3ˣ⁺² = 81.|2|4|3|1|Express 81 in base 3: 81 = 3⁴. Equating powers gives x + 2 = 4, so x = 4 - 2 = 2.
+Numbers & Computation|Easy|Express 720,000 in standard form.|7.2 × 10⁵|7.2 × 10⁴|72 × 10⁴|7.2 × 10⁶|Move the decimal point 5 places left: 7.2 × 10⁵.
+Numbers & Computation|Easy|Write 0.000064 in standard scientific form.|6.4 × 10⁻⁵|6.4 × 10⁻⁴|6.4 × 10⁵|64 × 10⁻⁶|Move the decimal point 5 places right: 6.4 × 10⁻⁵.
+Numbers & Computation|Medium|Round off the number 0.03849 to 2 significant figures.|0.038|0.039|0.040|0.0385|The first non-zero digit is 3 (1st s.f.), second is 8 (2nd s.f.). The next digit is 4 (<5), so keep 8. The answer is 0.038.
+Numbers & Computation|Medium|What is 24.873 rounded to 1 decimal place?|24.9|24.8|25.0|24.87|Look at 1st d.p. (8). The 2nd d.p. is 7 (>=5), so round up 8 to 9, giving 24.9.
+Numbers & Computation|Hard|Evaluate (3.0 × 10⁴) × (5.0 × 10⁵) and express the answer in standard form.|1.5 × 10¹⁰|1.5 × 10⁸|1.5 × 10⁹|1.5 × 10²⁰|Multiply numbers: 3.0 × 5.0 = 15. Add powers: 4 + 5 = 9. So 15 × 10⁹ = 1.5 × 10¹⁰.
+Numbers & Computation|Easy|Share 45,000 naira between Kalu and Emeka in the ratio 4:5. How much does Kalu receive?|20,000 naira|25,000 naira|18,000 naira|22,500 naira|Total parts = 4 + 5 = 9. Kalu's share = (4 / 9) × 45,000 = 20,000 naira.
+Numbers & Computation|Easy|Simplify the ratio 35 : 49 to its lowest terms.|5 : 7|7 : 9|5 : 8|3 : 5|Divide both terms by their highest common factor 7: 35 ÷ 7 = 5 and 49 ÷ 7 = 7, giving 5 : 7.
+Numbers & Computation|Medium|If 8 shirts cost 16,000 naira, what is the cost of 5 shirts at the same rate?|10,000 naira|12,000 naira|8,000 naira|14,000 naira|Cost of 1 shirt = 16,000 ÷ 8 = 2,000 naira. Cost of 5 shirts = 2,000 × 5 = 10,000 naira.
+Numbers & Computation|Medium|If 6 tractors can plow a field in 4 days, how many days will 8 tractors take working at the same rate?|3 days|5 days|6 days|2 days|Total tractor-days = 6 × 4 = 24. Days for 8 tractors = 24 ÷ 8 = 3 days.
+Numbers & Computation|Hard|A train travels a distance of 300 km at a uniform speed of 75 km/h. How many hours does the journey take?|4 hours|5 hours|3 hours|6 hours|Time = Distance ÷ Speed = 300 km ÷ 75 km/h = 4 hours.
+Numbers & Computation|Easy|What is the equivalent time of 19:00 hours on a standard 12-hour clock face?|7:00 pm|9:00 pm|8:00 pm|6:00 pm|On a 12-hour clock face, 19:00 hours equals 19 - 12 = 7:00 pm.
+Numbers & Computation|Easy|Evaluate (9 + 6) mod 4.|3|15|1|2|9 + 6 = 15. Divide 15 by 4: 15 = (3 × 4) + 3. Remainder is 3, so 15 mod 4 = 3.
+Numbers & Computation|Medium|Find the value of (2 - 8) mod 5.|4|-6|1|3|2 - 8 = -6. Add multiples of 5 until non-negative: -6 + 10 = 4. So (-6) mod 5 = 4.
+Numbers & Computation|Medium|Evaluate (5 × 4) mod 7.|6|20|1|2|5 × 4 = 20. Divide 20 by 7: 20 = (2 × 7) + 6. Remainder is 6, so 20 mod 7 = 6.
+Numbers & Computation|Hard|If today is Wednesday (day 3 of a 7-day week cycle), what day of the week will it be in 50 days time?|Thursday|Friday|Saturday|Wednesday|50 mod 7 = 1 (since 50 = 7 × 7 + 1). Counting 1 day forward from Wednesday gives Thursday.
+Numbers & Computation|Easy|Convert the binary number 1101₂ in base 2 to a base 10 denary number.|13|11|15|9|1101₂ = (1 × 2³) + (1 × 2²) + (0 × 2¹) + (1 × 2⁰) = 8 + 4 + 0 + 1 = 13.
+Numbers & Computation|Easy|Convert the base 10 number 19 into a base 2 binary number.|10011₂|10101₂|11001₂|10111₂|19 ÷ 2 = 9 rem 1; 9 ÷ 2 = 4 rem 1; 4 ÷ 2 = 2 rem 0; 2 ÷ 2 = 1 rem 0; 1 ÷ 2 = 0 rem 1. Reading remainders upward gives 10011₂.
+Numbers & Computation|Medium|Calculate the sum of binary numbers 101₂ and 111₂.|1100₂|1010₂|1110₂|1001₂|101₂ (5 in base 10) + 111₂ (7 in base 10) = 12 in base 10. 12 converted to base 2 yields 1100₂.
+Numbers & Computation|Medium|Subtract 110₂ from 1010₂ in base 2.|100₂|110₂|1000₂|101₂|1010₂ = 10 in base 10. 110₂ = 6 in base 10. 10 - 6 = 4 in base 10. 4 in base 2 is 100₂.
+Numbers & Computation|Hard|Convert 42₅ (base 5) to a base 10 number.|22|42|20|24|42₅ = (4 × 5¹) + (2 × 5⁰) = 20 + 2 = 22 in base 10.
+Numbers & Computation|Easy|Calculate the Simple Interest on 40,000 naira invested at an interest rate of 6% per annum for 2 years.|4,800 naira|2,400 naira|44,800 naira|480 naira|Simple Interest I = (P × R × T) / 100 = (40,000 × 6 × 2) / 100 = 4,800 naira.
+Numbers & Computation|Medium|What total amount will a loan of 80,000 naira accumulate to at 5% simple interest per annum after 3 years.|92,000 naira|12,000 naira|85,000 naira|95,000 naira|Interest I = (80,000 × 5 × 3) / 100 = 12,000 naira. Total Amount = 80,000 + 12,000 = 92,000 naira.
+Numbers & Computation|Medium|How many years will it take for a principal of 60,000 naira to earn a simple interest of 18,000 naira at 10% per annum?|3 years|2 years|4 years|5 years|Time T = (100 × Interest) / (Principal × Rate) = (100 × 18,000) / (60,000 × 10) = 1,800,000 / 600,000 = 3 years.
+Numbers & Computation|Hard|What principal amount will earn 9,000 naira simple interest at a rate of 6% per annum in 5 years?|30,000 naira|25,000 naira|150,000 naira|45,000 naira|Principal P = (100 × Interest) / (Rate × Time) = (100 × 9,000) / (6 × 5) = 900,000 / 30 = 30,000 naira.
+Numbers & Computation|Hard|A buyer gets an 8% discount on an appliance listed at 50,000 naira. How much money does the buyer save?|4,000 naira|46,000 naira|5,000 naira|3,500 naira|Discount amount saved = (8 / 100) × 50,000 = 4,000 naira.
