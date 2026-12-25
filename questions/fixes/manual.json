@@ -293,5 +293,14 @@
 },
 "computer-studies:526": {
 "q": "What should you do when you finish using your account on a shared computer?"
+},
+"pre-vocational-studies:185": {
+"correct": "Steel rule",
+"wrong": [
+"Hacksaw",
+"File",
+"Hammer"
+],
+"explanation": "A steel rule measures short lengths accurately in the workshop."
 }
 }
