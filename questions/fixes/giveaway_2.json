@@ -1,0 +1,1242 @@
+{
+"computer-studies:240": {
+"correct": "A table of names and phone numbers",
+"wrong": [
+"A recording of a school song",
+"A video of a football match",
+"A hand-drawn picture of a house"
+]
+},
+"computer-studies:455": {
+"correct": "Check it gives correct answers",
+"wrong": [
+"Make the program run faster",
+"Make the program shorter",
+"Make the screens look nicer"
+]
+},
+"computer-studies:483": {
+"correct": "Show the plan before coding",
+"wrong": [
+"Run the finished program",
+"Store the program's data",
+"Correct the typing errors"
+]
+},
+"computer-studies:560": {
+"correct": "Let in only allowed people",
+"wrong": [
+"Make the computer faster",
+"Make the battery last longer",
+"Make the screen brighter"
+]
+},
+"computer-studies:613": {
+"correct": "central processing unit",
+"wrong": [
+"visual display unit",
+"keyboard and mouse",
+"hard disk drive"
+]
+},
+"computer-studies:685": {
+"correct": "Show slides of the lesson",
+"wrong": [
+"Store pupils' marks",
+"Type pupils' essays",
+"Send emails to parents"
+]
+},
+"computer-studies:687": {
+"correct": "It is not lost if power fails",
+"wrong": [
+"It prints out faster",
+"It looks much nicer",
+"It becomes a smaller file"
+]
+},
+"computer-studies:691": {
+"correct": "Make pictures on screen",
+"wrong": [
+"Type class essays",
+"Store test marks",
+"Send class emails"
+]
+},
+"computer-studies:693": {
+"correct": "Type and correct essays",
+"wrong": [
+"Draw coloured pictures",
+"Store exam marks",
+"Make slide shows"
+]
+},
+"computer-studies:701": {
+"correct": "Practise without real paint",
+"wrong": [
+"Type essays faster",
+"Store their marks",
+"Send emails to friends"
+]
+},
+"computer-studies:713": {
+"correct": "Keeps account records safe",
+"wrong": [
+"Prints new bank notes",
+"Counts coins at night",
+"Guards the bank vault"
+]
+},
+"computer-studies:727": {
+"correct": "Show where the money goes",
+"wrong": [
+"Type the family's letters",
+"Draw pictures of the home",
+"Play music for the family"
+]
+},
+"computer-studies:729": {
+"correct": "Tracks letters and parcels",
+"wrong": [
+"Weighs every letter",
+"Prints new stamps",
+"Opens the post boxes"
+]
+},
+"computer-studies:735": {
+"correct": "Work out a profitable price",
+"wrong": [
+"Type letters to buyers",
+"Draw pictures of goods",
+"Play music in the stall"
+]
+},
+"computer-studies:737": {
+"correct": "Records cars and arrival times",
+"wrong": [
+"Washes the parked cars",
+"Repairs broken cars",
+"Sells fuel to drivers"
+]
+},
+"computer-studies:745": {
+"correct": "Records customers and their bills",
+"wrong": [
+"Repairs customers' phones",
+"Sells airtime cards",
+"Builds network masts"
+]
+},
+"computer-studies:777": {
+"correct": "Records sellers and their spaces",
+"wrong": [
+"Sweeps the market daily",
+"Sets the price of goods",
+"Sells goods to buyers"
+]
+},
+"computer-studies:785": {
+"correct": "Tracks parts to find faults",
+"wrong": [
+"Paints the finished cars",
+"Tests the car brakes",
+"Sells cars to buyers"
+]
+},
+"computer-studies:813": {
+"correct": "Track monthly spending",
+"wrong": [
+"Type family letters",
+"Draw family pictures",
+"Play family music"
+]
+},
+"computer-studies:853": {
+"correct": "Show plans and figures clearly",
+"wrong": [
+"Record the minutes by hand",
+"Pay the staff salaries",
+"Send out the invitations"
+]
+},
+"computer-studies:857": {
+"correct": "Plan the cost of the trip",
+"wrong": [
+"Type letters to relatives",
+"Draw a map by hand",
+"Book the bus tickets"
+]
+},
+"computer-studies:864": {
+"correct": "Work out feed costs and milk income",
+"wrong": [
+"Milk the goats each morning",
+"Feed the goats each evening",
+"Take the goats to graze"
+]
+},
+"computer-studies:867": {
+"correct": "Show the lesson in pictures",
+"wrong": [
+"Store the pupils' marks",
+"Type the pupils' essays",
+"Send emails to parents"
+]
+},
+"computer-studies:875": {
+"correct": "Show points with pictures",
+"wrong": [
+"Store the class marks",
+"Type the class essays",
+"Send emails to friends"
+]
+},
+"computer-studies:912": {
+"correct": "Make a neat card without ink",
+"wrong": [
+"Post the card for free",
+"Buy a card from a shop",
+"Print the card for free"
+]
+},
+"computer-studies:919": {
+"correct": "Make a clear poster without paint",
+"wrong": [
+"Print the poster for free",
+"Hang the poster up",
+"Sell the poster quickly"
+]
+},
+"computer-studies:984": {
+"correct": "A washing machine controller",
+"wrong": [
+"A gaming desktop computer",
+"A school laptop computer",
+"A bank's database server"
+]
+},
+"cultural-creative-arts:144": {
+"correct": "Ropes on its sides",
+"wrong": [
+"Skin on its head",
+"Wood of its body",
+"Stick in his hand"
+]
+},
+"cultural-creative-arts:149": {
+"correct": "a gourd covered with beads",
+"wrong": [
+"a metal bowl with a lid",
+"a hollow wooden block",
+"a glass jar with stones"
+]
+},
+"cultural-creative-arts:167": {
+"correct": "Voices entering one after another",
+"wrong": [
+"One singer from start to end",
+"Two drums playing together",
+"A brass band in unison"
+]
+},
+"cultural-creative-arts:217": {
+"correct": "An object used in a dance",
+"wrong": [
+"A step used in a dance",
+"A group of dancers",
+"A light used on stage"
+]
+},
+"cultural-creative-arts:237": {
+"correct": "Clapping or drumming",
+"wrong": [
+"Painting or drawing",
+"Reading or writing",
+"Sewing or knitting"
+]
+},
+"cultural-creative-arts:244": {
+"correct": "From generation to generation",
+"wrong": [
+"Through films only",
+"Through printed books only",
+"Through the radio only"
+]
+},
+"cultural-creative-arts:268": {
+"correct": "A dance of thanks for crops",
+"wrong": [
+"A dance before a battle",
+"A dance at a wedding",
+"A dance at a funeral"
+]
+},
+"cultural-creative-arts:282": {
+"correct": "Strength and balance",
+"wrong": [
+"A heavy, slow body",
+"Stiff, tight joints",
+"Weak, tired muscles"
+]
+},
+"cultural-creative-arts:325": {
+"correct": "A spirit or ancestor",
+"wrong": [
+"A farmer or hunter",
+"A trader or buyer",
+"A teacher or pupil"
+]
+},
+"cultural-creative-arts:392": {
+"correct": "Return slowly to rest",
+"wrong": [
+"Get hotter and hotter",
+"Stay tense and tight",
+"Run faster and faster"
+]
+},
+"cultural-creative-arts:400": {
+"correct": "A group of dancers",
+"wrong": [
+"A dancer alone",
+"Two dancers",
+"A dance teacher"
+]
+},
+"cultural-creative-arts:476": {
+"correct": "Lost-wax casting",
+"wrong": [
+"Hand weaving",
+"Tie and dye",
+"Paper collage"
+]
+},
+"cultural-creative-arts:495": {
+"correct": "finished artworks are shown",
+"wrong": [
+"clay pots are fired",
+"cloth is woven",
+"drums are carved"
+]
+},
+"cultural-creative-arts:500": {
+"correct": "Pasting materials on a surface",
+"wrong": [
+"Carving shapes from wood",
+"Firing shapes made of clay",
+"Weaving strips of straw"
+]
+},
+"cultural-creative-arts:618": {
+"correct": "A play with strong good-versus-evil feelings",
+"wrong": [
+"A play acted in total silence",
+"A dance that tells no story",
+"A play with only one actor"
+]
+},
+"cultural-creative-arts:659": {
+"correct": "Eager uncertainty about what follows",
+"wrong": [
+"Complete silence in the hall",
+"Bright lights on every actor",
+"Fast dancing by the chorus"
+]
+},
+"cultural-creative-arts:661": {
+"correct": "The front part nearest the audience",
+"wrong": [
+"The back wall of the stage",
+"The roof above the stage",
+"The seat of the director"
+]
+},
+"cultural-creative-arts:684": {
+"correct": "Telling the story between scenes",
+"wrong": [
+"Painting the stage scenery",
+"Building the stage with wood",
+"Singing songs before the play"
+]
+},
+"cultural-creative-arts:688": {
+"correct": "A masked performer at a festival",
+"wrong": [
+"A singer without a mask",
+"A writer reading a book",
+"A painter decorating a hall"
+]
+},
+"cultural-creative-arts:694": {
+"correct": "A show during a community festival",
+"wrong": [
+"A private lesson at home",
+"A shop's opening day",
+"A football training session"
+]
+},
+"cultural-creative-arts:700": {
+"correct": "A painted cloth at the back",
+"wrong": [
+"A ticket for the theatre",
+"A seat for special guests",
+"A drum for the musicians"
+]
+},
+"cultural-creative-arts:812": {
+"correct": "A funny scene that eases tension",
+"wrong": [
+"The saddest scene in the play",
+"The final scene of the play",
+"A costume worn by the clown"
+]
+},
+"cultural-creative-arts:816": {
+"correct": "The scenery and objects",
+"wrong": [
+"The actors on stage",
+"The people watching",
+"The written script"
+]
+},
+"english-language:473": {
+"correct": "Request for extension of loan",
+"wrong": [
+"About my library book",
+"Please read this letter",
+"I am writing to you"
+]
+},
+"english-language:519": {
+"correct": "Keep moving and you stay fresh",
+"wrong": [
+"Stones roll a long way",
+"Moss is always dirty",
+"Never leave your home"
+]
+},
+"english-language:534": {
+"correct": "I am so sorry for your loss.",
+"wrong": [
+"Happy birthday to you!",
+"Well done on your result!",
+"Congratulations on your success!"
+]
+},
+"english-language:584": {
+"correct": "ask politely for something",
+"wrong": [
+"complain about something",
+"give orders to someone",
+"tell a story to someone"
+]
+},
+"english-language:597": {
+"correct": "lines 1 and 3 rhyme; lines 2 and 4 rhyme",
+"wrong": [
+"all four lines rhyme with each other",
+"none of the four lines rhyme",
+"lines 1 and 2 rhyme; lines 3 and 4 rhyme"
+]
+},
+"english-language:598": {
+"correct": "saying the opposite of what happens",
+"wrong": [
+"comparing two things directly",
+"repeating a word for effect",
+"teaching a moral lesson"
+]
+},
+"english-language:716": {
+"correct": "They knew less than they thought",
+"wrong": [
+"They were punished by the teacher",
+"They were hungry and tired",
+"The teacher shouted at them"
+]
+},
+"english-language:733": {
+"correct": "Names of pupils who had left",
+"wrong": [
+"A dirty mark on the wall",
+"A drawing by a pupil",
+"Nothing at all"
+]
+},
+"english-language:830": {
+"correct": "The floor held their old memories",
+"wrong": [
+"He was angry with his friend",
+"He came a year too late",
+"He had not been invited"
+]
+},
+"english-language:831": {
+"correct": "It did not ask for an address",
+"wrong": [
+"It was far too long",
+"It was not funny enough",
+"It had no picture in it"
+]
+},
+"mathematics:369": {
+"correct": "divide it into two equal parts",
+"wrong": [
+"make it twice as big",
+"measure it with a protractor",
+"turn it into a right angle"
+]
+},
+"national-values-education:52": {
+"correct": "To protect lives and property",
+"wrong": [
+"To stop children going to school",
+"To make people afraid",
+"To raise the prices of goods"
+]
+},
+"national-values-education:72": {
+"correct": "Cooperation of all citizens",
+"wrong": [
+"The police working alone",
+"The army working alone",
+"Rich people only"
+]
+},
+"national-values-education:85": {
+"correct": "Enforcing citizens' rights in court",
+"wrong": [
+"Fixing prices in markets",
+"Issuing passports to travellers",
+"Managing the seaports"
+]
+},
+"national-values-education:89": {
+"correct": "Sharing power between federal and state governments",
+"wrong": [
+"Rule by soldiers with no elections",
+"Rule by only one political party",
+"Rule by the President with no states"
+]
+},
+"national-values-education:117": {
+"correct": "Transparent, accountable rule",
+"wrong": [
+"Rule by force and fear",
+"Rule by one strong man",
+"Rule by the rich only"
+]
+},
+"national-values-education:193": {
+"correct": "The government and the people",
+"wrong": [
+"The police working alone",
+"The army working alone",
+"The banks and markets"
+]
+},
+"national-values-education:220": {
+"correct": "A duty owed to society",
+"wrong": [
+"A right owed to you",
+"A favour from leaders",
+"A gift from the state"
+]
+},
+"national-values-education:223": {
+"correct": "Skills for staying alive in danger",
+"wrong": [
+"Skills for winning games",
+"Skills for cooking meals",
+"Skills for driving cars"
+]
+},
+"national-values-education:259": {
+"correct": "Raise the alarm and get out",
+"wrong": [
+"Go in to collect your things",
+"Stand still and watch",
+"Hide under a table"
+]
+},
+"national-values-education:284": {
+"correct": "Sayings and actions of the Prophet",
+"wrong": [
+"The words of the holy Quran",
+"The Islamic calendar of months",
+"The rules of the five pillars"
+]
+},
+"national-values-education:293": {
+"correct": "Identifying and judging risks",
+"wrong": [
+"Ignoring all the risks",
+"Hiding risks from others",
+"Creating new risks"
+]
+},
+"national-values-education:314": {
+"correct": "A card that proves identity",
+"wrong": [
+"A card for paying bills",
+"A card for borrowing books",
+"A card for entering school"
+]
+},
+"national-values-education:316": {
+"correct": "Exchange of goods for goods",
+"wrong": [
+"Paying for goods with money",
+"Buying goods on the internet",
+"Keeping money in a bank"
+]
+},
+"national-values-education:324": {
+"correct": "Buying and selling",
+"wrong": [
+"Digging and planting",
+"Reading and writing",
+"Cooking and eating"
+]
+},
+"national-values-education:330": {
+"correct": "Learning the ways of society",
+"wrong": [
+"Living alone in the bush",
+"Making a lot of money",
+"Going to school only"
+]
+},
+"national-values-education:332": {
+"correct": "An offence against the law",
+"wrong": [
+"A kind deed to others",
+"A type of local music",
+"A game for children"
+]
+},
+"national-values-education:338": {
+"correct": "Where buyers and sellers meet",
+"wrong": [
+"Where sick people are treated",
+"Where judges hear cases",
+"Where pupils are taught"
+]
+},
+"national-values-education:339": {
+"correct": "Pilgrimage to Mecca",
+"wrong": [
+"Fasting in Ramadan",
+"Praying five times daily",
+"Giving to the poor"
+]
+},
+"national-values-education:340": {
+"correct": "A sign that guides road users",
+"wrong": [
+"A sign outside a shop",
+"A receipt after buying",
+"A ticket for a bus"
+]
+},
+"national-values-education:348": {
+"correct": "A sudden event causing great harm",
+"wrong": [
+"A large birthday party",
+"A school end-of-year play",
+"A big football match"
+]
+},
+"national-values-education:352": {
+"correct": "Protecting information online",
+"wrong": [
+"Cleaning computer screens",
+"Selling mobile phones",
+"Repairing office desks"
+]
+},
+"national-values-education:354": {
+"correct": "Farming and rearing animals",
+"wrong": [
+"Fishing in the sea only",
+"Building houses",
+"Mining for gold"
+]
+},
+"national-values-education:357": {
+"correct": "Being a legal member of a country",
+"wrong": [
+"Owning an international passport",
+"Living in a foreign country",
+"Voting in a football poll"
+]
+},
+"national-values-education:362": {
+"correct": "Moving people and goods",
+"wrong": [
+"Growing food crops",
+"Catching fish in rivers",
+"Making cloth by hand"
+]
+},
+"national-values-education:368": {
+"correct": "Collect duties on goods",
+"wrong": [
+"Build federal roads",
+"Teach in public schools",
+"Arrest armed robbers"
+]
+},
+"national-values-education:371": {
+"correct": "A crisis threatening the nation",
+"wrong": [
+"A long school holiday",
+"A national public holiday",
+"A busy market day"
+]
+},
+"national-values-education:375": {
+"correct": "Keep peace and fight crime",
+"wrong": [
+"Make the country's laws",
+"Judge cases in court",
+"Collect import duties"
+]
+},
+"national-values-education:385": {
+"correct": "A good produced for sale",
+"wrong": [
+"A story told to children",
+"A song sung at parties",
+"A dream at night"
+]
+},
+"national-values-education:393": {
+"correct": "Culture is a way of life; values are ideals",
+"wrong": [
+"Culture and values mean the same thing",
+"Culture is only the food people eat",
+"Values are only the clothes people wear"
+]
+},
+"national-values-education:439": {
+"correct": "Keeping wealth for later",
+"wrong": [
+"Measuring the time of day",
+"Paying debts instantly",
+"Counting the population"
+]
+},
+"national-values-education:472": {
+"correct": "Gathering security intelligence",
+"wrong": [
+"Printing new bank notes",
+"Building federal roads",
+"Conducting elections"
+]
+},
+"national-values-education:477": {
+"correct": "Civil defence and disaster response",
+"wrong": [
+"Printing money for the government",
+"Making laws for the country",
+"Running public schools"
+]
+},
+"national-values-education:574": {
+"correct": "Disasters and emergencies",
+"wrong": [
+"Elections and voting",
+"Court cases",
+"Foreign trade"
+]
+},
+"national-values-education:578": {
+"correct": "Nigeria Police Force",
+"wrong": [
+"Nigerian Army",
+"Nigerian Navy",
+"Nigerian Air Force"
+]
+},
+"national-values-education:581": {
+"correct": "Leave by the nearest exit calmly",
+"wrong": [
+"Stay seated in the classroom",
+"Jump out of a window",
+"Hide under a desk"
+]
+},
+"national-values-education:586": {
+"correct": "passengers in a crash",
+"wrong": [
+"the engine from damage",
+"the fuel in the tank",
+"the tyres from bursting"
+]
+},
+"national-values-education:601": {
+"correct": "Contribute to national development",
+"wrong": [
+"Avoid obeying the law",
+"Avoid their civic duty",
+"Escape punishment"
+]
+},
+"national-values-education:666": {
+"correct": "A police station",
+"wrong": [
+"A hospital",
+"A school",
+"A market"
+]
+},
+"national-values-education:730": {
+"correct": "By status and wealth",
+"wrong": [
+"By height only",
+"By age only",
+"By place of birth only"
+]
+},
+"national-values-education:736": {
+"correct": "Total output of goods and services",
+"wrong": [
+"The number of people in a country",
+"The rainfall in a region",
+"The number of pupils in school"
+]
+},
+"national-values-education:738": {
+"correct": "Free movement of goods and people",
+"wrong": [
+"End competition between countries",
+"Stop all trade in the region",
+"Make everyone speak one language"
+]
+},
+"national-values-education:754": {
+"correct": "Love God and your neighbour",
+"wrong": [
+"Keep the Sabbath holy",
+"Offer sacrifices daily",
+"Build a big temple"
+]
+},
+"national-values-education:766": {
+"correct": "State security and intelligence",
+"wrong": [
+"Repairing federal roads",
+"Setting school examinations",
+"Forecasting the weather"
+]
+},
+"national-values-education:774": {
+"correct": "Protect citizens' rights",
+"wrong": [
+"Collect federal taxes",
+"Control market prices",
+"Conduct elections"
+]
+},
+"national-values-education:775": {
+"correct": "Information and data",
+"wrong": [
+"Roads and bridges",
+"Schools and hospitals",
+"Farms and forests"
+]
+},
+"national-values-education:778": {
+"correct": "Safety from threats within the country",
+"wrong": [
+"Defence against foreign armies only",
+"The work of the police only",
+"Locking your house at night"
+]
+},
+"national-values-education:839": {
+"correct": "Stop smuggling and illegal entry",
+"wrong": [
+"Sell goods at the border",
+"Farm crops near the border",
+"Build roads to the border"
+]
+},
+"national-values-education:841": {
+"correct": "Map distance compared with real distance",
+"wrong": [
+"The size of the paper used",
+"The colours used on the map",
+"The date the map was drawn"
+]
+},
+"national-values-education:848": {
+"correct": "Passed by both houses and signed by the President",
+"wrong": [
+"Signed by a judge of the High Court",
+"Approved by all local councils",
+"Printed in a national newspaper"
+]
+},
+"national-values-education:888": {
+"correct": "Land and its features",
+"wrong": [
+"A cooking recipe",
+"A short story",
+"A song"
+]
+},
+"national-values-education:894": {
+"correct": "Bandages and plasters",
+"wrong": [
+"Toys and games",
+"Books and pencils",
+"Plates and cups"
+]
+},
+"national-values-education:914": {
+"correct": "A traffic warden",
+"wrong": [
+"A bus conductor",
+"A taxi driver",
+"A road sweeper"
+]
+},
+"national-values-education:922": {
+"correct": "Call for help and throw a float",
+"wrong": [
+"Jump in without help",
+"Walk away quietly",
+"Take a video"
+]
+},
+"national-values-education:938": {
+"correct": "Telling the truth",
+"wrong": [
+"Telling lies",
+"Stealing",
+"Cheating"
+]
+},
+"national-values-education:940": {
+"correct": "Protect lives and property",
+"wrong": [
+"Make laws",
+"Judge court cases",
+"Print money"
+]
+},
+"physical-health-education:7": {
+"correct": "Body odour and skin rashes",
+"wrong": [
+"Stronger and bigger bones",
+"Better and longer sleep",
+"Faster growth in height"
+]
+},
+"physical-health-education:17": {
+"correct": "Has all food groups in the right amounts",
+"wrong": [
+"Has plenty of meat at every meal",
+"Has mostly sweet foods and drinks",
+"Has only one big meal a day"
+]
+},
+"physical-health-education:59": {
+"correct": "Wrong use of drugs and harmful substances",
+"wrong": [
+"Eating too much food at one time",
+"Using too much soap when bathing",
+"Drinking too much water in a day"
+]
+},
+"physical-health-education:60": {
+"correct": "A strong craving for the drug",
+"wrong": [
+"A better appetite for food",
+"Stronger muscles and bones",
+"A clearer mind for studies"
+]
+},
+"physical-health-education:90": {
+"correct": "Cross at the zebra crossing when the light is green",
+"wrong": [
+"Run quickly between the moving cars",
+"Cross in the middle of the junction",
+"Cross where drivers cannot see you"
+]
+},
+"physical-health-education:96": {
+"correct": "A condition that stops the body working well",
+"wrong": [
+"A good habit that keeps the body fit",
+"A strong muscle in the body",
+"A clean and safe environment"
+]
+},
+"physical-health-education:127": {
+"correct": "Sickness from polluted air and water",
+"wrong": [
+"A stronger body from the smoke",
+"Better crops from the waste",
+"Cleaner streams from the factory"
+]
+},
+"physical-health-education:154": {
+"q": "What is a germ?",
+"correct": "A tiny living thing that causes disease",
+"wrong": [
+"A large animal that lives in the bush",
+"A kind of food that spoils quickly",
+"A type of rock found in the soil"
+]
+},
+"physical-health-education:157": {
+"correct": "Body odour and dirty skin",
+"wrong": [
+"A clean, washed face",
+"Strong, healthy muscles",
+"Good, regular sleep"
+]
+},
+"physical-health-education:160": {
+"correct": "Build strong bones and teeth",
+"wrong": [
+"Cool the body in hot weather",
+"Make the body sweat more",
+"Give food a better taste"
+]
+},
+"physical-health-education:186": {
+"correct": "Let the body recover slowly",
+"wrong": [
+"Use up the lesson time",
+"Test new sports shoes",
+"Show off the team kit"
+]
+},
+"physical-health-education:192": {
+"correct": "Prepare muscles and joints",
+"wrong": [
+"Use up the lesson time",
+"Test new sports clothes",
+"Show off new shoes"
+]
+},
+"physical-health-education:197": {
+"correct": "Teach the dangers and support them",
+"wrong": [
+"Hide the drinks in the house",
+"Pour away all the drinks",
+"Leave the drinks open"
+]
+},
+"physical-health-education:212": {
+"correct": "Wash after the toilet and before eating",
+"wrong": [
+"Wear gloves all through the day",
+"Hold a bar of soap all day",
+"Keep them inside your pockets"
+]
+},
+"physical-health-education:213": {
+"correct": "It turns quickly into glucose",
+"wrong": [
+"It builds strong bones",
+"It makes new blood",
+"It removes body waste"
+]
+},
+"physical-health-education:225": {
+"correct": "It helps quickly after a road accident",
+"wrong": [
+"It makes the car look nice",
+"It fills up the empty seat",
+"It makes the car heavier"
+]
+},
+"physical-health-education:234": {
+"correct": "To understand their bodies",
+"wrong": [
+"To grow taller faster",
+"To pass the time",
+"To stop growing"
+]
+},
+"physical-health-education:265": {
+"correct": "It helps absorb some vitamins",
+"wrong": [
+"It cools the body down",
+"It makes new blood",
+"It removes body waste"
+]
+},
+"physical-health-education:267": {
+"correct": "It helps release energy from food",
+"wrong": [
+"It gives the hair its colour",
+"It cools the body down",
+"It removes body waste"
+]
+},
+"physical-health-education:281": {
+"correct": "It filters waste from blood",
+"wrong": [
+"It digests the food we eat",
+"It pumps blood round the body",
+"It stores air for breathing"
+]
+},
+"physical-health-education:309": {
+"correct": "Smoke from the chimney",
+"wrong": [
+"Clean water in the tank",
+"Fresh air from outside",
+"A clean, grassy field"
+]
+},
+"physical-health-education:393": {
+"q": "Who visits homes to teach families about hygiene and disease prevention?",
+"correct": "Community health worker",
+"wrong": [
+"Hospital surgeon",
+"Civil engineer",
+"Bank auditor"
+]
+},
+"physical-health-education:482": {
+"correct": "All nutrients in the right amounts",
+"wrong": [
+"Only carbohydrate foods",
+"Only fruits and vegetables",
+"Only protein foods"
+]
+},
+"physical-health-education:610": {
+"correct": "Supports the body and protects the spinal cord",
+"wrong": [
+"Makes red blood cells for the body",
+"Stores fat for the body",
+"Digests food for the body"
+]
+},
+"physical-health-education:841": {
+"correct": "Saying no and walking away",
+"wrong": [
+"Agreeing to try it once",
+"Keeping quiet and staying",
+"Laughing and joining in"
+]
+},
+"physical-health-education:846": {
+"correct": "They are prescribed for one person",
+"wrong": [
+"They cost a lot of money",
+"They taste very bitter",
+"They expire very quickly"
+]
+},
+"physical-health-education:861": {
+"correct": "changes how the mind works",
+"wrong": [
+"is made from fruit",
+"is a kind of food",
+"contains many vitamins"
+]
+},
+"physical-health-education:937": {
+"correct": "Feeds the baby with oxygen and food",
+"wrong": [
+"Produces the mother's eggs",
+"Stores the mother's urine",
+"Pushes the baby out at birth"
+]
+},
+"physical-health-education:951": {
+"correct": "During pregnancy, birth or breastfeeding",
+"wrong": [
+"By sharing food and drinks",
+"By hugging the child",
+"By using the same toilet"
+]
+},
+"physical-health-education:956": {
+"correct": "Avoiding sex on fertile days",
+"wrong": [
+"Taking a pill every day",
+"Using a condom",
+"Having an injection"
+]
+},
+"physical-health-education:966": {
+"correct": "Parents, children and other relatives",
+"wrong": [
+"Only the mother and father",
+"Only the husband and wife",
+"Friends who live together"
+]
+},
+"physical-health-education:976": {
+"correct": "The body's response to pressure",
+"wrong": [
+"A type of physical exercise",
+"A disease of the skin",
+"A problem with sleeping"
+]
+},
+"physical-health-education:989": {
+"correct": "Fast growth in height and weight",
+"wrong": [
+"Growing extra fingers",
+"Hair growing on the palms",
+"Losing all the teeth"
+]
+},
+"physical-health-education:992": {
+"correct": "Release of semen during sleep",
+"wrong": [
+"Wetting the bed at night",
+"Having bad dreams",
+"Walking while asleep"
+]
+},
+"physical-health-education:1000": {
+"correct": "Damages the brain and liver",
+"wrong": [
+"Improves the memory",
+"Increases the height",
+"Makes the skin glow"
+]
+},
+"pre-vocational-studies:43": {
+"correct": "Collecting mature crops",
+"wrong": [
+"Planting new seeds",
+"Removing weeds",
+"Digging the soil"
+]
+},
+"pre-vocational-studies:134": {
+"correct": "Nitrogen, phosphorus, potassium",
+"wrong": [
+"Water, sand and clay",
+"Wood, charcoal and ash",
+"Milk, flour and sugar"
+]
+},
+"pre-vocational-studies:493": {
+"correct": "To show size and design",
+"wrong": [
+"To list prices of goods",
+"To show a cooking recipe",
+"To plan a farm's crops"
+]
+},
+"cultural-creative-arts:558": {
+"remove": true
+},
+"national-values-education:221": {
+"remove": true
+}
+}

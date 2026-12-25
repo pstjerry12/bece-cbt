@@ -43,7 +43,7 @@
 252,JSS3,Hausa,Grammar & Morphology,What is the Hausa for 'I am eating'?,Ina tafiya,Ina sha,Ina cin abinci,Ina barci,C,Ina cin abinci = I am eating.,Easy
 253,JSS3,Hausa,Grammar & Morphology,What is the Hausa for 'I am drinking'?,Ina cin,Ina tafiya,Ina barci,Ina shan ruwa,D,Ina shan ruwa = I am drinking.,Easy
 254,JSS3,Hausa,Grammar & Morphology,What is the Hausa for 'I am sleeping'?,Ina barci,Ina tafiya,Ina cin,Ina sha,A,Ina barci = I am sleeping.,Easy
-255,JSS3,Hausa,Grammar & Morphology,What is the Hausa for 'I am reading'?,Ina rubuta,Ina karanta littafi,Ina tafiya,Ina cin,B,Ina karanta littafi = I am reading.,Easy
+255,JSS3,Hausa,Grammar & Morphology,What is the Hausa for 'I am reading'?,Ina rubutu,Ina karatu,Ina tafiya,Ina ci,B,Ina karanta littafi = I am reading.,Easy
 256,JSS3,Hausa,Grammar & Morphology,What is the Hausa for 'I am writing'?,Ina karanta,Ina tafiya,Ina rubutu,Ina barci,C,Ina rubutu = I am writing.,Easy
 257,JSS3,Hausa,Grammar & Morphology,What is the Hausa for 'I am buying'?,Ina sayarwa,Ina cin,Ina tafiya,Ina saya,D,Ina saya = I am buying.,Easy
 258,JSS3,Hausa,Grammar & Morphology,What is the Hausa for 'I am selling'?,Ina sayarwa,Ina saya,Ina cin,Ina tafiya,A,Ina sayarwa = I am selling.,Easy
@@ -172,7 +172,7 @@
 786,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Baki ne'?,It is black,It is white,It is red,It is blue,A,Baki = Black.,Medium
 787,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina son shayi'?,I like water,I like tea,I like milk,I like coffee,B,Shayi = Tea.,Medium
 788,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Malami yana magana'?,The student is speaking,The teacher is reading,The teacher is speaking,The teacher is writing,C,Magana = Speaking.,Medium
-789,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina jin dadi'?,I am sad,I am angry,I am sick,I am happy/feeling good,D,Jin dadi = Feeling good.,Medium
+789,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Ina jin dadi'?,I am happy,I am sad,I am angry,I am sick,A,Jin dadi = Feeling good.,Medium
 790,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence mean in English: 'Sun zo'?,They came,We came,I came,He came,A,Sun = They (past).,Medium
 793,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Baba yana aiki' mean in English?,Father is working,Mother is working,The boy is playing,Father is sleeping,A,'Baba yana aiki' means 'Father is working'.,Medium
 794,JSS3,Hausa,Reading & Comprehension,What does the Hausa sentence 'Uwa tana girki' mean in English?,Father is cooking,Mother is sleeping,Mother is cooking,The girl is playing,C,'Uwa tana girki' means 'Mother is cooking'.,Medium
@@ -198,7 +198,7 @@
 818,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Ina rubuta wasiƙa'?,I am writing a letter,I am reading a book,I am buying a pen,I am going home,A,Wasiƙa = Letter.,Easy
 819,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Na ci shinkafa'?,I ate beans,I ate rice,I ate meat,I ate fish,B,Shinkafa = Rice.,Easy
 820,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Muna zaune a gida'?,They are sitting at home,I am sitting at home,We are sitting at home,We are going home,C,Zaune = Sitting.,Easy
-821,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Ina karatu'?,I am playing,I am sleeping,I am working,I am studying/reading,D,Karatu = Reading/Studying.,Easy
+821,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Ina karatu'?,I am playing,I am sleeping,I am studying,I am working,C,Karatu = Reading/Studying.,Easy
 822,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Tana wanke riga'?,She is washing a shirt,She is buying a shirt,She is wearing a shirt,She is making a shirt,A,Wanke = Wash.,Easy
 823,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Babba ne'?,It is small,It is big,It is new,It is old,B,Babba = Big.,Easy
 824,JSS3,Hausa,Reading & Comprehension,Which English sentence matches the Hausa 'Karami ne'?,It is big,It is new,It is small,It is old,C,Karami = Small.,Easy

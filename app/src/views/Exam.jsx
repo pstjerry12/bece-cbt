@@ -190,7 +190,7 @@ export default function Exam({ index, onChange }) {
         </div>
         {cur ? (
           <>
-            <h3>{cur.q.q}</h3>
+            <h3 className="qtext">{cur.q.q}</h3>
             <div className="opts">
               {cur.q.options.map((o, i) => (
                 <button key={i} className="opt" onClick={() => answer(i)}>

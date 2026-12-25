@@ -157,7 +157,7 @@ select {
 .diff-medium { background: #fdf0d5; color: #b07d0c; }
 .diff-hard { background: #fde0d5; color: #c2410c; }
 .qtopic { font-size: 12px; color: var(--mut); font-weight: 600; }
-.qtext { margin: 0; font-size: 16.5px; line-height: 1.45; }
+.qtext { margin: 0; font-size: 16.5px; line-height: 1.45; white-space: pre-line; }
 .opts { display: grid; gap: 8px; }
 .opt {
   display: flex; gap: 10px; align-items: flex-start;

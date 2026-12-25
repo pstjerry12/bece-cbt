@@ -1,0 +1,376 @@
+{
+"cultural-creative-arts:438": {
+"q": "Which method makes patterns on cloth by folding, tying or stitching it before dyeing?",
+"correct": "Tie-dye",
+"wrong": [
+"Weaving",
+"Embroidery",
+"Knitting"
+],
+"explanation": "In tie-dye, parts of the cloth are tied or stitched so the dye cannot reach them, leaving patterns."
+},
+"cultural-creative-arts:444": {
+"q": "Why do many masquerade masks have exaggerated features?",
+"correct": "To show spirits and strong feelings",
+"wrong": [
+"To make them lighter to carry",
+"To make them cheaper to carve",
+"To hide the grain of the wood"
+],
+"explanation": "Large eyes, mouths and horns make the mask look powerful and show the spirit it stands for."
+},
+"cultural-creative-arts:445": {
+"q": "Which material are most traditional masquerade masks carved from?",
+"correct": "Wood",
+"wrong": [
+"Glass",
+"Plastic",
+"Iron"
+],
+"explanation": "Most traditional masks in Nigeria are carved from wood."
+},
+"cultural-creative-arts:446": {
+"q": "At which events are masquerade masks mostly used?",
+"correct": "Community festivals",
+"wrong": [
+"School examinations",
+"Football matches",
+"Market days"
+],
+"explanation": "Masquerades perform at festivals and important community ceremonies."
+},
+"cultural-creative-arts:447": {
+"q": "What is a container made from clay and baked at high heat called?",
+"correct": "Pottery",
+"wrong": [
+"Basketry",
+"Weaving",
+"Batik"
+],
+"explanation": "Pottery is made by shaping clay and hardening it with heat."
+},
+"cultural-creative-arts:448": {
+"q": "What is the general name for objects made from clay and hardened by firing?",
+"correct": "Ceramics",
+"wrong": [
+"Textiles",
+"Basketry",
+"Metalwork"
+],
+"explanation": "Ceramics are clay objects hardened by firing, such as pots, plates and tiles."
+},
+"cultural-creative-arts:449": {
+"q": "Lines cut into wet clay to decorate a pot are called ______ patterns.",
+"correct": "Incised",
+"wrong": [
+"Painted",
+"Printed",
+"Woven"
+],
+"explanation": "Incised patterns are cut or scratched into the clay before it is fired."
+},
+"cultural-creative-arts:450": {
+"q": "How were traditional pots in many Nigerian villages fired?",
+"correct": "In an open fire",
+"wrong": [
+"In an electric kiln",
+"In a refrigerator",
+"In cold water"
+],
+"explanation": "Traditional potters often fire their pots in an open fire of wood and grass."
+},
+"cultural-creative-arts:455": {
+"q": "Which method cuts away wood or stone to make a form?",
+"correct": "Carving",
+"wrong": [
+"Modelling",
+"Weaving",
+"Casting"
+],
+"explanation": "Carving removes material from wood or stone to reveal a shape."
+},
+"cultural-creative-arts:459": {
+"q": "What is a large painting made on a wall called?"
+},
+"cultural-creative-arts:460": {
+"q": "What do murals that show historical events help a community to do?",
+"correct": "Remember its history",
+"wrong": [
+"Sell more food",
+"Build better roads",
+"Grow more crops"
+],
+"explanation": "Historical murals keep a community's story in front of the people."
+},
+"cultural-creative-arts:461": {
+"q": "Why do muralists often use bright colours and symbols?",
+"correct": "To attract attention and carry meaning",
+"wrong": [
+"To save paint and money",
+"To hide cracks in the wall",
+"To make the paint dry faster"
+],
+"explanation": "Bright colours draw the eye, and symbols carry the mural's message."
+},
+"cultural-creative-arts:462": {
+"q": "A mural painted by many artists working together is called a ______ mural.",
+"correct": "Community",
+"wrong": [
+"Private",
+"Miniature",
+"Portrait"
+],
+"explanation": "A community mural is planned and painted by a group of people together."
+},
+"cultural-creative-arts:466": {
+"q": "What is a flat picture drawn or painted on paper called?"
+},
+"cultural-creative-arts:467": {
+"q": "What is a drawing of arranged objects such as fruit, bottles and pots called?",
+"correct": "Still life",
+"wrong": [
+"Landscape",
+"Portrait",
+"Mural"
+],
+"explanation": "A still life shows objects that do not move, arranged by the artist."
+},
+"cultural-creative-arts:468": {
+"q": "Which of these is a two-dimensional (2D) artwork?",
+"correct": "A painting",
+"wrong": [
+"A sculpture",
+"A clay pot",
+"A carved stool"
+],
+"explanation": "A painting has only length and width, so it is two-dimensional."
+},
+"cultural-creative-arts:469": {
+"q": "Which of these is a three-dimensional (3D) artwork?",
+"correct": "A carved mask",
+"wrong": [
+"A drawing",
+"A painting",
+"A photograph"
+],
+"explanation": "A carved mask has length, width and height, so it is three-dimensional."
+},
+"cultural-creative-arts:471": {
+"q": "Which pencil makes the lightest marks?",
+"correct": "H",
+"wrong": [
+"2B",
+"6B",
+"8B"
+],
+"explanation": "H pencils are hard and make light lines; B pencils are softer and darker."
+},
+"cultural-creative-arts:472": {
+"q": "Which pencil grade is softer and darker than H?",
+"correct": "B",
+"wrong": [
+"2H",
+"4H",
+"6H"
+],
+"explanation": "B pencils are softer than H pencils, so they make darker marks."
+},
+"cultural-creative-arts:473": {
+"q": "Which of these pencils makes the darkest marks?",
+"correct": "6B",
+"wrong": [
+"H",
+"HB",
+"2H"
+],
+"explanation": "The higher the B number, the softer and darker the pencil."
+},
+"cultural-creative-arts:474": {
+"q": "Which pencil is the softest and best for very dark shading?",
+"correct": "8B",
+"wrong": [
+"2B",
+"HB",
+"H"
+],
+"explanation": "8B is a very soft pencil that gives rich dark tones."
+},
+"cultural-creative-arts:475": {
+"q": "What is the traditional Igbo art of painting patterns on walls and the body called?",
+"correct": "Uli",
+"wrong": [
+"Adire",
+"Nok",
+"Batik"
+],
+"explanation": "Uli is a traditional Igbo art of drawing flowing patterns on walls and the body."
+},
+"cultural-creative-arts:476": {
+"q": "Which method was used to cast the famous Ife bronze heads?",
+"correct": "Lost-wax casting",
+"wrong": [
+"Weaving",
+"Tie-dye",
+"Collage"
+],
+"explanation": "The Ife heads were cast by the lost-wax method: a wax model is covered in clay, melted out and replaced with metal."
+},
+"cultural-creative-arts:477": {
+"q": "From which Nigerian kingdom do the famous brass plaques showing court scenes come?",
+"correct": "Benin",
+"wrong": [
+"Kanem",
+"Oyo",
+"Nupe"
+],
+"explanation": "The Benin plaques show the Oba's court and were made by the Benin guild of brass casters."
+},
+"cultural-creative-arts:478": {
+"q": "Which Nigerian university art school made Uli designs famous in modern art?",
+"correct": "Nsukka",
+"wrong": [
+"Zaria",
+"Ife",
+"Yaba"
+],
+"explanation": "Artists of the Nsukka school, led by Uche Okeke, used Uli designs in modern art."
+},
+"cultural-creative-arts:479": {
+"q": "Which dye is traditionally used to make adire cloth?",
+"correct": "Indigo",
+"wrong": [
+"Palm oil",
+"Charcoal",
+"Chalk"
+],
+"explanation": "Adire is a Yoruba cloth dyed with blue indigo."
+},
+"cultural-creative-arts:480": {
+"q": "What colour does indigo dye give?",
+"correct": "Blue",
+"wrong": [
+"Red",
+"Yellow",
+"Green"
+],
+"explanation": "Indigo is a natural plant dye that gives a deep blue colour."
+},
+"cultural-creative-arts:481": {
+"q": "Adire cloth comes from which Nigerian people?",
+"correct": "Yoruba",
+"wrong": [
+"Kanuri",
+"Tiv",
+"Ijaw"
+],
+"explanation": "Adire is the resist-dyed cloth of the Yoruba, especially from Abeokuta and Ibadan."
+},
+"cultural-creative-arts:485": {
+"q": "What is basketry mostly woven from?",
+"correct": "Plant fibres",
+"wrong": [
+"Clay",
+"Metal",
+"Glass"
+],
+"explanation": "Baskets are woven from plant materials such as raffia, cane and grass."
+},
+"cultural-creative-arts:486": {
+"q": "Which of these can be carved into a sculpture?",
+"correct": "Wood",
+"wrong": [
+"Water",
+"Ink",
+"Smoke"
+],
+"explanation": "Wood, stone and ivory are hard materials that can be carved."
+},
+"cultural-creative-arts:487": {
+"q": "Where are murals usually painted?",
+"correct": "On the walls of buildings",
+"wrong": [
+"On sheets of paper",
+"On pieces of cloth",
+"On clay pots"
+],
+"explanation": "A mural is a large painting made directly on a wall."
+},
+"cultural-creative-arts:488": {
+"q": "What do we call art that has length, width and height?",
+"correct": "Three-dimensional art",
+"wrong": [
+"Two-dimensional art",
+"Line drawing",
+"Flat design"
+],
+"explanation": "Three-dimensional (3D) art, such as sculpture, has length, width and height."
+},
+"cultural-creative-arts:519": {
+"q": "What flat, smooth surface holds paper firmly while you draw?",
+"correct": "Drawing board",
+"wrong": [
+"Palette",
+"Easel",
+"Chisel"
+],
+"explanation": "A drawing board holds the paper flat and firm while drawing."
+},
+"cultural-creative-arts:586": {
+"q": "Which Nigerian artist made the famous painting 'Tutu' and the bronze sculpture 'Anyanwu'?",
+"explanation": "Ben Enwonwu painted 'Tutu' and made the 'Anyanwu' sculpture."
+},
+"cultural-creative-arts:588": {
+"q": "Which Nigerian potter, shown on the ₦20 note, became famous for her pottery?",
+"correct": "Ladi Kwali",
+"wrong": [
+"Ben Enwonwu",
+"Bruce Onobrakpeya",
+"Yusuf Grillo"
+],
+"explanation": "Ladi Kwali was a famous potter from Kwali, near Abuja; she appears on the ₦20 note."
+},
+"cultural-creative-arts:584": {
+"q": "Which technique scrubs a thin, broken layer of light paint over a darker colour?"
+},
+"cultural-creative-arts:587": {
+"q": "Which Nigerian artist is famous for printmaking?"
+},
+"cultural-creative-arts:597": {
+"q": "What is the style or design of a set of letters called?"
+},
+"cultural-creative-arts:598": {
+"q": "What is the thickness of the strokes of a letter called?"
+},
+"cultural-creative-arts:600": {
+"q": "What is the spacing between pairs of letters called?"
+},
+"national-values-education:971": {
+"remove": true
+},
+"pre-vocational-studies:58": {
+"q": "Which of these is a service, NOT a good?"
+},
+"pre-vocational-studies:59": {
+"q": "Which of these is a good, NOT a service?"
+},
+"cultural-creative-arts:176": {
+"q": "Which song has been Nigeria's national anthem since May 2024?",
+"correct": "Nigeria, We Hail Thee",
+"wrong": [
+"Arise, O Compatriots",
+"This Land of Mine",
+"One Nigeria"
+],
+"explanation": "In May 2024 Nigeria readopted 'Nigeria, We Hail Thee', its first anthem (1960 to 1978), in place of 'Arise, O Compatriots'."
+},
+"national-values-education:704": {
+"q": "Which song was Nigeria's national anthem from 1978 until 2024?",
+"correct": "Arise, O Compatriots",
+"wrong": [
+"Nigeria, We Hail Thee",
+"God of Our Fathers",
+"Land of the Rising Sun"
+],
+"explanation": "'Arise, O Compatriots' was the anthem from 1978 until May 2024, when 'Nigeria, We Hail Thee' was brought back."
+}
+}

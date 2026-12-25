@@ -1,0 +1,297 @@
+{
+"cultural-creative-arts:4": {
+"q": "What is the speed at which a piece of music is played called?"
+},
+"cultural-creative-arts:5": {
+"q": "What is a sequence of musical notes played one after another called?"
+},
+"cultural-creative-arts:8": {
+"q": "Which family of instruments is struck to make sound?"
+},
+"cultural-creative-arts:11": {
+"q": "What is another name for the talking drum of Nigeria?"
+},
+"cultural-creative-arts:12": {
+"q": "In music notation, what do the five horizontal lines and four spaces form?"
+},
+"cultural-creative-arts:13": {
+"q": "Which symbol at the start of the staff shows the pitch of the notes?"
+},
+"cultural-creative-arts:14": {
+"q": "Which note is held for one beat in 4/4 time?"
+},
+"cultural-creative-arts:17": {
+"q": "Which is the lowest voice type in a choir?"
+},
+"cultural-creative-arts:19": {
+"q": "Which sign returns a note to its original pitch?"
+},
+"cultural-creative-arts:20": {
+"q": "Which popular West African style of music is known for its guitars?"
+},
+"cultural-creative-arts:23": {
+"q": "Which of these instruments is a shaker?"
+},
+"cultural-creative-arts:24": {
+"q": "Which of these is a percussion instrument?"
+},
+"cultural-creative-arts:25": {
+"q": "Which of these is an African stringed instrument?"
+},
+"cultural-creative-arts:31": {
+"q": "Which type of scale often sounds bright and happy?"
+},
+"cultural-creative-arts:32": {
+"q": "Which type of scale often sounds sad or dark?"
+},
+"cultural-creative-arts:33": {
+"q": "Which symbol tells the musician to be silent for a moment?"
+},
+"cultural-creative-arts:35": {
+"q": "What is the combination of different notes played at the same time called?"
+},
+"cultural-creative-arts:36": {
+"q": "What is the special tone quality or colour of a sound called?"
+},
+"cultural-creative-arts:37": {
+"q": "Which term means playing the notes short and detached?"
+},
+"cultural-creative-arts:38": {
+"q": "Which term means playing the notes smoothly and connected?"
+},
+"cultural-creative-arts:39": {
+"q": "What are two or more notes played at the same time called?"
+},
+"cultural-creative-arts:40": {
+"q": "By what other name is the kalimba known?"
+},
+"cultural-creative-arts:41": {
+"q": "What is a xylophone played with?"
+},
+"cultural-creative-arts:42": {
+"q": "Which of these is an African xylophone?"
+},
+"cultural-creative-arts:43": {
+"q": "Which of these is a popular Nigerian style of music?",
+"options": [
+"Opera",
+"Waltz",
+"Fuji",
+"Tango"
+],
+"explanation": "Fuji is a popular Nigerian style of music that grew out of Yoruba were music."
+},
+"cultural-creative-arts:44": {
+"q": "What is a small group of musicians who perform together called?"
+},
+"cultural-creative-arts:45": {
+"q": "What is a large group of musicians playing string, brass, woodwind and percussion instruments called?"
+},
+"cultural-creative-arts:46": {
+"q": "What is a group of singers who perform together called?"
+},
+"cultural-creative-arts:48": {
+"q": "In many cultures, music is played at events such as weddings and funerals. What are such events called?"
+},
+"cultural-creative-arts:51": {
+"q": "Which of these is a West African stringed instrument?"
+},
+"cultural-creative-arts:52": {
+"q": "Which term means to play very fast?"
+},
+"cultural-creative-arts:53": {
+"q": "Which term means to play at a walking pace?"
+},
+"cultural-creative-arts:54": {
+"q": "Which term means to play in a broad and slow manner?"
+},
+"cultural-creative-arts:55": {
+"q": "Which term means lively and fast?"
+},
+"cultural-creative-arts:56": {
+"q": "Which term means very soft?"
+},
+"cultural-creative-arts:57": {
+"q": "Which term means very loud?"
+},
+"cultural-creative-arts:58": {
+"q": "Which term means moderately loud?"
+},
+"cultural-creative-arts:59": {
+"q": "Which term means moderately soft?"
+},
+"cultural-creative-arts:60": {
+"q": "What is a group of notes arranged in order of pitch called?"
+},
+"cultural-creative-arts:61": {
+"q": "Which scale follows the pattern whole, whole, half, whole, whole, whole, half steps?"
+},
+"cultural-creative-arts:62": {
+"q": "How many notes does a pentatonic scale use?"
+},
+"cultural-creative-arts:63": {
+"q": "Which scale uses all twelve notes in the octave?"
+},
+"cultural-creative-arts:64": {
+"q": "What is the distance between a note and the next note of the same name called?"
+},
+"cultural-creative-arts:65": {
+"q": "What shows how many sharps or flats a piece of music uses?"
+},
+"cultural-creative-arts:66": {
+"q": "Which key has no sharps or flats in its key signature?"
+},
+"cultural-creative-arts:67": {
+"q": "How many sharps are in the key signature of G major?"
+},
+"cultural-creative-arts:68": {
+"q": "What is another name for the treble clef?"
+},
+"cultural-creative-arts:69": {
+"q": "What is another name for the bass clef?"
+},
+"cultural-creative-arts:70": {
+"q": "What are the short lines added above or below the staff for very high or low notes called?"
+},
+"cultural-creative-arts:71": {
+"q": "For how many beats is a half note held in 4/4 time?"
+},
+"cultural-creative-arts:72": {
+"q": "Which note is held for half a beat in 4/4 time?"
+},
+"cultural-creative-arts:73": {
+"q": "What tells a musician to be silent for a set length of time?"
+},
+"cultural-creative-arts:75": {
+"q": "Which instruments are used to copy the tone patterns of speech?"
+},
+"cultural-creative-arts:77": {
+"q": "Burna Boy is a famous Nigerian artist known for which style of music?"
+},
+"cultural-creative-arts:78": {
+"q": "Ebo Taylor is a famous Ghanaian musician known for which style of music?",
+"explanation": "Ebo Taylor is a Ghanaian guitarist and bandleader known for highlife."
+},
+"cultural-creative-arts:82": {
+"q": "Juju music is most popular among which Nigerian people?",
+"options": [
+"Hausa",
+"Kanuri",
+"Yoruba",
+"Tiv"
+],
+"answer": "C",
+"explanation": "Juju music, made famous by King Sunny Ade and Ebenezer Obey, is a Yoruba popular music."
+},
+"cultural-creative-arts:83": {
+"q": "Which style of music blends traditional African rhythms with jazz and funk?"
+},
+"cultural-creative-arts:85": {
+"q": "What is the arrangement of the different sections of a piece of music called?"
+},
+"cultural-creative-arts:86": {
+"q": "Which sign tells the musician to play a section again?"
+},
+"cultural-creative-arts:87": {
+"q": "Which term means to get louder little by little?"
+},
+"cultural-creative-arts:88": {
+"q": "Which term means to get softer little by little?"
+},
+"cultural-creative-arts:89": {
+"q": "Which symbol tells the musician to hold a note longer than its usual value?"
+},
+"cultural-creative-arts:90": {
+"q": "Who is the person who writes or creates music?"
+},
+"cultural-creative-arts:91": {
+"q": "Who leads the musicians during an orchestra performance?"
+},
+"cultural-creative-arts:96": {
+"q": "What can music express, as in joy, sadness and pride?"
+},
+"cultural-creative-arts:98": {
+"q": "Which of these is a woodwind instrument played with a reed?"
+},
+"cultural-creative-arts:99": {
+"q": "What is the distance in pitch between two notes called?"
+},
+"cultural-creative-arts:100": {
+"q": "Which element of composition holds a piece of music together?"
+},
+"cultural-creative-arts:180": {
+"q": "Which type of music has a strong, even beat that matches the step of marching?"
+},
+"cultural-creative-arts:201": {
+"q": "What is the main tool a dancer uses?"
+},
+"cultural-creative-arts:415": {
+"q": "Which colours are made by mixing a primary colour and a secondary colour?"
+},
+"cultural-creative-arts:436": {
+"q": "Which natural blue dye is made from a plant?"
+},
+"cultural-creative-arts:457": {
+"q": "Which artwork is made in the round so that it can be viewed from all sides?"
+},
+"cultural-creative-arts:516": {
+"q": "What is the border placed around a piece of artwork called?"
+},
+"cultural-creative-arts:533": {
+"q": "What is a line that bends smoothly inward or outward called?"
+},
+"cultural-creative-arts:585": {
+"q": "Which printing method pushes ink through a stretched mesh onto cloth or paper?"
+},
+"cultural-creative-arts:771": {
+"q": "Which craft uses two long needles to loop yarn together?"
+},
+"computer-studies:529": {
+"q": "What is a copy of your files kept on another disk, in case the computer fails, called?"
+},
+"national-values-education:124": {
+"q": "What does the Fundamental Rights Enforcement Procedure in Nigeria protect?",
+"options": [
+"Bank accounts",
+"Police stations",
+"Schools",
+"Citizens' basic rights"
+]
+},
+"national-values-education:634": {
+"q": "Which value means treating other people with regard and good manners?"
+},
+"national-values-education:626": {
+"q": "What is the process by which a child learns the ways of society through the family, school and church called?"
+},
+"national-values-education:897": {
+"q": "Which prophet is regarded as the father of Judaism, Christianity and Islam?"
+},
+"physical-health-education:443": {
+"q": "Pesticide sprays left on crops are which type of food hazard?"
+},
+"physical-health-education:793": {
+"q": "What is the ability to keep the body steady during a movement called?",
+"options": [
+"Strength",
+"Speed",
+"Balance",
+"Endurance"
+]
+},
+"physical-health-education:614": {
+"q": "A person with blood group O can safely receive blood from which group?"
+},
+"pre-vocational-studies:3": {
+"q": "Which fibre comes from the fluffy seed pods of a plant grown in northern Nigeria?"
+},
+"pre-vocational-studies:191": {
+"q": "Which simple machine is made of a wheel fixed to a rod?"
+},
+"french-language:40": {
+"q": "Which French word means 'orange'?"
+},
+"computer-studies:526": {
+"q": "What should you do when you finish using your account on a shared computer?"
+}
+}
