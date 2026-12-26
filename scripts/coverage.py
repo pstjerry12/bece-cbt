@@ -440,13 +440,41 @@ SUB["basic-science"] = [
  ("Science and Development","Ethics in science",r"ethic|honest|plagiar|irresponsib|responsible use|weapon|protective gear|fume cupboard|impact assessment|consent"),
 ]
 
+SUB["business-studies"] = [
+ ("Commerce","Commerce, production & occupations",r"commerce|production|factor|reward|rent|labour|capital|occupation|service|extractive|aid to trade"),
+ ("Commerce","Trade & distribution",r"trade|import|export|entrep|wholesal|retail|distribution|market|middleman|consumer\b.*channel"),
+ ("Commerce","Banking & insurance",r"bank|cheque|ATM|POS|overdraft|loan|insur|premium|policy|indemnity|good faith|third-party|CBN"),
+ ("Commerce","Transport, communication & advertising",r"transport|pipeline|rail|road|air|advertis|courier|NIPOST|telephone|mail|communication"),
+ ("Commerce","Honesty in business",r"honest|fraud|ethical|truthful|fake|weights|integrity|reputation"),
+ ("Commerce","Consumer rights & protection",r"consumer|right to|redress|FCCPC|NAFDAC|SON|receipt|expiry|complain|shopping|small claims"),
+ ("Entrepreneurship","Entrepreneurship & business organisation",r"entrepreneur|sole propriet|partnership|limited|cooperative|Plc|liabilit|innovation|perseverance"),
+ ("Entrepreneurship","Business opportunity, goals & plans",r"business plan|opportunit|SMART|goal|executive summary|market analysis|financial plan|risk management|unmet|quality helps an entrepreneur"),
+ ("Book-keeping","Book-keeping & ethics",r"book-keep|bookkeep|source document|integrity|fraudulent"),
+ ("Book-keeping","Personal finance",r"income|budget|expenditure|savings|expense"),
+ ("Book-keeping","Petty cash & imprest",r"petty|imprest|float"),
+ ("Book-keeping","Cash book",r"cash book|contra|two-column|three-column|closing cash|bank balance|cash balance"),
+ ("Book-keeping","Trial balance",r"trial balance|debit side|credit side"),
+ ("Book-keeping","Trading, P&L and balance sheet",r"trading|profit|balance sheet|asset|liabilit|capital|cost of goods|stock"),
+ ("Office Practice","The office & its departments",r"office|department|layout|open office|closed office"),
+ ("Office Practice","Staff, attitude & reception",r"clerical|confidential|punctual|regularity|devotion|attitude|loiter|reception|visitor"),
+ ("Office Practice","Office documents & procedure",r"invoice|receipt|quotation|delivery note|purchase order|bin card|requisition|payment"),
+ ("Office Practice","Correspondence & filing",r"mail|filing|register|correspond"),
+ ("Office Practice","Office equipment",r"photocop|scanner|shredder|franking|printer|binding|laminat|guillotine|flash drive|computer"),
+ ("Keyboarding","Computer parts & care",r"monitor|mouse|CPU|central processing|dust|liquid|UPS|shut"),
+ ("Keyboarding","Keyboarding technique & home keys",r"posture|home row|home key|finger|thumb|digit|wrist|ASDF|guide key|semicolon"),
+ ("Keyboarding","Proofreading signs",r"proofread|stet|dele|lc\b|trs|UC|manuscript"),
+ ("Keyboarding","Service keys, spacing & punctuation",r"shift|caps lock|enter key|tab key|backspace|space"),
+ ("Keyboarding","Letters, memos & e-mail",r"letter|salutation|memorandum|memo|e-?mail|complimentary"),
+ ("Keyboarding","Page setup, paragraphs & tabulation",r"portrait|landscape|A4|margin|paragraph|tabulation"),
+]
+
 def run(slug, target=10):
     f = ROOT/"app/public/data"/f"{slug}.json"
     if f.exists():
         d = json.load(open(f))
     else:  # draft subject: read its CSV
         import csv, io
-        rows = list(csv.DictReader(io.StringIO((ROOT/"questions"/"draft"/"BECE_Yoruba_1000.csv").read_text(encoding="utf-8-sig"))))
+        rows = list(csv.DictReader(io.StringIO((next((ROOT/"questions"/"draft").glob("*.csv"))).read_text(encoding="utf-8-sig"))))
         d = {"questions": [{"q": r["Question"], "options": [r["A"], r["B"], r["C"], r["D"]]} for r in rows]}
     rows = []
     for sec, name, pat in SUB[slug]:

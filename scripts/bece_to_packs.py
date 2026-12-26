@@ -32,6 +32,7 @@ SUBJECTS = {
     "igbo-language": ("IGB", "Igbo"),
     "yoruba-language": ("YOR", "Yoruba"),
     "basic-science": ("BSC", "Basic Science"),
+    "business-studies": ("BUS", "Business Studies"),
 }
 
 REVIEWED_AT = "2026-12-26"

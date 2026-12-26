@@ -466,3 +466,33 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Science and Development | Drug & substance abuse | 14 | ok |
 | Science and Development | Skills & careers in science | 10 | ok |
 | Science and Development | Ethics in science | 10 | ok |
+
+## business-studies — 243 questions — DONE
+
+| Section | Subtopic | Count | |
+|---|---|---|---|
+| Commerce | Commerce, production & occupations | 70 | ok |
+| Commerce | Trade & distribution | 56 | ok |
+| Commerce | Banking & insurance | 62 | ok |
+| Commerce | Transport, communication & advertising | 42 | ok |
+| Commerce | Honesty in business | 10 | ok |
+| Commerce | Consumer rights & protection | 63 | ok |
+| Entrepreneurship | Entrepreneurship & business organisation | 26 | ok |
+| Entrepreneurship | Business opportunity, goals & plans | 10 | ok |
+| Book-keeping | Book-keeping & ethics | 10 | ok |
+| Book-keeping | Personal finance | 22 | ok |
+| Book-keeping | Petty cash & imprest | 10 | ok |
+| Book-keeping | Cash book | 16 | ok |
+| Book-keeping | Trial balance | 14 | ok |
+| Book-keeping | Trading, P&L and balance sheet | 56 | ok |
+| Office Practice | The office & its departments | 35 | ok |
+| Office Practice | Staff, attitude & reception | 18 | ok |
+| Office Practice | Office documents & procedure | 30 | ok |
+| Office Practice | Correspondence & filing | 18 | ok |
+| Office Practice | Office equipment | 22 | ok |
+| Keyboarding | Computer parts & care | 19 | ok |
+| Keyboarding | Keyboarding technique & home keys | 12 | ok |
+| Keyboarding | Proofreading signs | 72 | ok |
+| Keyboarding | Service keys, spacing & punctuation | 10 | ok |
+| Keyboarding | Letters, memos & e-mail | 24 | ok |
+| Keyboarding | Page setup, paragraphs & tabulation | 10 | ok |
