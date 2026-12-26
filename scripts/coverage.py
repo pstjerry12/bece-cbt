@@ -250,6 +250,40 @@ SUB["computer-studies"] = [
  ("Basic Technology","Energy & simple machines",r"energy|lever|pulley|gear|machine|wheel and axle|inclined plane|friction|solar"),
 ]
 
+SUB["cultural-creative-arts"] = [
+ ("Visual Arts","Elements of art & design",r"element of (art|design)|\bline\b|shape|form|texture|\bspace\b|value|tone"),
+ ("Visual Arts","Principles of design",r"principle|balance|rhythm|emphasis|contrast|harmony|unity|proportion|variety|movement"),
+ ("Visual Arts","Colour & colour wheel",r"colou?r|\bhue\b|tint|shade\b|primary|secondary|tertiary|complementary|warm|cool"),
+ ("Visual Arts","Drawing, shading & perspective",r"drawing|draw|sketch|still life|shading|hatching|perspective|vanishing|light and shade|shadow|nature drawing|figure drawing"),
+ ("Visual Arts","Painting & media",r"paint|brush|palette|poster colou?r|water ?colou?r|oil|canvas|easel|crayon|pastel|mural"),
+ ("Visual Arts","Sculpture, modelling & ceramics",r"sculpt|carv|model(l)?ing|clay|pottery|potter|ceramic|kiln|firing|papier|relief|cast"),
+ ("Visual Arts","Crafts: weaving, beads, tie-dye, batik",r"weav|loom|bead|tie.?(and.?)?dye|batik|adire|basket|mat|raffia|leather|embroider|cloth|textile|aso.?oke|akwete|kente"),
+ ("Visual Arts","Lettering & graphic design",r"letter|alphabet|calligraph|poster|logo|graphic|typograph|layout|serif|block letter"),
+ ("Visual Arts","Nigerian & African art and artists",r"\bnok\b|\bife\b|benin|igbo.?ukwu|uli\b|nsibidi|esie|tada|enwonwu|onobrakpeya|lasekan|onabrakpeya|okeke|uche okeke|traditional art"),
+ ("Music","Staff, clefs & notes",r"staff|stave|clef|ledger|note|crotchet|minim|quaver|semibreve|semiquaver|dotted"),
+ ("Music","Rests, time & rhythm",r"\brest\b|silence|time signature|beat|bar\b|bar.?line|measure|rhythm|4/4|3/4|2/4|metre|meter|pulse"),
+ ("Music","Scales, intervals & sol-fa",r"scale|sol.?fa|do re mi|\bdoh\b|interval|octave|key signature|sharp|flat|natural|tonic|major|minor|pentatonic"),
+ ("Music","Dynamics, tempo & expression",r"tempo|dynamic|forte|piano\b|crescendo|diminuendo|allegro|adagio|andante|largo|presto|loud|soft|slow|fast|repeat|da capo|fermata|timbre|tone colour"),
+ ("Music","Western instruments & orchestra",r"string|woodwind|brass|percussion|orchestra|violin|trumpet|flute|clarinet|saxophone|guitar|piano|keyboard|trombone|drum kit"),
+ ("Music","African & Nigerian instruments",r"talking drum|gangan|dundun|bata|udu|ekwe|ogene|shekere|sekere|djembe|kakaki|goje|kora|xylophone|gong|rattle|slit drum|agogo|ichaka|algaita"),
+ ("Music","Voices, singing & choir",r"choir|chorus|soprano|alto|tenor|bass\b|voice|sing|vocal|duet|solo|anthem|hymn|lullaby|folk song"),
+ ("Music","Nigerian music styles & musicians",r"highlife|juju|fuji|apala|afrobeat|waka|sakara|ekpili|ada ?ugo|sunny ade|ebenezer obey|fela|osadebe|barrister|haruna ishola|rex lawson|onyeka|dan maraya|music in nigeria"),
+ ("Drama","Elements of drama",r"plot|character|conflict|theme|setting|dialogue|climax|resolution|exposition|protagonist|antagonist|suspense|foreshadow|tragic flaw|denouement|subplot"),
+ ("Drama","Types of drama",r"tragedy|comedy|farce|melodrama|tragicomedy|satire|musical|opera|type of (drama|play)|radio drama|television drama"),
+ ("Drama","Stage, stage areas & directions",r"stage|upstage|downstage|proscenium|thrust|arena|theatre.in.the.round|wings|backstage|auditorium|curtain|apron"),
+ ("Drama","Theatre personnel",r"director|playwright|actor|actress|stage manager|producer|designer|prompter|usher|cast\b|audience|critic"),
+ ("Drama","Costume, make-up, props & lighting",r"costume|make.?up|prop|lighting|light|sound effect|scenery|set design|wig"),
+ ("Drama","Traditional African drama",r"traditional (african )?drama|ritual|festival drama|masquerade|story.?telling|folk|moonlight|alarinjo|kwagh.?hir|mask"),
+ ("Drama","Nigerian playwrights & plays",r"soyinka|rotimi|sofola|osofisan|ogunde|clark|bekederemo|onuora|gods are not to blame|lion and the jewel|trials of brother jero|our husband|wedlock of the gods|sizwe|playwright"),
+ ("Drama","Mime, improvisation & puppetry",r"mime|improvis|puppet|pantomime|role.?play|dramati[sz]|tableau|monologue|soliloquy|aside"),
+ ("Dance","Elements of dance",r"element of dance|space|time|energy|effort|level|direction|pathway|body part|tempo|force"),
+ ("Dance","Types & functions of dance",r"ritual dance|ceremonial|social dance|religious|war dance|recreational|contemporary|modern dance|ballet|type of dance|purpose of dance|function"),
+ ("Dance","Nigerian traditional dances",r"atilogwu|swange|bata dance|koroso|ekombi|ikpirikpi|nkwa|agbaja|dundun dance|sato|ogene dance|traditional dance|bori|abigbo|egedege"),
+ ("Dance","Festivals & masquerades",r"festival|masquerade|egungun|eyo|mmanwu|argungu|durbar|osun|ofala|iri ji|new yam|sango|igogo|ekpe"),
+ ("Dance","Choreography & performance",r"choreograph|routine|formation|sequence|rehears|perform|motif|unison|canon|mirror"),
+ ("Dance","Costume, props & safety in dance",r"costume|prop|warm.?up|cool.?down|injur|stretch|safety|accessor"),
+]
+
 def run(slug, target=10):
     d = json.load(open(ROOT/"app/public/data"/f"{slug}.json"))
     rows = []
