@@ -62,44 +62,44 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Statistics & Probability | Frequency tables | 16 | ok |
 | Statistics & Probability | Probability | 46 | ok |
 
-## french-language — 429 questions — 10 gaps
+## french-language — 478 questions — 3 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Communication | Greetings & introductions | 4 | GAP |
-| Communication | Name, age, nationality | 9 | GAP |
+| Communication | Greetings & introductions | 10 | ok |
+| Communication | Name, age, nationality | 11 | ok |
 | Communication | Family members | 36 | ok |
-| Communication | Describing people | 40 | ok |
-| Communication | House & rooms | 42 | ok |
-| Communication | School & classroom | 60 | ok |
-| Communication | Daily routine & time | 47 | ok |
-| Communication | Days, months, dates & seasons | 72 | ok |
+| Communication | Describing people | 48 | ok |
+| Communication | House & rooms | 44 | ok |
+| Communication | School & classroom | 63 | ok |
+| Communication | Daily routine & time | 51 | ok |
+| Communication | Days, months, dates & seasons | 77 | ok |
 | Communication | Weather | 34 | ok |
 | Communication | Numbers | 44 | ok |
-| Communication | Food, drinks & meals | 96 | ok |
+| Communication | Food, drinks & meals | 105 | ok |
 | Communication | Market, shopping & prices | 24 | ok |
 | Communication | Clothing | 17 | ok |
-| Communication | Body & health | 62 | ok |
+| Communication | Body & health | 67 | ok |
 | Communication | Professions | 23 | ok |
-| Communication | Town, places & directions | 19 | ok |
-| Communication | Transport & travel | 16 | ok |
-| Communication | Hobbies & sports | 32 | ok |
-| Communication | Festivals & celebrations | 5 | GAP |
-| Communication | Francophone countries & culture | 3 | GAP |
-| Grammar | Articles (le, la, les, un, une, des, du) | 2 | GAP |
-| Grammar | Gender & plural of nouns | 6 | GAP |
-| Grammar | Adjective agreement & position | 1 | GAP |
-| Grammar | Possessive & demonstrative adjectives | 23 | ok |
-| Grammar | Subject pronouns | 37 | ok |
-| Grammar | Present tense (être, avoir, aller, faire) | 91 | ok |
-| Grammar | Present tense regular verbs | 48 | ok |
-| Grammar | Passé composé | 18 | ok |
+| Communication | Town, places & directions | 21 | ok |
+| Communication | Transport & travel | 18 | ok |
+| Communication | Hobbies & sports | 34 | ok |
+| Communication | Festivals & celebrations | 10 | ok |
+| Communication | Francophone countries & culture | 9 | GAP |
+| Grammar | Articles (le, la, les, un, une, des, du) | 10 | ok |
+| Grammar | Gender & plural of nouns | 18 | ok |
+| Grammar | Adjective agreement & position | 10 | ok |
+| Grammar | Possessive & demonstrative adjectives | 25 | ok |
+| Grammar | Subject pronouns | 40 | ok |
+| Grammar | Present tense (être, avoir, aller, faire) | 97 | ok |
+| Grammar | Present tense regular verbs | 49 | ok |
+| Grammar | Passé composé | 23 | ok |
 | Grammar | Futur proche & future | 10 | ok |
-| Grammar | Negation | 8 | GAP |
-| Grammar | Imperative (commands) | 5 | GAP |
-| Grammar | Asking questions | 6 | GAP |
+| Grammar | Negation | 9 | GAP |
+| Grammar | Imperative (commands) | 8 | GAP |
+| Grammar | Asking questions | 11 | ok |
 | Grammar | Prepositions (place, à/en/au) | 32 | ok |
-| Reading | Passage comprehension | 56 | ok |
+| Reading | Passage comprehension | 57 | ok |
 
 ## english-language — 733 questions — DONE
 

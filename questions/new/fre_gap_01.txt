@@ -1,0 +1,49 @@
+Vocabulary and Meanings|Easy|How do you say 'Good morning' or 'Hello' formally in French?|Bonjour|Bonsoir|Au revoir|Bonne nuit|Bonjour is the standard French formal greeting for good morning or hello.
+Vocabulary and Meanings|Easy|What is the informal French greeting for 'Hi' or 'Bye' among friends?|Salut|Bonjour|Bonsoir|Enchanté|Salut is used casually among friends for both hi and bye.
+Vocabulary and Meanings|Easy|How do you express 'Pleased to meet you' in French when introduced to someone?|Enchanté|Au revoir|À demain|Merci beaucoup|Enchanté is the polite expression used when meeting someone for the first time.
+Vocabulary and Meanings|Medium|How do you ask 'How are you?' formally or to a group in French?|Comment allez-vous ?|Comment t'appelles-tu ?|Où habitez-vous ?|Quel âge avez-vous ?|Comment allez-vous ? is the formal or plural question for how are you.
+Vocabulary and Meanings|Easy|What French phrase is used to say 'Goodbye'?|Au revoir|Bonjour|Bonsoir|Merci|Au revoir is the standard French expression for goodbye.
+Vocabulary and Meanings|Easy|How do you say 'See you tomorrow' in French?|À demain|À bientôt|Au revoir|À ce soir|À demain translates directly to see you tomorrow.
+Vocabulary and Meanings|Easy|How does a male student state 'I am Nigerian' in French?|Je suis nigérian|Je suis nigériane|Je suis français|Je suis anglaise|Nigérian is the masculine singular form of the nationality adjective in French.
+Vocabulary and Meanings|Easy|What is the French word for the celebration of 'Christmas'?|Noël|Pâques|Toussaint|Epiphanie|Noël is the French noun for Christmas.
+Vocabulary and Meanings|Easy|Which French term refers to the Christian festival of 'Easter'?|Pâques|Noël|Mardi Gras|Pentecôte|Pâques is the French name for Easter.
+Vocabulary and Meanings|Medium|How do you wish someone 'Happy Birthday' in French?|Joyeux anniversaire|Bonne année|Bon voyage|Bonne santé|Joyeux anniversaire is the standard French wish for a happy birthday.
+Vocabulary and Meanings|Easy|What is the French word for a 'wedding' or 'marriage' celebration?|Mariage|Anniversaire|Baptême|Carnaval|Mariage is the French term for wedding or marriage.
+Vocabulary and Meanings|Medium|How do you wish someone a happy feast day or celebration in French?|Bonne fête|Bon voyage|Bonne nuit|Bonne chance|Bonne fête is used to wish someone a happy festival, holiday, or feast day.
+Vocabulary and Meanings|Easy|Which francophone country borders Nigeria directly to the west?|Le Bénin|Le Togo|Le Niger|Le Tchad|Benin (Le Bénin) is the French-speaking nation situated to the west of Nigeria.
+Vocabulary and Meanings|Medium|What is the official capital city of Nigeria's western neighbor, Benin?|Porto-Novo|Cotonou|Lomé|Niamey|Porto-Novo is the official constitutional capital of the Republic of Benin.
+Vocabulary and Meanings|Easy|Which francophone country borders Nigeria directly to the north?|Le Niger|Le Mali|Le Sénégal|Le Gabon|Niger (Le Niger) is the landlocked French-speaking country north of Nigeria.
+Vocabulary and Meanings|Medium|What is the capital city of Cameroon (Cameroun), Nigeria's eastern neighbor?|Yaoundé|Douala|Garoua|Bamenda|Yaoundé is the official capital city of Cameroon.
+Vocabulary and Meanings|Medium|Which francophone neighbor shares Lake Chad with Nigeria to the northeast?|Le Tchad|Le Sénégal|La Guinée|Le Congo|Chad (Le Tchad) is the francophone nation located northeast of Nigeria across Lake Chad.
+Vocabulary and Meanings|Medium|What is the capital city of Togo, a West African francophone nation near Benin?|Lomé|Ouagadougou|Bamako|Conakry|Lomé is the coastal capital city of Togo.
+Vocabulary and Meanings|Hard|What is the political capital city of Côte d'Ivoire?|Yamoussoukro|Abidjan|Dakar|Bangui|Yamoussoukro is the official political capital city of Côte d'Ivoire.
+Vocabulary and Meanings|Easy|Choose the correct definite article for the masculine noun 'garçon' (boy).|le|la|l'|les|Garçon is a singular masculine noun, so it takes the definite article le.
+Vocabulary and Meanings|Easy|Choose the correct definite article for the feminine noun 'fille' (girl).|la|le|l'|les|Fille is a singular feminine noun, requiring the definite article la.
+Vocabulary and Meanings|Easy|Choose the correct definite article for 'école' (school), which begins with a vowel.|l'|le|la|les|Singular nouns starting with a vowel or silent h take l' instead of le or la.
+Vocabulary and Meanings|Easy|Choose the correct indefinite article for the plural noun 'livres' (books).|des|un|une|le|Plural nouns take the indefinite article des in French.
+Vocabulary and Meanings|Medium|Choose the correct partitive article for masculine 'pain' (bread): "Je mange ___ pain."|du|de la|de l'|des|Masculine singular nouns take the partitive article du (de + le).
+Vocabulary and Meanings|Medium|Choose the correct partitive article for feminine 'viande' (meat): "Elle achète ___ viande."|de la|du|de l'|des|Feminine singular nouns take the partitive article de la.
+Vocabulary and Meanings|Medium|Choose the correct partitive article for 'eau' (water): "Il boit ___ eau."|de l'|du|de la|des|Singular nouns beginning with a vowel take the partitive article de l'.
+Vocabulary and Meanings|Easy|Choose the correct indefinite article for the feminine singular noun 'chaise' (chair).|une|un|des|les|Chaise is a singular feminine noun, so it takes the indefinite article une.
+Vocabulary and Meanings|Easy|How do you form the plural of the standard French noun 'le livre' (the book)?|les livres|les livre|les livress|des livres|Regular French nouns add an -s in the plural, and le becomes les.
+Vocabulary and Meanings|Medium|What is the plural form of the French noun 'tableau' (blackboard)?|tableaux|tableaus|tableaues|tableau|Nouns ending in -eau form their plural in French by adding an -x.
+Vocabulary and Meanings|Easy|What is the feminine equivalent of the French noun 'un étudiant' (a male student)?|une étudiante|une étudiant|un étudiante|des étudiants|Feminine forms of nouns ending in a consonant typically add an -e.
+Vocabulary and Meanings|Hard|What is the plural form of the noun 'le journal' (the newspaper) in French?|les journaux|les journals|les journales|des journal|Nouns ending in -al generally change their ending to -aux in the plural.
+Vocabulary and Meanings|Easy|Select the correct adjective form: "La fille est ___ (small)."|petite|petit|petits|petites|Feminine singular subjects require the feminine singular adjective form petite.
+Vocabulary and Meanings|Easy|Select the correct adjective form: "Les garçons sont ___ (tall)."|grands|grand|grande|grandes|Masculine plural subjects require the masculine plural adjective form grands.
+Vocabulary and Meanings|Medium|Select the correct feminine form of the adjective 'beau' (beautiful/handsome).|belle|beaue|beaux|belles|Beau has an irregular feminine singular form, which is belle.
+Vocabulary and Meanings|Medium|Select the correct feminine singular form of the color adjective 'blanc' (white).|blanche|blanque|blance|blancs|Blanc has an irregular feminine form ending in -che (blanche).
+Vocabulary and Meanings|Medium|Where are short, common adjectives like 'petit' and 'grand' usually placed in French?|Before the noun|After the noun|At the end of sentence|Before the verb|Short descriptive adjectives of size and beauty (like petit and grand) precede the noun.
+Vocabulary and Meanings|Medium|Select the correct adjective agreement: "Une ___ (beautiful) maison."|belle|beau|beaux|belles|Maison is feminine singular, requiring the feminine adjective form belle.
+Vocabulary and Meanings|Medium|Select the correct adjective agreement: "Des fleurs ___ (white)."|blanches|blancs|blanc|blanche|Fleurs is feminine plural, requiring the feminine plural color adjective blanches.
+Vocabulary and Meanings|Easy|Select the correct adjective agreement: "Un ___ (small) garçon."|petit|petite|petits|petites|Garçon is masculine singular, so it takes the masculine singular adjective petit.
+Vocabulary and Meanings|Hard|Select the correct adjective agreement: "Elle a de ___ (great/big) idées."|grandes|grands|grande|grand|Idées is a feminine plural noun, so the adjective must be feminine plural (grandes).
+Verbs and Tenses|Easy|How do you say 'I do not know' in French?|Je ne sais pas|Je sais ne pas|Je pas sais|Je ne pas sais|Standard negation surrounds the conjugated verb (sais) with ne and pas.
+Verbs and Tenses|Medium|How do you express 'He never eats meat' in French using 'ne...jamais'?|Il ne mange jamais de viande|Il mange ne jamais de viande|Il jamais ne mange de viande|Il ne jamais mange de viande|Ne...jamais surrounds the conjugated verb (mange) to express never.
+Verbs and Tenses|Easy|What is the imperative command for 'Let's eat!' (nous form)?|Mangeons !|Mangez !|Mange !|Manger !|The first-person plural imperative (nous form) ends in -ons (Mangeons !).
+Verbs and Tenses|Hard|What is the imperative command for 'Be quiet!' (tu form) using the irregular verb être?|Sois tranquille !|Es tranquille !|Soyez tranquille !|Soyons tranquille !|The verb être has an irregular tu imperative form: Sois !.
+Verbs and Tenses|Medium|What is the imperative command for 'Come here!' addressing a group (vous form)?|Venez ici !|Viens ici !|Venons ici !|Venir ici !|The vous form imperative for the irregular verb venir is Venez !.
+Verbs and Tenses|Easy|Which question word in French means 'Where'?|Où|Quand|Pourquoi|Comment|Où is the French interrogative word meaning where.
+Verbs and Tenses|Easy|Which French question word means 'Why'?|Pourquoi|Qui|Où|Quand|Pourquoi is the interrogative adverb meaning why.
+Verbs and Tenses|Easy|Which question word means 'Who' in French?|Qui|Que|Où|Quand|Qui is the French interrogative pronoun for who.
+Verbs and Tenses|Medium|Which French phrase is placed at the beginning of a statement to form a yes/no question?|Est-ce que|Qu'est-ce que|Pourquoi est|Comment est|Est-ce que turns any affirmative sentence into a yes/no question.
