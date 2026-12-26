@@ -101,6 +101,42 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Grammar | Prepositions (place, à/en/au) | 32 | ok |
 | Reading | Passage comprehension | 57 | ok |
 
+## hausa — 157 questions — 19 gaps
+
+| Section | Subtopic | Count | |
+|---|---|---|---|
+| Sounds & Writing | Vowels, consonants & hooked letters | 0 | GAP |
+| Sounds & Writing | Tones & syllables | 0 | GAP |
+| Grammar | Noun gender (namiji/mace) | 0 | GAP |
+| Grammar | Plurals (jam'i) | 0 | GAP |
+| Grammar | Pronouns & possessives | 21 | ok |
+| Grammar | Continuous (ina/yana/tana) | 42 | ok |
+| Grammar | Completive past (na/ya/ta) | 23 | ok |
+| Grammar | Future (zan/za ka) | 7 | GAP |
+| Grammar | Commands (imperative) | 7 | GAP |
+| Grammar | Negation (ba ... ba) | 0 | GAP |
+| Grammar | Questions (me, wa, ina, yaya) | 0 | GAP |
+| Grammar | Adjectives & demonstratives | 6 | GAP |
+| Vocabulary | Family & people | 29 | ok |
+| Vocabulary | Body parts | 6 | GAP |
+| Vocabulary | Food & drink | 21 | ok |
+| Vocabulary | Animals | 9 | GAP |
+| Vocabulary | Colours | 11 | ok |
+| Vocabulary | Home, school & objects | 32 | ok |
+| Vocabulary | Places & occupations | 13 | ok |
+| Vocabulary | Nature & weather | 22 | ok |
+| Numbers & Time | Numbers | 16 | ok |
+| Numbers & Time | Days of the week | 7 | GAP |
+| Numbers & Time | Months & seasons | 0 | GAP |
+| Numbers & Time | Time of day & telling time | 17 | ok |
+| Reading | Sentence meaning & short passages | 40 | ok |
+| Culture | Greetings (gaisuwa) | 0 | GAP |
+| Culture | Naming, marriage & festivals | 2 | GAP |
+| Culture | Traditional occupations & dress | 0 | GAP |
+| Literature | Proverbs (karin magana) | 0 | GAP |
+| Literature | Riddles & folktales (kacici, tatsuniya) | 0 | GAP |
+| Literature | Songs & poetry (waƙa) | 0 | GAP |
+
 ## english-language — 733 questions — DONE
 
 | Section | Subtopic | Count | |
