@@ -28,7 +28,7 @@ FILES = {
     "yoruba-language": "BECE_Yoruba_Language_1000.csv",
     "basic-science": "BECE_Basic_Science_1000.csv",
     "business-studies": "BECE_Business_Studies_1000.csv",
-    "history": "draft/BECE_History_1000.csv",
+    "history": "BECE_History_1000.csv",
 }
 NEW = {"yoruba-language": ("Yoruba Language", ["Language", "Literature", "Culture"]),
        "basic-science": ("Basic Science", ["Living Things", "Environment", "Energy", "Science and Development"]),

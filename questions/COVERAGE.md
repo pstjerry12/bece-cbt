@@ -496,3 +496,32 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Keyboarding | Service keys, spacing & punctuation | 10 | ok |
 | Keyboarding | Letters, memos & e-mail | 24 | ok |
 | Keyboarding | Page setup, paragraphs & tabulation | 10 | ok |
+
+## history — 207 questions — 1 gaps
+
+| Section | Subtopic | Count | |
+|---|---|---|---|
+| Meaning of History | Meaning of history | 28 | ok |
+| Meaning of History | Sources of history | 15 | ok |
+| Meaning of History | Importance of history | 9 | GAP |
+| Early Civilisations | Nok | 10 | ok |
+| Early Civilisations | Ile-Ife | 16 | ok |
+| Early Civilisations | Benin | 22 | ok |
+| Early Civilisations | Igbo-Ukwu | 12 | ok |
+| Pre-colonial States | Centralised states | 19 | ok |
+| Pre-colonial States | Hausa & Kanem-Borno | 17 | ok |
+| Pre-colonial States | Nupe, Oyo & Igala | 20 | ok |
+| Pre-colonial States | Niger Delta & Calabar | 16 | ok |
+| Pre-colonial States | Non-centralised states | 42 | ok |
+| Pre-colonial States | Links between states | 15 | ok |
+| Western Sudan Empires | Ghana Empire | 11 | ok |
+| Western Sudan Empires | Mali Empire | 15 | ok |
+| Western Sudan Empires | Songhai Empire | 14 | ok |
+| External Contacts and Trade | Trans-Saharan trade | 23 | ok |
+| External Contacts and Trade | Early European contact | 14 | ok |
+| External Contacts and Trade | Slave trade, abolition & legitimate trade | 17 | ok |
+| Colonial Nigeria | British conquest | 12 | ok |
+| Colonial Nigeria | Direct & indirect rule | 16 | ok |
+| Colonial Nigeria | Berlin Conference & Royal Niger Company | 10 | ok |
+| Colonial Nigeria | Amalgamation | 16 | ok |
+| Colonial Nigeria | Nationalism & independence | 20 | ok |

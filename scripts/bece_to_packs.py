@@ -33,6 +33,7 @@ SUBJECTS = {
     "yoruba-language": ("YOR", "Yoruba"),
     "basic-science": ("BSC", "Basic Science"),
     "business-studies": ("BUS", "Business Studies"),
+    "history": ("HIS", "History"),
 }
 
 REVIEWED_AT = "2026-12-26"

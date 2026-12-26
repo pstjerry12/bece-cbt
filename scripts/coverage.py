@@ -468,6 +468,33 @@ SUB["business-studies"] = [
  ("Keyboarding","Page setup, paragraphs & tabulation",r"portrait|landscape|A4|margin|paragraph|tabulation"),
 ]
 
+SUB["history"] = [
+ ("Meaning of History","Meaning of history",r"history|chronolog|fiction|legend|myth|social science|evidence"),
+ ("Meaning of History","Sources of history",r"source|oral tradition|artefact|archive|museum|historical site|encyclop|biograph|eyewitness"),
+ ("Meaning of History","Importance of history",r"help individuals|study past wars|national development|critical thinking|importance of history"),
+ ("Early Civilisations","Nok",r"\bnok\b"),
+ ("Early Civilisations","Ile-Ife",r"ile-ife|\bife\b|ooni|oduduwa"),
+ ("Early Civilisations","Benin",r"benin|\boba\b|idia|guild|uzama|ewuare|oranmiyan"),
+ ("Early Civilisations","Igbo-Ukwu",r"igbo-ukwu|anozie|thurstan|nri"),
+ ("Pre-colonial States","Centralised states",r"centralised state|centralized|monarch|paramount|tribute|hierarch"),
+ ("Pre-colonial States","Hausa & Kanem-Borno",r"hausa|bayajidda|kano|kanem|borno|\bmai\b|alooma|saifawa"),
+ ("Pre-colonial States","Nupe, Oyo & Igala",r"nupe|tsoede|oyo|alaafin|oyo mesi|bashorun|calabash|igala|attah|inikpi"),
+ ("Pre-colonial States","Niger Delta & Calabar",r"canoe house|house system|bonny|nembe|amanyanabo|ekpe|calabar"),
+ ("Pre-colonial States","Non-centralised states",r"non-centralised|umunna|age grade|tiv|idoma|ebira|urhobo|ekpo|oron|ijaw|council of elders"),
+ ("Pre-colonial States","Links between states",r"intermarriage|interdependence|arochukwu|river niger|link|trade commodity|military conflicts"),
+ ("Western Sudan Empires","Ghana Empire",r"ghana|koumbi|almoravid|sosso"),
+ ("Western Sudan Empires","Mali Empire",r"mali|sundiata|kirina|mansa|timbuktu|saheli|tuareg"),
+ ("Western Sudan Empires","Songhai Empire",r"songhai|sunni ali|askia|maghili|tondibi|morocc"),
+ ("External Contacts and Trade","Trans-Saharan trade",r"sahara|camel|caravan|salt|taghaza|arabic|islam"),
+ ("External Contacts and Trade","Early European contact",r"portug|mungo park|lander|missionar|slessor|malaria"),
+ ("External Contacts and Trade","Slave trade, abolition & legitimate trade",r"slave|triangular|wilberforce|abolish|1807|palm oil|oil rivers"),
+ ("Colonial Nigeria","British conquest",r"dosunmu|ovonramwen|attahiru|burmi|ijebu|maxim|jaja|treat"),
+ ("Colonial Nigeria","Direct & indirect rule",r"indirect rule|direct rule|warrant chief|native authorit|aba women|lugard"),
+ ("Colonial Nigeria","Berlin Conference & Royal Niger Company",r"berlin|effective occupation|goldie|royal niger|charter"),
+ ("Colonial Nigeria","Amalgamation",r"amalgamat|1914|flora shaw|protectorate|lieutenant-governor|railway"),
+ ("Colonial Nigeria","Nationalism & independence",r"nationalis|macaulay|nncp|nndp|ncnc|azikiwe|awolowo|action group|ahmadu bello|tafawa|ransome|margaret ekpo|constitution|independence"),
+]
+
 def run(slug, target=10):
     f = ROOT/"app/public/data"/f"{slug}.json"
     if f.exists():
