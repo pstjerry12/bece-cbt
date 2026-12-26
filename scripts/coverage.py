@@ -471,7 +471,7 @@ SUB["business-studies"] = [
 SUB["history"] = [
  ("Meaning of History","Meaning of history",r"history|chronolog|fiction|legend|myth|social science|evidence"),
  ("Meaning of History","Sources of history",r"source|oral tradition|artefact|archive|museum|historical site|encyclop|biograph|eyewitness"),
- ("Meaning of History","Importance of history",r"help individuals|study past wars|national development|critical thinking|importance of history"),
+ ("Meaning of History","Importance of history",r"help individuals|study past wars|national development|critical thinking|importance"),
  ("Early Civilisations","Nok",r"\bnok\b"),
  ("Early Civilisations","Ile-Ife",r"ile-ife|\bife\b|ooni|oduduwa"),
  ("Early Civilisations","Benin",r"benin|\boba\b|idia|guild|uzama|ewuare|oranmiyan"),

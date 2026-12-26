@@ -497,13 +497,13 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Keyboarding | Letters, memos & e-mail | 24 | ok |
 | Keyboarding | Page setup, paragraphs & tabulation | 10 | ok |
 
-## history — 207 questions — 1 gaps
+## history — 207 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
 | Meaning of History | Meaning of history | 28 | ok |
 | Meaning of History | Sources of history | 15 | ok |
-| Meaning of History | Importance of history | 9 | GAP |
+| Meaning of History | Importance of history | 10 | ok |
 | Early Civilisations | Nok | 10 | ok |
 | Early Civilisations | Ile-Ife | 16 | ok |
 | Early Civilisations | Benin | 22 | ok |
