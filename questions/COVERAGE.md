@@ -3,7 +3,7 @@
 Rule: a subtopic is covered at 10 good questions. A subject is DONE when no subtopic is a GAP; then we stop adding to it.
 Counts are by keyword match on question and options (rerun: `python3 scripts/coverage.py --report`), so treat them as close estimates.
 
-## mathematics — 768 questions — 2 gaps
+## mathematics — 768 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Algebra | Factorisation | 14 | ok |
 | Algebra | Simple linear equations | 52 | ok |
 | Algebra | Word problems | 23 | ok |
-| Algebra | Simultaneous equations | 9 | GAP |
+| Algebra | Simultaneous equations | 10 | ok |
 | Algebra | Linear inequalities | 20 | ok |
 | Algebra | Change of subject & formulae | 14 | ok |
 | Algebra | Variation | 11 | ok |
@@ -50,7 +50,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Geometry & Mensuration | Scale drawing & maps | 13 | ok |
 | Geometry & Mensuration | Construction & loci | 11 | ok |
 | Geometry & Mensuration | Similar & congruent shapes | 14 | ok |
-| Geometry & Mensuration | Symmetry & transformation | 7 | GAP |
+| Geometry & Mensuration | Symmetry & transformation | 16 | ok |
 | Geometry & Mensuration | Units (length, mass, capacity, time) | 23 | ok |
 | Statistics & Probability | Data collection & tally | 12 | ok |
 | Statistics & Probability | Bar charts, pictograms, histograms | 16 | ok |
@@ -62,7 +62,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Statistics & Probability | Frequency tables | 16 | ok |
 | Statistics & Probability | Probability | 46 | ok |
 
-## english-language — 732 questions — 2 gaps
+## english-language — 732 questions — 1 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -88,7 +88,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Vocabulary | Phrasal verbs | 9 | GAP |
 | Vocabulary | Words often confused | 17 | ok |
 | Vocabulary | One-word substitutes | 11 | ok |
-| Vocabulary | Spelling | 6 | GAP |
+| Vocabulary | Spelling | 12 | ok |
 | Vocabulary | Word formation (prefix/suffix) | 10 | ok |
 | Vocabulary | Register (field words) | 11 | ok |
 | Vocabulary | Analogies & collocation | 10 | ok |
