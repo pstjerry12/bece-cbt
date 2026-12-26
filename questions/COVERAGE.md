@@ -101,7 +101,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Grammar | Prepositions (place, à/en/au) | 32 | ok |
 | Reading | Passage comprehension | 57 | ok |
 
-## hausa — 230 questions — 8 gaps
+## hausa — 243 questions — 6 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -109,30 +109,30 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Sounds & Writing | Tones & syllables | 10 | ok |
 | Grammar | Noun gender (namiji/mace) | 10 | ok |
 | Grammar | Plurals (jam'i) | 18 | ok |
-| Grammar | Pronouns & possessives | 36 | ok |
-| Grammar | Continuous (ina/yana/tana) | 52 | ok |
-| Grammar | Completive past (na/ya/ta) | 29 | ok |
-| Grammar | Future (zan/za ka) | 14 | ok |
+| Grammar | Pronouns & possessives | 37 | ok |
+| Grammar | Continuous (ina/yana/tana) | 54 | ok |
+| Grammar | Completive past (na/ya/ta) | 32 | ok |
+| Grammar | Future (zan/za ka) | 17 | ok |
 | Grammar | Commands (imperative) | 13 | ok |
 | Grammar | Negation (ba ... ba) | 11 | ok |
 | Grammar | Questions (me, wa, ina, yaya) | 10 | ok |
 | Grammar | Adjectives & demonstratives | 10 | ok |
-| Vocabulary | Family & people | 36 | ok |
-| Vocabulary | Body parts | 11 | ok |
-| Vocabulary | Food & drink | 26 | ok |
+| Vocabulary | Family & people | 39 | ok |
+| Vocabulary | Body parts | 12 | ok |
+| Vocabulary | Food & drink | 28 | ok |
 | Vocabulary | Animals | 14 | ok |
-| Vocabulary | Colours | 11 | ok |
-| Vocabulary | Home, school & objects | 48 | ok |
-| Vocabulary | Places & occupations | 16 | ok |
-| Vocabulary | Nature & weather | 25 | ok |
+| Vocabulary | Colours | 13 | ok |
+| Vocabulary | Home, school & objects | 50 | ok |
+| Vocabulary | Places & occupations | 20 | ok |
+| Vocabulary | Nature & weather | 34 | ok |
 | Numbers & Time | Numbers | 17 | ok |
-| Numbers & Time | Days of the week | 7 | GAP |
-| Numbers & Time | Months & seasons | 1 | GAP |
-| Numbers & Time | Time of day & telling time | 22 | ok |
-| Reading | Sentence meaning & short passages | 57 | ok |
+| Numbers & Time | Days of the week | 10 | ok |
+| Numbers & Time | Months & seasons | 11 | ok |
+| Numbers & Time | Time of day & telling time | 23 | ok |
+| Reading | Sentence meaning & short passages | 61 | ok |
 | Culture | Greetings (gaisuwa) | 0 | GAP |
-| Culture | Naming, marriage & festivals | 4 | GAP |
-| Culture | Traditional occupations & dress | 1 | GAP |
+| Culture | Naming, marriage & festivals | 5 | GAP |
+| Culture | Traditional occupations & dress | 3 | GAP |
 | Literature | Proverbs (karin magana) | 0 | GAP |
 | Literature | Riddles & folktales (kacici, tatsuniya) | 0 | GAP |
 | Literature | Songs & poetry (waƙa) | 0 | GAP |
