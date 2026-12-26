@@ -125,7 +125,7 @@ SUB = {
  ("Culture","Greetings (gaisuwa)",r"greet|gaisuwa|sannu|ina kwana|barka|yaya gida"),
  ("Culture","Naming, marriage & festivals",r"naming|suna\b|aure|wedding|marriage|sallah|festival|bikin"),
  ("Culture","Traditional occupations & dress",r"noma|kiwo|sana'a|farming|weaving|dyeing|blacksmith|babban riga|dress|occupation"),
- ("Literature","Proverbs (karin magana)",r"proverb|karin magana"),
+ ("Literature","Proverbs (karin magana)",r"proverb|karin magana|saying"),
  ("Literature","Riddles & folktales (kacici, tatsuniya)",r"riddle|kacici|tatsuniya|folktale|story"),
  ("Literature","Songs & poetry (waƙa)",r"song|poem|poetry|waƙa|singer|musician|drum|trumpet|kuntigi"),
 ],
