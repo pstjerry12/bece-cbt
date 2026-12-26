@@ -411,7 +411,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Commercial Studies | Consumer rights & protection | 85 | ok |
 | Commercial Studies | Discounts, wages & commercial terms | 24 | ok |
 
-## yoruba — 206 questions — DONE
+## yoruba-language — 206 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -433,7 +433,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Culture | Origin & spread of the Yoruba | 11 | ok |
 | Culture | Sub-groups | 13 | ok |
 | Culture | Marriage | 15 | ok |
-| Culture | Naming ceremony & names | 19 | ok |
+| Culture | Naming ceremony & names | 20 | ok |
 | Culture | Traditional religion & deities | 21 | ok |
 | Culture | War & peace | 20 | ok |
 | Culture | Mutual help (ẹ̀súsú, àjọ, ọ̀wẹ̀) | 11 | ok |

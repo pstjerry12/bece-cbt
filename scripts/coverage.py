@@ -388,7 +388,7 @@ SUB["pre-vocational-studies"] = [
  ("Commercial Studies","Discounts, wages & commercial terms",r"discount|wage|salary|commission|trade discount|cash discount|turnover|mark.?up"),
 ]
 
-SUB["yoruba"] = [
+SUB["yoruba-language"] = [
  ("Language","Consonants & vowels",r"consonant|vowel|kóńsó|fáwẹ́|alphabet|plosive|letter"),
  ("Language","Tones & tone marks",r"tone|ohùn|accent"),
  ("Language","Syllable structure",r"syllab"),

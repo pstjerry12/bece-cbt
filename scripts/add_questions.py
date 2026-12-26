@@ -25,9 +25,9 @@ FILES = {
     "physical-health-education": "BECE_Physical_Health_Education_1000.csv",
     "pre-vocational-studies": "BECE_Pre-Vocational_Studies_1000.csv",
     # Drafts live in questions/draft/ (not loaded by the app) until checked.
-    "yoruba": "draft/BECE_Yoruba_1000.csv",
+    "yoruba-language": "BECE_Yoruba_Language_1000.csv",
 }
-NEW = {"yoruba": ("Yoruba Language", ["Language", "Literature", "Culture"])}
+NEW = {"yoruba-language": ("Yoruba Language", ["Language", "Literature", "Culture"])}
 
 
 def norm(t):
