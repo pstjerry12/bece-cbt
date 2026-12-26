@@ -3,37 +3,37 @@
 Rule: a subtopic is covered at 10 good questions. A subject is DONE when no subtopic is a GAP; then we stop adding to it.
 Counts are by keyword match on question and options (rerun: `python3 scripts/coverage.py --report`), so treat them as close estimates.
 
-## mathematics — 696 questions — 13 gaps
+## mathematics — 727 questions — 10 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Number & Numeration | Whole numbers & place value | 2 | GAP |
+| Number & Numeration | Whole numbers & place value | 3 | GAP |
 | Number & Numeration | Number bases (binary) | 11 | ok |
 | Number & Numeration | LCM & HCF, factors, primes | 15 | ok |
-| Number & Numeration | Fractions | 73 | ok |
+| Number & Numeration | Fractions | 75 | ok |
 | Number & Numeration | Decimals | 24 | ok |
 | Number & Numeration | Percentages | 42 | ok |
-| Number & Numeration | Approximation, rounding, sig. figs | 7 | GAP |
+| Number & Numeration | Approximation, rounding, sig. figs | 11 | ok |
 | Number & Numeration | Standard form | 10 | ok |
 | Number & Numeration | Indices | 21 | ok |
 | Number & Numeration | Ratio, proportion & rate | 26 | ok |
-| Number & Numeration | Directed numbers | 7 | GAP |
-| Number & Numeration | Squares & square roots | 5 | GAP |
+| Number & Numeration | Directed numbers | 8 | GAP |
+| Number & Numeration | Squares & square roots | 9 | GAP |
 | Number & Numeration | Commercial arithmetic | 20 | ok |
-| Number & Numeration | Modular (clock) arithmetic | 8 | GAP |
-| Algebra | Expressions & simplification | 21 | ok |
+| Number & Numeration | Modular (clock) arithmetic | 10 | ok |
+| Algebra | Expressions & simplification | 26 | ok |
 | Algebra | Substitution | 18 | ok |
-| Algebra | Expansion | 7 | GAP |
+| Algebra | Expansion | 11 | ok |
 | Algebra | Factorisation | 14 | ok |
-| Algebra | Simple linear equations | 48 | ok |
+| Algebra | Simple linear equations | 51 | ok |
 | Algebra | Word problems | 17 | ok |
-| Algebra | Simultaneous equations | 5 | GAP |
+| Algebra | Simultaneous equations | 8 | GAP |
 | Algebra | Linear inequalities | 20 | ok |
 | Algebra | Change of subject & formulae | 14 | ok |
 | Algebra | Variation | 11 | ok |
 | Algebra | Graphs & Cartesian plane | 19 | ok |
 | Algebra | Algebraic fractions | 17 | ok |
-| Algebra | Quadratic (simple) | 20 | ok |
+| Algebra | Quadratic (simple) | 24 | ok |
 | Geometry & Mensuration | Lines & angles (point, straight line, vertical) | 10 | ok |
 | Geometry & Mensuration | Parallel lines | 7 | GAP |
 | Geometry & Mensuration | Triangles | 25 | ok |
