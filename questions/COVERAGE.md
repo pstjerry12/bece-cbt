@@ -411,33 +411,33 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Commercial Studies | Consumer rights & protection | 85 | ok |
 | Commercial Studies | Discounts, wages & commercial terms | 24 | ok |
 
-## yoruba — 179 questions — 6 gaps
+## yoruba — 199 questions — 4 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Language | Consonants & vowels | 15 | ok |
+| Language | Consonants & vowels | 17 | ok |
 | Language | Tones & tone marks | 14 | ok |
-| Language | Syllable structure | 4 | GAP |
+| Language | Syllable structure | 10 | ok |
 | Language | Orthography & word division | 14 | ok |
 | Language | Parts of speech | 30 | ok |
 | Language | Noun formation | 10 | ok |
-| Language | Sentence types | 12 | ok |
-| Language | Comprehension | 3 | GAP |
+| Language | Sentence types | 13 | ok |
+| Language | Comprehension | 11 | ok |
 | Language | Essay & letter writing | 14 | ok |
-| Literature | Oral literature & chants | 29 | ok |
+| Literature | Oral literature & chants | 31 | ok |
 | Literature | Proverbs (òwe) | 12 | ok |
-| Literature | Folktales & riddles (àlọ́) | 8 | GAP |
-| Literature | Elements of literature | 14 | ok |
+| Literature | Folktales & riddles (àlọ́) | 9 | GAP |
+| Literature | Elements of literature | 16 | ok |
 | Literature | Figures of speech | 11 | ok |
 | Culture | Numbers (ònkà) | 12 | ok |
-| Culture | Origin & spread of the Yoruba | 4 | GAP |
+| Culture | Origin & spread of the Yoruba | 5 | GAP |
 | Culture | Sub-groups | 13 | ok |
-| Culture | Marriage | 14 | ok |
+| Culture | Marriage | 15 | ok |
 | Culture | Naming ceremony & names | 19 | ok |
-| Culture | Traditional religion & deities | 20 | ok |
-| Culture | War & peace | 17 | ok |
+| Culture | Traditional religion & deities | 21 | ok |
+| Culture | War & peace | 20 | ok |
 | Culture | Mutual help (ẹ̀súsú, àjọ, ọ̀wẹ̀) | 11 | ok |
-| Culture | Trade & occupations | 22 | ok |
+| Culture | Trade & occupations | 24 | ok |
 | Culture | Pregnancy, àbíkú & child care | 6 | GAP |
-| Culture | Àrokò | 7 | GAP |
+| Culture | Àrokò | 8 | GAP |
 | Culture | Cruel practices & their end | 16 | ok |
