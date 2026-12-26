@@ -30,9 +30,12 @@ SUBJECTS = {
     "french-language": ("FRE", "French"),
     "hausa": ("HAU", "Hausa"),
     "igbo-language": ("IGB", "Igbo"),
+    "yoruba-language": ("YOR", "Yoruba"),
 }
 
-REVIEWED_AT = "2026-12-25"
+REVIEWED_AT = "2026-12-26"
+# Raise when the bank changes, so phones that already seeded a pack load the new one.
+PACK_VERSION = 2
 FREE_ONE_IN = 5  # about one question in five is open on the free plan
 
 
@@ -124,7 +127,7 @@ def main() -> None:
         pack = {
             "format_version": 2,
             "pack_id": f"practice-bece-{code.lower()}",
-            "version": 1,
+            "version": PACK_VERSION,
             "description": "Original ExamReady Junior WAEC (BECE) practice questions.",
             "exam": {"code": "BECE", "name": "Basic Education Certificate Examination (Junior WAEC)"},
             "subject": {"code": code, "name": name},
