@@ -137,12 +137,12 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Literature | Riddles & folktales (kacici, tatsuniya) | 11 | ok |
 | Literature | Songs & poetry (waƙa) | 10 | ok |
 
-## igbo-language — 389 questions — 4 gaps
+## igbo-language — 389 questions — 2 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
 | Sounds & Writing | Alphabet, vowels & dotted letters | 14 | ok |
-| Sounds & Writing | Vowel harmony & syllables | 9 | GAP |
+| Sounds & Writing | Vowel harmony & syllables | 10 | ok |
 | Sounds & Writing | Tones | 15 | ok |
 | Grammar | Pronouns | 37 | ok |
 | Grammar | Present continuous (na-) | 116 | ok |
@@ -166,7 +166,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Numbers & Time | Time of day | 24 | ok |
 | Reading | Sentence meaning & passages | 67 | ok |
 | Culture | Greetings (ekele) | 12 | ok |
-| Culture | Naming, marriage & festivals (iri ji, igba nkwụ) | 9 | GAP |
+| Culture | Naming, marriage & festivals (iri ji, igba nkwụ) | 10 | ok |
 | Culture | Traditional occupations, titles & dress | 14 | ok |
 | Literature | Proverbs (ilu) | 6 | GAP |
 | Literature | Riddles & folktales (gwa m gwa m, akụkọ ifo) | 9 | GAP |

@@ -131,7 +131,7 @@ SUB = {
 ],
 "igbo-language": [
  ("Sounds & Writing","Alphabet, vowels & dotted letters",r"vowel|consonant|alphabet|abidii|dotted|which letter|spelt|spelling"),
- ("Sounds & Writing","Vowel harmony & syllables",r"harmony|syllable|nkeji okwu"),
+ ("Sounds & Writing","Vowel harmony & syllables",r"harmony|syllable|nkeji okwu|the prefix"),
  ("Sounds & Writing","Tones",r"\btone|ụda"),
  ("Grammar","Pronouns",r"pronoun|\b(m|ị|ọ|anyị|unụ|ha|ya|gị)\b.*mean"),
  ("Grammar","Present continuous (na-)",r"\bna-|ana m|is \w+ing|are \w+ing"),
@@ -155,7 +155,7 @@ SUB = {
  ("Numbers & Time","Time of day",r"morning|afternoon|evening|night|today|yesterday|tomorrow|hour|minute|ụtụtụ|ehihie|mgbede|abalị|taa|echi|ụnyaahụ"),
  ("Reading","Sentence meaning & passages",r"sentence|passage|mean in english"),
  ("Culture","Greetings (ekele)",r"greet|ekele|ndewo|i bọọla chi|kedu|nnọọ|daalụ"),
- ("Culture","Naming, marriage & festivals (iri ji, igba nkwụ)",r"naming|iba nwa afa|marriage|igba nkwụ|wine carrying|new yam|iri ji|festival|emume|ọfala|mmanwụ|masquerade"),
+ ("Culture","Naming, marriage & festivals (iri ji, igba nkwụ)",r"naming|igbo name|iba nwa afa|marriage|igba nkwụ|wine carrying|new yam|iri ji|festival|emume|ọfala|mmanwụ|masquerade"),
  ("Culture","Traditional occupations, titles & dress",r"title|ọzọ|ichie|eze\b.*(title|ruler)|occupation|weaving|carving|blacksmith|dress|isiagu|george wrapper|ọkpụ"),
  ("Literature","Proverbs (ilu)",r"proverb|\bilu\b|saying"),
  ("Literature","Riddles & folktales (gwa m gwa m, akụkọ ifo)",r"riddle|gwa m|akụkọ ifo|folktale|tortoise|mbe\b"),
