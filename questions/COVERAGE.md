@@ -62,7 +62,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Statistics & Probability | Frequency tables | 16 | ok |
 | Statistics & Probability | Probability | 46 | ok |
 
-## english-language — 732 questions — 1 gaps
+## english-language — 733 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -85,7 +85,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Vocabulary | Synonyms (nearest meaning) | 25 | ok |
 | Vocabulary | Antonyms (opposite meaning) | 30 | ok |
 | Vocabulary | Idioms & proverbs | 15 | ok |
-| Vocabulary | Phrasal verbs | 9 | GAP |
+| Vocabulary | Phrasal verbs | 10 | ok |
 | Vocabulary | Words often confused | 17 | ok |
 | Vocabulary | One-word substitutes | 11 | ok |
 | Vocabulary | Spelling | 12 | ok |
