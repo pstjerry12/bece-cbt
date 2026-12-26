@@ -1,0 +1,49 @@
+Verbs & Tenses|Easy|What is the correct Igbo translation for "I am eating food"?|Ana m eri nri|Aga m eri nri|Eri m nri|Erirị m nri|Ana m eri nri uses the present continuous marker na- with the pronoun m to mean I am eating food.
+Verbs & Tenses|Easy|What does the Igbo phrase "Ọ na-asa akwa" mean in English?|He or she is washing clothes|He or she washed clothes|He or she will wash clothes|He or she is buying clothes|Na-asa indicates the present continuous action of washing clothes for subject ọ.
+Verbs & Tenses|Easy|How do you say "We are going to school" in Igbo?|Anyị na-aga ụlọ akwụkwọ|Anyị gara ụlọ akwụkwọ|Anyị ga-aga ụlọ akwụkwọ|Anyị agaghị ụlọ akwụkwọ|Anyị na-aga uses the present continuous marker na- with anyị to express we are going.
+Verbs & Tenses|Easy|What is the correct Igbo for "They are sleeping"?|Ha na-ehi ụra|Ha gara ụra|Ha ga-ehi ụra|Ha ehighị ụra|Ha na-ehi ụra uses the continuous prefix na- to indicate they are sleeping.
+Verbs & Tenses|Easy|What does the Igbo sentence "Chidi na-ede akwụkwọ" mean in English?|Chidi is writing a book|Chidi wrote a book|Chidi will write a book|Chidi is reading a book|Na-ede represents the present continuous tense of writing.
+Verbs & Tenses|Medium|How do you express the future tense "I will go" in Igbo?|Aga m aga|Aga m abịa|Agara m|Anọ m n'ụlọ|Aga m aga combines the future marker ga with the verb stem aga to mean I will go.
+Verbs & Tenses|Medium|What is the Igbo translation for "She will cook food"?|Ọ ga-esi nri|Ọ na-esi nri|Ọ siri nri|Ọ esighị nri|Ọ ga-esi nri uses the future auxiliary ga- to mean she will cook food.
+Verbs & Tenses|Medium|What does the Igbo sentence "Anyị ga-azụ azụ" mean in English?|We will buy fish|We are buying fish|We bought fish|We did not buy fish|Ga-azụ expresses the future tense for buying fish.
+Verbs & Tenses|Medium|How do you say "They will play football" in Igbo?|Ha ga-agba bọọlụ|Ha na-agba bọọlụ|Ha gbara bọọlụ|Ha agbaghị bọọlụ|Ga-agba indicates the future action of playing bọọlụ (football).
+Verbs & Tenses|Medium|What is the correct Igbo translation for "He will read a book"?|Ọ ga-agụ akwụkwọ|Ọ na-agụ akwụkwọ|Ọ gụrụ akwụkwọ|Ọ agụghị akwụkwọ|Ga-agụ combines the future marker ga- with the verb stem gụ to express he will read.
+Verbs & Tenses|Easy|What does the past tense Igbo verb "gara" mean in "Obi gara ahịa"?|went|is going|will go|does not go|Gara is the past tense form of the verb ịga, meaning went.
+Verbs & Tenses|Easy|What is the past tense form of the verb "iri" (to eat) in "Nne m riri nri"?|ate|is eating|will eat|does not eat|Riri is the past tense form of iri formed with the past suffix -ri, meaning ate.
+Verbs & Tenses|Easy|How do you say "I bought a house" in Igbo using the past tense?|Azụrụ m ụlọ|Ana m azụ ụlọ|Aga m azụ ụlọ|Azụghị m ụlọ|Azụrụ m uses the past tense suffix -rụ with the pronoun m to mean I bought.
+Verbs & Tenses|Medium|What does the sentence "Ada siri nri" mean in English?|Ada cooked food|Ada is cooking food|Ada will cook food|Ada did not cook food|Siri is the past tense form of the verb isi (to cook food), meaning cooked.
+Verbs & Tenses|Medium|What is the correct Igbo translation for "They came yesterday"?|Ha bịara ụnyaahụ|Ha na-abịa ụnyaahụ|Ha ga-abịa ụnyaahụ|Ha abịaghị ụnyaahụ|Bịara is the past tense form of ịbịa (to come), meaning came.
+Verbs & Tenses|Easy|How do you form the negative statement "I did not go" in Igbo?|Agaghị m|Aga m|Ana m aga|Agara m|Agaghị m uses the negative suffix -ghị to express I did not go.
+Verbs & Tenses|Easy|What does the negative Igbo sentence "O righị nri" mean in English?|He or she did not eat food|He or she is eating food|He or she will eat food|He or she cooked food|Righị uses the negative suffix -ghị to state he or she did not eat food.
+Verbs & Tenses|Medium|What is the Igbo translation for "We did not buy a car"?|Anyị azụghị moto|Anyị na-azụ moto|Anyị ga-azụ moto|Anyị zụrụ moto|Azụghị combines the root zụ with negative suffix -ghị to mean did not buy.
+Verbs & Tenses|Medium|How do you say "They are not playing football" in Igbo?|Ha anaghị agba bọọlụ|Ha na-agba bọọlụ|Ha gbara bọọlụ|Ha ga-agba bọọlụ|Anaghị is the negative continuous auxiliary form used to express are not doing an action.
+Verbs & Tenses|Medium|What does the negative Igbo phrase "Ọ naghị aṅụ mmiri" mean in English?|He or she is not drinking water|He or she drank water|He or she will drink water|He or she is drinking water|Naghị aṅụ is the negative present continuous form meaning is not drinking.
+Verbs & Tenses|Easy|What is the Igbo imperative command for "Come!"?|Bịa!|Gaa!|Nọdụ!|Rie!|Bịa! is the direct singular command meaning Come!.
+Verbs & Tenses|Easy|What is the Igbo command for "Go!"?|Gaa!|Bịa!|Rie!|Gụọ!|Gaa! is the direct imperative command for Go!.
+Verbs & Tenses|Easy|How do you give the command "Eat food!" in Igbo?|Rie nri!|Sị nri!|Zụọ nri!|Dee nri!|Rie is the imperative form of the verb iri (to eat).
+Verbs & Tenses|Medium|What is the imperative command for "Read the book!" in Igbo?|Gụọ akwụkwọ!|Dee akwụkwọ!|Zụọ akwụkwọ!|Gaa akwụkwọ!|Gụọ is the imperative form of the verb ịgụ (to read).
+Verbs & Tenses|Medium|What is the plural command for "Come ye!" or "All of you come!" in Igbo?|Bịanụ!|Bịa!|Gaanụ!|Rienụ!|Adding the suffix -nụ to the verb stem forms the plural imperative command for unụ (you all).
+Verbs & Tenses|Easy|Which words complete "__ esi nri" to mean "I am cooking food"?|Ana m|Ha|Anyị|Unụ|Ana m esi nri means I am cooking food: Ana m is "I am" in the present continuous.
+Verbs & Tenses|Easy|Which word means "you (singular)" in "Ọ bụ __" (It is you)?|gị|ha|anyị|ya|Gị is the second person singular pronoun meaning you.
+Verbs & Tenses|Medium|In the sentence "Anyị na-amụ asụsụ Igbo", what does the pronoun "Anyị" mean?|We|They|You (plural)|He|Anyị is the first person plural pronoun meaning we.
+Verbs & Tenses|Medium|In the sentence "Ha ga-alọ ụlọ n'abalị", what does the pronoun "Ha" mean?|They|We|You (plural)|I|Ha is the third person plural subject pronoun meaning they.
+Verbs & Tenses|Hard|Which pronoun is used for third person singular "him" or "her" as an object in "Nne m kpọrọ __"?|ya|m|gị|ha|Ya is the third person singular object pronoun meaning him or her.
+Verbs & Tenses|Easy|What does the present continuous verb form "na-agba" mean in "Nwata na-agba ọsọ"?|is running|ran|will run|did not run|Na-agba combined with ọsọ means is running in the present continuous tense.
+Verbs & Tenses|Medium|What is the past tense form of the verb "ịkwu" (to speak/say) in "Ọ kwuru okwu"?|spoke|is speaking|will speak|does not speak|Kwuru is the past tense form of ịkwu with the suffix -ru, meaning spoke or said.
+Verbs & Tenses|Medium|What is the future tense form of "ịsa" (to wash) in "Ada ga-asa akwa"?|will wash|is washing|washed|did not wash|Ga-asa combines future marker ga- with asa to mean will wash.
+Verbs & Tenses|Hard|What does the negative phrase "Edeghị m" mean in English?|I did not write|I am writing|I will write|I wrote|Edeghị m uses the negative suffix -ghị with the root de to state I did not write.
+Verbs & Tenses|Hard|What is the negative future form "Agaghị m aga" translated as in English?|I will not go|I am going|I went|I must go|Agaghị m aga combines negative future marker agaghị with m and aga to express I will not go.
+Verbs & Tenses|Easy|What is the Igbo command for "Sit down!"?|Nọdụ ala!|Kụrụ aka!|Guzo ọtọ!|Gaa n'ihu!|Nọdụ ala! is the standard Igbo imperative command to sit down.
+Verbs & Tenses|Easy|What is the Igbo imperative command for "Stand up!"?|Guzo ọtọ!|Nọdụ ala!|Chere obere!|Dina ala!|Guzo ọtọ! is the Igbo command for stand up.
+Verbs & Tenses|Medium|What is the Igbo command for "Listen!" or "Hear!"?|Gee ntị!|Lee!|Kwuo!|Gụọ!|Gee ntị! (lend your ear) is the Igbo command for Listen!
+Verbs & Tenses|Medium|What is the Igbo command for "Look!" or "See!"?|Lee!|Gee ntị!|Dee!|Rie!|Lee! is the imperative command meaning look or see.
+Verbs & Tenses|Hard|What is the plural command for "Sit down (all of you)!" in Igbo?|Nọdụnụ ala!|Nọdụ ala!|Guzonụ ọtọ!|Leenụ!|Nọdụnụ ala! adds the plural command suffix -nụ to nọdụ.
+Verbs & Tenses|Easy|How do you say "I am sleeping" in Igbo?|Ana m ehi ụra|Aga m ehi ụra|Hiri m ụra|Ehighị m ụra|Ana m ehi ụra uses the present continuous form for I am sleeping.
+Verbs & Tenses|Medium|What is the past tense of "ịṅụ" (to drink) in "Emeka ṅụrụ mmiri"?|drank|is drinking|will drink|does not drink|Ṅụrụ is the past tense form of ịṅụ formed with suffix -rụ, meaning drank.
+Verbs & Tenses|Medium|How do you say "We will cook rice" in Igbo?|Anyị ga-esi osikapa|Anyị na-esi osikapa|Anyị siri osikapa|Anyị esighị osikapa|Ga-esi expresses the future tense for cooking rice.
+Verbs & Tenses|Hard|What does the sentence "Unụ anaghị amụ ihe" mean in English?|You (plural) are not studying|You (plural) studied well|You (plural) will study|You (plural) are studying hard|Unụ means you (plural), and anaghị amụ ihe means are not studying.
+Verbs & Tenses|Hard|What is the negative past form "Ahụghị m ya" translated as in English?|I did not see him or her|I am seeing him or her|I will see him or her|I saw him or her|Ahụghị m ya uses negative suffix -ghị to mean I did not see him or her.
+Verbs & Tenses|Easy|What is the Igbo command for "Write!"?|Dee!|Gụọ!|Sị!|Rie!|Dee! is the imperative command form of the verb ide (to write).
+Verbs & Tenses|Medium|What does the continuous phrase "na-akụzi" mean in "Onye nkuzi na-akụzi"?|is teaching|taught|will teach|did not teach|Na-akụzi uses the continuous marker na- to express is teaching.
+Verbs & Tenses|Hard|How do you translate "They will not come" into Igbo?|Ha agaghị abịa|Ha na-abịa|Ha bịara|Ha ga-abịa|Ha agaghị abịa combines subject ha with negative future marker agaghị and verb stem abịa.
+Verbs & Tenses|Hard|What does the imperative phrase "Mepee ụzọ!" mean in English?|Open the door!|Close the door!|Lock the door!|Sweep the floor!|Mepee is the imperative command to open, and ụzọ means door.
