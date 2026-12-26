@@ -24,7 +24,10 @@ FILES = {
     "national-values-education": "BECE_National_Values_Education_1000.csv",
     "physical-health-education": "BECE_Physical_Health_Education_1000.csv",
     "pre-vocational-studies": "BECE_Pre-Vocational_Studies_1000.csv",
+    # Drafts live in questions/draft/ (not loaded by the app) until checked.
+    "yoruba": "draft/BECE_Yoruba_1000.csv",
 }
+NEW = {"yoruba": ("Yoruba Language", ["Language", "Literature", "Culture"])}
 
 
 def norm(t):
@@ -33,15 +36,20 @@ def norm(t):
 
 def main(slug, batch):
     path = ROOT / "questions" / FILES[slug]
+    if not path.exists():
+        path.write_text("\ufeffNo,Exam,Subject,Topic,Question,A,B,C,D,Answer,Explanation,Difficulty\n", encoding="utf-8")
     rows = list(csv.reader(io.StringIO(path.read_text(encoding="utf-8-sig"))))
     header, body = rows[0], rows[1:]
     c = {h.strip(): i for i, h in enumerate(header)}
-    topics = {r[c["Topic"]] for r in body}
+    if body:
+        topics = {r[c["Topic"]] for r in body} | set(NEW.get(slug, ("", []))[1])
+        subject, exam = body[0][c["Subject"]], body[0][c["Exam"]]
+    else:
+        subject, topics = NEW[slug][0], set(NEW[slug][1])
+        exam = "JSS3"
     seen = {norm(r[c["Question"]]) for r in body}
-    subject = body[0][c["Subject"]]
-    exam = body[0][c["Exam"]]
     # Numbers 1-1000 were used by the original bank (some removed since); never reuse them.
-    nxt = max(1000, *(int(r[c["No"]]) for r in body)) + 1
+    nxt = max(1000 if slug not in NEW else 0, 0, *(int(r[c["No"]]) for r in body)) + 1
     new = []
     for n, line in enumerate(Path(batch).read_text(encoding="utf-8").splitlines(), 1):
         if not line.strip():
