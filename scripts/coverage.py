@@ -215,6 +215,41 @@ SUB = {
  ("Literature","Oral literature & folktales",r"folktale|myth|legend|fable|riddle|proverb|trickster|oral literature"),
 ],
 }
+SUB["computer-studies"] = [
+ ("Computer Fundamentals","Meaning, IPO cycle & characteristics",r"what is a computer|input.{0,20}process.{0,20}output|\bIPO\b|characteristics? of (a )?computer|speed|accuracy|diligen"),
+ ("Computer Fundamentals","History: abacus to Babbage",r"abacus|napier|pascal|leibniz|babbage|jacquard|hollerith|ada lovelace|slide rule|analytical engine|difference engine"),
+ ("Computer Fundamentals","Generations of computers",r"generation|vacuum tube|transistor|integrated circuit|microprocessor|ENIAC|UNIVAC"),
+ ("Computer Fundamentals","Classification (type & size)",r"analog|digital computer|hybrid|mainframe|mini ?computer|micro ?computer|super ?computer|laptop|palmtop|special.purpose|general.purpose"),
+ ("Hardware","Input devices",r"input device|keyboard|mouse|scanner|joystick|microphone|webcam|light pen|barcode|\bOMR\b|\bOCR\b|\bMICR\b|touch ?screen|digiti[sz]er"),
+ ("Hardware","Output devices",r"output device|printer|monitor|speaker|plotter|projector|screen|\bVDU\b"),
+ ("Hardware","CPU: ALU, control unit, registers",r"\bCPU\b|central processing|\bALU\b|arithmetic.{0,10}logic|control unit|register|processor|clock speed|GHz"),
+ ("Hardware","Memory: RAM & ROM",r"\bRAM\b|\bROM\b|primary memory|main memory|volatile|cache|PROM|EPROM|random access|read.only"),
+ ("Hardware","Storage devices & units",r"storage|hard disk|flash|diskette|floppy|CD|DVD|memory card|\bbyte|kilobyte|megabyte|gigabyte|terabyte|\bbit\b|nibble"),
+ ("Software","System software & operating systems",r"system software|operating system|windows|linux|\bmac ?os|android|\bDOS\b|booting|boot"),
+ ("Software","Application software",r"application software|application package|word process|spreadsheet|database (package|software)|presentation|desktop publishing|graphics package|\bapp\b"),
+ ("Software","Utility programs & translators",r"utility|antivirus|compiler|interpreter|assembler|translator|defragment|file compression"),
+ ("Software","Word processing skills",r"\bMS Word|Microsoft Word|word processor|font|bold|italic|underline|cut|copy|paste|save as|format|paragraph|margin"),
+ ("Software","Spreadsheets",r"spreadsheet|excel|\bcell\b|row|column|formula|=SUM|worksheet|workbook"),
+ ("Programming & Logic","Algorithms & flowcharts",r"algorithm|flowchart|flow chart|decision box|terminal symbol|pseudocode|oval|diamond"),
+ ("Programming & Logic","BASIC programming",r"\bBASIC\b|\bLET\b|\bPRINT\b|\bINPUT\b|\bGOTO\b|\bEND\b|\bREM\b|IF.{0,10}THEN|FOR.{0,10}NEXT|program(me)? statement"),
+ ("Programming & Logic","Programming languages",r"programming language|machine language|low.level|high.level|assembly|source code|object code|\bbug\b|debug|syntax"),
+ ("Programming & Logic","Number systems (binary)",r"binary|decimal (number|system)|base (2|two|10)|₂|bit pattern"),
+ ("Data and Information","Data vs information; processing",r"\bdata\b|information|data processing|raw facts|processed"),
+ ("Data and Information","Files & file management",r"\bfile\b|folder|directory|record|field|file name|extension"),
+ ("Networking","Networks & topologies",r"network|\bLAN\b|\bWAN\b|\bMAN\b|topology|\bstar\b|\bbus\b|\bring\b|router|switch|\bhub\b|modem|server"),
+ ("Networking","Internet & world wide web",r"internet|world wide web|\bwww\b|website|web ?page|browser|URL|search engine|ISP|download|upload|hyperlink"),
+ ("Networking","Email & online communication",r"e-?mail|inbox|attachment|\bcc\b|subject line|social media|chat|video call"),
+ ("Networking","ICT in society & e-commerce",r"\bICT\b|e-?commerce|e-?banking|\bATM\b|online shopping|e-?learning|telemedicine|uses of (the )?computer|in (banks|hospitals?|schools?|business|offices?|farms?|post offices?)|computer education"),
+ ("System & Security","Viruses & malware",r"virus|malware|worm|trojan|spyware|ransomware|antivirus"),
+ ("System & Security","Passwords, privacy & cyber safety",r"password|privacy|hacker|hacking|cyber|phishing|scam|fraud|\bcode\b|log ?in|log ?out|secure"),
+ ("System & Security","Computer care, room & ergonomics",r"dust|cover|surge|\bUPS\b|stabili[sz]er|air ?condition|posture|eye strain|computer room|maintenance|shut ?down|clean"),
+ ("System & Security","Computer ethics",r"ethic|piracy|copyright|plagiari|licen[cs]e|responsib|crime|illegal|without (the user.s |your )?permission"),
+ ("Basic Technology","Drawing & drawing instruments",r"drawing|tee.square|set.square|compass|protractor|french curve|drawing board|isometric|orthographic|line type"),
+ ("Basic Technology","Materials: wood, metal, plastics",r"wood|timber|metal|plastic|ceramic|rubber|alloy|glass|ferrous"),
+ ("Basic Technology","Tools & workshop safety",r"tool|hammer|saw|chisel|plane|spanner|screwdriver|workshop|safety|goggle|apron"),
+ ("Basic Technology","Energy & simple machines",r"energy|lever|pulley|gear|machine|wheel and axle|inclined plane|friction|solar"),
+]
+
 def run(slug, target=10):
     d = json.load(open(ROOT/"app/public/data"/f"{slug}.json"))
     rows = []

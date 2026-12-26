@@ -227,3 +227,40 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Literature | Prose elements (plot, theme, setting, character) | 44 | ok |
 | Literature | Tone & mood | 19 | ok |
 | Literature | Oral literature & folktales | 14 | ok |
+
+## computer-studies — 861 questions — 2 gaps
+
+| Section | Subtopic | Count | |
+|---|---|---|---|
+| Computer Fundamentals | Meaning, IPO cycle & characteristics | 22 | ok |
+| Computer Fundamentals | History: abacus to Babbage | 3 | GAP |
+| Computer Fundamentals | Generations of computers | 17 | ok |
+| Computer Fundamentals | Classification (type & size) | 25 | ok |
+| Hardware | Input devices | 158 | ok |
+| Hardware | Output devices | 220 | ok |
+| Hardware | CPU: ALU, control unit, registers | 57 | ok |
+| Hardware | Memory: RAM & ROM | 22 | ok |
+| Hardware | Storage devices & units | 75 | ok |
+| Software | System software & operating systems | 25 | ok |
+| Software | Application software | 59 | ok |
+| Software | Utility programs & translators | 26 | ok |
+| Software | Word processing skills | 74 | ok |
+| Software | Spreadsheets | 69 | ok |
+| Programming & Logic | Algorithms & flowcharts | 21 | ok |
+| Programming & Logic | BASIC programming | 75 | ok |
+| Programming & Logic | Programming languages | 31 | ok |
+| Programming & Logic | Number systems (binary) | 39 | ok |
+| Data and Information | Data vs information; processing | 109 | ok |
+| Data and Information | Files & file management | 79 | ok |
+| Networking | Networks & topologies | 109 | ok |
+| Networking | Internet & world wide web | 111 | ok |
+| Networking | Email & online communication | 30 | ok |
+| Networking | ICT in society & e-commerce | 9 | GAP |
+| System & Security | Viruses & malware | 57 | ok |
+| System & Security | Passwords, privacy & cyber safety | 73 | ok |
+| System & Security | Computer care, room & ergonomics | 28 | ok |
+| System & Security | Computer ethics | 16 | ok |
+| Basic Technology | Drawing & drawing instruments | 37 | ok |
+| Basic Technology | Materials: wood, metal, plastics | 49 | ok |
+| Basic Technology | Tools & workshop safety | 54 | ok |
+| Basic Technology | Energy & simple machines | 41 | ok |
