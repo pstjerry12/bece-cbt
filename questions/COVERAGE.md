@@ -62,7 +62,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Statistics & Probability | Frequency tables | 16 | ok |
 | Statistics & Probability | Probability | 46 | ok |
 
-## french-language — 478 questions — 3 gaps
+## french-language — 480 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Communication | Name, age, nationality | 11 | ok |
 | Communication | Family members | 36 | ok |
 | Communication | Describing people | 48 | ok |
-| Communication | House & rooms | 44 | ok |
+| Communication | House & rooms | 45 | ok |
 | Communication | School & classroom | 63 | ok |
 | Communication | Daily routine & time | 51 | ok |
 | Communication | Days, months, dates & seasons | 77 | ok |
@@ -85,18 +85,18 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Communication | Transport & travel | 18 | ok |
 | Communication | Hobbies & sports | 34 | ok |
 | Communication | Festivals & celebrations | 10 | ok |
-| Communication | Francophone countries & culture | 9 | GAP |
+| Communication | Francophone countries & culture | 11 | ok |
 | Grammar | Articles (le, la, les, un, une, des, du) | 10 | ok |
 | Grammar | Gender & plural of nouns | 18 | ok |
 | Grammar | Adjective agreement & position | 10 | ok |
 | Grammar | Possessive & demonstrative adjectives | 25 | ok |
 | Grammar | Subject pronouns | 40 | ok |
 | Grammar | Present tense (être, avoir, aller, faire) | 97 | ok |
-| Grammar | Present tense regular verbs | 49 | ok |
-| Grammar | Passé composé | 23 | ok |
+| Grammar | Present tense regular verbs | 50 | ok |
+| Grammar | Passé composé | 24 | ok |
 | Grammar | Futur proche & future | 10 | ok |
-| Grammar | Negation | 9 | GAP |
-| Grammar | Imperative (commands) | 8 | GAP |
+| Grammar | Negation | 14 | ok |
+| Grammar | Imperative (commands) | 10 | ok |
 | Grammar | Asking questions | 11 | ok |
 | Grammar | Prepositions (place, à/en/au) | 32 | ok |
 | Reading | Passage comprehension | 57 | ok |
