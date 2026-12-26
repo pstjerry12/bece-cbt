@@ -300,3 +300,39 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Dance | Festivals & masquerades | 30 | ok |
 | Dance | Choreography & performance | 126 | ok |
 | Dance | Costume, props & safety in dance | 76 | ok |
+
+## national-values-education — 932 questions — DONE
+
+| Section | Subtopic | Count | |
+|---|---|---|---|
+| Civic Education | Citizenship & national identity | 141 | ok |
+| Civic Education | Rights & duties | 51 | ok |
+| Civic Education | Constitution & rule of law | 72 | ok |
+| Civic Education | Arms & tiers of government | 144 | ok |
+| Civic Education | Democracy, elections & INEC | 52 | ok |
+| Civic Education | National symbols & unity | 46 | ok |
+| Civic Education | Values: honesty, integrity, discipline | 30 | ok |
+| Civic Education | Corruption & anti-corruption agencies | 20 | ok |
+| Civic Education | Drug abuse & NDLEA | 15 | ok |
+| Social Studies | Family, marriage & socialisation | 24 | ok |
+| Social Studies | Culture & customs | 50 | ok |
+| Social Studies | Population & migration | 35 | ok |
+| Social Studies | Environment & pollution | 20 | ok |
+| Social Studies | Maps, earth & solar system | 39 | ok |
+| Social Studies | Nigeria & world geography | 266 | ok |
+| Social Studies | Economy, money & banking | 113 | ok |
+| Social Studies | Transport & communication | 50 | ok |
+| Social Studies | Social problems: cultism, poverty, trafficking | 28 | ok |
+| Security Education | Security agencies | 99 | ok |
+| Security Education | Personal safety & strangers | 18 | ok |
+| Security Education | Road safety | 58 | ok |
+| Security Education | Fire & home safety | 43 | ok |
+| Security Education | First aid | 33 | ok |
+| Security Education | Disasters & emergencies | 71 | ok |
+| Security Education | Crime, cyber safety & reporting | 51 | ok |
+| Christian & Islamic Religious Studies | Old Testament stories | 114 | ok |
+| Christian & Islamic Religious Studies | Life & teachings of Jesus | 53 | ok |
+| Christian & Islamic Religious Studies | Early church & Christian living | 71 | ok |
+| Christian & Islamic Religious Studies | Qur'an, suras & Hadith | 47 | ok |
+| Christian & Islamic Religious Studies | Pillars of Islam & worship | 63 | ok |
+| Christian & Islamic Religious Studies | Prophet Muhammad & Islamic history | 56 | ok |

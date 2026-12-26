@@ -284,6 +284,40 @@ SUB["cultural-creative-arts"] = [
  ("Dance","Costume, props & safety in dance",r"costume|prop|warm.?up|cool.?down|injur|stretch|safety|accessor"),
 ]
 
+SUB["national-values-education"] = [
+ ("Civic Education","Citizenship & national identity",r"citizen|citizenship|national identity|NIN|naturali[sz]ation|registration|patriot|loyal"),
+ ("Civic Education","Rights & duties",r"\bright|duty|duties|obligation|freedom|liberty|human right|chapter (iv|four|2|ii)"),
+ ("Civic Education","Constitution & rule of law",r"constitution|rule of law|supreme law|highest law|amend|law(s)?\b"),
+ ("Civic Education","Arms & tiers of government",r"arm of government|legislat|executive|judiciary|court|tier|federal|state government|local government|senate|house of rep|president|governor|chairman"),
+ ("Civic Education","Democracy, elections & INEC",r"democra|election|vote|voting|INEC|ballot|electoral|political part|franchise|campaign|rigging"),
+ ("Civic Education","National symbols & unity",r"anthem|pledge|flag|coat of arms|national symbol|unity|federal character|NYSC|motto|independence"),
+ ("Civic Education","Values: honesty, integrity, discipline",r"honest|integrity|discipline|value|respect|tolerance|cooperation|hard ?work|contentment|courage|self.?reliance|selfless"),
+ ("Civic Education","Corruption & anti-corruption agencies",r"corrupt|bribe|EFCC|ICPC|embezzle|fraud|code of conduct"),
+ ("Civic Education","Drug abuse & NDLEA",r"\bdrug|NDLEA|substance|alcohol|smok|cocaine|indian hemp|cannabis|addict"),
+ ("Social Studies","Family, marriage & socialisation",r"family|marriage|socialisation|socialization|nuclear|extended|kinship|clan|polygam|monogam|agent of"),
+ ("Social Studies","Culture & customs",r"culture|custom|tradition|norm|language|festival|ethnic|greeting"),
+ ("Social Studies","Population & migration",r"population|census|migration|rural|urban|birth rate|death rate|NPC|overpopulat"),
+ ("Social Studies","Environment & pollution",r"environment|pollut|erosion|deforest|desert|flood|waste|recycl|climate|afforest|refuse|sanitation"),
+ ("Social Studies","Maps, earth & solar system",r"map|continent|ocean|equator|latitude|longitude|solar system|planet|\bsun\b|earth|compass|globe|scale"),
+ ("Social Studies","Nigeria & world geography",r"capital of|river|niger|benue|mountain|lake|country|desert|state in nigeria|border"),
+ ("Social Studies","Economy, money & banking",r"money|bank|CBN|naira|trade|barter|market|economy|tax|savings|budget|income|occupation|wants|needs"),
+ ("Social Studies","Transport & communication",r"transport|communication|road|railway|airport|seaport|telephone|post office|radio|television|newspaper"),
+ ("Social Studies","Social problems: cultism, poverty, trafficking",r"cult|poverty|unemploy|trafficking|child labour|exam malpractice|street|hawking|prostitut|social problem"),
+ ("Security Education","Security agencies",r"police|army|navy|air force|NSCDC|civil defence|immigration|customs|DSS|FRSC|NEMA|security agenc|correctional|vigilante"),
+ ("Security Education","Personal safety & strangers",r"stranger|kidnap|abduct|lost child|personal safety|walk alone|unknown person|gift from|trust|report"),
+ ("Security Education","Road safety",r"road|traffic|zebra|seat ?belt|helmet|pedestrian|FRSC|cross"),
+ ("Security Education","Fire & home safety",r"fire|extinguisher|gas|electric|socket|burn|kitchen|home safety|smoke"),
+ ("Security Education","First aid",r"first aid|bandage|bleed|wound|cut|faint|snake bite|burn|choking|CPR|drowning"),
+ ("Security Education","Disasters & emergencies",r"disaster|emergency|flood|earthquake|NEMA|SEMA|evacuat|112|199|alarm"),
+ ("Security Education","Crime, cyber safety & reporting",r"crime|criminal|robber|thief|steal|cyber|internet|phone|scam|report|suspicious|insecurity|terror|bomb"),
+ ("Christian & Islamic Religious Studies","Old Testament stories",r"creation|adam|eve|noah|abraham|isaac|jacob|joseph|moses|commandment|david|solomon|samuel|elijah|daniel|jonah|exodus|israelites"),
+ ("Christian & Islamic Religious Studies","Life & teachings of Jesus",r"jesus|christ|disciple|parable|miracle|sermon|resurrection|crucifi|easter|christmas|baptism|bethlehem|lord.s prayer"),
+ ("Christian & Islamic Religious Studies","Early church & Christian living",r"apostle|paul|peter|pentecost|holy spirit|church|christian|bible|love your|forgive"),
+ ("Christian & Islamic Religious Studies","Qur'an, suras & Hadith",r"qur.?an|sura|surah|fatiha|hadith|revelation|tajweed|tajwid|ayah|verse"),
+ ("Christian & Islamic Religious Studies","Pillars of Islam & worship",r"pillar|shahada|salat|solat|prayer|zakat|fast|ramadan|hajj|mosque|ablution|wudu|eid|sallah"),
+ ("Christian & Islamic Religious Studies","Prophet Muhammad & Islamic history",r"muhammad|prophet|hijra|hijrah|mecca|makkah|medina|madinah|seerah|sira|caliph|companion|khadijah"),
+]
+
 def run(slug, target=10):
     d = json.load(open(ROOT/"app/public/data"/f"{slug}.json"))
     rows = []

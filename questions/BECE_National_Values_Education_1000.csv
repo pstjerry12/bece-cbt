@@ -104,7 +104,7 @@
 103,JSS3,National Values Education,Civic Education,What is the highest court in Nigeria?,High Court,Supreme Court,Court of Appeal,Magistrate Court,B,The Supreme Court is the highest court in Nigeria.,Easy
 104,JSS3,National Values Education,Civic Education,What are the three arms of government?,"Police, army and navy","Court, police and army","Senate, House and court","Executive, legislature and judiciary",D,"The three arms are the Executive, the Legislature, and the Judiciary.",Easy
 105,JSS3,National Values Education,Civic Education,The National Assembly is made up of?,The Senate and the House of Representatives,The House of Chiefs and the House of People,The Supreme Court and the High Court,The President and the Vice President,A,The National Assembly consists of the Senate and the House of Representatives.,Easy
-106,JSS3,National Values Education,Civic Education,How many members are in the House of Representatives?,360,361,109,112,B,"The House has 360 representatives plus one for the FCT, making 361.",Medium
+106,JSS3,National Values Education,Civic Education,How many members are in the House of Representatives?,360,361,109,112,A,"The House of Representatives has 360 members, elected from 360 federal constituencies.",Medium
 107,JSS3,National Values Education,Civic Education,"What does the word ""democracy"" mean?",Rule by one person,Rule by a king,Rule by the people,Rule by the rich,C,Democracy means government by the people.,Easy
 108,JSS3,National Values Education,Civic Education,How long is the President's term in office?,5 years,4 years,6 years,3 years,B,The President serves a 4-year term.,Easy
 109,JSS3,National Values Education,Civic Education,"What does ""universal adult suffrage"" mean?",Only men can vote,Only rich people can vote,Only leaders can vote,Every adult citizen can vote,D,Universal adult suffrage means every adult citizen has the right to vote.,Easy
@@ -133,7 +133,7 @@
 135,JSS3,National Values Education,Social Studies,"What is the ""national motto"" of Nigeria?",Peace and Order,Strength and Honor,Unity and Faith,Hope and Progress,C,The national motto is Unity and Faith.,Easy
 136,JSS3,National Values Education,Social Studies,"What colors are on the ""national flag"" of Nigeria?","Green, White, Green","Red, White, Blue","Yellow, Blue, Green","Black, White, Red",A,"The flag is green, white, green.",Easy
 137,JSS3,National Values Education,Social Studies,"The ""Central Bank of Nigeria (CBN)"" manages?",The Police,The Courts,The Naira,The Army,C,The CBN manages the naira.,Easy
-138,JSS3,National Values Education,Social Studies,"The ""Federal Capital Territory (FCT)"" was created in?",1960,1991,1970,1980,B,The FCT was created in 1991.,Medium
+138,JSS3,National Values Education,Social Studies,"The ""Federal Capital Territory (FCT)"" was created in?",1960,1976,1970,1980,B,The Federal Capital Territory was created by decree in 1976. Abuja became the seat of government in 1991.,Medium
 139,JSS3,National Values Education,Social Studies,"The ""2006 census"" recorded the population as?",100 million,200 million,50 million,140 million,D,The 2006 census recorded 140 million people.,Hard
 140,JSS3,National Values Education,Social Studies,"What is the ""largest state by area""?",Lagos,Kano,Oyo,Borno,D,Borno is the largest state by area.,Medium
 141,JSS3,National Values Education,Social Studies,"What is the ""smallest state by area""?",Borno,Lagos,Kano,Oyo,B,Lagos is the smallest state by area.,Medium
@@ -181,7 +181,6 @@
 187,JSS3,National Values Education,Security Education,"What is the ""emergency number"" in Nigeria?",112,110,111,911,A,112 is the emergency number in Nigeria.,Easy
 188,JSS3,National Values Education,Security Education,"A ""password"" in ""cyber security"" is?",A secret word,A phone number,An email address,A bank account,A,A password is a secret word used to secure an account.,Easy
 189,JSS3,National Values Education,Security Education,"For ""personal safety,"" when lost you should?",Run away,Hide in a dark place,Call your friends,Stay where you are,D,Staying where you are is a personal safety measure when lost.,Easy
-190,JSS3,National Values Education,Security Education,"What is the motto of the ""Nigerian Police Force""?",Strong and Proud,Fast and Furious,Smart and Safe,Faithful and Fearless,D,The NPF motto is Faithful and Fearless.,Easy
 191,JSS3,National Values Education,Security Education,"When was the ""National Intelligence Agency (NIA)"" established?",1990,1970,1980,1995,A,The NIA was established in 1990.,Hard
 192,JSS3,National Values Education,Security Education,"The ""Federal Fire Service"" handles?",Banking,Education,Fire and rescue,Health,C,The Federal Fire Service handles fire and rescue.,Easy
 193,JSS3,National Values Education,Security Education,"""Defense and security"" are the joint responsibility of?",The government and the people,The police working alone,The army working alone,The banks and markets,A,Defense and security are the joint responsibility of the government and the people.,Medium
@@ -327,7 +326,7 @@
 342,JSS3,National Values Education,Social Studies,What is inflation?,A rise in prices,A fall in prices,A fall in population,A rise in rainfall,A,Inflation means prices are rising.,Easy
 343,JSS3,National Values Education,Christian & Islamic Religious Studies,Which prophet received the Ten Commandments?,Adam,Noah,Moses,Joseph,C,God gave the commandments to Moses.,Easy
 344,JSS3,National Values Education,Security Education,What is road safety?,Speeding,Care when using the roads,Using a phone while driving,Jumping queues,B,Road safety is the care in using the roads.,Easy
-345,JSS3,National Values Education,Civic Education,The national anthem was adopted in?,1978,1960,1999,2005,A,The national anthem was adopted in 1978.,Easy
+345,JSS3,National Values Education,Civic Education,"""Arise, O Compatriots"" was adopted as Nigeria's national anthem in",1978,1960,1999,2005,A,"""Arise, O Compatriots"" was adopted in 1978. In 2024 Nigeria went back to ""Nigeria, We Hail Thee"".",Easy
 347,JSS3,National Values Education,Christian & Islamic Religious Studies,How many commandments did God give Moses?,Seven,Twelve,Ten,Fifty,C,The commandments are ten in number.,Easy
 348,JSS3,National Values Education,Security Education,What is a disaster?,A large birthday party,A school end-of-year play,A big football match,A sudden event causing great harm,D,"A disaster is a sudden, harmful event.",Easy
 349,JSS3,National Values Education,Civic Education,The 1999 Constitution came into force in?,1999,1979,2009,1989,A,The present constitution took effect in 1999.,Easy
@@ -336,7 +335,7 @@
 352,JSS3,National Values Education,Security Education,What is cyber security?,Cleaning computer screens,Selling mobile phones,Protecting information online,Repairing office desks,C,Cyber security protects online information.,Easy
 353,JSS3,National Values Education,Civic Education,Which of these is NOT a tier of government?,The federal government,The state government,The village council,The local government,C,"The tiers of government are federal, state, and local.",Easy
 354,JSS3,National Values Education,Social Studies,What is agriculture?,Farming and rearing animals,Fishing in the sea only,Building houses,Mining for gold,A,Agriculture is the growing of crops and rearing of animals.,Easy
-355,JSS3,National Values Education,Christian & Islamic Religious Studies,How many days did Jonah preach to Nineveh before the flood?,Ten,Forty,Twenty,Seventy,B,Jonah gave the city forty days to repent.,Easy
+355,JSS3,National Values Education,Christian & Islamic Religious Studies,Jonah warned the people of Nineveh that their city would be destroyed in how many days?,Ten,Forty,Twenty,Seventy,B,Jonah announced that Nineveh would be overthrown in forty days (Jonah 3:4). The people repented and God spared the city.,Easy
 356,JSS3,National Values Education,Security Education,Which agency collects duties on imported goods?,INEC,Nigeria Customs Service,NDLEA,EFCC,B,The Customs Service collects duties on goods.,Easy
 357,JSS3,National Values Education,Civic Education,What is the meaning of citizenship?,Being a legal member of a country,Owning an international passport,Living in a foreign country,Voting in a football poll,A,Citizenship is legal membership of a nation.,Easy
 358,JSS3,National Values Education,Social Studies,Which of these is a social value?,A nail,Respect,A hammer,A rope,B,Respect is a value shared in society.,Easy
@@ -348,13 +347,13 @@
 365,JSS3,National Values Education,Civic Education,Fundamental rights include?,The right to be president,The right to win a football match,The right to skip school,The right to life,D,The right to life is a protected fundamental right.,Easy
 366,JSS3,National Values Education,Social Studies,What is information?,A loud noise,A strong wind,Useful knowledge,A hot day,C,Information is knowledge received from a source.,Easy
 368,JSS3,National Values Education,Security Education,What is the role of the Nigeria Customs Service?,Build federal roads,Teach in public schools,Arrest armed robbers,Collect duties on goods,D,The Customs Service checks and collects duties on goods.,Medium
-369,JSS3,National Values Education,Civic Education,How many states make up Nigeria including the FCT?,37,36,35,34,A,36 states plus the FCT make 37.,Medium
+369,JSS3,National Values Education,Civic Education,Nigeria has 36 states and the FCT. How many units is that altogether?,37,36,35,34,A,36 states plus the Federal Capital Territory make 37 units. The FCT is not a state.,Medium
 370,JSS3,National Values Education,Social Studies,What is rural-urban migration?,Moving from one room to another,Moving from the village to the city,Moving a table,Moving a boat,B,Rural-urban migration moves people from villages to towns.,Medium
 371,JSS3,National Values Education,Security Education,What is a national emergency?,A long school holiday,A crisis threatening the nation,A national public holiday,A busy market day,B,A national emergency is a crisis that threatens the country.,Medium
 373,JSS3,National Values Education,Social Studies,Which is a cause of population growth?,A fall in rainfall,A high birth rate,A shortage of water,A dry season,B,A high birth rate increases the population.,Medium
 374,JSS3,National Values Education,Christian & Islamic Religious Studies,Who built the first temple at Jerusalem?,David,Solomon,Noah,Moses,B,King Solomon built the first temple.,Medium
 375,JSS3,National Values Education,Security Education,What is the role of the Nigeria Police Force?,Make the country's laws,Keep peace and fight crime,Judge cases in court,Collect import duties,B,The Police keep peace and fight crime.,Medium
-376,JSS3,National Values Education,Civic Education,The Senate has how many members?,108,96,120,84,A,Each of the 36 states sends three senators.,Medium
+376,JSS3,National Values Education,Civic Education,The Senate has how many members?,109,96,120,84,A,"Each of the 36 states sends three senators (108) and the FCT sends one, making 109.",Medium
 377,JSS3,National Values Education,Social Studies,Which is a social problem?,A full stomach,Unemployment,A clean school,A happy family,B,Unemployment is a social problem.,Medium
 378,JSS3,National Values Education,Christian & Islamic Religious Studies,Who wrote most of the Psalms?,Paul,Peter,David,John,C,Most of the Psalms were written by King David.,Medium
 379,JSS3,National Values Education,Security Education,In what year was the Nigeria Police Force established?,1914,1960,1936,1999,C,The Nigeria Police Force was established in 1936.,Medium
@@ -573,7 +572,7 @@
 613,JSS3,National Values Education,Civic Education,Which of these values helps citizens to cooperate for the benefit of the community?,Division,Treachery,Unity,Aversion,C,Unity brings citizens together to work for the common good.,Easy
 614,JSS3,National Values Education,Civic Education,What is the term for the duty of citizens to protect national symbols and monuments?,Indifference,Negligence,Abandonment,Civic responsibility,D,Protecting national symbols and monuments is a shared civic duty of every citizen.,Easy
 615,JSS3,National Values Education,Civic Education,Which document contains the oath a President takes before assuming office in Nigeria?,The Constitution,The Bible,The Newspaper,The School Record,A,The Constitution prescribes the oath of office for the President.,Easy
-616,JSS3,National Values Education,Civic Education,The Nigerian coat of arms features which animal standing on the shield?,A Ram,A Lion,An Elephant,A Tiger,A,A ram stands atop the shield on the Nigerian coat of arms.,Medium
+616,JSS3,National Values Education,Civic Education,Which bird stands on top of the shield in the Nigerian coat of arms?,A red eagle,A dove,A parrot,A hawk,A,A red eagle stands on the black shield. Two white horses support the shield on either side.,Medium
 617,JSS3,National Values Education,Civic Education,"In the Nigerian system, who is the head of state and the Supreme Commander of the Armed Forces?",The Governor,The Chief Justice,The President,The Minister,C,The President is the head of state and Supreme Commander of the Armed Forces.,Hard
 618,JSS3,National Values Education,Social Studies,The agreement between countries to reduce taxes on goods so that trade between them is easy is called a,economic isolation,trade barrier,free trade agreement,self-sufficiency,C,Reducing taxes on goods between countries is a free trade agreement.,Hard
 619,JSS3,National Values Education,Social Studies,The study of how people live and interact with their environment is called what?,Social Studies,Physics,Chemistry,Pure Mathematics,A,Social Studies is the study of how people live and interact with their environment.,Easy
@@ -648,13 +647,13 @@
 693,JSS3,National Values Education,Civic Education,Who is the head of the House of Representatives?,The Senate President,The Chief Justice,The Vice President,The Speaker,D,The Speaker is the head of the lower house.,Easy
 694,JSS3,National Values Education,Civic Education,At what age can a Nigerian vote?,16,21,18,25,C,The voting age in Nigeria is 18 years.,Easy
 695,JSS3,National Values Education,Civic Education,Which agency organises elections in Nigeria?,INEC,NEMA,EFCC,DSS,A,The Independent National Electoral Commission conducts elections.,Easy
-696,JSS3,National Values Education,Civic Education,How long is the term of office for the President?,5 years,6 years,8 years,7 years,D,The President serves a term of 7 years.,Easy
+696,JSS3,National Values Education,Civic Education,How long is the term of office for the President?,5 years,6 years,8 years,4 years,D,Under the 1999 Constitution the President serves a term of 4 years and can be re-elected once.,Easy
 697,JSS3,National Values Education,Civic Education,When did Nigeria gain independence?,12 October 1960,1 January 1963,1 October 1963,1 October 1960,D,Nigeria became independent on 1 October 1960.,Easy
 698,JSS3,National Values Education,Civic Education,When did Nigeria become a republic?,1960,1966,1963,1999,C,Nigeria became a republic in 1963.,Easy
 699,JSS3,National Values Education,Civic Education,Who was the first head of state of Nigeria?,Nnamdi Azikiwe,Abubakar Tafawa Balewa,Obafemi Awolowo,Yakubu Gowon,A,Nnamdi Azikiwe was the first head of state.,Easy
 700,JSS3,National Values Education,Civic Education,When did the Fourth Republic begin?,1999,1993,1991,2003,A,The Fourth Republic began in 1999.,Easy
 702,JSS3,National Values Education,Civic Education,Which principle ensures fair representation of all regions?,Proportional representation,Majority rule,First past the post,Federal character,D,Federal character ensures fair representation of regions.,Easy
-703,JSS3,National Values Education,Civic Education,How many senators does the FCT send to the Senate?,3,1,6,9,A,The FCT is represented by three senators.,Easy
+703,JSS3,National Values Education,Civic Education,How many senators does the FCT send to the Senate?,3,1,6,9,B,The FCT is represented by one senator. Each state has three.,Easy
 704,JSS3,National Values Education,Civic Education,Which song was Nigeria's national anthem from 1978 until 2024?,"Nigeria, We Hail Thee",God of Our Fathers,Land of the Rising Sun,"Arise, O Compatriots",D,"'Arise, O Compatriots' was the anthem from 1978 until May 2024, when 'Nigeria, We Hail Thee' was brought back.",Medium
 705,JSS3,National Values Education,Civic Education,Which is a fundamental duty of citizens?,Defend the country,Tax the government,Control the media,Nominate the judges,A,Citizens have the duty to defend the country.,Medium
 706,JSS3,National Values Education,Social Studies,The branch of study that deals with how people live together and how they relate to their environment is called,pure mathematics,social studies,physical chemistry,geology,B,Social studies studies how people live together.,Hard
@@ -748,7 +747,7 @@
 804,JSS3,National Values Education,Christian & Islamic Religious Studies,The Kaaba is located in,Medina,Jeddah,Riyadh,Mecca,D,The Kaaba stands in the city of Mecca.,Easy
 805,JSS3,National Values Education,Security Education,When the traffic light is red you must,Speed up,Honk twice,Overtake the car ahead,Stop,D,A red light means stop.,Easy
 806,JSS3,National Values Education,Civic Education,The white colour in the Nigerian flag stands for,War,Prosperity,Unity,Peace,D,White represents peace in the Nigerian flag.,Easy
-807,JSS3,National Values Education,Social Studies,The first capital of Nigeria was,Abuja,Benin City,Lokoja,Abeokuta,C,Lokoja was the first capital of Nigeria.,Easy
+807,JSS3,National Values Education,Social Studies,Which town was the first capital of the Protectorate of Northern Nigeria?,Abuja,Benin City,Lokoja,Abeokuta,C,Lokoja was the first capital of the Protectorate of Northern Nigeria in 1900.,Easy
 808,JSS3,National Values Education,Social Studies,Development that meets the needs of today without harming the ability of future generations is called,rapid industrialization,urban sprawl,sustainable development,mass immigration,C,Sustainable development protects the needs of future generations.,Medium
 809,JSS3,National Values Education,Security Education,NTMSC stands for,National Trucking Monitoring and Safety Council,Nigeria Transport and Motor Commission,National Train Management and Safety Council,National Traffic Management and Safety Commission,D,The NTMSC manages road traffic matters nationwide.,Easy
 810,JSS3,National Values Education,Civic Education,The green colour in the Nigerian flag represents ______.,Agriculture,Fishing,Forestry,Mining,A,Green stands for agriculture in the Nigerian flag.,Easy
