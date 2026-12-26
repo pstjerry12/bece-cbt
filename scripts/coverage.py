@@ -388,8 +388,43 @@ SUB["pre-vocational-studies"] = [
  ("Commercial Studies","Discounts, wages & commercial terms",r"discount|wage|salary|commission|trade discount|cash discount|turnover|mark.?up"),
 ]
 
+SUB["yoruba"] = [
+ ("Language","Consonants & vowels",r"consonant|vowel|kóńsó|fáwẹ́|alphabet|plosive|letter"),
+ ("Language","Tones & tone marks",r"tone|ohùn|accent"),
+ ("Language","Syllable structure",r"syllab"),
+ ("Language","Orthography & word division",r"orthograph|spell|àkọ́tọ́|written|1974|word division"),
+ ("Language","Parts of speech",r"pronoun|preposition|conjunction|adjective|verb|noun|part of speech|ọ̀rọ̀ (ìṣe|orúkọ|àpèjúwe)"),
+ ("Language","Noun formation",r"derived|underived|prefix|reduplicat|formed"),
+ ("Language","Sentence types",r"sentence|gbolohun"),
+ ("Language","Comprehension",r"passage|àyọkà|àkàyé|comprehension"),
+ ("Language","Essay & letter writing",r"essay|letter|àròkọ|lẹ́tà|outline|ìfáàrà|ìgunlẹ̀"),
+ ("Literature","Oral literature & chants",r"oral|chant|ìjálá|rárà|ẹ̀ṣà|ẹkún ìyàwó|ẹsẹ ifá|oríkì|ọfọ̀|incantation"),
+ ("Literature","Proverbs (òwe)",r"proverb|òwe|saying"),
+ ("Literature","Folktales & riddles (àlọ́)",r"àlọ́|riddle|folktale|storytell"),
+ ("Literature","Elements of literature",r"extract|plot|setting|theme|character|antagonist|conflict|resolution"),
+ ("Literature","Figures of speech",r"figure of speech|ọnà èdè|simile|metaphor|personification|hyperbole|euphemism|pun|repetition|apostrophe|àfiwé"),
+ ("Culture","Numbers (ònkà)",r"number|ònkà|twenty|forty|sixty|hundred|thousand|\(\d+\)"),
+ ("Culture","Origin & spread of the Yoruba",r"odùduwà|ilé-ifẹ̀|origin|ọ̀rànmíyàn|progenitor|cradle"),
+ ("Culture","Sub-groups",r"sub-group|ẹ̀kìtì|ìjẹ̀ṣà|àwórì|yẹwá|ìgbómìnà|òǹdó|ẹ̀gbá"),
+ ("Culture","Marriage",r"marri|bride|alárìnà|ìdána|ìtọrọ|ìfojúsùn|wedding"),
+ ("Culture","Naming ceremony & names",r"naming|names?\b|àbísọ|àmútọ̀runwá|oyin|orógbó|iyọ̀"),
+ ("Culture","Traditional religion & deities",r"olódùmarè|òrìṣà|deity|ògún|ṣàngó|ṣàńgó|ọ̀ṣun|ọbàtálá|èṣù|ọ̀rúnmìlà|taboo|ẹ̀ẹ̀wọ̀|religion|islam|christian"),
+ ("Culture","War & peace",r"\bwar\b|warrior|kírìjì|weapon|spear|balógun|basọ̀run"),
+ ("Culture","Mutual help (ẹ̀súsú, àjọ, ọ̀wẹ̀)",r"ẹ̀súsú|àjọ|ọ̀wẹ̀|àáró|cooperat|mutual"),
+ ("Culture","Trade & occupations",r"trade|market|occupation|blacksmith|potter|dye|carver|hawk|ìpolówó|unemploy|craft"),
+ ("Culture","Pregnancy, àbíkú & child care",r"pregnan|àbíkú|àgàn|genotype|antenatal|alábọ́yún|expectant"),
+ ("Culture","Àrokò",r"àrokò|aroko"),
+ ("Culture","Cruel practices & their end",r"slave|ìwọ̀fà|pawn|sacrifice|kidnap|trafficking|cruel|ìjínigbé"),
+]
+
 def run(slug, target=10):
-    d = json.load(open(ROOT/"app/public/data"/f"{slug}.json"))
+    f = ROOT/"app/public/data"/f"{slug}.json"
+    if f.exists():
+        d = json.load(open(f))
+    else:  # draft subject: read its CSV
+        import csv, io
+        rows = list(csv.DictReader(io.StringIO((ROOT/"questions"/"draft"/"BECE_Yoruba_1000.csv").read_text(encoding="utf-8-sig"))))
+        d = {"questions": [{"q": r["Question"], "options": [r["A"], r["B"], r["C"], r["D"]]} for r in rows]}
     rows = []
     for sec, name, pat in SUB[slug]:
         rx = re.compile(pat, re.I)
