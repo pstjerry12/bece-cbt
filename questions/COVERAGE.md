@@ -137,7 +137,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Literature | Riddles & folktales (kacici, tatsuniya) | 11 | ok |
 | Literature | Songs & poetry (waƙa) | 10 | ok |
 
-## igbo-language — 389 questions — 2 gaps
+## igbo-language — 395 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -145,22 +145,22 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Sounds & Writing | Vowel harmony & syllables | 10 | ok |
 | Sounds & Writing | Tones | 15 | ok |
 | Grammar | Pronouns | 37 | ok |
-| Grammar | Present continuous (na-) | 116 | ok |
-| Grammar | Past (-rV) | 56 | ok |
-| Grammar | Future (ga-) | 31 | ok |
+| Grammar | Present continuous (na-) | 118 | ok |
+| Grammar | Past (-rV) | 57 | ok |
+| Grammar | Future (ga-) | 32 | ok |
 | Grammar | Negation (-ghị) | 35 | ok |
 | Grammar | Commands (imperative, -nụ) | 13 | ok |
-| Grammar | Questions (gịnị, onye, ebee, olee, mgbe ole) | 12 | ok |
+| Grammar | Questions (gịnị, onye, ebee, olee, mgbe ole) | 15 | ok |
 | Grammar | Possessives & demonstratives (nke m, a, ahụ) | 42 | ok |
-| Vocabulary | Family & people | 75 | ok |
-| Vocabulary | Body parts | 78 | ok |
-| Vocabulary | Food & crops | 74 | ok |
-| Vocabulary | Animals | 44 | ok |
-| Vocabulary | Colours | 17 | ok |
-| Vocabulary | Home, school & objects | 94 | ok |
+| Vocabulary | Family & people | 76 | ok |
+| Vocabulary | Body parts | 81 | ok |
+| Vocabulary | Food & crops | 78 | ok |
+| Vocabulary | Animals | 45 | ok |
+| Vocabulary | Colours | 18 | ok |
+| Vocabulary | Home, school & objects | 99 | ok |
 | Vocabulary | Places & occupations | 39 | ok |
 | Vocabulary | Nature & weather | 54 | ok |
-| Numbers & Time | Numbers & counting | 119 | ok |
+| Numbers & Time | Numbers & counting | 121 | ok |
 | Numbers & Time | Market days (Eke, Orie, Afọ, Nkwọ) | 11 | ok |
 | Numbers & Time | Months & seasons | 13 | ok |
 | Numbers & Time | Time of day | 24 | ok |
@@ -168,8 +168,8 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Culture | Greetings (ekele) | 12 | ok |
 | Culture | Naming, marriage & festivals (iri ji, igba nkwụ) | 10 | ok |
 | Culture | Traditional occupations, titles & dress | 14 | ok |
-| Literature | Proverbs (ilu) | 6 | GAP |
-| Literature | Riddles & folktales (gwa m gwa m, akụkọ ifo) | 9 | GAP |
+| Literature | Proverbs (ilu) | 11 | ok |
+| Literature | Riddles & folktales (gwa m gwa m, akụkọ ifo) | 10 | ok |
 | Literature | Songs & poetry (abụ, egwu ọnwa) | 13 | ok |
 
 ## english-language — 733 questions — DONE
