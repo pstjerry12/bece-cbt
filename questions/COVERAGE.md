@@ -62,7 +62,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Statistics & Probability | Frequency tables | 16 | ok |
 | Statistics & Probability | Probability | 46 | ok |
 
-## english-language — 712 questions — 9 gaps
+## english-language — 712 questions — 8 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Vocabulary | Idioms & proverbs | 15 | ok |
 | Vocabulary | Phrasal verbs | 7 | GAP |
 | Vocabulary | Words often confused | 16 | ok |
-| Vocabulary | One-word substitutes | 3 | GAP |
+| Vocabulary | One-word substitutes | 9 | GAP |
 | Vocabulary | Spelling | 6 | GAP |
 | Vocabulary | Word formation (prefix/suffix) | 10 | ok |
 | Vocabulary | Register (field words) | 11 | ok |
@@ -99,7 +99,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Oral English | Consonant sounds | 26 | ok |
 | Oral English | Consonant clusters | 5 | GAP |
 | Oral English | Word stress & syllables | 8 | GAP |
-| Oral English | Emphatic stress | 5 | GAP |
+| Oral English | Emphatic stress | 10 | ok |
 | Oral English | Intonation | 9 | GAP |
 | Oral English | Rhyme & homophones | 26 | ok |
 | Writing & Functional | Informal letter | 10 | ok |
