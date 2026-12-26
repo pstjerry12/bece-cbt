@@ -352,6 +352,42 @@ SUB["physical-health-education"] = [
  ("Physical Fitness & Sports","Sports organisations & Olympics",r"olympic|FIFA|CAF|IAAF|world athletics|sports festival|national sports|NFF|commonwealth|competition"),
 ]
 
+SUB["pre-vocational-studies"] = [
+ ("Agricultural Science","Meaning & importance of agriculture",r"meaning of agriculture|importance of agriculture|agriculture is|branches of agric|food security|raw material"),
+ ("Agricultural Science","Soil: types, properties & fertility",r"soil|loam|clay|sand|humus|fertili[sz]|manure|compost|NPK|erosion|leaching|capillar|pH"),
+ ("Agricultural Science","Crop production & farm operations",r"crop|plant|seed|germinat|seedling|nursery|transplant|weed|harvest|tillage|ploughing|mulch|thinning|spacing|irrigat|cassava|maize|yam|tuber|cereal|legume"),
+ ("Agricultural Science","Crop pests & diseases",r"pest|insect|disease|aphid|weevil|locust|fungus|blight|pesticide|insecticide|fungicide|rodent"),
+ ("Agricultural Science","Farm tools & machinery",r"farm tool|cutlass|hoe|rake|shovel|spade|wheelbarrow|tractor|plough|harrow|sprayer|sickle|machete|implement"),
+ ("Agricultural Science","Livestock: types & management",r"livestock|animal|goat|sheep|cattle|pig|poultry|chicken|rabbit|breed|feed|castrat|hoof|ruminant|housing|vaccinat|broiler|layer"),
+ ("Agricultural Science","Fish farming & bee-keeping",r"fish|pond|fingerling|tilapia|catfish|aquaculture|bee|hive|honey|apicul"),
+ ("Agricultural Science","Farm records & agricultural economics",r"record|inventory|account|farm diary|profit|loss|cooperative|marketing|credit|loan|extension"),
+ ("Home Economics","Family & family living",r"family|marriage|divorce|parent|crisis|bereave|relationship|nuclear|extended|wedding|courtship"),
+ ("Home Economics","Food, nutrition & cooking methods",r"food|nutrient|cook|boil|fry|bake|roast|steam|stew|meal|recipe|kitchen|diet"),
+ ("Home Economics","Kitchen & food storage",r"kitchen|store|storage|refrigerat|utensil|pot|pan|cutlery|crockery"),
+ ("Home Economics","Clothing & textiles",r"cloth|fabric|fibre|cotton|wool|silk|nylon|textile|garment|dress|wardrobe"),
+ ("Home Economics","Sewing & the sewing machine",r"sew|stitch|needle|thread|seam|hem|sewing machine|bobbin|tension|pattern|tape measure|thimble|tacking"),
+ ("Home Economics","Laundry & care of clothes",r"laundr|wash|iron|starch|stain|soak|rinse|bleach|dry"),
+ ("Home Economics","Home management & the house",r"home management|house|room|cleaning|furniture|budget|resource|decision|time management|household|floor|door|mat"),
+ ("Home Economics","Personal grooming & etiquette",r"grooming|posture|etiquette|manner|table setting|napkin|good conduct|appearance|cosmetic"),
+ ("Home Economics","Consumer education",r"consumer|buying|shopping|label|receipt|guarantee|quality|price"),
+ ("Technical Arts","Woodwork: wood & joints",r"wood|timber|hardwood|softwood|joint|mortise|tenon|dovetail|grain|seasoning|plank|knot"),
+ ("Technical Arts","Workshop tools & measuring",r"tool|saw|hammer|chisel|plane|try square|steel rule|marking gauge|vice|file|spanner|screwdriver|pliers|measur"),
+ ("Technical Arts","Metalwork",r"metal|steel|iron|aluminium|copper|brass|weld|solder|rivet|forging|alloy|rust"),
+ ("Technical Arts","Building & construction",r"building|cement|block|brick|concrete|mortar|foundation|roof|slab|plaster|hardcore|sand"),
+ ("Technical Arts","Electricity & electronics",r"electric|circuit|current|voltage|resist|battery|wire|switch|bulb|fuse|LDR|diode|capacitor|conductor"),
+ ("Technical Arts","Technical drawing",r"drawing|drawing board|tee.?square|set square|isometric|orthographic|projection|line|dimension|scale"),
+ ("Technical Arts","Workshop safety & maintenance",r"safety|accident|goggle|apron|first aid|maintenance|lubricat|hazard|fire"),
+ ("Technical Arts","Simple machines & energy",r"machine|lever|pulley|gear|wheel and axle|inclined plane|screw|wedge|energy|friction|mechanical advantage"),
+ ("Commercial Studies","Trade: home & foreign",r"trade|retail|wholesale|import|export|home trade|foreign trade|entrepot|market|shop|hawk"),
+ ("Commercial Studies","Money, banking & payment",r"money|bank|cheque|savings|loan|current account|deposit|POS|ATM|payment|credit card|transfer"),
+ ("Commercial Studies","Business documents",r"invoice|receipt|quotation|order|delivery note|advice note|credit note|debit note|catalogue|enquiry|document|statement of account"),
+ ("Commercial Studies","Aids to trade: transport, insurance, advertising",r"transport|insurance|advertis|warehous|communication|aid to trade|premium|policy"),
+ ("Commercial Studies","Business organisations & entrepreneurship",r"sole proprietor|partnership|company|cooperative|business|entrepreneur|enterprise|capital|profit"),
+ ("Commercial Studies","Bookkeeping & office practice",r"bookkeep|ledger|cash book|journal|account|office|filing|typewrit|record keeping|petty cash"),
+ ("Commercial Studies","Consumer rights & protection",r"consumer|right|protection|CPC|FCCPC|SON|NAFDAC|complaint|misleading|fake|adulterat"),
+ ("Commercial Studies","Discounts, wages & commercial terms",r"discount|wage|salary|commission|trade discount|cash discount|turnover|mark.?up"),
+]
+
 def run(slug, target=10):
     d = json.load(open(ROOT/"app/public/data"/f"{slug}.json"))
     rows = []

@@ -372,3 +372,41 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Physical Fitness & Sports | Ball games: football, basketball, handball | 55 | ok |
 | Physical Fitness & Sports | Racket & other games | 41 | ok |
 | Physical Fitness & Sports | Sports organisations & Olympics | 14 | ok |
+
+## pre-vocational-studies — 987 questions — DONE
+
+| Section | Subtopic | Count | |
+|---|---|---|---|
+| Agricultural Science | Meaning & importance of agriculture | 10 | ok |
+| Agricultural Science | Soil: types, properties & fertility | 122 | ok |
+| Agricultural Science | Crop production & farm operations | 150 | ok |
+| Agricultural Science | Crop pests & diseases | 28 | ok |
+| Agricultural Science | Farm tools & machinery | 38 | ok |
+| Agricultural Science | Livestock: types & management | 76 | ok |
+| Agricultural Science | Fish farming & bee-keeping | 53 | ok |
+| Agricultural Science | Farm records & agricultural economics | 106 | ok |
+| Home Economics | Family & family living | 28 | ok |
+| Home Economics | Food, nutrition & cooking methods | 118 | ok |
+| Home Economics | Kitchen & food storage | 86 | ok |
+| Home Economics | Clothing & textiles | 116 | ok |
+| Home Economics | Sewing & the sewing machine | 110 | ok |
+| Home Economics | Laundry & care of clothes | 76 | ok |
+| Home Economics | Home management & the house | 130 | ok |
+| Home Economics | Personal grooming & etiquette | 12 | ok |
+| Home Economics | Consumer education | 72 | ok |
+| Technical Arts | Woodwork: wood & joints | 92 | ok |
+| Technical Arts | Workshop tools & measuring | 145 | ok |
+| Technical Arts | Metalwork | 94 | ok |
+| Technical Arts | Building & construction | 66 | ok |
+| Technical Arts | Electricity & electronics | 77 | ok |
+| Technical Arts | Technical drawing | 80 | ok |
+| Technical Arts | Workshop safety & maintenance | 41 | ok |
+| Technical Arts | Simple machines & energy | 67 | ok |
+| Commercial Studies | Trade: home & foreign | 93 | ok |
+| Commercial Studies | Money, banking & payment | 118 | ok |
+| Commercial Studies | Business documents | 49 | ok |
+| Commercial Studies | Aids to trade: transport, insurance, advertising | 39 | ok |
+| Commercial Studies | Business organisations & entrepreneurship | 75 | ok |
+| Commercial Studies | Bookkeeping & office practice | 49 | ok |
+| Commercial Studies | Consumer rights & protection | 85 | ok |
+| Commercial Studies | Discounts, wages & commercial terms | 24 | ok |
