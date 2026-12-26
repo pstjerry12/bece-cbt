@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SUB = {
 "mathematics": [
- ("Number & Numeration","Whole numbers & place value",r"place value|millions|billions|digit \d .* in"),
+ ("Number & Numeration","Whole numbers & place value",r"place value|million|billion|value of the digit|in figures|in words|how many thousands"),
  ("Number & Numeration","Number bases (binary)",r"binary|base (2|two|5|8)|₂|₅"),
  ("Number & Numeration","LCM & HCF, factors, primes",r"\bLCM\b|\bHCF\b|lowest common multiple|highest common factor|prime factor|prime number|factors of"),
  ("Number & Numeration","Fractions",r"\d/\d+ [+\-×÷]|\bfraction|improper|mixed number|\d \d/\d"),
@@ -15,8 +15,8 @@ SUB = {
  ("Number & Numeration","Standard form",r"standard form|scientific form"),
  ("Number & Numeration","Indices",r"indices|index|\^|[²³⁴⁵⁶⁷⁸⁹⁰⁻ˣ]{1}.*(×|÷|simplify|evaluate)|power of"),
  ("Number & Numeration","Ratio, proportion & rate",r"ratio|proportion|at the same rate|km/h|speed|share .* between|workers|days will"),
- ("Number & Numeration","Directed numbers",r"directed number|negative number|\(-\d+\)|−\d+ [+\-×]|-\d+ \+ -|integers? (from|between)|temperature .* (fell|drop|rose) .* below"),
- ("Number & Numeration","Squares & square roots",r"square root|√|perfect square"),
+ ("Number & Numeration","Directed numbers",r"directed number|negative number|\([-−]\d+\)|[-−]\d+ ?[+\-−×÷]|[-−]\d+°C|integers? (from|between)"),
+ ("Number & Numeration","Squares & square roots",r"square root|√|perfect square|square of \d"),
  ("Number & Numeration","Commercial arithmetic",r"profit|loss|interest|discount|commission|naira .* (cost|price)|cost price|selling price"),
  ("Number & Numeration","Modular (clock) arithmetic",r"\bmod\b|modulo|clock arithmetic|days? time"),
  ("Algebra","Expressions & simplification",r"simplify .*[a-z]|like terms|coefficient|expression"),
@@ -25,7 +25,7 @@ SUB = {
  ("Algebra","Factorisation",r"factori[sz]"),
  ("Algebra","Simple linear equations",r"solve|unknown value|find the value of [a-z]\b|[a-z] \+ \d+ = \d|\d[a-z] [+\-] \d+ = "),
  ("Algebra","Word problems",r"years? old|sum of their ages|perimeter of a rectangle is .* length is|think of a number|age"),
- ("Algebra","Simultaneous equations",r"simultaneous|values of x and y"),
+ ("Algebra","Simultaneous equations",r"simultaneous|values of x and y|sum of two numbers .* difference"),
  ("Algebra","Linear inequalities",r"inequalit|[<>≤≥]"),
  ("Algebra","Change of subject & formulae",r"subject of|in terms of|express [a-z] in"),
  ("Algebra","Variation",r"vari(es|ation)|proportional to"),
