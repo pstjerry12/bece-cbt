@@ -1,0 +1,62 @@
+Grammar & Morphology|Easy|Which of the following is a hooked consonant letter in the Hausa Boko alphabet?|ɓ|b|f|z|The letter ɓ represents a voiced bilabial implosive consonant in Hausa Boko.
+Grammar & Morphology|Easy|Select the correct Hausa Boko spelling for the word meaning 'room'.|ɗaki|daki|ɗaku|daka|Room is spelled ɗaki in Hausa orthography using the hooked letter ɗ.
+Grammar & Morphology|Medium|Which hooked letter is used in the Hausa word for 'foot' or 'leg' (ƙafa)?|ƙ|k|ɓ|ɗ|The word for foot or leg in Hausa is ƙafa, which begins with the hooked letter ƙ.
+Grammar & Morphology|Medium|Select the correct Hausa Boko spelling for 'daughter' or 'female child'.|ƴa|ya|ɓa|ɗa|Daughter or girl child in Hausa is spelled ƴa with the glottalized letter ƴ.
+Grammar & Morphology|Hard|Which letter represents a voiced alveolar implosive consonant in Hausa Boko?|ɗ|d|r|t|The letter ɗ represents a voiced alveolar implosive consonant peculiar to Hausa.
+Grammar & Morphology|Hard|Select the correct Hausa spelling for the verb meaning 'to hide'.|ɓoye|boye|ɓoyi|boyi|To hide is spelled ɓoye in standard Hausa Boko with an initial ɓ.
+Grammar & Morphology|Easy|How many syllables are present in the Hausa word 'makaranta' (school)?|4|3|5|2|Ma-ka-ran-ta breaks down into four distinct syllables.
+Grammar & Morphology|Easy|How many syllables are present in the Hausa word 'littafi' (book)?|3|2|4|1|Lit-ta-fi breaks down into three distinct syllables.
+Grammar & Morphology|Medium|How many syllables are present in the Hausa word 'gida' (house)?|2|1|3|4|Gi-da consists of two syllables.
+Grammar & Morphology|Medium|What is the syllable structure (CV or CVC) of each syllable in the word 'kaka' (grandparent)?|CV-CV|CVC-CV|CV-CVC|CVC-CVC|Both ka and ka consist of a consonant followed by a vowel (CV).
+Grammar & Morphology|Hard|How many syllables are present in the Hausa word 'malami' (teacher)?|3|2|4|5|Ma-la-mi breaks down into three distinct syllables.
+Grammar & Morphology|Hard|How many syllables are present in the Hausa word 'asibiti' (hospital)?|4|3|5|2|A-si-bi-ti breaks down into four distinct syllables.
+Grammar & Morphology|Easy|What is the grammatical gender of the Hausa noun 'yaro' (boy)?|Namiji (Masculine)|Mace (Feminine)|Jam'i (Plural)|Neuter|Yaro (boy) is a masculine singular noun (namiji) in Hausa.
+Grammar & Morphology|Easy|What is the grammatical gender of the Hausa noun 'yarinya' (girl)?|Mace (Feminine)|Namiji (Masculine)|Jam'i (Plural)|Neuter|Yarinya (girl) is a feminine singular noun (mace) in Hausa.
+Grammar & Morphology|Medium|Complete the sentence for a feminine subject: "Yaro yana cin abinci, amma yarinya ___ cin abinci."|tana|yana|suna|muna|The continuous aspect marker for a feminine singular subject (yarinya) is tana.
+Grammar & Morphology|Medium|Which stabilizer (copula) is used with a masculine singular noun, as in "Gida ___"?|ne|ce|ba|fa|The masculine singular stabilizer in Hausa is ne (Gida ne).
+Grammar & Morphology|Medium|Which stabilizer (copula) is used with a feminine singular noun, as in "Kaza ___"?|ce|ne|ba|ma|The feminine singular stabilizer in Hausa is ce (Kaza ce).
+Grammar & Morphology|Medium|Choose the correct independent pronoun to complete: "___ tana karatu" (She is reading).|Ita|Shi|Su|Mu|Ita is the third-person feminine singular pronoun meaning she.
+Grammar & Morphology|Medium|Choose the correct independent pronoun to complete: "___ yana aiki" (He is working).|Shi|Ita|Su|Ni|Shi is the third-person masculine singular pronoun meaning he.
+Grammar & Morphology|Hard|Which possessive suffix is attached to a feminine singular noun for 'my', as in 'rigata' (my dress)?|-ta|-na|-sa|-su|Feminine singular nouns take the possessive suffix -ta for my.
+Grammar & Morphology|Hard|Which possessive suffix is attached to a masculine singular noun for 'my', as in 'littafina' (my book)?|-na|-ta|-sa|-su|Masculine singular nouns take the possessive suffix -na for my.
+Grammar & Morphology|Hard|What happens to the aspect marker when changing from "Ali yana gudu" to "Aisha ___ gudu"?|yana changes to tana|yana changes to suna|yana changes to muna|yana remains unchanged|Switching from a masculine subject (Ali) to a feminine subject (Aisha) changes yana to tana.
+Grammar & Morphology|Easy|What is the plural (jam'i) of the Hausa noun 'gida' (house)?|gidaje|gidani|gidaye|giduna|The plural form of gida is gidaje.
+Grammar & Morphology|Easy|What is the plural (jam'i) of the noun 'littafi' (book)?|littattafai|littafai|littafuna|littafin|The plural form of littafi is littattafai.
+Grammar & Morphology|Medium|What is the plural (jam'i) of the noun 'yaro' (boy)?|yara|yaraye|yarobi|yaruna|The plural form of yaro is yara.
+Grammar & Morphology|Medium|What is the plural (jam'i) of the noun 'doki' (horse)?|dawakai|dokoki|dokuna|dokai|The plural form of doki is dawakai.
+Grammar & Morphology|Medium|What is the plural (jam'i) of the noun 'kaza' (hen/chicken)?|kaji|kazobi|kazaye|kazuna|The plural form of kaza is kaji.
+Grammar & Morphology|Medium|What is the plural (jam'i) of the noun 'kare' (dog)?|karnuka|karere|karori|karaye|The plural form of kare is karnuka.
+Grammar & Morphology|Hard|What is the plural (jam'i) of the noun 'hula' (cap/hat)?|huluna|hulaje|hulaye|hulobi|The plural form of hula is huluna.
+Grammar & Morphology|Hard|What is the plural (jam'i) of the noun 'riga' (gown/shirt)?|riguna|rigaje|rigaye|rigobi|The plural form of riga is riguna.
+Grammar & Morphology|Hard|What is the plural (jam'i) of the noun 'saniya' (cow)?|shanu|saniyoyi|saniyaje|sanobi|The plural form of saniya is shanu.
+Grammar & Morphology|Hard|What is the plural (jam'i) of the noun 'malami' (teacher)?|malamai|malamuna|malamaje|malamoyi|The plural form of malami is malamai.
+Grammar & Morphology|Easy|What does the future tense Hausa phrase "Za ta zo" mean in English?|She will come|She came|She is coming|She did not come|Za ta is the third-person feminine singular future marker, meaning she will.
+Grammar & Morphology|Medium|How do you say "You (masculine singular) will read" in Hausa?|Za ka karanta|Za ki karanta|Za ta karanta|Zan karanta|Za ka is the second-person masculine singular future tense marker.
+Grammar & Morphology|Hard|Complete the sentence in the future tense for 'they': "___ za su tafi Kano gobe."|Su|Mu|Ku|Shi|The third-person plural subject pronoun matching za su is Su (they).
+Grammar & Morphology|Easy|What is the direct singular command for "Sit down!" in Hausa?|Zauna !|Tsaya !|Tafi !|Koma !|Zauna ! is the standard Hausa imperative command for sit down.
+Grammar & Morphology|Medium|What is the direct command for "Listen!" in Hausa?|Saurara !|Rubuta !|Karanta !|Buɗe !|Saurara ! is the Hausa command for listen.
+Grammar & Morphology|Hard|How do you command a group of people "Open the door!" (plural command) in Hausa?|Ku buɗe ƙofa !|Ka buɗe ƙofa !|Ki buɗe ƙofa !|Ya buɗe ƙofa !|Ku is the second-person plural pronoun used before the verb for plural commands.
+Grammar & Morphology|Easy|How is simple statement negation formed in standard Hausa past and present sentences?|Wrapping the verb phrase with ba...ba|Adding ko at the end|Using za before the verb|Adding kuma at the start|Hausa uses discontinuous negative particles ba...ba around the verb phrase.
+Grammar & Morphology|Easy|What does the negative sentence "Ba shi da kuɗi ba" mean in English?|He does not have money|He has money|He will have money|He spent money|Ba...ba negates the statement, meaning he does not have money.
+Grammar & Morphology|Medium|Which negative word is used for prohibitions or negative commands (e.g. "Do not go!")?|Kada|Ba|Babu|Sai|Kada (or kar) is used to express negative commands or prohibition (Don't!).
+Grammar & Morphology|Medium|What does the negative command "Kada ka tafi!" mean in English?|Do not go!|You must go!|Will you go?|Let us go!|Kada ka + verb forms the negative imperative for masculine singular (Don't go!).
+Grammar & Morphology|Medium|How do you say "I did not see" in Hausa?|Ban gani ba|Na gani ba|Ban gani|Za ban gani ba|Ban is the first-person singular negative completed marker (ba + na), paired with sentence-final ba.
+Grammar & Morphology|Medium|How do you say "There is no water" using the negative existential in Hausa?|Babu ruwa|Da ruwa|Ruwa ne|Ruwa ce|Babu means there is no or none in Hausa.
+Grammar & Morphology|Hard|Translate "She did not come" into Hausa using the negative completed tense.|Ba ta zo ba|Ba ya zo ba|Ba ka zo ba|Ba mu zo ba|Ba ta...ba is the third-person feminine singular negative completed past form.
+Grammar & Morphology|Hard|Translate "We will not go" into Hausa using the negative future tense.|Ba za mu tafi ba|Za mu tafi ba|Ba muna tafiya ba|Kada mu tafi ba|Ba za mu...ba negates the future tense for the first-person plural (We will not go).
+Grammar & Morphology|Hard|What does the sentence "Kada ku yi surutu!" mean in English?|Do not make noise!|You should make noise!|Why are you silent?|Let us speak loudly!|Kada ku + yi surutu is a plural negative command meaning Do not make noise!.
+Grammar & Morphology|Hard|Choose the correct completion: "Ali ___ zo ba." (Ali did not come).|bai|ba ta|ba mu|ba ku|Bai (ba + ya) is the negative completed marker for third-person masculine singular.
+Grammar & Morphology|Easy|What does the Hausa question word "me" mean in English?|What|Who|Where|When|Me is the interrogative pronoun meaning what.
+Grammar & Morphology|Easy|What does the Hausa question word "wa" mean in English?|Who|What|Where|How|Wa is the interrogative pronoun meaning who.
+Grammar & Morphology|Easy|What does the Hausa question word "ina" mean in English?|Where|When|Why|How much|Ina is the interrogative word used to ask about location (where).
+Grammar & Morphology|Medium|What does the Hausa question word "yaushe" mean in English?|When|Where|What|Who|Yaushe is the interrogative word for time (when).
+Grammar & Morphology|Medium|What does the Hausa question word "yaya" mean in English?|How|Who|Which|Where|Yaya is the question word meaning how or in what manner.
+Grammar & Morphology|Medium|What does the Hausa question word "nawa" mean in English?|How much / How many|Why|Where|When|Nawa asks about price or quantity (how much / how many).
+Grammar & Morphology|Medium|How do you ask "Where are you going?" (to a male) in Hausa?|Ina za ka?|Me za ka?|Wa za ka?|Yaushe za ka?|Ina (where) combined with za ka asks Where are you going?.
+Grammar & Morphology|Hard|How do you ask "What is your name?" (to a male) in Hausa?|Menene sunanka?|Waye sunanka?|Ina sunanka?|Yaushe sunanka?|Menene (what is) + sunanka (your name) asks What is your name?.
+Grammar & Morphology|Hard|How do you ask "How much is this?" in Hausa?|Nawa ne wannan?|Me ne wannan?|Wa ne wannan?|Ina ne wannan?|Nawa ne (how much is) + wannan (this) asks How much is this?.
+Grammar & Morphology|Hard|How do you ask "Who is coming?" in Hausa?|Wa ke zuwa?|Me ke zuwa?|Ina ke zuwa?|Yaushe ke zuwa?|Wa (who) + ke zuwa (is coming) asks Who is coming?.
+Grammar & Morphology|Easy|What does the Hausa demonstrative pronoun "wannan" mean in English?|This (near)|That (far)|Those (far plural)|Who|Wannan is the demonstrative meaning this (near the speaker).
+Grammar & Morphology|Medium|What does the Hausa demonstrative pronoun "wancan" mean in English?|That (singular far)|This (near)|These (plural near)|Which|Wancan is the demonstrative meaning that (far from the speaker).
+Grammar & Morphology|Medium|What does the plural demonstrative pronoun "waɗannan" mean in English?|These (plural near)|This (singular)|That (far singular)|Where|Waɗannan is the plural demonstrative meaning these.
+Grammar & Morphology|Hard|How do you say "These books" in Hausa using a demonstrative?|Waɗannan littattafai|Wannan littafi|Wancan littafi|Wani littafi|Waɗannan (these) is paired with the plural noun littattafai (books).
