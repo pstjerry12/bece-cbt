@@ -1,0 +1,68 @@
+Vocabulary|Easy|How many letters are in the standard Ọnwụ alphabet (Abidii Igbo)?|36|26|30|40|Abidii Igbo in the Ọnwụ orthography consists of 36 letters (vowels, consonants, and digraphs).
+Vocabulary|Easy|Which of the following is a digraph (mgbochiume mkpị) in the Igbo alphabet?|ch|b|m|p|'ch' is a double-letter consonant (digraph) in the Igbo alphabet.
+Vocabulary|Easy|Which of the following is a dotted vowel (ụdaume nwere ntụpo) in Igbo?|ị|a|e|u|'ị' is one of the four dotted vowels in standard Igbo (ị, ọ, ụ, and ṅ as a dotted consonant).
+Vocabulary|Easy|Which consonant letter carries a dot above it in the standard Igbo alphabet?|ṅ|m|n|p|'ṅ' (as in ṅụọ) is the only consonant with a dot above it in the Ọnwụ alphabet.
+Vocabulary|Easy|Which of the following double letters (digraphs) begins the Igbo word 'gbara' (ran)?|gb|kp|gw|kw|'gb' is the digraph used in words like gbara (ran) or gba (play/run).
+Vocabulary|Easy|Which digraph is present in the Igbo word 'kpọọ' (call)?|kp|gb|kw|nw|'kp' is a labial-velar plosive digraph in words like kpọọ (call).
+Vocabulary|Medium|Which digraph begins the Igbo word for 'female child' in 'nwanyị'?|nw|ny|kw|gh|'nw' is the double consonant starting words like nwa and nwanyị.
+Vocabulary|Medium|Which digraph is present in the Igbo word 'nyere' (gave)?|ny|nw|sh|ch|'ny' is a palatal nasal digraph in words like nyere (gave).
+Vocabulary|Easy|How many vowels (ụdaume) are in the Igbo language?|8|5|6|10|There are 8 vowels in standard Igbo, divided into two harmony groups of 4 each.
+Vocabulary|Easy|Into how many vowel harmony groups (ọdịdị ụdaume) are Igbo vowels divided?|2 groups (light and heavy)|3 groups|4 groups|5 groups|Igbo vowels are divided into 2 groups: Udume mfe (light/non-ATR) and Udume mkpụchị (heavy/ATR).
+Vocabulary|Medium|Which of the following vowels belongs to the light vowel group (ụdaume mfe / nwere ntụpo)?|ọ|o|e|u|The light vowel group (ụdaume mfe) consists of a, ị, ọ, ụ.
+Vocabulary|Medium|Which of the following vowels belongs to the heavy vowel group (ụdaume mkpụchị)?|e|ị|ọ|ụ|The heavy vowel group (ụdaume mkpụchị) consists of e, i, o, u.
+Vocabulary|Hard|In Igbo vowel harmony rules, which group of vowels goes together with 'a' in word stems?|Light vowels (ị, ọ, ụ)|Heavy vowels (e, i, o)|All vowels randomly|Only consonants|Vowel harmony requires vowels in a root to be from the same group; 'a' harmonizes with light vowels ị, ọ, ụ.
+Vocabulary|Hard|Which prefix vowel is attached to the verb root 'ri' (eat) to form the present participle (eri)?|e|a|ọ|ụ|The verb root 'ri' has the heavy vowel 'i', so it takes the heavy prefix vowel 'e-' (eri).
+Vocabulary|Easy|How many syllables (nkeji okwu) are in the Igbo word 'akwụkwọ' (book/school)?|3|2|4|5|A-kwụ-kwọ has 3 syllables.
+Vocabulary|Easy|How many syllables are in the Igbo word 'onye' (person)?|2|1|3|4|O-nye has 2 syllables.
+Vocabulary|Hard|What is the syllable structure of the word 'm' (I/me) when acting as a syllabic nasal?|Single syllabic nasal|Consonant-vowel pair|Vowel-consonant pair|Double vowel|'m' can function as a standalone syllabic nasal forming its own syllable beat.
+Vocabulary|Medium|How many syllables are in the word 'ọbịa' (guest/visitor)?|3|2|4|1|Ọ-bị-a consists of 3 syllable beats.
+Vocabulary|Hard|Which of the following words correctly demonstrates vowel harmony between light vowels?|akwụkwọ|eluọ|emepụ|eziọ|A-kwụ-kwọ uses only light group vowels (a, ụ, ọ).
+Vocabulary|Medium|What is the meaning of 'akwa' when pronounced with High-High tone (Ákwá)?|Cry / Weeping|Cloth|Egg|Bed|Ákwá (High-High tone) means crying or tears.
+Vocabulary|Medium|What is the meaning of 'akwa' when pronounced with High-Low tone (Ákwà)?|Cloth|Egg|Bed|Cry|Ákwà (High-Low tone) means cloth or fabric.
+Vocabulary|Medium|What is the meaning of 'akwa' when pronounced with Low-High tone (Àkwá)?|Egg|Cloth|Bed|Cry|Àkwá (Low-High tone) means egg.
+Vocabulary|Medium|What is the meaning of 'akwa' when pronounced with Low-Low tone (Àkwà)?|Bed / Bridge|Egg|Cloth|Cry|Àkwà (Low-Low tone) means bed or bridge.
+Verbs & Tenses|Easy|What does the question word 'gịnị' mean in the sentence "Gịnị ka ị na-eme?"?|What|Who|Where|When|Gịnị means 'what' in Igbo interrogative sentences.
+Verbs & Tenses|Easy|What does the question word 'onye' mean in "Onye nwe nkịta a?"?|Who|Where|Why|How|Onye means 'who' or 'which person'.
+Verbs & Tenses|Easy|What does the question word 'ebee' mean in "Ebee ka nne gị na-aga?"?|Where|When|What|How many|Ebee (or olee ebe) means 'where' or 'what place'.
+Verbs & Tenses|Medium|What does the question phrase 'mgbe ole' mean in "Mgbe ole ka ị ga-alọ?"?|When|Where|How much|Why|Mgbe ole means 'when' or 'at what time'.
+Verbs & Tenses|Medium|What does the question word 'ole' ask for in "Mkpụrụ osisi ole ka ị zụrụ?"?|How many / How much|Where|Who|Why|Ole asks for quantity (how many or how much).
+Numbers, Days & Months|Easy|How many days make up a traditional Igbo native week (izu)?|4 days|7 days|5 days|12 days|The traditional Igbo week (izu) consists of 4 market days: Eke, Orie, Afọ, Nkwọ.
+Numbers, Days & Months|Medium|What is the correct chronological sequence of the 4 Igbo market days?|Eke, Orie, Afọ, Nkwọ|Afọ, Nkwọ, Eke, Orie|Orie, Eke, Afọ, Nkwọ|Nkwọ, Afọ, Orie, Eke|The four market days follow the strict order: Eke, Orie, Afọ, Nkwọ.
+Numbers, Days & Months|Easy|Which market day immediately follows 'Eke' in the Igbo traditional calendar?|Orie|Afọ|Nkwọ|Izu|Orie immediately succeeds Eke in the four-day cycle.
+Numbers, Days & Months|Medium|Which market day immediately precedes 'Eke' to complete the 4-day cycle?|Nkwọ|Orie|Afọ|Izu|Nkwọ is the fourth market day, which comes right before Eke restarts the cycle.
+Numbers, Days & Months|Easy|What is the Igbo term for the 'rainy season'?|udu mmiri|ọkọchị|ụgụrụ|amụma|Udu mmiri refers to the rainy season in Igboland.
+Numbers, Days & Months|Easy|What is the Igbo term for the 'dry season'?|ọkọchị|udu mmiri|ụgụrụ|mmiri ozuzo|Ọkọchị is the dry season characterized by bright sunshine and lack of rain.
+Numbers, Days & Months|Medium|What is the Igbo word for the cold, dusty 'harmattan' season?|ụgụrụ|udu mmiri|ọkọchị|unyị|Ụgụrụ refers to the harmattan season characterized by cool temperatures and dry dust.
+Numbers, Days & Months|Hard|How many market cycles (izus) traditionally make up one native Igbo month (ọnwa)?|7 izus|4 izus|10 izus|12 izus|Traditionally, 7 izus of 4 days each made one 28-day Igbo month (ọnwa).
+Vocabulary|Easy|What is the general Igbo greeting for 'Good morning'?|Ụtụtụ ọma|Ehihie ọma|Anwụọma|Ka chi bọọ|Ụtụtụ ọma translates to 'Good morning'.
+Vocabulary|Easy|What is the traditional Igbo farewell wish at night meaning 'May day dawn'?|Ka chi bọọ|Ụtụtụ ọma|Nnọọ|Daalụ|Ka chi bọọ literally means 'May the day dawn' (Good night).
+Vocabulary|Easy|Which Igbo expression means 'Welcome' when receiving a visitor?|Nnọọ|Daalụ|Ndewo|Kedu|Nnọọ is used to welcome visitors.
+Vocabulary|Easy|What is the general Igbo expression for 'Thank you'?|Daalụ|Nnọọ|Kedu|Biko|Daalụ (or imela) means thank you.
+Vocabulary|Easy|What is the traditional greeting of respect paid to an Igbo elder or titled man?|Ndewo|Ka chi bọọ|Nnọọ|Ngwa|Ndewo is a widespread respectful greeting across Igboland.
+Vocabulary|Medium|How do people greet a titled traditional ruler (Eze) in Igboland?|Igwe!|Nnọọ!|Daalụ!|Ka chi bọọ!|Titled rulers (Eze/Igwe) are hailed with 'Igwe!' or 'Eze!'.
+Vocabulary|Medium|What condolence expression is offered to a bereaved family during a funeral in Igboland?|Ndo|Nnọọ|Daalụ|Iseee|Ndo translates to 'Sorry' or 'My condolences' at times of bereavement.
+Vocabulary|Easy|What is the appropriate Igbo greeting during the afternoon hours?|Ehihie ọma|Ụtụtụ ọma|Mgbede ọma|Ka chi bọọ|Ehihie ọma means 'Good afternoon'.
+Vocabulary|Easy|What is the traditional Igbo greeting for 'Good evening'?|Mgbede ọma|Ụtụtụ ọma|Ehihie ọma|Ka chi bọọ|Mgbede ọma translates to 'Good evening'.
+Vocabulary|Hard|What solemn response is collectively given by elders after a traditional prayer or libation?|Iseee|Nnọọ|Daalụ|Ndewo|'Iseee' is the traditional Igbo affirmation equivalent to 'Amen' after a prayer.
+Reading & Comprehension|Easy|What is the Igbo traditional child naming ceremony called?|Ịba nwa aha|Ịgba nkwụ|Iri ji|Ọfala|Ịba nwa aha (or ịba nwa afa) is the ceremony of bestowing a name upon a child.
+Reading & Comprehension|Easy|What is the traditional Igbo wine-carrying ceremony that seals a marriage called?|Ịgba nkwụ|Ịba nwa aha|Ọfala|Mmanwụ|Ịgba nkwụ nwanyị is the traditional marriage ceremony where the bride presents palm wine to her groom.
+Reading & Comprehension|Easy|What major annual festival celebrates the harvest of new yams in Igboland?|Iri ji ọhụrụ|Ọfala|Ịgba nkwụ|Ịba nwa aha|Iri ji ọhụrụ (New Yam Festival) gives thanks for the bountiful harvest of yams.
+Reading & Comprehension|Medium|What traditional royal festival is celebrated annually by an Eze or Igwe to mark his reign?|Ọfala|Iri ji|Ịgba nkwụ|Mmanwụ|Ọfala is the ceremonial festival celebrated by traditional rulers (Eze/Igwe).
+Reading & Comprehension|Medium|What sacred masked spirit display features heavily during major Igbo cultural festivals?|Mmanwụ|Ọfala|Sadaki|Ịgba nkwụ|Mmanwụ represents ancestral masquerades performing at traditional ceremonies.
+Reading & Comprehension|Medium|What essential item must a groom present during the marriage rites to consult the bride's kin?|Ọjị na nkwụ|Ji na awo|Egusi na ose|Akwa na akpụkpọ|Kola nut (ọjị) and palm wine (nkwụ) are fundamental custom offerings in Igbo marriage rites.
+Reading & Comprehension|Easy|What traditional ritual item is split and shared to welcome guests at every Igbo gathering?|Ọjị|Ji|Azụ|Nnu|Kola nut (ọjị) is sacredly blessed, broken, and served to welcome visitors.
+Vocabulary|Easy|Which traditional noble title is taken by respected male elders in Igboland after fulfilling custom rites?|Ọzọ|Emir|Oba|Baale|Ọzọ is the prestigious title conferred upon distinguished male elders in Igboland.
+Vocabulary|Easy|What is the traditional embroidered pattern shirt worn by titled Igbo men called?|Isiagụ|Babbar riga|Dashiki|Agbada|Isiagụ (meaning 'head of a leopard') is the iconic patterned top worn by Igbo men.
+Vocabulary|Medium|What luxury fabric wrapper is traditionally worn by Igbo women for grand ceremonies?|George wrapper|Zani|Adire|Kente|George wrapper (akwa George) is a prized ceremonial fabric worn by Igbo women.
+Reading & Comprehension|Easy|What does the famous proverb "Egbe bere, ugo bere" emphasize?|Peaceful coexistence and equal rights|Birds of the same feather flock together|Might makes right|Sky is the limit for everyone|"Egbe bere, ugo bere" (Let the kite perch, let the eagle perch) teaches live and let live: everyone has a right to a place.
+Reading & Comprehension|Medium|What does the Igbo proverb "Gidi gidi bụ ugwu eze" mean?|Unity and a large population give strength and dignity to a leader|Noise destroys a peaceful village|Rulers should live in solitude|Royalty is measured in gold|"Gidi gidi" (the strength of numbers/community) constitutes a king's true glory.
+Reading & Comprehension|Easy|What traditional challenge phrase opens an Igbo riddle?|Gwa m, gwa m, gwa m|Akụkọ m ruru|Nda ọnụ|Kedu ka ị mee|"Gwa m, gwa m, gwa m" (Tell me, tell me, tell me) introduces a riddle.
+Reading & Comprehension|Easy|Which traditional opening formula introduces an Igbo folktale (akụkọ ifo)?|O nwere otu mgbe...|Gwa m gwa m|Ka chi bọọ|Daalụ nne|Igbo folktales traditionally begin with "O nwere otu mgbe..." (Once upon a time...).
+Reading & Comprehension|Easy|Who is the clever, cunning trickster animal character central to most Igbo folktales?|Mbe|Enyị|Agụ|Nwamba|Mbe (Tortoise) is the classic trickster hero in Igbo oral lore.
+Reading & Comprehension|Easy|What is the principal cultural purpose of telling folktales (akụkọ ifo) to children at night?|To teach moral lessons and wisdom|To teach commercial trading skills|To prepare children for war|To teach farming calculations|Folktales communicate ethics, morality, and cultural values to youth.
+Reading & Comprehension|Medium|What setting was traditionally used for narrating folktales to young children in Igboland?|Egwu ọnwa|Central market at noon|School classroom|Farm during planting|Folktales were shared during evening moonlight gatherings (egwu ọnwa).
+Reading & Comprehension|Easy|What are traditional Igbo recreational songs sung by youth during moonlight nights called?|Egwu ọnwa|Akụkọ ifo|Ilu Igbo|Ịba nwa aha|Egwu ọnwa refers to moonlight games, songs, and dances.
+Reading & Comprehension|Medium|What category of Igbo songs is performed to praise traditional heroes or titled men?|Abụ otuto|Abụ agha|Abụ arịrị|Abụ ụmụaka|Abụ otuto is praise poetry composed for distinguished individuals.
+Reading & Comprehension|Easy|What is the general Igbo term for written or oral poetry?|Abụ|Ilu|Akụkọ|Okwu|Abụ is the standard Igbo word for poem or poetry.
+Reading & Comprehension|Hard|What is a lamentation or dirge sung during funeral rites in Igboland called?|Abụ arịrị|Egwu ọnwa|Abụ otuto|Ukwe ọṅụ|Abụ arịrị or abụ ọnwụ is a dirge expressed in mourning.
+Vocabulary|Medium|What musical instrument (gong) is traditionally beaten to rhythmically accompany Igbo praise songs?|Ọgene|Udu|Ekwe|Ichaka|Ọgene is the hollow iron double-gong used to beat musical rhythm.
