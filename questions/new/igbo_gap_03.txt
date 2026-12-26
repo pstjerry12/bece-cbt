@@ -1,0 +1,4 @@
+Vocabulary|Medium|Under Igbo vowel harmony, which pair of vowels can appear together in a simple word?|o and u|o and ụ|e and ị|i and ọ|Igbo vowels form two harmony groups, {a, ị, ọ, ụ} and {e, i, o, u}. O and u are in the same group; the other pairs mix the groups.
+Vocabulary|Hard|In the verb ịga (to go), why is the prefix ị- and not i-?|Because a belongs to the group a, ị, ọ, ụ|Because a belongs to the group e, i, o, u|Because ị- is used with every verb|Because ga has no vowel group|By vowel harmony, the prefix follows the root vowel. The a of ga is in the group a, ị, ọ, ụ, so the prefix is ị-.
+Vocabulary|Easy|How many syllables are in the Igbo word osisi (tree)?|3|2|4|5|O-si-si has three syllables.
+Reading & Comprehension|Easy|What does the Igbo name Chinedu mean?|God leads|God is good|God exists|God's gift|Chinedu means God leads (Chi + nedu). Chioma means God is good, Chidi means God exists and Chinyere means God's gift.

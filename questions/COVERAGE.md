@@ -137,29 +137,29 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Literature | Riddles & folktales (kacici, tatsuniya) | 11 | ok |
 | Literature | Songs & poetry (waƙa) | 10 | ok |
 
-## igbo-language — 385 questions — 4 gaps
+## igbo-language — 389 questions — 4 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Sounds & Writing | Alphabet, vowels & dotted letters | 12 | ok |
-| Sounds & Writing | Vowel harmony & syllables | 7 | GAP |
+| Sounds & Writing | Alphabet, vowels & dotted letters | 14 | ok |
+| Sounds & Writing | Vowel harmony & syllables | 9 | GAP |
 | Sounds & Writing | Tones | 15 | ok |
 | Grammar | Pronouns | 37 | ok |
 | Grammar | Present continuous (na-) | 116 | ok |
 | Grammar | Past (-rV) | 56 | ok |
 | Grammar | Future (ga-) | 31 | ok |
-| Grammar | Negation (-ghị) | 34 | ok |
+| Grammar | Negation (-ghị) | 35 | ok |
 | Grammar | Commands (imperative, -nụ) | 13 | ok |
 | Grammar | Questions (gịnị, onye, ebee, olee, mgbe ole) | 12 | ok |
 | Grammar | Possessives & demonstratives (nke m, a, ahụ) | 42 | ok |
 | Vocabulary | Family & people | 75 | ok |
-| Vocabulary | Body parts | 76 | ok |
+| Vocabulary | Body parts | 78 | ok |
 | Vocabulary | Food & crops | 74 | ok |
 | Vocabulary | Animals | 44 | ok |
 | Vocabulary | Colours | 17 | ok |
 | Vocabulary | Home, school & objects | 94 | ok |
 | Vocabulary | Places & occupations | 39 | ok |
-| Vocabulary | Nature & weather | 53 | ok |
+| Vocabulary | Nature & weather | 54 | ok |
 | Numbers & Time | Numbers & counting | 119 | ok |
 | Numbers & Time | Market days (Eke, Orie, Afọ, Nkwọ) | 11 | ok |
 | Numbers & Time | Months & seasons | 13 | ok |
