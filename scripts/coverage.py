@@ -318,6 +318,40 @@ SUB["national-values-education"] = [
  ("Christian & Islamic Religious Studies","Prophet Muhammad & Islamic history",r"muhammad|prophet|hijra|hijrah|mecca|makkah|medina|madinah|seerah|sira|caliph|companion|khadijah"),
 ]
 
+SUB["physical-health-education"] = [
+ ("Health Concepts & Hygiene","Meaning of health & healthy living",r"meaning of health|definition of health|healthy living|WHO|well.?being|state of complete"),
+ ("Health Concepts & Hygiene","Personal hygiene: body, teeth, hair, clothes",r"hygiene|bath|teeth|tooth|brush|hair|nail|clothes|sweat|body odour|toothbrush|towel"),
+ ("Health Concepts & Hygiene","Communicable diseases & prevention",r"disease|malaria|typhoid|cholera|tuberculosis|measles|polio|infection|germ|vaccin|immuni[sz]|mosquito|contagious|communicable"),
+ ("Health Concepts & Hygiene","Health agencies & services",r"WHO|UNICEF|clinic|hospital|health cent|NAFDAC|primary health|health service|doctor|nurse"),
+ ("Environmental Health","Waste, sanitation & water",r"waste|refuse|sanitation|sewage|toilet|latrine|drain|water|dump|incinerat|recycl"),
+ ("Environmental Health","Pollution & vectors",r"pollut|smoke|noise|vector|housefly|rat|cockroach|breeding|stagnant"),
+ ("Nutrition","Classes of food & functions",r"carbohydrate|protein|\bfat\b|oil|vitamin|mineral|water|roughage|fibre|class(es)? of food|nutrient"),
+ ("Nutrition","Balanced diet & meal planning",r"balanced diet|meal|diet|food group|portion|breakfast"),
+ ("Nutrition","Deficiency diseases",r"deficien|kwashiorkor|marasmus|rickets|scurvy|beriberi|anaemia|goitre|night blindness|pellagra"),
+ ("Nutrition","Food hygiene & preservation",r"food hygiene|preserv|spoil|contaminat|wash.*fruit|cover.*food|refrigerat|food poisoning|expir"),
+ ("Body Systems & Growth","Skeletal & muscular systems",r"bone|skeleton|skull|joint|muscle|ligament|tendon|cartilage|spine|vertebra|femur|rib"),
+ ("Body Systems & Growth","Digestive system",r"digest|stomach|oesophagus|gullet|intestine|liver|saliva|mouth|anus|enzyme"),
+ ("Body Systems & Growth","Circulatory & respiratory systems",r"heart|blood|artery|vein|capillar|pulse|lung|breath|respirat|trachea|oxygen"),
+ ("Body Systems & Growth","Nervous system, senses & glands",r"brain|nerve|spinal cord|sense|eye|ear|skin|gland|hormone|pituitary|thyroid"),
+ ("Body Systems & Growth","Growth & adolescence",r"growth|adolescen|puberty|grow|height|development|teen"),
+ ("Reproductive & Family Health","Puberty changes & reproductive organs",r"menstrua|period|ovulat|ovary|testis|testes|sperm|uterus|nocturnal|breast|voice|reproductive"),
+ ("Reproductive & Family Health","STIs, HIV & AIDS",r"\bSTI|sexually transmitted|HIV|AIDS|gonorrh|syphilis|abstinen"),
+ ("Reproductive & Family Health","Family life & family planning",r"family|planning|parent|marriage|pregnan|child spacing|teenage"),
+ ("Drug & Substance Abuse","Drugs, effects & dependence",r"drug|cocaine|heroin|cannabis|indian hemp|tramadol|codeine|depend|addict|overdose|stimulant|depressant"),
+ ("Drug & Substance Abuse","Alcohol & tobacco",r"alcohol|tobacco|cigarette|smok|nicotine|beer|drunk"),
+ ("Drug & Substance Abuse","Peer pressure, refusal & help",r"peer|refus|say no|NDLEA|rehabilit|counsel|help"),
+ ("First Aid & Safety","First aid box & principles",r"first aid|first.aid box|bandage|plaster|antiseptic|gauze|first aider"),
+ ("First Aid & Safety","Wounds, bleeding, burns & fractures",r"wound|bleed|burn|scald|fracture|sprain|strain|dislocat|cut"),
+ ("First Aid & Safety","Fainting, choking, bites & drowning",r"faint|chok|snake|bite|sting|drown|shock|unconscious|recovery position|CPR|poison"),
+ ("First Aid & Safety","Safety at home, school & road",r"safety|hazard|accident|fire|road|electric|slip|sharp|playground|workshop"),
+ ("Physical Fitness & Sports","Components of fitness",r"fitness|endurance|strength|flexibility|speed|agility|balance|coordination|power|reaction time|body composition"),
+ ("Physical Fitness & Sports","Exercise, warm-up & posture",r"exercise|warm.?up|cool.?down|stretch|posture|jogging|aerobic|rest|sleep"),
+ ("Physical Fitness & Sports","Athletics (track & field)",r"athlet|sprint|relay|baton|hurdle|long jump|high jump|triple jump|javelin|shot put|discus|marathon|race|lane|starting block"),
+ ("Physical Fitness & Sports","Ball games: football, basketball, handball",r"football|soccer|basketball|handball|volleyball|goal|penalty|referee|offside|dribbl|free kick|corner kick"),
+ ("Physical Fitness & Sports","Racket & other games",r"tennis|badminton|table tennis|squash|shuttle|racket|serve|deuce|let\b|chess|ludo|swimming|gymnastic|boxing|wrestling"),
+ ("Physical Fitness & Sports","Sports organisations & Olympics",r"olympic|FIFA|CAF|IAAF|world athletics|sports festival|national sports|NFF|commonwealth|competition"),
+]
+
 def run(slug, target=10):
     d = json.load(open(ROOT/"app/public/data"/f"{slug}.json"))
     rows = []

@@ -336,3 +336,39 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Christian & Islamic Religious Studies | Qur'an, suras & Hadith | 47 | ok |
 | Christian & Islamic Religious Studies | Pillars of Islam & worship | 63 | ok |
 | Christian & Islamic Religious Studies | Prophet Muhammad & Islamic history | 56 | ok |
+
+## physical-health-education — 984 questions — DONE
+
+| Section | Subtopic | Count | |
+|---|---|---|---|
+| Health Concepts & Hygiene | Meaning of health & healthy living | 52 | ok |
+| Health Concepts & Hygiene | Personal hygiene: body, teeth, hair, clothes | 90 | ok |
+| Health Concepts & Hygiene | Communicable diseases & prevention | 123 | ok |
+| Health Concepts & Hygiene | Health agencies & services | 60 | ok |
+| Environmental Health | Waste, sanitation & water | 149 | ok |
+| Environmental Health | Pollution & vectors | 110 | ok |
+| Nutrition | Classes of food & functions | 229 | ok |
+| Nutrition | Balanced diet & meal planning | 41 | ok |
+| Nutrition | Deficiency diseases | 27 | ok |
+| Nutrition | Food hygiene & preservation | 27 | ok |
+| Body Systems & Growth | Skeletal & muscular systems | 146 | ok |
+| Body Systems & Growth | Digestive system | 82 | ok |
+| Body Systems & Growth | Circulatory & respiratory systems | 166 | ok |
+| Body Systems & Growth | Nervous system, senses & glands | 237 | ok |
+| Body Systems & Growth | Growth & adolescence | 79 | ok |
+| Reproductive & Family Health | Puberty changes & reproductive organs | 38 | ok |
+| Reproductive & Family Health | STIs, HIV & AIDS | 43 | ok |
+| Reproductive & Family Health | Family life & family planning | 49 | ok |
+| Drug & Substance Abuse | Drugs, effects & dependence | 73 | ok |
+| Drug & Substance Abuse | Alcohol & tobacco | 42 | ok |
+| Drug & Substance Abuse | Peer pressure, refusal & help | 89 | ok |
+| First Aid & Safety | First aid box & principles | 33 | ok |
+| First Aid & Safety | Wounds, bleeding, burns & fractures | 70 | ok |
+| First Aid & Safety | Fainting, choking, bites & drowning | 50 | ok |
+| First Aid & Safety | Safety at home, school & road | 37 | ok |
+| Physical Fitness & Sports | Components of fitness | 73 | ok |
+| Physical Fitness & Sports | Exercise, warm-up & posture | 85 | ok |
+| Physical Fitness & Sports | Athletics (track & field) | 39 | ok |
+| Physical Fitness & Sports | Ball games: football, basketball, handball | 55 | ok |
+| Physical Fitness & Sports | Racket & other games | 41 | ok |
+| Physical Fitness & Sports | Sports organisations & Olympics | 14 | ok |
