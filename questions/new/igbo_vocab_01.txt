@@ -1,0 +1,49 @@
+Vocabulary|Easy|What is the Igbo word for 'eye'?|anya|ntị|imi|ọnụ|Anya is the standard Igbo noun for eye.
+Vocabulary|Easy|Which Igbo word translates to 'ear'?|ntị|anya|isi|olu|Ntị is the Igbo word for ear.
+Vocabulary|Easy|What is 'nose' called in Igbo?|imi|ọnụ|eze|ire|Imi is the correct Igbo word for nose.
+Vocabulary|Easy|What is the Igbo word for 'mouth'?|ọnụ|imi|aka|afọ|Ọnụ means mouth in Igbo.
+Vocabulary|Easy|Which Igbo word means 'head'?|isi|olu|aka|ụkwụ|Isi is the Igbo word for head.
+Vocabulary|Easy|What is 'hand' or 'arm' in Igbo?|aka|ụkwụ|isi|ntị|Aka is the standard Igbo word for hand or arm.
+Vocabulary|Easy|Which Igbo word refers to 'foot' or 'leg'?|ụkwụ|aka|olu|afọ|Ụkwụ means leg or foot in Igbo.
+Vocabulary|Easy|What is the Igbo word for 'stomach' or 'belly'?|afọ|olu|isi|anya|Afọ is the Igbo word for stomach.
+Vocabulary|Easy|Which Igbo noun means 'neck'?|olu|isi|aka|eze|Olu is the Igbo word for neck.
+Vocabulary|Easy|What is 'tooth' in Igbo?|eze|ire|ọnụ|imi|Eze is the Igbo noun for tooth.
+Vocabulary|Easy|Which Igbo word translates to 'tongue'?|ire|eze|ọnụ|ntị|Ire is the Igbo word for tongue.
+Vocabulary|Easy|What is 'hair' called in Igbo?|ntutu|aka|isi|olu|Ntutu is the Igbo word for hair.
+Vocabulary|Easy|Which Igbo word means 'blood'?|ọbara|mmiri|mmanụ|nnu|Ọbara is the Igbo word for blood.
+Vocabulary|Medium|What is 'bone' called in Igbo?|ọkpụkpụ|anụ|ọbara|isi|Ọkpụkpụ is the Igbo word for bone.
+Vocabulary|Easy|What is the Igbo word for 'sibling' (brother or sister)?|nwanne|nna|nne|di|Nwanne literally means child of one's mother (sibling).
+Vocabulary|Easy|Which Igbo word translates to 'husband'?|di|nwunye|nwa|eze|Di is the Igbo word for husband.
+Vocabulary|Easy|What is 'wife' called in Igbo?|nwunye|di|nne|ada|Nwunye is the Igbo word for wife.
+Vocabulary|Medium|Which Igbo word means 'guest' or 'visitor'?|ọbịa|enyi|okenye|ọgo|Ọbịa is the Igbo word for guest or visitor.
+Vocabulary|Easy|What is the title for a 'king' or 'monarch' in Igbo?|eze|okenye|ọbịa|di|Eze is the traditional Igbo word for king.
+Vocabulary|Medium|Which Igbo term refers to a 'neighbor'?|agbata obi|enyi|ọbịa|nwanne|Agbata obi is the Igbo term for neighbor.
+Vocabulary|Easy|What is 'yam' called in Igbo?|ji|akpụ|ọka|agwa|Ji is the standard Igbo word for yam.
+Vocabulary|Easy|Which Igbo word translates to 'cassava'?|akpụ|ji|ọka|ose|Akpụ is the Igbo word for cassava.
+Vocabulary|Easy|What is the Igbo word for 'maize' or 'corn'?|ọka|agwa|ji|nnu|Ọka is the Igbo word for maize or corn.
+Vocabulary|Easy|Which Igbo word means 'beans'?|agwa|ọka|ji|ose|Agwa is the Igbo word for beans.
+Vocabulary|Easy|What is 'salt' called in Igbo?|nnu|ose|mmanụ|yabasị|Nnu is the Igbo word for salt.
+Vocabulary|Easy|Which Igbo word translates to 'pepper'?|ose|nnu|yabasị|ofe|Ose is the Igbo word for pepper.
+Vocabulary|Easy|What is 'palm oil' called in Igbo?|mmanụ|nnu|mmiri|ofe|Mmanụ is the general Igbo word for oil, commonly palm oil.
+Vocabulary|Easy|Which Igbo noun means 'soup'?|ofe|nri|mmiri|mmanụ|Ofe is the Igbo word for soup.
+Vocabulary|Medium|What is the Igbo term for 'vegetable'?|akwụkwọ nri|mkpụrụ osisi|ofe|agwa|Akwụkwọ nri translates to edible leaves or vegetables.
+Vocabulary|Medium|Which Igbo term translates to 'fruit'?|mkpụrụ osisi|akwụkwọ nri|osisi|ji|Mkpụrụ osisi literally means seed of a tree (fruit).
+Vocabulary|Easy|What is 'dog' called in Igbo?|nkịta|nwamba|ewu|ezi|Nkịta is the Igbo word for dog.
+Vocabulary|Easy|Which Igbo word means 'cat'?|nwamba|nkịta|oke|agwọ|Nwamba is the Igbo word for cat.
+Vocabulary|Easy|What is 'goat' called in Igbo?|ewu|atụrụ|ehi|nkịta|Ewu is the standard Igbo word for goat.
+Vocabulary|Easy|Which Igbo word translates to 'chicken' or 'fowl'?|ọkụkọ|nnụnụ|ewu|oke|Ọkụkọ is the Igbo word for chicken.
+Vocabulary|Easy|What is 'cow' called in Igbo?|ehi|ewu|atụrụ|anụ|Ehi is the Igbo word for cow.
+Vocabulary|Easy|Which Igbo word means 'snake'?|agwọ|nkịta|oke|ezi|Agwọ is the Igbo word for snake.
+Vocabulary|Medium|Which Igbo word translates to 'lion'?|ọdụm|anụ|nkịta|agwọ|Ọdụm is the Igbo word for lion.
+Vocabulary|Easy|What is 'sheep' called in Igbo?|atụrụ|ewu|ehi|nkịta|Atụrụ is the Igbo word for sheep.
+Vocabulary|Easy|Which Igbo word means 'pig'?|ezi|ewu|nkịta|agwọ|Ezi is the Igbo word for pig.
+Vocabulary|Easy|What is the Igbo word for the color 'white'?|ọcha|ojii|mmee|edo|Ọcha is the Igbo word for white.
+Vocabulary|Easy|Which Igbo word means the color 'black'?|ojii|ọcha|mmee|edo|Ojii is the Igbo word for black.
+Vocabulary|Easy|What is the Igbo word for the color 'red'?|mmee|ọcha|ojii|edo|Mmee is the Igbo word for red.
+Vocabulary|Easy|Which Igbo noun translates to 'chair' or 'seat'?|oche|tebụl|ite|mma|Oche is the Igbo word for chair or seat.
+Vocabulary|Easy|What is 'table' called in Igbo?|tebụl|oche|iko|ngaji|Tebụl is the Igbo word for table.
+Vocabulary|Easy|Which Igbo word means 'knife'?|mma|ngaji|ite|iko|Mma is the Igbo word for knife.
+Vocabulary|Easy|What is 'spoon' called in Igbo?|ngaji|mma|iko|ite|Ngaji is the Igbo word for spoon.
+Vocabulary|Easy|Which Igbo word translates to 'cooking pot'?|ite|iko|ngaji|mma|Ite is the Igbo word for pot.
+Vocabulary|Medium|What is 'key' called in Igbo?|igodo|oche|akwa|mma|Igodo is the Igbo word for key.
+Vocabulary|Medium|Which Igbo term translates to 'shoe'?|akpụkpọ ụkwụ|okpu|akwa|oche|Akpụkpọ ụkwụ translates to leather for the feet (shoe).
