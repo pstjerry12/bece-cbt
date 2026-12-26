@@ -137,40 +137,40 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Literature | Riddles & folktales (kacici, tatsuniya) | 11 | ok |
 | Literature | Songs & poetry (waƙa) | 10 | ok |
 
-## igbo-language — 371 questions — 5 gaps
+## igbo-language — 385 questions — 4 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
 | Sounds & Writing | Alphabet, vowels & dotted letters | 12 | ok |
 | Sounds & Writing | Vowel harmony & syllables | 7 | GAP |
-| Sounds & Writing | Tones | 9 | GAP |
-| Grammar | Pronouns | 31 | ok |
-| Grammar | Present continuous (na-) | 115 | ok |
+| Sounds & Writing | Tones | 15 | ok |
+| Grammar | Pronouns | 37 | ok |
+| Grammar | Present continuous (na-) | 116 | ok |
 | Grammar | Past (-rV) | 56 | ok |
 | Grammar | Future (ga-) | 31 | ok |
-| Grammar | Negation (-ghị) | 30 | ok |
+| Grammar | Negation (-ghị) | 34 | ok |
 | Grammar | Commands (imperative, -nụ) | 13 | ok |
-| Grammar | Questions (gịnị, onye, ebee, olee, mgbe ole) | 11 | ok |
+| Grammar | Questions (gịnị, onye, ebee, olee, mgbe ole) | 12 | ok |
 | Grammar | Possessives & demonstratives (nke m, a, ahụ) | 42 | ok |
-| Vocabulary | Family & people | 73 | ok |
-| Vocabulary | Body parts | 68 | ok |
-| Vocabulary | Food & crops | 73 | ok |
-| Vocabulary | Animals | 43 | ok |
-| Vocabulary | Colours | 15 | ok |
-| Vocabulary | Home, school & objects | 92 | ok |
-| Vocabulary | Places & occupations | 38 | ok |
-| Vocabulary | Nature & weather | 51 | ok |
-| Numbers & Time | Numbers & counting | 116 | ok |
+| Vocabulary | Family & people | 75 | ok |
+| Vocabulary | Body parts | 76 | ok |
+| Vocabulary | Food & crops | 74 | ok |
+| Vocabulary | Animals | 44 | ok |
+| Vocabulary | Colours | 17 | ok |
+| Vocabulary | Home, school & objects | 94 | ok |
+| Vocabulary | Places & occupations | 39 | ok |
+| Vocabulary | Nature & weather | 53 | ok |
+| Numbers & Time | Numbers & counting | 119 | ok |
 | Numbers & Time | Market days (Eke, Orie, Afọ, Nkwọ) | 11 | ok |
 | Numbers & Time | Months & seasons | 13 | ok |
 | Numbers & Time | Time of day | 24 | ok |
 | Reading | Sentence meaning & passages | 67 | ok |
 | Culture | Greetings (ekele) | 12 | ok |
-| Culture | Naming, marriage & festivals (iri ji, igba nkwụ) | 8 | GAP |
-| Culture | Traditional occupations, titles & dress | 13 | ok |
-| Literature | Proverbs (ilu) | 4 | GAP |
-| Literature | Riddles & folktales (gwa m gwa m, akụkọ ifo) | 6 | GAP |
-| Literature | Songs & poetry (abụ, egwu ọnwa) | 11 | ok |
+| Culture | Naming, marriage & festivals (iri ji, igba nkwụ) | 9 | GAP |
+| Culture | Traditional occupations, titles & dress | 14 | ok |
+| Literature | Proverbs (ilu) | 6 | GAP |
+| Literature | Riddles & folktales (gwa m gwa m, akụkọ ifo) | 9 | GAP |
+| Literature | Songs & poetry (abụ, egwu ọnwa) | 13 | ok |
 
 ## english-language — 733 questions — DONE
 
