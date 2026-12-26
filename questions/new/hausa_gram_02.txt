@@ -1,0 +1,11 @@
+Grammar & Morphology|Easy|Which hooked consonant letter begins the Hausa word for 'thief' (ɓarawo)?|ɓ|ɗ|ƙ|ƴ|The Hausa word for thief is ɓarawo, which starts with the hooked letter ɓ.
+Grammar & Morphology|Easy|Which hooked letter begins the Hausa word for 'cold weather' (ɗari)?|ɗ|ɓ|ƙ|ƴ|Cold weather or chill in Hausa is written ɗari with the initial hooked letter ɗ.
+Grammar & Morphology|Medium|Which hooked letter begins the Hausa word for 'village' (ƙauye)?|ƙ|ɓ|ɗ|ƴ|The word for village in Hausa is ƙauye, starting with the hooked letter ƙ.
+Grammar & Morphology|Hard|Which hooked letter is present in the Hausa word for 'freedom' (ƴanci)?|ƴ|ɓ|ɗ|ƙ|Freedom in Hausa is written ƴanci, using the hooked letter ƴ.
+Grammar & Morphology|Easy|How many syllables are present in the Hausa word 'takalmi' (shoe)?|3|2|4|5|Ta-kal-mi breaks down into three syllables.
+Grammar & Morphology|Easy|How many syllables are present in the Hausa word 'kujera' (chair)?|3|2|4|1|Ku-je-ra breaks down into three syllables.
+Grammar & Morphology|Medium|How many syllables are present in the Hausa word 'shinkafa' (rice)?|3|2|4|5|Shin-ka-fa breaks down into three syllables.
+Grammar & Morphology|Medium|How many syllables are present in the Hausa word 'tabarma' (mat)?|3|2|4|1|Ta-bar-ma breaks down into three syllables.
+Grammar & Morphology|Easy|What is the grammatical gender of the Hausa noun 'kujera' (chair)?|Mace (Feminine)|Namiji (Masculine)|Jam'i (Plural)|Neuter|Kujera (chair) ends in -a and is a feminine singular noun (mace) in Hausa.
+Grammar & Morphology|Medium|What is the grammatical gender of the Hausa noun 'tebur' (table)?|Namiji (Masculine)|Mace (Feminine)|Jam'i (Plural)|Neuter|Tebur (table) is a masculine singular noun (namiji) in Hausa.
+Grammar & Morphology|Easy|What does the Hausa question phrase 'don me' mean in English?|Why|Where|Who|When|Don me is the Hausa phrase meaning why (for what reason).

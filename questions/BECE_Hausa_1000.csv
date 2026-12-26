@@ -218,3 +218,14 @@
 1060,JSS3,Hausa,Grammar & Morphology,"What does the Hausa demonstrative pronoun ""wancan"" mean in English?",This (near),That (singular far),These (plural near),Which,B,Wancan is the demonstrative meaning that (far from the speaker).,Medium
 1061,JSS3,Hausa,Grammar & Morphology,"What does the plural demonstrative pronoun ""waɗannan"" mean in English?",This (singular),That (far singular),These (plural near),Where,C,Waɗannan is the plural demonstrative meaning these.,Medium
 1062,JSS3,Hausa,Grammar & Morphology,"How do you say ""These books"" in Hausa using a demonstrative?",Wannan littafi,Wancan littafi,Waɗannan littattafai,Wani littafi,C,Waɗannan (these) is paired with the plural noun littattafai (books).,Hard
+1063,JSS3,Hausa,Grammar & Morphology,Which hooked consonant letter begins the Hausa word for 'thief' (ɓarawo)?,ɓ,ɗ,ƙ,ƴ,A,"The Hausa word for thief is ɓarawo, which starts with the hooked letter ɓ.",Easy
+1064,JSS3,Hausa,Grammar & Morphology,Which hooked letter begins the Hausa word for 'cold weather' (ɗari)?,ɗ,ɓ,ƙ,ƴ,A,Cold weather or chill in Hausa is written ɗari with the initial hooked letter ɗ.,Easy
+1065,JSS3,Hausa,Grammar & Morphology,Which hooked letter begins the Hausa word for 'village' (ƙauye)?,ɓ,ƙ,ɗ,ƴ,B,"The word for village in Hausa is ƙauye, starting with the hooked letter ƙ.",Medium
+1066,JSS3,Hausa,Grammar & Morphology,Which hooked letter is present in the Hausa word for 'freedom' (ƴanci)?,ɓ,ƴ,ɗ,ƙ,B,"Freedom in Hausa is written ƴanci, using the hooked letter ƴ.",Hard
+1067,JSS3,Hausa,Grammar & Morphology,How many syllables are present in the Hausa word 'takalmi' (shoe)?,2,3,4,5,B,Ta-kal-mi breaks down into three syllables.,Easy
+1068,JSS3,Hausa,Grammar & Morphology,How many syllables are present in the Hausa word 'kujera' (chair)?,3,2,4,1,A,Ku-je-ra breaks down into three syllables.,Easy
+1069,JSS3,Hausa,Grammar & Morphology,How many syllables are present in the Hausa word 'shinkafa' (rice)?,2,4,3,5,C,Shin-ka-fa breaks down into three syllables.,Medium
+1070,JSS3,Hausa,Grammar & Morphology,How many syllables are present in the Hausa word 'tabarma' (mat)?,2,4,3,1,C,Ta-bar-ma breaks down into three syllables.,Medium
+1071,JSS3,Hausa,Grammar & Morphology,What is the grammatical gender of the Hausa noun 'kujera' (chair)?,Mace (Feminine),Namiji (Masculine),Jam'i (Plural),Neuter,A,Kujera (chair) ends in -a and is a feminine singular noun (mace) in Hausa.,Easy
+1072,JSS3,Hausa,Grammar & Morphology,What is the grammatical gender of the Hausa noun 'tebur' (table)?,Mace (Feminine),Namiji (Masculine),Jam'i (Plural),Neuter,B,Tebur (table) is a masculine singular noun (namiji) in Hausa.,Medium
+1073,JSS3,Hausa,Grammar & Morphology,What does the Hausa question phrase 'don me' mean in English?,Why,Where,Who,When,A,Don me is the Hausa phrase meaning why (for what reason).,Easy

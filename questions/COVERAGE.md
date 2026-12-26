@@ -101,35 +101,35 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Grammar | Prepositions (place, à/en/au) | 32 | ok |
 | Reading | Passage comprehension | 57 | ok |
 
-## hausa — 219 questions — 12 gaps
+## hausa — 230 questions — 8 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Sounds & Writing | Vowels, consonants & hooked letters | 6 | GAP |
-| Sounds & Writing | Tones & syllables | 6 | GAP |
-| Grammar | Noun gender (namiji/mace) | 8 | GAP |
-| Grammar | Plurals (jam'i) | 16 | ok |
+| Sounds & Writing | Vowels, consonants & hooked letters | 10 | ok |
+| Sounds & Writing | Tones & syllables | 10 | ok |
+| Grammar | Noun gender (namiji/mace) | 10 | ok |
+| Grammar | Plurals (jam'i) | 18 | ok |
 | Grammar | Pronouns & possessives | 36 | ok |
 | Grammar | Continuous (ina/yana/tana) | 52 | ok |
 | Grammar | Completive past (na/ya/ta) | 29 | ok |
 | Grammar | Future (zan/za ka) | 14 | ok |
 | Grammar | Commands (imperative) | 13 | ok |
 | Grammar | Negation (ba ... ba) | 11 | ok |
-| Grammar | Questions (me, wa, ina, yaya) | 9 | GAP |
+| Grammar | Questions (me, wa, ina, yaya) | 10 | ok |
 | Grammar | Adjectives & demonstratives | 10 | ok |
 | Vocabulary | Family & people | 36 | ok |
 | Vocabulary | Body parts | 11 | ok |
-| Vocabulary | Food & drink | 25 | ok |
+| Vocabulary | Food & drink | 26 | ok |
 | Vocabulary | Animals | 14 | ok |
 | Vocabulary | Colours | 11 | ok |
-| Vocabulary | Home, school & objects | 45 | ok |
+| Vocabulary | Home, school & objects | 48 | ok |
 | Vocabulary | Places & occupations | 16 | ok |
 | Vocabulary | Nature & weather | 25 | ok |
-| Numbers & Time | Numbers | 16 | ok |
+| Numbers & Time | Numbers | 17 | ok |
 | Numbers & Time | Days of the week | 7 | GAP |
 | Numbers & Time | Months & seasons | 1 | GAP |
 | Numbers & Time | Time of day & telling time | 22 | ok |
-| Reading | Sentence meaning & short passages | 56 | ok |
+| Reading | Sentence meaning & short passages | 57 | ok |
 | Culture | Greetings (gaisuwa) | 0 | GAP |
 | Culture | Naming, marriage & festivals | 4 | GAP |
 | Culture | Traditional occupations & dress | 1 | GAP |
