@@ -127,7 +127,7 @@ SUB = {
  ("Culture","Traditional occupations & dress",r"noma|kiwo|sana'a|farming|weaving|dyeing|blacksmith|babban riga|dress|occupation"),
  ("Literature","Proverbs (karin magana)",r"proverb|karin magana"),
  ("Literature","Riddles & folktales (kacici, tatsuniya)",r"riddle|kacici|tatsuniya|folktale|story"),
- ("Literature","Songs & poetry (waƙa)",r"song|poem|poetry|waƙa"),
+ ("Literature","Songs & poetry (waƙa)",r"song|poem|poetry|waƙa|singer|musician|drum|trumpet|kuntigi"),
 ],
 "english-language": [
  ("Grammar","Nouns & plurals",r"noun|plural|singular"),

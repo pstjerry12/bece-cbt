@@ -101,7 +101,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Grammar | Prepositions (place, à/en/au) | 32 | ok |
 | Reading | Passage comprehension | 57 | ok |
 
-## hausa — 285 questions — 3 gaps
+## hausa — 285 questions — 2 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -135,7 +135,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Culture | Traditional occupations & dress | 12 | ok |
 | Literature | Proverbs (karin magana) | 4 | GAP |
 | Literature | Riddles & folktales (kacici, tatsuniya) | 7 | GAP |
-| Literature | Songs & poetry (waƙa) | 5 | GAP |
+| Literature | Songs & poetry (waƙa) | 10 | ok |
 
 ## english-language — 733 questions — DONE
 
