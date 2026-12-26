@@ -404,7 +404,7 @@ SUB["yoruba"] = [
  ("Literature","Elements of literature",r"extract|plot|setting|theme|character|antagonist|conflict|resolution"),
  ("Literature","Figures of speech",r"figure of speech|ọnà èdè|simile|metaphor|personification|hyperbole|euphemism|pun|repetition|apostrophe|àfiwé"),
  ("Culture","Numbers (ònkà)",r"number|ònkà|twenty|forty|sixty|hundred|thousand|\(\d+\)"),
- ("Culture","Origin & spread of the Yoruba",r"odùduwà|ilé-ifẹ̀|origin|ọ̀rànmíyàn|progenitor|cradle"),
+ ("Culture","Origin & spread of the Yoruba",r"odùduwà|ilé-ifẹ̀|origin|ọ̀rànmíyàn|progenitor|cradle|creation|ọọ̀ni|aláàfin"),
  ("Culture","Sub-groups",r"sub-group|ẹ̀kìtì|ìjẹ̀ṣà|àwórì|yẹwá|ìgbómìnà|òǹdó|ẹ̀gbá"),
  ("Culture","Marriage",r"marri|bride|alárìnà|ìdána|ìtọrọ|ìfojúsùn|wedding"),
  ("Culture","Naming ceremony & names",r"naming|names?\b|àbísọ|àmútọ̀runwá|oyin|orógbó|iyọ̀"),

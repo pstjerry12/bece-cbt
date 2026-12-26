@@ -411,33 +411,33 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Commercial Studies | Consumer rights & protection | 85 | ok |
 | Commercial Studies | Discounts, wages & commercial terms | 24 | ok |
 
-## yoruba — 199 questions — 4 gaps
+## yoruba — 206 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Language | Consonants & vowels | 17 | ok |
+| Language | Consonants & vowels | 18 | ok |
 | Language | Tones & tone marks | 14 | ok |
 | Language | Syllable structure | 10 | ok |
-| Language | Orthography & word division | 14 | ok |
+| Language | Orthography & word division | 15 | ok |
 | Language | Parts of speech | 30 | ok |
 | Language | Noun formation | 10 | ok |
 | Language | Sentence types | 13 | ok |
 | Language | Comprehension | 11 | ok |
-| Language | Essay & letter writing | 14 | ok |
+| Language | Essay & letter writing | 15 | ok |
 | Literature | Oral literature & chants | 31 | ok |
 | Literature | Proverbs (òwe) | 12 | ok |
-| Literature | Folktales & riddles (àlọ́) | 9 | GAP |
+| Literature | Folktales & riddles (àlọ́) | 10 | ok |
 | Literature | Elements of literature | 16 | ok |
 | Literature | Figures of speech | 11 | ok |
 | Culture | Numbers (ònkà) | 12 | ok |
-| Culture | Origin & spread of the Yoruba | 5 | GAP |
+| Culture | Origin & spread of the Yoruba | 11 | ok |
 | Culture | Sub-groups | 13 | ok |
 | Culture | Marriage | 15 | ok |
 | Culture | Naming ceremony & names | 19 | ok |
 | Culture | Traditional religion & deities | 21 | ok |
 | Culture | War & peace | 20 | ok |
 | Culture | Mutual help (ẹ̀súsú, àjọ, ọ̀wẹ̀) | 11 | ok |
-| Culture | Trade & occupations | 24 | ok |
-| Culture | Pregnancy, àbíkú & child care | 6 | GAP |
-| Culture | Àrokò | 8 | GAP |
+| Culture | Trade & occupations | 27 | ok |
+| Culture | Pregnancy, àbíkú & child care | 10 | ok |
+| Culture | Àrokò | 10 | ok |
 | Culture | Cruel practices & their end | 16 | ok |
