@@ -26,7 +26,7 @@ FILES = {
     "pre-vocational-studies": "BECE_Pre-Vocational_Studies_1000.csv",
     # Drafts live in questions/draft/ (not loaded by the app) until checked.
     "yoruba-language": "BECE_Yoruba_Language_1000.csv",
-    "basic-science": "draft/BECE_Basic_Science_1000.csv",
+    "basic-science": "BECE_Basic_Science_1000.csv",
 }
 NEW = {"yoruba-language": ("Yoruba Language", ["Language", "Literature", "Culture"]),
        "basic-science": ("Basic Science", ["Living Things", "Environment", "Energy", "Science and Development"])}

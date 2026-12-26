@@ -31,6 +31,7 @@ SUBJECTS = {
     "hausa": ("HAU", "Hausa"),
     "igbo-language": ("IGB", "Igbo"),
     "yoruba-language": ("YOR", "Yoruba"),
+    "basic-science": ("BSC", "Basic Science"),
 }
 
 REVIEWED_AT = "2026-12-26"

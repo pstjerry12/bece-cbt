@@ -441,3 +441,28 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Culture | Pregnancy, àbíkú & child care | 10 | ok |
 | Culture | Àrokò | 10 | ok |
 | Culture | Cruel practices & their end | 16 | ok |
+
+## basic-science — 202 questions — DONE
+
+| Section | Subtopic | Count | |
+|---|---|---|---|
+| Living Things | Characteristics of living things | 27 | ok |
+| Living Things | Classification | 21 | ok |
+| Living Things | Habitats & adaptation | 11 | ok |
+| Living Things | Growth & development | 10 | ok |
+| Living Things | Family traits | 19 | ok |
+| Environment | Pollution | 21 | ok |
+| Environment | Environmental hazards | 14 | ok |
+| Environment | Chemicals & safety | 51 | ok |
+| Environment | Matter & separation | 42 | ok |
+| Environment | Resources | 25 | ok |
+| Energy | Forms of energy | 33 | ok |
+| Energy | Sources of energy | 36 | ok |
+| Energy | Energy transformation | 14 | ok |
+| Energy | Renewable & non-renewable; saving energy | 13 | ok |
+| Science and Development | Solar system | 15 | ok |
+| Science and Development | Crude oil & petrochemicals | 39 | ok |
+| Science and Development | Family health | 15 | ok |
+| Science and Development | Drug & substance abuse | 14 | ok |
+| Science and Development | Skills & careers in science | 10 | ok |
+| Science and Development | Ethics in science | 10 | ok |

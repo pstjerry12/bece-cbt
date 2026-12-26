@@ -417,6 +417,29 @@ SUB["yoruba-language"] = [
  ("Culture","Cruel practices & their end",r"slave|ìwọ̀fà|pawn|sacrifice|kidnap|trafficking|cruel|ìjínigbé"),
 ]
 
+SUB["basic-science"] = [
+ ("Living Things","Characteristics of living things",r"living|respiration|excret|sensitiv|reproduc|growth|autotroph|irritab|non-living"),
+ ("Living Things","Classification",r"classif|vertebrat|invertebrat|flowering|fern|gymnosperm|insect|amphibian|mammal|mollusc|kingdom|reptile"),
+ ("Living Things","Habitats & adaptation",r"habitat|adapt|cactus|camel|mangrove|aquatic|arboreal|estuar|streamlined|beak|underwater"),
+ ("Living Things","Growth & development",r"puberty|infancy|adolesc|menstrua|germinat|adulthood|meristem|phototrop|growth hormone|hypocotyl"),
+ ("Living Things","Family traits",r"trait|inherit|chromosome|gene|dominant|variation|phenotype|fingerprint|sickle"),
+ ("Environment","Pollution",r"pollut|carbon monoxide|noise|polythene|effluent|eutroph|acid rain|oil spill|compost|waste"),
+ ("Environment","Environmental hazards",r"erosion|flood|bush ?burn|bush fire|deforest|desert|ozone|reforest|terrac|firebreak"),
+ ("Environment","Chemicals & safety",r"chemical|hazard symbol|bleach|corrosive|flammable|toxic|goggles|laborator|acid spill|detergent|insecticide"),
+ ("Environment","Matter & separation",r"state of matter|sublimation|condensation|physical change|chemical change|filtration|separat|evaporat|magnet|\bgas\b|rusting"),
+ ("Environment","Resources",r"resource|iroko|cotton|coal|limestone|tin ore|leather|rubber|legum|mineral"),
+ ("Energy","Forms of energy",r"form of energy|kinetic|potential|sound energy|light energy|heat energy|electrical energy|chemical energy|mechanical energy"),
+ ("Energy","Sources of energy",r"source of energy|energy source|wind|battery|biogas|fossil|food nutrients|sun\b"),
+ ("Energy","Energy transformation",r"transform|conver|changes the chemical|into what"),
+ ("Energy","Renewable & non-renewable; saving energy",r"renewable|non-renewable|saving|conserv|biomass|advantage|disadvantage|bills"),
+ ("Science and Development","Solar system",r"solar system|planet|moon|eclipse|orbit|mercury|jupiter|mars|neptune|day and night|seasons|revolution"),
+ ("Science and Development","Crude oil & petrochemicals",r"crude|petrol|refin|kerosene|bitumen|diesel|petrochem|liquefied|warri|kaduna|boiling point"),
+ ("Science and Development","Family health",r"balanced diet|hand|mosquito|kitchen|kwashiorkor|medicine|hygien"),
+ ("Science and Development","Drug & substance abuse",r"drug|nicotine|alcohol|ndlea|substance|smok"),
+ ("Science and Development","Skills & careers in science",r"skill|career|doctor|engineer|observation|classification|hypothesis|vocational"),
+ ("Science and Development","Ethics in science",r"ethic|honest|plagiar|irresponsib|responsible use|weapon|protective gear|fume cupboard|impact assessment|consent"),
+]
+
 def run(slug, target=10):
     f = ROOT/"app/public/data"/f"{slug}.json"
     if f.exists():
