@@ -101,7 +101,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Grammar | Prepositions (place, à/en/au) | 32 | ok |
 | Reading | Passage comprehension | 57 | ok |
 
-## hausa — 285 questions — 2 gaps
+## hausa — 295 questions — 1 gaps
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -109,32 +109,32 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Sounds & Writing | Tones & syllables | 11 | ok |
 | Grammar | Noun gender (namiji/mace) | 10 | ok |
 | Grammar | Plurals (jam'i) | 18 | ok |
-| Grammar | Pronouns & possessives | 40 | ok |
+| Grammar | Pronouns & possessives | 46 | ok |
 | Grammar | Continuous (ina/yana/tana) | 58 | ok |
-| Grammar | Completive past (na/ya/ta) | 38 | ok |
+| Grammar | Completive past (na/ya/ta) | 41 | ok |
 | Grammar | Future (zan/za ka) | 18 | ok |
-| Grammar | Commands (imperative) | 13 | ok |
-| Grammar | Negation (ba ... ba) | 11 | ok |
+| Grammar | Commands (imperative) | 15 | ok |
+| Grammar | Negation (ba ... ba) | 12 | ok |
 | Grammar | Questions (me, wa, ina, yaya) | 10 | ok |
-| Grammar | Adjectives & demonstratives | 12 | ok |
-| Vocabulary | Family & people | 53 | ok |
-| Vocabulary | Body parts | 19 | ok |
-| Vocabulary | Food & drink | 32 | ok |
+| Grammar | Adjectives & demonstratives | 13 | ok |
+| Vocabulary | Family & people | 56 | ok |
+| Vocabulary | Body parts | 20 | ok |
+| Vocabulary | Food & drink | 33 | ok |
 | Vocabulary | Animals | 16 | ok |
-| Vocabulary | Colours | 22 | ok |
+| Vocabulary | Colours | 23 | ok |
 | Vocabulary | Home, school & objects | 52 | ok |
-| Vocabulary | Places & occupations | 23 | ok |
-| Vocabulary | Nature & weather | 45 | ok |
+| Vocabulary | Places & occupations | 24 | ok |
+| Vocabulary | Nature & weather | 49 | ok |
 | Numbers & Time | Numbers | 18 | ok |
 | Numbers & Time | Days of the week | 10 | ok |
 | Numbers & Time | Months & seasons | 14 | ok |
-| Numbers & Time | Time of day & telling time | 34 | ok |
+| Numbers & Time | Time of day & telling time | 35 | ok |
 | Reading | Sentence meaning & short passages | 61 | ok |
-| Culture | Greetings (gaisuwa) | 10 | ok |
+| Culture | Greetings (gaisuwa) | 13 | ok |
 | Culture | Naming, marriage & festivals | 14 | ok |
 | Culture | Traditional occupations & dress | 12 | ok |
-| Literature | Proverbs (karin magana) | 4 | GAP |
-| Literature | Riddles & folktales (kacici, tatsuniya) | 7 | GAP |
+| Literature | Proverbs (karin magana) | 7 | GAP |
+| Literature | Riddles & folktales (kacici, tatsuniya) | 11 | ok |
 | Literature | Songs & poetry (waƙa) | 10 | ok |
 
 ## english-language — 733 questions — DONE
