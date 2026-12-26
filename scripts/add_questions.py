@@ -29,11 +29,13 @@ FILES = {
     "basic-science": "BECE_Basic_Science_1000.csv",
     "business-studies": "BECE_Business_Studies_1000.csv",
     "history": "BECE_History_1000.csv",
+    "christian-religious-studies": "draft/BECE_Christian_Religious_Studies_1000.csv",
 }
 NEW = {"yoruba-language": ("Yoruba Language", ["Language", "Literature", "Culture"]),
        "basic-science": ("Basic Science", ["Living Things", "Environment", "Energy", "Science and Development"]),
        "business-studies": ("Business Studies", ["Commerce", "Entrepreneurship", "Book-keeping", "Office Practice", "Keyboarding"]),
-       "history": ("History", ["Meaning of History", "Early Civilisations", "Pre-colonial States", "Western Sudan Empires", "External Contacts and Trade", "Colonial Nigeria"])}
+       "history": ("History", ["Meaning of History", "Early Civilisations", "Pre-colonial States", "Western Sudan Empires", "External Contacts and Trade", "Colonial Nigeria"]),
+       "christian-religious-studies": ("Christian Religious Studies", ["Old Testament", "Life and Ministry of Jesus", "The Early Church", "Christian Living"])}
 
 
 def norm(t):
