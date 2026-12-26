@@ -26,8 +26,10 @@ FILES = {
     "pre-vocational-studies": "BECE_Pre-Vocational_Studies_1000.csv",
     # Drafts live in questions/draft/ (not loaded by the app) until checked.
     "yoruba-language": "BECE_Yoruba_Language_1000.csv",
+    "basic-science": "draft/BECE_Basic_Science_1000.csv",
 }
-NEW = {"yoruba-language": ("Yoruba Language", ["Language", "Literature", "Culture"])}
+NEW = {"yoruba-language": ("Yoruba Language", ["Language", "Literature", "Culture"]),
+       "basic-science": ("Basic Science", ["Living Things", "Environment", "Energy", "Science and Development"])}
 
 
 def norm(t):
@@ -49,7 +51,7 @@ def main(slug, batch):
         exam = "JSS3"
     seen = {norm(r[c["Question"]]) for r in body}
     # Numbers 1-1000 were used by the original bank (some removed since); never reuse them.
-    nxt = max(1000 if slug not in NEW else 0, 0, *(int(r[c["No"]]) for r in body)) + 1
+    nxt = max(0 if (slug in NEW and not body) else 1000, 0, *(int(r[c["No"]]) for r in body)) + 1
     new = []
     for n, line in enumerate(Path(batch).read_text(encoding="utf-8").splitlines(), 1):
         if not line.strip():
