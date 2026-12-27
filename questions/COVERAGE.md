@@ -228,7 +228,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Literature | Tone & mood | 19 | ok |
 | Literature | Oral literature & folktales | 14 | ok |
 
-## computer-studies — 871 questions — DONE
+## computer-studies — 870 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -240,25 +240,25 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Hardware | Output devices | 220 | ok |
 | Hardware | CPU: ALU, control unit, registers | 58 | ok |
 | Hardware | Memory: RAM & ROM | 22 | ok |
-| Hardware | Storage devices & units | 75 | ok |
+| Hardware | Storage devices & units | 74 | ok |
 | Software | System software & operating systems | 25 | ok |
 | Software | Application software | 60 | ok |
-| Software | Utility programs & translators | 26 | ok |
-| Software | Word processing skills | 74 | ok |
+| Software | Utility programs & translators | 25 | ok |
+| Software | Word processing skills | 75 | ok |
 | Software | Spreadsheets | 69 | ok |
 | Programming & Logic | Algorithms & flowcharts | 21 | ok |
 | Programming & Logic | BASIC programming | 75 | ok |
 | Programming & Logic | Programming languages | 31 | ok |
 | Programming & Logic | Number systems (binary) | 39 | ok |
-| Data and Information | Data vs information; processing | 110 | ok |
-| Data and Information | Files & file management | 80 | ok |
+| Data and Information | Data vs information; processing | 108 | ok |
+| Data and Information | Files & file management | 79 | ok |
 | Networking | Networks & topologies | 109 | ok |
 | Networking | Internet & world wide web | 111 | ok |
 | Networking | Email & online communication | 30 | ok |
 | Networking | ICT in society & e-commerce | 10 | ok |
 | System & Security | Viruses & malware | 57 | ok |
 | System & Security | Passwords, privacy & cyber safety | 73 | ok |
-| System & Security | Computer care, room & ergonomics | 28 | ok |
+| System & Security | Computer care, room & ergonomics | 29 | ok |
 | System & Security | Computer ethics | 17 | ok |
 | Basic Technology | Drawing & drawing instruments | 37 | ok |
 | Basic Technology | Materials: wood, metal, plastics | 49 | ok |
