@@ -265,40 +265,40 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Basic Technology | Tools & workshop safety | 54 | ok |
 | Basic Technology | Energy & simple machines | 45 | ok |
 
-## cultural-creative-arts — 949 questions — DONE
+## cultural-creative-arts — 942 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Visual Arts | Elements of art & design | 199 | ok |
+| Visual Arts | Elements of art & design | 196 | ok |
 | Visual Arts | Principles of design | 93 | ok |
 | Visual Arts | Colour & colour wheel | 57 | ok |
-| Visual Arts | Drawing, shading & perspective | 48 | ok |
-| Visual Arts | Painting & media | 91 | ok |
-| Visual Arts | Sculpture, modelling & ceramics | 87 | ok |
+| Visual Arts | Drawing, shading & perspective | 49 | ok |
+| Visual Arts | Painting & media | 92 | ok |
+| Visual Arts | Sculpture, modelling & ceramics | 86 | ok |
 | Visual Arts | Crafts: weaving, beads, tie-dye, batik | 126 | ok |
 | Visual Arts | Lettering & graphic design | 19 | ok |
 | Visual Arts | Nigerian & African art and artists | 18 | ok |
 | Music | Staff, clefs & notes | 84 | ok |
 | Music | Rests, time & rhythm | 114 | ok |
 | Music | Scales, intervals & sol-fa | 69 | ok |
-| Music | Dynamics, tempo & expression | 116 | ok |
+| Music | Dynamics, tempo & expression | 115 | ok |
 | Music | Western instruments & orchestra | 61 | ok |
 | Music | African & Nigerian instruments | 32 | ok |
-| Music | Voices, singing & choir | 100 | ok |
+| Music | Voices, singing & choir | 101 | ok |
 | Music | Nigerian music styles & musicians | 21 | ok |
-| Drama | Elements of drama | 69 | ok |
-| Drama | Types of drama | 56 | ok |
+| Drama | Elements of drama | 70 | ok |
+| Drama | Types of drama | 57 | ok |
 | Drama | Stage, stage areas & directions | 122 | ok |
-| Drama | Theatre personnel | 132 | ok |
-| Drama | Costume, make-up, props & lighting | 103 | ok |
-| Drama | Traditional African drama | 59 | ok |
+| Drama | Theatre personnel | 133 | ok |
+| Drama | Costume, make-up, props & lighting | 104 | ok |
+| Drama | Traditional African drama | 58 | ok |
 | Drama | Nigerian playwrights & plays | 24 | ok |
-| Drama | Mime, improvisation & puppetry | 46 | ok |
+| Drama | Mime, improvisation & puppetry | 45 | ok |
 | Dance | Elements of dance | 107 | ok |
-| Dance | Types & functions of dance | 51 | ok |
-| Dance | Nigerian traditional dances | 16 | ok |
-| Dance | Festivals & masquerades | 30 | ok |
-| Dance | Choreography & performance | 126 | ok |
+| Dance | Types & functions of dance | 48 | ok |
+| Dance | Nigerian traditional dances | 18 | ok |
+| Dance | Festivals & masquerades | 28 | ok |
+| Dance | Choreography & performance | 124 | ok |
 | Dance | Costume, props & safety in dance | 76 | ok |
 
 ## national-values-education — 843 questions — DONE
