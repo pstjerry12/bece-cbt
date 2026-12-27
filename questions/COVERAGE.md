@@ -301,13 +301,13 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Dance | Choreography & performance | 126 | ok |
 | Dance | Costume, props & safety in dance | 76 | ok |
 
-## national-values-education — 932 questions — DONE
+## national-values-education — 843 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Civic Education | Citizenship & national identity | 141 | ok |
+| Civic Education | Citizenship & national identity | 140 | ok |
 | Civic Education | Rights & duties | 51 | ok |
-| Civic Education | Constitution & rule of law | 72 | ok |
+| Civic Education | Constitution & rule of law | 69 | ok |
 | Civic Education | Arms & tiers of government | 144 | ok |
 | Civic Education | Democracy, elections & INEC | 52 | ok |
 | Civic Education | National symbols & unity | 46 | ok |
@@ -316,26 +316,23 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Civic Education | Drug abuse & NDLEA | 15 | ok |
 | Social Studies | Family, marriage & socialisation | 24 | ok |
 | Social Studies | Culture & customs | 50 | ok |
-| Social Studies | Population & migration | 35 | ok |
-| Social Studies | Environment & pollution | 20 | ok |
-| Social Studies | Maps, earth & solar system | 39 | ok |
-| Social Studies | Nigeria & world geography | 266 | ok |
-| Social Studies | Economy, money & banking | 113 | ok |
+| Social Studies | Population & migration | 34 | ok |
+| Social Studies | Environment & pollution | 19 | ok |
+| Social Studies | Maps, earth & solar system | 37 | ok |
+| Social Studies | Nigeria & world geography | 264 | ok |
+| Social Studies | Economy, money & banking | 112 | ok |
 | Social Studies | Transport & communication | 50 | ok |
 | Social Studies | Social problems: cultism, poverty, trafficking | 28 | ok |
-| Security Education | Security agencies | 99 | ok |
+| Security Education | Security agencies | 98 | ok |
 | Security Education | Personal safety & strangers | 18 | ok |
 | Security Education | Road safety | 58 | ok |
 | Security Education | Fire & home safety | 43 | ok |
-| Security Education | First aid | 33 | ok |
-| Security Education | Disasters & emergencies | 71 | ok |
+| Security Education | First aid | 32 | ok |
+| Security Education | Disasters & emergencies | 69 | ok |
 | Security Education | Crime, cyber safety & reporting | 51 | ok |
-| Christian & Islamic Religious Studies | Old Testament stories | 114 | ok |
-| Christian & Islamic Religious Studies | Life & teachings of Jesus | 53 | ok |
-| Christian & Islamic Religious Studies | Early church & Christian living | 71 | ok |
-| Christian & Islamic Religious Studies | Qur'an, suras & Hadith | 47 | ok |
-| Christian & Islamic Religious Studies | Pillars of Islam & worship | 63 | ok |
-| Christian & Islamic Religious Studies | Prophet Muhammad & Islamic history | 56 | ok |
+| Islamic Religious Studies | Qur'an, suras & Hadith | 42 | ok |
+| Islamic Religious Studies | Pillars of Islam & worship | 59 | ok |
+| Islamic Religious Studies | Prophet Muhammad & Islamic history | 45 | ok |
 
 ## physical-health-education — 984 questions — DONE
 
@@ -525,3 +522,36 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Colonial Nigeria | Berlin Conference & Royal Niger Company | 10 | ok |
 | Colonial Nigeria | Amalgamation | 16 | ok |
 | Colonial Nigeria | Nationalism & independence | 20 | ok |
+
+## christian-religious-studies — 310 questions — DONE
+
+| Section | Subtopic | Count | |
+|---|---|---|---|
+| Old Testament | Who God is & names of God | 13 | ok |
+| Old Testament | Creation | 41 | ok |
+| Old Testament | Marriage | 12 | ok |
+| Old Testament | Disobedience & the fall | 10 | ok |
+| Old Testament | Reconciliation: Jacob & Esau | 10 | ok |
+| Old Testament | Call to obedience: Abraham | 19 | ok |
+| Old Testament | Call to freedom: Moses & Deborah | 32 | ok |
+| Old Testament | Call to service: Joseph & Ruth | 16 | ok |
+| Old Testament | Call to repentance: David & Nineveh | 28 | ok |
+| Life and Ministry of Jesus | Birth & early life | 30 | ok |
+| Life and Ministry of Jesus | John the Baptist & baptism | 18 | ok |
+| Life and Ministry of Jesus | Temptation | 11 | ok |
+| Life and Ministry of Jesus | Call & mission of disciples | 52 | ok |
+| Life and Ministry of Jesus | Sermon on the Mount | 13 | ok |
+| Life and Ministry of Jesus | Parables | 11 | ok |
+| Life and Ministry of Jesus | Miracles | 15 | ok |
+| Life and Ministry of Jesus | Passion, death & burial | 21 | ok |
+| Life and Ministry of Jesus | Resurrection & ascension | 16 | ok |
+| The Early Church | Holy Spirit & Pentecost | 26 | ok |
+| The Early Church | Fellowship & deacons | 10 | ok |
+| The Early Church | Opposition & persecution | 36 | ok |
+| The Early Church | Peter's ministry | 26 | ok |
+| The Early Church | Paul's teachings & trials | 38 | ok |
+| Christian Living | Family & good name | 22 | ok |
+| Christian Living | Friendship & bad company | 12 | ok |
+| Christian Living | Community, church & worship | 47 | ok |
+| Christian Living | Unity, giving & humility | 39 | ok |
+| Christian Living | Peaceful co-existence & persecution | 18 | ok |

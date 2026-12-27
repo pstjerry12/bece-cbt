@@ -29,7 +29,7 @@ FILES = {
     "basic-science": "BECE_Basic_Science_1000.csv",
     "business-studies": "BECE_Business_Studies_1000.csv",
     "history": "BECE_History_1000.csv",
-    "christian-religious-studies": "draft/BECE_Christian_Religious_Studies_1000.csv",
+    "christian-religious-studies": "BECE_Christian_Religious_Studies_1000.csv",
 }
 NEW = {"yoruba-language": ("Yoruba Language", ["Language", "Literature", "Culture"]),
        "basic-science": ("Basic Science", ["Living Things", "Environment", "Energy", "Science and Development"]),

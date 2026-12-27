@@ -310,12 +310,9 @@ SUB["national-values-education"] = [
  ("Security Education","First aid",r"first aid|bandage|bleed|wound|cut|faint|snake bite|burn|choking|CPR|drowning"),
  ("Security Education","Disasters & emergencies",r"disaster|emergency|flood|earthquake|NEMA|SEMA|evacuat|112|199|alarm"),
  ("Security Education","Crime, cyber safety & reporting",r"crime|criminal|robber|thief|steal|cyber|internet|phone|scam|report|suspicious|insecurity|terror|bomb"),
- ("Christian & Islamic Religious Studies","Old Testament stories",r"creation|adam|eve|noah|abraham|isaac|jacob|joseph|moses|commandment|david|solomon|samuel|elijah|daniel|jonah|exodus|israelites"),
- ("Christian & Islamic Religious Studies","Life & teachings of Jesus",r"jesus|christ|disciple|parable|miracle|sermon|resurrection|crucifi|easter|christmas|baptism|bethlehem|lord.s prayer"),
- ("Christian & Islamic Religious Studies","Early church & Christian living",r"apostle|paul|peter|pentecost|holy spirit|church|christian|bible|love your|forgive"),
- ("Christian & Islamic Religious Studies","Qur'an, suras & Hadith",r"qur.?an|sura|surah|fatiha|hadith|revelation|tajweed|tajwid|ayah|verse"),
- ("Christian & Islamic Religious Studies","Pillars of Islam & worship",r"pillar|shahada|salat|solat|prayer|zakat|fast|ramadan|hajj|mosque|ablution|wudu|eid|sallah"),
- ("Christian & Islamic Religious Studies","Prophet Muhammad & Islamic history",r"muhammad|prophet|hijra|hijrah|mecca|makkah|medina|madinah|seerah|sira|caliph|companion|khadijah"),
+ ("Islamic Religious Studies","Qur'an, suras & Hadith",r"qur.?an|sura|surah|fatiha|hadith|revelation|tajweed|tajwid|ayah|verse"),
+ ("Islamic Religious Studies","Pillars of Islam & worship",r"pillar|shahada|salat|solat|prayer|zakat|fast|ramadan|hajj|mosque|ablution|wudu|eid|sallah"),
+ ("Islamic Religious Studies","Prophet Muhammad & Islamic history",r"muhammad|prophet|hijra|hijrah|mecca|makkah|medina|madinah|seerah|sira|caliph|companion|khadijah"),
 ]
 
 SUB["physical-health-education"] = [
@@ -493,6 +490,37 @@ SUB["history"] = [
  ("Colonial Nigeria","Berlin Conference & Royal Niger Company",r"berlin|effective occupation|goldie|royal niger|charter"),
  ("Colonial Nigeria","Amalgamation",r"amalgamat|1914|flora shaw|protectorate|lieutenant-governor|railway"),
  ("Colonial Nigeria","Nationalism & independence",r"nationalis|macaulay|nncp|nndp|ncnc|azikiwe|awolowo|action group|ahmadu bello|tafawa|ransome|margaret ekpo|constitution|independence"),
+]
+
+SUB["christian-religious-studies"] = [
+ ("Old Testament","Who God is & names of God",r"olorun|chukwu|ubangiji|omnipo|omnisci|omnipres|attribute|names? of god|supreme|eternal|I AM"),
+ ("Old Testament","Creation",r"creat|day of|adam|dust|rib|image of god|dominion|garden of eden"),
+ ("Old Testament","Marriage",r"marri|husband|wife|one flesh|helper|fruitful"),
+ ("Old Testament","Disobedience & the fall",r"serpent|forbidden|disobe|fall of|tree of|naked|curse"),
+ ("Old Testament","Reconciliation: Jacob & Esau",r"jacob|esau|reconcil"),
+ ("Old Testament","Call to obedience: Abraham",r"abra|isaac|moriah|haran|jireh|sarah"),
+ ("Old Testament","Call to freedom: Moses & Deborah",r"moses|burning bush|pharaoh|exodus|deborah|barak|sisera|jael"),
+ ("Old Testament","Call to service: Joseph & Ruth",r"joseph|potiphar|ruth|naomi|orpah|boaz"),
+ ("Old Testament","Call to repentance: David & Nineveh",r"david|nathan|bathsheba|nineveh|jonah"),
+ ("Life and Ministry of Jesus","Birth & early life",r"birth|born|bethlehem|manger|shepherd|wise men|gabriel|simeon|anna|circumcis|nazareth|twelve years"),
+ ("Life and Ministry of Jesus","John the Baptist & baptism",r"john the baptist|baptis|jordan|dove|locust"),
+ ("Life and Ministry of Jesus","Temptation",r"tempt|wilderness|devil|satan|pinnacle"),
+ ("Life and Ministry of Jesus","Call & mission of disciples",r"disciple|apostle|fisher|zebedee|matthew|levi|seventy|follow me"),
+ ("Life and Ministry of Jesus","Sermon on the Mount",r"beatitude|blessed are|salt|light of the world|enem|lord.s prayer|worry|lilies|sermon"),
+ ("Life and Ministry of Jesus","Parables",r"parable|sower|prodigal|lost sheep|lost coin|talents|virgins|samaritan|rich fool|lazarus|tares"),
+ ("Life and Ministry of Jesus","Miracles",r"miracle|heal|water into wine|storm|five thousand|walk(ed)? on|centurion|nain|raised|blind|leper"),
+ ("Life and Ministry of Jesus","Passion, death & burial",r"triumphal|last supper|judas|gethsemane|caiaphas|pilate|denied|cross|crucif|golgotha|tomb|veil|cyrene"),
+ ("Life and Ministry of Jesus","Resurrection & ascension",r"resurrect|risen|emmaus|thomas|ascen|great commission|carried up|empty tomb"),
+ ("The Early Church","Holy Spirit & Pentecost",r"pentecost|holy spirit|holy ghost|tongues|joel"),
+ ("The Early Church","Fellowship & deacons",r"fellowship|common|ananias|sapphira|deacon|seven men|barnabas|widows|steadfast|laid hands|chosen to serve"),
+ ("The Early Church","Opposition & persecution",r"arrest|stephen|ston|persecut|gamaliel|saul|prison|herod|sanhedrin|council"),
+ ("The Early Church","Peter's ministry",r"peter|aeneas|dorcas|tabitha|cornelius|simon the sorcerer|joppa"),
+ ("The Early Church","Paul's teachings & trials",r"paul|felix|festus|agrippa|caesar|thessalon|labour|work|authorit|charity"),
+ ("Christian Living","Family & good name",r"parent|children|father|mother|honour|good name|train up"),
+ ("Christian Living","Friendship & bad company",r"friend|jonathan|company|companion|rehoboam|shadrach|mother-in-law|wise people"),
+ ("Christian Living","Community, church & worship",r"church|assembl|worship|pray|bible|scripture|word of god|neighbour"),
+ ("Christian Living","Unity, giving & humility",r"unity|united|giv|humil|faith.*works|works"),
+ ("Christian Living","Peaceful co-existence & persecution",r"peace|abimelech|onesimus|philemon|toleran|persecut|enem|unbeliev|non-christian"),
 ]
 
 def run(slug, target=10):

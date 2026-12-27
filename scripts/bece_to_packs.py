@@ -34,11 +34,12 @@ SUBJECTS = {
     "basic-science": ("BSC", "Basic Science"),
     "business-studies": ("BUS", "Business Studies"),
     "history": ("HIS", "History"),
+    "christian-religious-studies": ("CRS", "Christian Religious Studies"),
 }
 
-REVIEWED_AT = "2026-12-26"
+REVIEWED_AT = "2026-12-27"
 # Raise when the bank changes, so phones that already seeded a pack load the new one.
-PACK_VERSION = 2
+PACK_VERSION = 3
 FREE_ONE_IN = 5  # about one question in five is open on the free plan
 
 
