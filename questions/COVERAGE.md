@@ -370,7 +370,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Physical Fitness & Sports | Racket & other games | 41 | ok |
 | Physical Fitness & Sports | Sports organisations & Olympics | 14 | ok |
 
-## pre-vocational-studies — 987 questions — DONE
+## pre-vocational-studies — 985 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
@@ -385,8 +385,8 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Home Economics | Family & family living | 28 | ok |
 | Home Economics | Food, nutrition & cooking methods | 118 | ok |
 | Home Economics | Kitchen & food storage | 86 | ok |
-| Home Economics | Clothing & textiles | 116 | ok |
-| Home Economics | Sewing & the sewing machine | 110 | ok |
+| Home Economics | Clothing & textiles | 114 | ok |
+| Home Economics | Sewing & the sewing machine | 109 | ok |
 | Home Economics | Laundry & care of clothes | 76 | ok |
 | Home Economics | Home management & the house | 130 | ok |
 | Home Economics | Personal grooming & etiquette | 12 | ok |
@@ -396,7 +396,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Technical Arts | Metalwork | 94 | ok |
 | Technical Arts | Building & construction | 66 | ok |
 | Technical Arts | Electricity & electronics | 77 | ok |
-| Technical Arts | Technical drawing | 80 | ok |
+| Technical Arts | Technical drawing | 79 | ok |
 | Technical Arts | Workshop safety & maintenance | 41 | ok |
 | Technical Arts | Simple machines & energy | 67 | ok |
 | Commercial Studies | Trade: home & foreign | 93 | ok |
