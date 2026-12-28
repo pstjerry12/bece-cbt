@@ -9,10 +9,12 @@ import { setSatisfaction, getSatisfaction } from "../lib/store";
  * @param chosen  controlled chosen option index (for review)
  * @param onAnswer(q, chosenIndex)  called on select
  */
-export default function QuestionCard({ q, subjectSlug, showExplanation = true, locked = false, chosen, onAnswer }) {
+export default function QuestionCard({ q, subjectSlug, showExplanation = true, locked = false, chosen, onAnswer, revealAlways = false }) {
   const [picked, setPicked] = useState(chosen != null ? chosen : null);
   const selected = picked != null ? picked : (chosen != null ? chosen : null);
   const correctIdx = q.answer.charCodeAt(0) - 65; // A=0
+  // In an exam review, show the key and explanation even for an unanswered question.
+  const revealed = selected != null || revealAlways;
 
   function pick(i) {
     if (locked || selected != null) return;
@@ -23,7 +25,7 @@ export default function QuestionCard({ q, subjectSlug, showExplanation = true, l
   const letters = ["A", "B", "C", "D"];
 
   return (
-    <div className={"qcard" + (selected != null ? " answered" : "")}>
+    <div className={"qcard" + (revealed ? " answered" : "")}>
       <div className="qmeta">
         <span className={"chip diff-" + q.difficulty.toLowerCase()}>{q.difficulty}</span>
         <span className="qtopic">{q.topic}</span>
@@ -34,7 +36,7 @@ export default function QuestionCard({ q, subjectSlug, showExplanation = true, l
           const isCorrect = i === correctIdx;
           const isPicked = i === selected;
           let cls = "opt";
-          if (selected != null) {
+          if (revealed) {
             if (isCorrect) cls += " correct";
             else if (isPicked) cls += " wrong";
             else cls += " dim";
@@ -47,10 +49,10 @@ export default function QuestionCard({ q, subjectSlug, showExplanation = true, l
           );
         })}
       </div>
-      {selected != null && showExplanation && (
+      {revealed && showExplanation && (
         <div className={"explain " + (selected === correctIdx ? "ok" : "bad")}>
           <div className="explain-head">
-            {selected === correctIdx ? "✓ Correct." : `✗ Not quite. Answer is ${letters[correctIdx]}.`}
+            {selected === correctIdx ? "✓ Correct." : selected == null ? `Not answered. Answer is ${letters[correctIdx]}.` : `✗ Not quite. Answer is ${letters[correctIdx]}.`}
           </div>
           {q.explanation && <p>{q.explanation}</p>}
           {subjectSlug && (

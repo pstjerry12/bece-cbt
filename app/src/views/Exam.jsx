@@ -1,10 +1,12 @@
-import React, { useEffect, useMemo, useState } from "react";
-import { loadSubject, MOCK_SECONDS_PER_SUBJECT, MOCK_QUESTIONS_PER_SUBJECT, MOCK_MIX, gradeFor } from "../lib/data";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { loadSubject, MOCK_MIX, gradeFor } from "../lib/data";
 import { recordAnswer, recordMockResult } from "../lib/store";
+import { QUESTIONS_PER_SUBJECT, EXAM_MINUTES, examOrder } from "../lib/subjects";
 import QuestionCard from "../components/QuestionCard.jsx";
+import { Center, Spin } from "../App.jsx";
 
-const SUBJECTS_PER_MOCK = 4;
-const EXAM_KEY = "bece_cbt_exam_v1";
+export const EXAM_KEY = "bece_cbt_exam_v2";
+const LETTERS = ["A", "B", "C", "D"];
 
 function shuffle(arr) {
   const pool = [...arr];
@@ -15,233 +17,288 @@ function shuffle(arr) {
   return pool;
 }
 
-// Pick 15 questions with a BECE-like mix (10 Easy / 3 Medium / 2 Hard).
-// If a level runs short, fill from the other levels so the count is always 15.
+// 25 questions with a BECE-like mix of levels; short levels are filled from the rest.
 function pickBalanced(questions) {
   const picked = [];
   for (const [level, n] of Object.entries(MOCK_MIX)) {
     picked.push(...shuffle(questions.filter(q => q.difficulty === level)).slice(0, n));
   }
-  if (picked.length < MOCK_QUESTIONS_PER_SUBJECT) {
+  if (picked.length < QUESTIONS_PER_SUBJECT) {
     const ids = new Set(picked.map(q => q.id));
-    picked.push(...shuffle(questions.filter(q => !ids.has(q.id))).slice(0, MOCK_QUESTIONS_PER_SUBJECT - picked.length));
+    picked.push(...shuffle(questions.filter(q => !ids.has(q.id))).slice(0, QUESTIONS_PER_SUBJECT - picked.length));
   }
-  return shuffle(picked);
+  return shuffle(picked.slice(0, QUESTIONS_PER_SUBJECT));
 }
 
-function saveExam(data) {
-  try { localStorage.setItem(EXAM_KEY, JSON.stringify(data)); } catch { /* ignore */ }
-}
-function clearExam() {
-  try { localStorage.removeItem(EXAM_KEY); } catch { /* ignore */ }
-}
-function readExam() {
-  try { return JSON.parse(localStorage.getItem(EXAM_KEY)); } catch { return null; }
+const read = () => { try { return JSON.parse(localStorage.getItem(EXAM_KEY)); } catch { return null; } };
+const write = d => { try { localStorage.setItem(EXAM_KEY, JSON.stringify(d)); } catch { /* full or blocked */ } };
+const clear = () => { try { localStorage.removeItem(EXAM_KEY); } catch { /* blocked */ } };
+
+const isRight = (q, a) => a != null && a === q.answer.charCodeAt(0) - 65;
+
+function timerLevel(sec) {
+  if (sec > 15 * 60) return "green";
+  if (sec > 5 * 60) return "amber";
+  return "red";
 }
 
-function pickSubjects(index) {
-  // default: 4 subjects; user can change
-  return index.subjects.slice(0, SUBJECTS_PER_MOCK).map(s => s.slug);
-}
-
-export default function Exam({ index, onChange }) {
-  const [chosen, setChosen] = useState(pickSubjects(index));
-  const [stage, setStage] = useState("setup"); // setup | running | review
-  const [subs, setSubs] = useState([]); // [{slug, questions[], answers: Array(null|idx)}]
-  const [idx, setIdx] = useState(0); // current question position in the flat list
-  const [timeLeft, setTimeLeft] = useState(0);
-  const [startedAt, setStartedAt] = useState(null);
+export default function Exam({ chosen, onHome }) {
+  const [subs, setSubs] = useState(null); // [{slug, name, questions, answers, flags, visited}]
+  const [si, setSi] = useState(0);
+  const [qi, setQi] = useState(0);
   const [endAt, setEndAt] = useState(null);
-  const [finished, setFinished] = useState(null);
+  const [left, setLeft] = useState(0);
+  const [confirm, setConfirm] = useState(false);
+  const [result, setResult] = useState(null);
+  const [reviewSi, setReviewSi] = useState(0);
+  const done = useRef(false);
 
-  async function start() {
-    const loaded = [];
-    for (const slug of chosen) {
-      const data = await loadSubject(slug);
-      const questions = pickBalanced(data.questions);
-      loaded.push({ slug, subject: data, questions, answers: new Array(questions.length).fill(null) });
-    }
-    const end = Date.now() + loaded.length * MOCK_SECONDS_PER_SUBJECT * 1000;
-    setSubs(loaded);
-    setIdx(0);
-    setEndAt(end);
-    setTimeLeft(loaded.length * MOCK_SECONDS_PER_SUBJECT);
-    setStartedAt(Date.now());
-    setStage("running");
-    persist(loaded, 0, end);
-  }
-
-  // Save the running exam so a refresh or app switch does not lose it.
-  function persist(list, position, end) {
-    saveExam({
-      chosen,
-      endAt: end,
-      idx: position,
-      subs: list.map(s => ({ slug: s.slug, ids: s.questions.map(q => q.id), answers: s.answers })),
-    });
-  }
-
-  // Resume an exam that was in progress when the page was closed.
+  // Start a new sitting, or resume the one saved when the page was closed.
   useEffect(() => {
-    const saved = readExam();
-    if (!saved || !saved.subs || !saved.endAt) return;
     (async () => {
-      const loaded = [];
-      for (const sv of saved.subs) {
-        const data = await loadSubject(sv.slug);
-        const byId = new Map(data.questions.map(q => [q.id, q]));
-        const questions = sv.ids.map(id => byId.get(id)).filter(Boolean);
-        loaded.push({ slug: sv.slug, subject: data, questions, answers: sv.answers.slice(0, questions.length) });
+      const saved = read();
+      if (saved?.subs && saved.endAt) {
+        const list = [];
+        for (const sv of saved.subs) {
+          const data = await loadSubject(sv.slug);
+          const byId = new Map(data.questions.map(q => [q.id, q]));
+          const questions = sv.ids.map(id => byId.get(id)).filter(Boolean);
+          list.push({ slug: sv.slug, name: data.display || data.subject, questions,
+            answers: sv.answers.slice(0, questions.length), flags: sv.flags || [], visited: sv.visited || [] });
+        }
+        setSubs(list); setSi(saved.si || 0); setQi(saved.qi || 0); setEndAt(saved.endAt);
+        return;
       }
-      setChosen(saved.chosen);
-      setSubs(loaded);
-      setIdx(Math.min(saved.idx || 0, Math.max(0, loaded.flatMap(s => s.questions).length - 1)));
-      setEndAt(saved.endAt);
-      setTimeLeft(Math.max(0, Math.round((saved.endAt - Date.now()) / 1000)));
-      setStage("running");
+      if (!chosen?.length) { onHome(); return; }
+      const list = [];
+      for (const slug of examOrder(chosen)) {
+        const data = await loadSubject(slug);
+        const questions = pickBalanced(data.questions);
+        list.push({ slug, name: data.display || data.subject, questions,
+          answers: new Array(questions.length).fill(null), flags: [], visited: [0] });
+      }
+      setSubs(list); setEndAt(Date.now() + EXAM_MINUTES * 60 * 1000);
     })();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // countdown
+  // Save after every change so a refresh or a closed tab loses nothing.
   useEffect(() => {
-    if (stage !== "running") return;
-    if (!endAt) return;
+    if (!subs || result) return;
+    write({ endAt, si, qi, subs: subs.map(s => ({ slug: s.slug, ids: s.questions.map(q => q.id),
+      answers: s.answers, flags: s.flags, visited: s.visited })) });
+  }, [subs, si, qi, endAt, result]);
+
+  const submit = useCallback((auto = false) => {
+    if (done.current || !subs) return;
+    done.current = true;
+    clear();
+    let total = 0, correct = 0;
+    const perSubject = subs.map(s => {
+      let c = 0;
+      s.questions.forEach((q, i) => {
+        total++;
+        const a = s.answers[i];
+        if (a != null) recordAnswer(s.slug, q.id, q.topic, isRight(q, a), "mock");
+        if (isRight(q, a)) { c++; correct++; }
+      });
+      return { slug: s.slug, name: s.name, c, n: s.questions.length, pct: Math.round((c / s.questions.length) * 100) };
+    });
+    const pct = total ? correct / total : 0;
+    recordMockResult(subs.map(s => s.slug), pct, { perSubject, auto });
+    setConfirm(false);
+    setResult({ total, correct, pct, perSubject, auto });
+  }, [subs]);
+
+  // Wall-clock countdown: keeps running while the page is closed.
+  useEffect(() => {
+    if (!endAt || result) return;
     const tick = () => {
-      const left = Math.max(0, Math.round((endAt - Date.now()) / 1000));
-      setTimeLeft(left);
-      if (left <= 0) finish(true);
+      const s = Math.max(0, Math.round((endAt - Date.now()) / 1000));
+      setLeft(s);
+      if (s <= 0) submit(true);
     };
     tick();
     const iv = setInterval(tick, 1000);
     return () => clearInterval(iv);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [stage, subs, endAt]);
+  }, [endAt, result, submit]);
 
-  const flat = useMemo(() => subs.flatMap(s => s.questions.map((q, qi) => ({ s, qi, q }))), [subs]);
-  const cur = stage === "running" && flat.length ? flat[idx] : null;
+  const go = useCallback((nsi, nqi) => {
+    setSubs(list => list.map((s, i) => i === nsi && !s.visited.includes(nqi)
+      ? { ...s, visited: [...s.visited, nqi] } : s));
+    setSi(nsi); setQi(nqi);
+  }, []);
 
-  function answer(i) {
-    if (!cur) return;
-    const s = cur.s, q = cur.q;
-    s.answers[cur.qi] = i;
-    recordAnswer(s.slug, q.id, q.topic, i === q.answer.charCodeAt(0) - 65, "mock");
-    const next = idx + 1 < flat.length ? idx + 1 : idx;
-    setSubs([...subs]);
-    setIdx(next);
-    persist(subs, next, endAt);
-  }
+  const step = useCallback(d => {
+    if (!subs) return;
+    const n = subs[si].questions.length;
+    if (qi + d >= 0 && qi + d < n) go(si, qi + d);
+    else if (d > 0 && si + 1 < subs.length) go(si + 1, 0);
+    else if (d < 0 && si > 0) go(si - 1, subs[si - 1].questions.length - 1);
+  }, [subs, si, qi, go]);
 
-  function finish(auto = false) {
-    if (stage === "review") return;
-    clearExam();
-    let total = 0, correct = 0;
-    const perSubject = subs.map(s => {
-      let c = 0;
-      s.questions.forEach((q, qi) => {
-        total++;
-        if (s.answers[qi] != null && s.answers[qi] === q.answer.charCodeAt(0) - 65) { c++; correct++; }
-      });
-      return { slug: s.slug, name: s.subject.display || s.subject.subject, pct: Math.round((c / s.questions.length) * 100), c, n: s.questions.length };
-    });
-    const pct = total ? correct / total : 0;
-    recordMockResult(chosen, pct, { perSubject, auto });
-    setFinished({ total, correct, perSubject, pct, auto });
-    setStage("review");
-  }
+  const choose = useCallback(i => {
+    setSubs(list => list.map((s, k) => k !== si ? s
+      : { ...s, answers: s.answers.map((a, j) => j === qi ? i : a) }));
+  }, [si, qi]);
 
-  function reset() {
-    clearExam();
-    setEndAt(null);
-    setStage("setup");
-    setSubs([]);
-    setFinished(null);
-  }
+  const flag = useCallback(() => {
+    setSubs(list => list.map((s, k) => k !== si ? s
+      : { ...s, flags: s.flags.includes(qi) ? s.flags.filter(x => x !== qi) : [...s.flags, qi] }));
+  }, [si, qi]);
 
-  const mm = String(Math.floor(timeLeft / 60)).padStart(2, "0");
-  const ss = String(timeLeft % 60).padStart(2, "0");
+  // CBT keys, as in the JAMB CBT: A–D answer, N next, P previous, R flag, S submit (Y/N to confirm).
+  useEffect(() => {
+    if (!subs || result) return;
+    const onKey = e => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const k = e.key.toUpperCase();
+      if (confirm) {
+        if (k === "Y") submit();
+        if (k === "N" || k === "ESCAPE") setConfirm(false);
+        return;
+      }
+      const opt = LETTERS.indexOf(k);
+      if (opt >= 0) choose(opt);
+      else if (k === "N") step(1);
+      else if (k === "P") step(-1);
+      else if (k === "R") flag();
+      else if (k === "S") setConfirm(true);
+      else return;
+      e.preventDefault();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [subs, result, confirm, choose, step, flag, submit]);
 
-  if (stage === "setup") {
+  const tally = useMemo(() => subs?.map(s => {
+    const answered = s.answers.filter(a => a != null).length;
+    return { name: s.name, answered, unanswered: s.questions.length - answered, flagged: s.flags.length, n: s.questions.length };
+  }), [subs]);
+
+  if (!subs) return <Center msg="Getting your questions ready…"><Spin /></Center>;
+
+  if (result) {
+    const grade = gradeFor(result.pct * 100);
+    const rs = subs[reviewSi];
     return (
-      <div className="exam-setup">
-        <h2>Timed CBT Mock</h2>
-        <p>Answer {MOCK_QUESTIONS_PER_SUBJECT} questions in each of {SUBJECTS_PER_MOCK} subjects, one hour per subject — timed like the real exam. No explanations during the mock; they appear at review.</p>
-        <div className="chiprow">
-          {index.subjects.map(s => (
-            <button key={s.slug} className={"chip" + (chosen.includes(s.slug) ? " on" : "")}
-              disabled={!chosen.includes(s.slug) && chosen.length >= SUBJECTS_PER_MOCK}
-              onClick={() => setChosen(c => c.includes(s.slug) ? c.filter(x => x !== s.slug) : [...c, s.slug])}>
-              {s.display}
+      <div className="result">
+        <div className="banner">
+          <small>Junior WAEC practice{result.auto ? " · time ran out" : ""}</small>
+          <div className="banner-big">{result.correct}<span>/{result.total}</span></div>
+          <div>{Math.round(result.pct * 100)}% · practice grade <strong>{grade.grade}</strong> ({grade.label})</div>
+        </div>
+        <div className="subj-cards">
+          {result.perSubject.map(p => {
+            const g = gradeFor(p.pct);
+            return (
+              <div key={p.slug} className="subj-card">
+                <div><strong>{p.name}</strong><small>{p.c} of {p.n} correct · {p.pct}%</small></div>
+                <span className="gradepill">{g.grade}</span>
+              </div>
+            );
+          })}
+        </div>
+        <p className="note">This is a practice estimate, not an official BECE result.</p>
+
+        <h2 className="step">Review answers</h2>
+        <div className="subtabs">
+          {subs.map((s, i) => (
+            <button key={s.slug} className={i === reviewSi ? "on" : ""} onClick={() => setReviewSi(i)}>
+              {s.name} <small>{result.perSubject[i].c}/{s.questions.length}</small>
             </button>
           ))}
         </div>
-        <div className="hint">{chosen.length} of {SUBJECTS_PER_MOCK} subjects selected — pick exactly {SUBJECTS_PER_MOCK}</div>
-        <button className="btn big" disabled={chosen.length !== SUBJECTS_PER_MOCK} onClick={start}>Start mock · {SUBJECTS_PER_MOCK * MOCK_SECONDS_PER_SUBJECT / 60} min</button>
-      </div>
-    );
-  }
-
-  if (stage === "running") {
-    const subjLabel = cur ? (flat[idx].s.subject.display || flat[idx].s.subject.subject) : "";
-    return (
-      <div className="mockrun">
-        <div className="mocktop">
-          <span className="clock">{mm}:{ss}</span>
-          <span className="mocksub">{subjLabel} · {idx + 1}/{flat.length}</span>
-        </div>
-        {cur ? (
-          <>
-            <h3 className="qtext">{cur.q.q}</h3>
-            <div className="opts">
-              {cur.q.options.map((o, i) => (
-                <button key={i} className="opt" onClick={() => answer(i)}>
-                  <span className="opt-l">{["A", "B", "C", "D"][i]}</span><span>{o}</span>
-                </button>
-              ))}
+        <div className="qstream">
+          {rs.questions.map((q, i) => (
+            <div key={rs.slug + q.id}>
+              <div className="qnum">Question {i + 1}{rs.answers[i] == null ? " · not answered" : ""}</div>
+              <QuestionCard q={q} chosen={rs.answers[i]} locked subjectSlug={rs.slug} revealAlways />
             </div>
-          </>
-        ) : null}
-        <div className="navgrid">
-          {flat.map((f, i) => (
-            <button key={i} className={"navq" + (i === idx ? " on" : "") + (f.s.answers[f.qi] != null ? " done" : "")}
-              onClick={() => setIdx(i)}>{i + 1}</button>
           ))}
         </div>
-        <button className="btn big" onClick={() => finish()}>Finish & review</button>
+        <button className="btn big" onClick={onHome}>Back to home</button>
       </div>
     );
   }
 
-  // review
-  const grade = gradeFor(finished ? finished.pct * 100 : 0);
+  const s = subs[si];
+  const q = s.questions[qi];
+  const mm = String(Math.floor(left / 60)).padStart(2, "0");
+  const ss = String(left % 60).padStart(2, "0");
+  const isLast = si === subs.length - 1 && qi === s.questions.length - 1;
+
   return (
-    <div className="mockreview">
-      <div className="result-card">
-        <div className="result-big">{Math.round(finished.pct * 100)}%</div>
-        <div>{finished.correct} of {finished.total} correct{finished.auto ? " (time expired)" : ""}</div>
-        <div className="grade"><span className="grade-lg">{grade.grade}</span> {grade.label} — {grade.note}</div>
+    <div className="player">
+      <div className="player-top">
+        <span className={"timer " + timerLevel(left)}>⏱ {mm}:{ss}</span>
+        <button className="btn sm ghost" onClick={() => setConfirm(true)}>Submit</button>
       </div>
-      <div className="per-subject">
-        {finished.perSubject.map(p => {
-          const g = gradeFor(p.pct);
-          return (
-            <div key={p.slug} className="psrow">
-              <strong>{p.name}</strong>
-              <span>{p.c}/{p.n} ({p.pct}%)</span>
-              <span className="ps-grade">{g.grade}</span>
+
+      <div className="subtabs">
+        {subs.map((x, i) => (
+          <button key={x.slug} className={i === si ? "on" : ""} onClick={() => go(i, 0)}>
+            {x.name} <small>{tally[i].answered}/{x.questions.length}</small>
+          </button>
+        ))}
+      </div>
+
+      <div className="qhead">
+        <span>Question {qi + 1} of {s.questions.length}</span>
+        {s.flags.includes(qi) && <span className="flagtag">⚑ Flagged</span>}
+      </div>
+      <div className="qtext">{q.q}</div>
+      <div className="optcards">
+        {q.options.map((o, i) => (
+          <button key={i} className={"optcard" + (s.answers[qi] === i ? " on" : "")} onClick={() => choose(i)}>
+            <span className="optcard-l">{LETTERS[i]}</span><span>{o}</span>
+          </button>
+        ))}
+      </div>
+
+      <div className="navbtns">
+        <button className="btn ghost" disabled={si === 0 && qi === 0} onClick={() => step(-1)}>‹ Previous</button>
+        <button className={"btn ghost" + (s.flags.includes(qi) ? " flagged" : "")} onClick={flag}>⚑ Flag</button>
+        {isLast
+          ? <button className="btn" onClick={() => setConfirm(true)}>Submit</button>
+          : <button className="btn" onClick={() => step(1)}>Next ›</button>}
+      </div>
+
+      <div className="gridcard">
+        <div className="qgrid">
+          {s.questions.map((_, i) => {
+            const cls = s.flags.includes(i) ? "flagged" : s.answers[i] != null ? "answered"
+              : s.visited.includes(i) ? "seen" : "";
+            return <button key={i} className={"gq " + cls + (i === qi ? " cur" : "")} onClick={() => go(si, i)}>{i + 1}</button>;
+          })}
+        </div>
+        <div className="legend">
+          <span><i className="gq" />Not visited</span>
+          <span><i className="gq seen" />Not answered</span>
+          <span><i className="gq answered" />Answered</span>
+          <span><i className="gq flagged" />Flagged</span>
+        </div>
+        <p className="keys">Keyboard: A–D answer · N next · P previous · R flag · S submit</p>
+      </div>
+
+      {confirm && (
+        <div className="modal-bg" onClick={() => setConfirm(false)}>
+          <div className="modal" onClick={e => e.stopPropagation()}>
+            <h3>Submit your exam?</h3>
+            <table className="tally">
+              <thead><tr><th>Subject</th><th>Answered</th><th>Unanswered</th><th>Flagged</th></tr></thead>
+              <tbody>{tally.map(t => (
+                <tr key={t.name}><td>{t.name}</td><td>{t.answered}</td><td>{t.unanswered}</td><td>{t.flagged}</td></tr>
+              ))}</tbody>
+            </table>
+            <p className="note">You can't change your answers after submitting.</p>
+            <div className="modal-btns">
+              <button className="btn ghost" onClick={() => setConfirm(false)}>Cancel (N)</button>
+              <button className="btn" onClick={() => submit()}>Submit (Y)</button>
             </div>
-          );
-        })}
-      </div>
-      <h3>Answer review</h3>
-      <div className="qstream">
-        {subs.map((s, si) => s.questions.map((q, qi) => {
-          const ai = s.answers[qi];
-          return (
-            <QuestionCard key={s.slug + q.id} q={q} chosen={ai} locked onAnswer={() => {}} />
-          );
-        }))}
-      </div>
-      <button className="btn big" onClick={reset}>New mock</button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
