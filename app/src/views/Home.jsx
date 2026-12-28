@@ -20,12 +20,13 @@ function Step({ n, children }) {
   return <h2 className="step"><span className="step-n">{n}</span>{children}</h2>;
 }
 
-export default function Home({ index, mode, setMode, onStartExam, onLearn, onDrill }) {
+export default function Home({ index, onStartExam, onLearn, onDrill }) {
   const [chosen, setChosen] = useState([ENGLISH]);
-  const [learnSlug, setLearnSlug] = useState(null);
+  const [popup, setPopup] = useState(false);
+  const [pickFor, setPickFor] = useState(null); // "learn" | "drill": choose one ticked subject
   const groups = groupSubjects(index.subjects);
-  const current = MODES.find(m => m.id === mode);
   const totalQ = index.subjects.reduce((n, s) => n + s.count, 0);
+  const names = new Map(index.subjects.map(s => [s.slug, s.display]));
 
   function toggle(slug) {
     if (slug === ENGLISH) return;
@@ -33,35 +34,30 @@ export default function Home({ index, mode, setMode, onStartExam, onLearn, onDri
       : c.length >= MAX_SUBJECTS ? c : [...c, slug]);
   }
 
+  function choose(mode) {
+    if (mode === "exam") { onStartExam(chosen); return; }
+    const go = mode === "learn" ? onLearn : onDrill;
+    // Learn and Topic Drill work on one subject: ask which, unless only one is ticked.
+    const others = chosen.filter(s => s !== ENGLISH);
+    if (others.length === 0) go(ENGLISH);
+    else if (chosen.length === 1) go(chosen[0]);
+    else setPickFor(mode);
+  }
+
+  function close() { setPopup(false); setPickFor(null); }
+
   function rowFor(s) {
     const score = subjectScore(s.slug);
     const sub = `${s.count.toLocaleString("en")} questions${score !== null ? ` · your score ${score}%` : ""}`;
-    if (mode === "exam") {
-      const locked = s.slug === ENGLISH;
-      const on = chosen.includes(s.slug);
-      const full = !on && chosen.length >= MAX_SUBJECTS;
-      return (
-        <label key={s.slug} className={"srow" + (locked ? " locked" : "") + (full ? " full" : "")}>
-          <span className="srow-body"><span className="srow-name">{s.display}</span>
-            <small>{locked ? "Compulsory" : sub}</small></span>
-          <input type="checkbox" checked={on} disabled={locked || full} onChange={() => toggle(s.slug)} />
-        </label>
-      );
-    }
-    if (mode === "learn") {
-      return (
-        <label key={s.slug} className="srow">
-          <span className="srow-body"><span className="srow-name">{s.display}</span><small>{sub}</small></span>
-          <input type="radio" name="learn" checked={learnSlug === s.slug} onChange={() => setLearnSlug(s.slug)} />
-        </label>
-      );
-    }
+    const locked = s.slug === ENGLISH;
+    const on = chosen.includes(s.slug);
+    const full = !on && chosen.length >= MAX_SUBJECTS;
     return (
-      <button key={s.slug} className="srow" onClick={() => onDrill(s.slug)}>
+      <label key={s.slug} className={"srow" + (locked ? " locked" : "") + (full ? " full" : "")}>
         <span className="srow-body"><span className="srow-name">{s.display}</span>
-          <small>{s.topics.length} topics · {sub}</small></span>
-        <span className="chev">›</span>
-      </button>
+          <small>{locked ? "Compulsory" : sub}</small></span>
+        <input type="checkbox" checked={on} disabled={locked || full} onChange={() => toggle(s.slug)} />
+      </label>
     );
   }
 
@@ -77,23 +73,9 @@ export default function Home({ index, mode, setMode, onStartExam, onLearn, onDri
       <Step n={1}>Choose your exam</Step>
       <div className="chiprow"><span className="chip on">Junior WAEC (BECE)</span></div>
 
-      <Step n={2}>Choose how to practise</Step>
-      <div className="segbar">
-        {MODES.map(m => (
-          <button key={m.id} className={mode === m.id ? "on" : ""} onClick={() => setMode(m.id)}>
-            <span>{m.icon}</span>{m.label}
-          </button>
-        ))}
-      </div>
-      <p className="note">{current.note}</p>
-
-      <Step n={3}>Choose your subject{mode === "exam" ? "s" : ""}</Step>
-      {mode === "exam" && <>
-        <p className="lead">Tick up to {MAX_SUBJECTS} subjects ({chosen.length} selected)</p>
-        <p className="note">Junior WAEC practice: English and up to {MAX_SUBJECTS - 1} more subjects, {QUESTIONS_PER_SUBJECT} questions each in {EXAM_MINUTES} minutes. Scores are for practice, not official results.</p>
-      </>}
-      {mode === "learn" && <p className="note">Pick one subject, then answer questions one by one with the explanation after each.</p>}
-      {mode === "drill" && <p className="note">Tap a subject to see its topics.</p>}
+      <Step n={2}>Choose your subjects</Step>
+      <p className="lead">Tick up to {MAX_SUBJECTS} subjects ({chosen.length} selected)</p>
+      <p className="note">English is compulsory. Add up to {MAX_SUBJECTS - 1} more, then press Start and choose how to practise.</p>
 
       {groups.map(g => (
         <section key={g.heading} className="sgroup">
@@ -104,13 +86,42 @@ export default function Home({ index, mode, setMode, onStartExam, onLearn, onDri
 
       <p className="foot">Practice questions written for the BECE syllabus. They are not official past questions.</p>
 
-      {mode !== "drill" && (
-        <div className="startbar">
-          {mode === "exam"
-            ? <button className="btn big" disabled={chosen.length < 2} onClick={() => onStartExam(chosen)}>
-                {chosen.length < 2 ? "Tick at least one more subject" : "Start exam"}</button>
-            : <button className="btn big" disabled={!learnSlug} onClick={() => onLearn(learnSlug)}>
-                {learnSlug ? "Start learning" : "Choose a subject"}</button>}
+      <div className="startbar">
+        <button className="btn big" onClick={() => setPopup(true)}>Start</button>
+      </div>
+
+      {popup && (
+        <div className="modal-bg" onClick={close}>
+          <div className="modal" onClick={e => e.stopPropagation()}>
+            {!pickFor ? <>
+              <h3>How do you want to practise?</h3>
+              <p className="note">{chosen.map(s => names.get(s)).join(", ")}</p>
+              <div className="modecards">
+                {MODES.map(m => {
+                  const off = m.id === "exam" && chosen.length < 2;
+                  return (
+                    <button key={m.id} className="modecard" disabled={off} onClick={() => choose(m.id)}>
+                      <span className="modecard-ico">{m.icon}</span>
+                      <span><strong>{m.label}</strong>
+                        <small>{off ? "Tick at least one subject besides English for a full exam." : m.id === "exam"
+                          ? `${chosen.length} subjects, ${QUESTIONS_PER_SUBJECT} questions each, ${EXAM_MINUTES} minutes. ${m.note}` : m.note}</small></span>
+                    </button>
+                  );
+                })}
+              </div>
+              <div className="modal-btns"><button className="btn ghost" onClick={close}>Cancel</button></div>
+            </> : <>
+              <h3>{pickFor === "learn" ? "Learn" : "Topic Drill"}: which subject?</h3>
+              <div className="modecards">
+                {chosen.map(slug => (
+                  <button key={slug} className="modecard" onClick={() => (pickFor === "learn" ? onLearn : onDrill)(slug)}>
+                    <span><strong>{names.get(slug)}</strong></span><span className="chev">›</span>
+                  </button>
+                ))}
+              </div>
+              <div className="modal-btns"><button className="btn ghost" onClick={() => setPickFor(null)}>Back</button></div>
+            </>}
+          </div>
         </div>
       )}
     </div>

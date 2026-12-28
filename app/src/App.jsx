@@ -23,7 +23,6 @@ export default function App() {
   const [index, setIndex] = useState(null);
   // Reopen an exam that was in progress when the page was closed.
   const [view, setView] = useState(() => (hasSavedExam() ? "exam" : "home"));
-  const [mode, setMode] = useState("exam");
   const [examSubjects, setExamSubjects] = useState(null);
   const [subjectSlug, setSubjectSlug] = useState(null);
 
@@ -57,7 +56,7 @@ export default function App() {
 
       <main className="content" key={view + (subjectSlug || "")}>
         {view === "home" && (
-          <Home index={index} mode={mode} setMode={setMode}
+          <Home index={index}
             onStartExam={slugs => { setExamSubjects(slugs); setView("exam"); }}
             onLearn={slug => { setSubjectSlug(slug); setView("learn"); }}
             onDrill={slug => { setSubjectSlug(slug); setView("drill"); }} />
