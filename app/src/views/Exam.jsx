@@ -3,6 +3,7 @@ import { loadSubject, MOCK_MIX, gradeFor } from "../lib/data";
 import { recordAnswer, recordMockResult } from "../lib/store";
 import { QUESTIONS_PER_SUBJECT, EXAM_MINUTES, examOrder } from "../lib/subjects";
 import QuestionCard from "../components/QuestionCard.jsx";
+import Calculator, { resetCalculator } from "../components/Calculator.jsx";
 import { Center, Spin } from "../App.jsx";
 
 export const EXAM_KEY = "bece_cbt_exam_v2";
@@ -49,6 +50,7 @@ export default function Exam({ chosen, onHome }) {
   const [endAt, setEndAt] = useState(null);
   const [left, setLeft] = useState(0);
   const [confirm, setConfirm] = useState(false);
+  const [calc, setCalc] = useState(false);
   const [result, setResult] = useState(null);
   const [reviewSi, setReviewSi] = useState(0);
   const done = useRef(false);
@@ -70,6 +72,7 @@ export default function Exam({ chosen, onHome }) {
         return;
       }
       if (!chosen?.length) { onHome(); return; }
+      resetCalculator();
       const list = [];
       for (const slug of examOrder(chosen)) {
         const data = await loadSubject(slug);
@@ -232,7 +235,10 @@ export default function Exam({ chosen, onHome }) {
     <div className="player">
       <div className="player-top">
         <span className={"timer " + timerLevel(left)}>⏱ {mm}:{ss}</span>
-        <button className="btn sm ghost" onClick={() => setConfirm(true)}>Submit</button>
+        <span className="top-btns">
+          <button className="btn sm ghost" onClick={() => setCalc(true)}>🧮 Calculator</button>
+          <button className="btn sm ghost" onClick={() => setConfirm(true)}>Submit</button>
+        </span>
       </div>
 
       <div className="subtabs">
@@ -281,6 +287,7 @@ export default function Exam({ chosen, onHome }) {
         <p className="keys">Keyboard: A–D answer · N next · P previous · R flag · S submit</p>
       </div>
 
+      {calc && <Calculator onClose={() => setCalc(false)} />}
       {confirm && (
         <div className="modal-bg" onClick={() => setConfirm(false)}>
           <div className="modal" onClick={e => e.stopPropagation()}>

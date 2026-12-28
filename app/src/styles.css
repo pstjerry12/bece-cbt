@@ -318,3 +318,19 @@ select {
   .qgrid { grid-template-columns: repeat(8, 1fr); }
   .segbar button { font-size: 13px; gap: 4px; }
 }
+
+/* calculator */
+.top-btns { display: flex; gap: 6px; }
+.calc { max-width: 340px; gap: 10px; }
+.calc-top { display: flex; justify-content: space-between; align-items: center; }
+.iconbtn.dark { color: var(--ink); width: 36px; height: 36px; font-size: 16px; }
+.calc-screen {
+  background: var(--surface); border-radius: 12px; padding: 10px 14px; text-align: right;
+  font-size: 30px; font-variant-numeric: tabular-nums; min-height: 72px; display: grid; overflow: hidden;
+}
+.calc-screen small { font-size: 13px; color: var(--mut); min-height: 16px; }
+.calc-keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.ck { border: 0; border-radius: 14px; padding: 14px 0; font-size: 20px; background: var(--surface); color: var(--ink); cursor: pointer; font-family: inherit; }
+.ck.op { background: var(--brand-soft); color: var(--brand); font-weight: 600; }
+.ck.clr { color: var(--bad); font-weight: 600; }
+.ck:active { filter: brightness(.92); }
