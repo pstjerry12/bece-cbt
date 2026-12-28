@@ -372,3 +372,15 @@ select {
 .timer-wrap { display: flex; align-items: center; gap: 10px; }
 .mocklabel { color: var(--mut); font-size: 13px; }
 @media (max-width: 380px) { .mockgrid { grid-template-columns: repeat(3, 1fr); } }
+
+/* folded explanations */
+.more { margin: 8px 0 4px; border-radius: 12px; background: var(--surface); }
+.more summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px;
+  padding: 10px 14px; font-size: 14px; color: var(--brand); font-weight: 500;
+}
+.more summary::-webkit-details-marker { display: none; }
+.more-arrow { margin-left: auto; display: inline-block; transition: transform .2s; }
+.more[open] .more-arrow { transform: rotate(180deg); }
+.more-body { padding: 0 14px 10px; font-size: 13.5px; color: var(--mut); line-height: 1.5; }
+.more-body p { margin: 4px 0; }

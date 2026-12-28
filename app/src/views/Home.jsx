@@ -16,6 +16,16 @@ function StreakLine() {
   return <div className="streakline"><span>🔥</span>{text}</div>;
 }
 
+/** A short explanation folded away behind a tappable line with an arrow. */
+function More({ label, children }) {
+  return (
+    <details className="more">
+      <summary><span>ⓘ</span>{label}<span className="more-arrow">▾</span></summary>
+      <div className="more-body">{children}</div>
+    </details>
+  );
+}
+
 function Step({ n, children }) {
   return <h2 className="step"><span className="step-n">{n}</span>{children}</h2>;
 }
@@ -89,9 +99,17 @@ export default function Home({ index, onStartExam, onLearn, onDrill }) {
       <div className="plan">
         <span className="plan-ico">✔</span>
         <div><strong>Free practice</strong>
-          <small>{totalQ.toLocaleString("en")} questions in {index.subjects.length} subjects, each with an explanation</small></div>
+          <small>{totalQ.toLocaleString("en")} questions · {index.subjects.length} subjects</small></div>
       </div>
       <StreakLine />
+      <More label="How to use the app">
+        <p>1. Press <b>Start</b> and choose how to practise:</p>
+        <p>🎓 <b>Learn</b>: the answer and explanation show straight after each question.</p>
+        <p>⏱ <b>Exam</b>: like the real CBT. Pick a mock, tick English and up to 3 more subjects, and answer {QUESTIONS_PER_SUBJECT} questions each in {EXAM_MINUTES} minutes. You can change answers until you submit.</p>
+        <p>🎯 <b>Topic Drill</b>: practise one topic at a time and watch your weak topics improve.</p>
+        <p>2. Use ✗ at the top for the questions you missed and 📈 for your progress.</p>
+        <p>Every question has an explanation. They are practice questions written for the BECE syllabus, not official past questions, and scores are for practice only.</p>
+      </More>
 
       <Step n={1}>Choose your exam</Step>
       <div className="chiprow"><span className="chip on">Junior WAEC (BECE)</span></div>
@@ -101,7 +119,7 @@ export default function Home({ index, onStartExam, onLearn, onDrill }) {
         <div className="modechosen">
           <span className="modecard-ico">{current.icon}</span>
           <span><strong>{current.label}{mode === "exam" ? ` · ${mock ? `ExamReady Mock ${mock}` : "Random mix"}` : ""}</strong>
-            <small>{mode === "exam" ? `${doneCount} of ${mocks} mocks finished` : current.note}</small></span>
+            {mode === "exam" && <small>{doneCount} of {mocks} mocks finished</small>}</span>
           <button className="btn sm ghost" onClick={() => setPopup("mode")}>Change</button>
         </div>
       ) : (
@@ -113,8 +131,10 @@ export default function Home({ index, onStartExam, onLearn, onDrill }) {
         <Step n={3}>Choose your subject{mode === "exam" ? "s" : ""}</Step>
         {mode === "exam" ? <>
           <p className="lead">Tick up to {MAX_SUBJECTS} subjects ({chosen.length} selected)</p>
-          <p className="note">English is compulsory. Add up to {MAX_SUBJECTS - 1} more: {QUESTIONS_PER_SUBJECT} questions each in {EXAM_MINUTES} minutes. Scores are for practice, not official results.</p>
-        </> : <p className="note">Tap a subject to begin.</p>}
+          <More label="About the exam">
+            <p>English is compulsory. Add up to {MAX_SUBJECTS - 1} more subjects: {QUESTIONS_PER_SUBJECT} questions each in {EXAM_MINUTES} minutes. Scores are for practice, not official results.</p>
+          </More>
+        </> : <p className="lead">Tap a subject to begin.</p>}
         {groups.map(g => (
           <section key={g.heading} className="sgroup">
             <div className="sgroup-head"><span>{g.icon}</span>{g.heading}</div>
@@ -123,7 +143,6 @@ export default function Home({ index, onStartExam, onLearn, onDrill }) {
         ))}
       </>}
 
-      <p className="foot">Practice questions written for the BECE syllabus. They are not official past questions.</p>
 
       {mode === "exam" && (
         <div className="startbar">
