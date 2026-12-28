@@ -32,3 +32,37 @@ export function groupSubjects(subjects) {
 export function examOrder(slugs) {
   return [...slugs.filter(s => s === ENGLISH), ...slugs.filter(s => s !== ENGLISH)];
 }
+
+// ExamReady mocks: fixed sets, the same for every student. Each subject's
+// questions are shuffled once with a seed of its name and cut into sets of
+// 25; Mock n uses set n of every chosen subject, so no question repeats
+// across mocks. The number of mocks is what the smallest subject allows.
+function seedOf(text) {
+  let h = 2166136261;
+  for (const ch of text) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+  return h;
+}
+
+function seededShuffle(list, seed) {
+  const pool = [...list];
+  let x = seed || 1;
+  const rnd = () => { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; return x / 4294967296; };
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  return pool;
+}
+
+export function mockCount(subjects) {
+  return Math.max(1, Math.min(...subjects.map(s => Math.floor(s.count / QUESTIONS_PER_SUBJECT))));
+}
+
+/** The questions of Mock n (1-based) for one subject. */
+export function mockQuestions(questions, slug, n) {
+  const sorted = [...questions].sort((a, b) => String(a.id).localeCompare(String(b.id)));
+  const pool = seededShuffle(sorted, seedOf("bece-mock|" + slug));
+  const sets = Math.max(1, Math.floor(pool.length / QUESTIONS_PER_SUBJECT));
+  const k = (n - 1) % sets;
+  return pool.slice(k * QUESTIONS_PER_SUBJECT, (k + 1) * QUESTIONS_PER_SUBJECT);
+}

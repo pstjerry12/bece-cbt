@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { loadSubject, MOCK_MIX, gradeFor } from "../lib/data";
-import { recordAnswer, recordMockResult } from "../lib/store";
-import { QUESTIONS_PER_SUBJECT, EXAM_MINUTES, examOrder } from "../lib/subjects";
+import { recordAnswer, recordMockResult, markMockDone } from "../lib/store";
+import { QUESTIONS_PER_SUBJECT, EXAM_MINUTES, examOrder, mockQuestions } from "../lib/subjects";
 import QuestionCard from "../components/QuestionCard.jsx";
 import Calculator, { resetCalculator } from "../components/Calculator.jsx";
 import { Center, Spin } from "../App.jsx";
@@ -43,12 +43,13 @@ function timerLevel(sec) {
   return "red";
 }
 
-export default function Exam({ chosen, onHome }) {
+export default function Exam({ chosen, mock, onHome }) {
   const [subs, setSubs] = useState(null); // [{slug, name, questions, answers, flags, visited}]
   const [si, setSi] = useState(0);
   const [qi, setQi] = useState(0);
   const [endAt, setEndAt] = useState(null);
   const [left, setLeft] = useState(0);
+  const [mockNo, setMockNo] = useState(mock || null); // null = random mix
   const [confirm, setConfirm] = useState(false);
   const [calc, setCalc] = useState(false);
   const [result, setResult] = useState(null);
@@ -68,7 +69,7 @@ export default function Exam({ chosen, onHome }) {
           list.push({ slug: sv.slug, name: data.display || data.subject, questions,
             answers: sv.answers.slice(0, questions.length), flags: sv.flags || [], visited: sv.visited || [] });
         }
-        setSubs(list); setSi(saved.si || 0); setQi(saved.qi || 0); setEndAt(saved.endAt);
+        setSubs(list); setSi(saved.si || 0); setQi(saved.qi || 0); setEndAt(saved.endAt); setMockNo(saved.mock || null);
         return;
       }
       if (!chosen?.length) { onHome(); return; }
@@ -76,7 +77,7 @@ export default function Exam({ chosen, onHome }) {
       const list = [];
       for (const slug of examOrder(chosen)) {
         const data = await loadSubject(slug);
-        const questions = pickBalanced(data.questions);
+        const questions = mock ? mockQuestions(data.questions, slug, mock) : pickBalanced(data.questions);
         list.push({ slug, name: data.display || data.subject, questions,
           answers: new Array(questions.length).fill(null), flags: [], visited: [0] });
       }
@@ -88,9 +89,9 @@ export default function Exam({ chosen, onHome }) {
   // Save after every change so a refresh or a closed tab loses nothing.
   useEffect(() => {
     if (!subs || result) return;
-    write({ endAt, si, qi, subs: subs.map(s => ({ slug: s.slug, ids: s.questions.map(q => q.id),
+    write({ endAt, si, qi, mock: mockNo, subs: subs.map(s => ({ slug: s.slug, ids: s.questions.map(q => q.id),
       answers: s.answers, flags: s.flags, visited: s.visited })) });
-  }, [subs, si, qi, endAt, result]);
+  }, [subs, si, qi, endAt, result, mockNo]);
 
   const submit = useCallback((auto = false) => {
     if (done.current || !subs) return;
@@ -108,10 +109,11 @@ export default function Exam({ chosen, onHome }) {
       return { slug: s.slug, name: s.name, c, n: s.questions.length, pct: Math.round((c / s.questions.length) * 100) };
     });
     const pct = total ? correct / total : 0;
-    recordMockResult(subs.map(s => s.slug), pct, { perSubject, auto });
+    recordMockResult(subs.map(s => s.slug), pct, { perSubject, auto, mock: mockNo });
+    if (mockNo) markMockDone(mockNo, pct);
     setConfirm(false);
     setResult({ total, correct, pct, perSubject, auto });
-  }, [subs]);
+  }, [subs, mockNo]);
 
   // Wall-clock countdown: keeps running while the page is closed.
   useEffect(() => {
@@ -187,7 +189,7 @@ export default function Exam({ chosen, onHome }) {
     return (
       <div className="result">
         <div className="banner">
-          <small>Junior WAEC practice{result.auto ? " · time ran out" : ""}</small>
+          <small>Junior WAEC · {mockNo ? `ExamReady Mock ${mockNo}` : "random mix"}{result.auto ? " · time ran out" : ""}</small>
           <div className="banner-big">{result.correct}<span>/{result.total}</span></div>
           <div>{Math.round(result.pct * 100)}% · practice grade <strong>{grade.grade}</strong> ({grade.label})</div>
         </div>
@@ -234,7 +236,8 @@ export default function Exam({ chosen, onHome }) {
   return (
     <div className="player">
       <div className="player-top">
-        <span className={"timer " + timerLevel(left)}>⏱ {mm}:{ss}</span>
+        <span className="timer-wrap"><span className={"timer " + timerLevel(left)}>⏱ {mm}:{ss}</span>
+          <small className="mocklabel">{mockNo ? `Mock ${mockNo}` : "Random mix"}</small></span>
         <span className="top-btns">
           <button className="btn sm ghost" onClick={() => setCalc(true)}>🧮 Calculator</button>
           <button className="btn sm ghost" onClick={() => setConfirm(true)}>Submit</button>

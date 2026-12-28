@@ -118,6 +118,20 @@ export function recordMockResult(subjectSlug, scorePct, details) {
   save();
 }
 
+/** Finished ExamReady mocks: { [mockNumber]: { best, last, date } } (percent). */
+export function getMocksDone() {
+  return getState().mocksDone || {};
+}
+
+export function markMockDone(n, pct) {
+  const s = getState();
+  s.mocksDone = s.mocksDone || {};
+  const p = Math.round(pct * 100);
+  const prev = s.mocksDone[n];
+  s.mocksDone[n] = { best: Math.max(prev?.best ?? 0, p), last: p, date: new Date().toISOString() };
+  save();
+}
+
 export function topicStats(subjectSlug) {
   const s = getState();
   const att = s.attempts[subjectSlug];

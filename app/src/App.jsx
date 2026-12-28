@@ -24,6 +24,7 @@ export default function App() {
   // Reopen an exam that was in progress when the page was closed.
   const [view, setView] = useState(() => (hasSavedExam() ? "exam" : "home"));
   const [examSubjects, setExamSubjects] = useState(null);
+  const [examMock, setExamMock] = useState(null);
   const [subjectSlug, setSubjectSlug] = useState(null);
 
   useEffect(() => {
@@ -57,11 +58,11 @@ export default function App() {
       <main className="content" key={view + (subjectSlug || "")}>
         {view === "home" && (
           <Home index={index}
-            onStartExam={slugs => { setExamSubjects(slugs); setView("exam"); }}
+            onStartExam={(slugs, mock) => { setExamSubjects(slugs); setExamMock(mock); setView("exam"); }}
             onLearn={slug => { setSubjectSlug(slug); setView("learn"); }}
             onDrill={slug => { setSubjectSlug(slug); setView("drill"); }} />
         )}
-        {view === "exam" && <Exam chosen={examSubjects} onHome={home} />}
+        {view === "exam" && <Exam chosen={examSubjects} mock={examMock} onHome={home} />}
         {view === "learn" && <Learn index={index} subjectSlug={subjectSlug} onPickSubject={setSubjectSlug} />}
         {view === "drill" && <TopicDrill index={index} subjectSlug={subjectSlug} onPickSubject={setSubjectSlug} />}
         {view === "missed" && <Missed index={index} />}
