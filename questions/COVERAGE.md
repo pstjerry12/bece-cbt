@@ -79,7 +79,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Communication | Food, drinks & meals | 105 | ok |
 | Communication | Market, shopping & prices | 24 | ok |
 | Communication | Clothing | 17 | ok |
-| Communication | Body & health | 67 | ok |
+| Communication | Body & health | 66 | ok |
 | Communication | Professions | 23 | ok |
 | Communication | Town, places & directions | 21 | ok |
 | Communication | Transport & travel | 18 | ok |
@@ -109,7 +109,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Sounds & Writing | Tones & syllables | 11 | ok |
 | Grammar | Noun gender (namiji/mace) | 10 | ok |
 | Grammar | Plurals (jam'i) | 18 | ok |
-| Grammar | Pronouns & possessives | 46 | ok |
+| Grammar | Pronouns & possessives | 47 | ok |
 | Grammar | Continuous (ina/yana/tana) | 58 | ok |
 | Grammar | Completive past (na/ya/ta) | 41 | ok |
 | Grammar | Future (zan/za ka) | 18 | ok |
@@ -153,14 +153,14 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Grammar | Questions (gịnị, onye, ebee, olee, mgbe ole) | 15 | ok |
 | Grammar | Possessives & demonstratives (nke m, a, ahụ) | 42 | ok |
 | Vocabulary | Family & people | 76 | ok |
-| Vocabulary | Body parts | 81 | ok |
+| Vocabulary | Body parts | 80 | ok |
 | Vocabulary | Food & crops | 78 | ok |
 | Vocabulary | Animals | 45 | ok |
 | Vocabulary | Colours | 18 | ok |
-| Vocabulary | Home, school & objects | 99 | ok |
+| Vocabulary | Home, school & objects | 100 | ok |
 | Vocabulary | Places & occupations | 39 | ok |
-| Vocabulary | Nature & weather | 54 | ok |
-| Numbers & Time | Numbers & counting | 121 | ok |
+| Vocabulary | Nature & weather | 55 | ok |
+| Numbers & Time | Numbers & counting | 120 | ok |
 | Numbers & Time | Market days (Eke, Orie, Afọ, Nkwọ) | 11 | ok |
 | Numbers & Time | Months & seasons | 13 | ok |
 | Numbers & Time | Time of day | 24 | ok |
@@ -236,32 +236,32 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Computer Fundamentals | History: abacus to Babbage | 12 | ok |
 | Computer Fundamentals | Generations of computers | 17 | ok |
 | Computer Fundamentals | Classification (type & size) | 25 | ok |
-| Hardware | Input devices | 159 | ok |
-| Hardware | Output devices | 220 | ok |
-| Hardware | CPU: ALU, control unit, registers | 58 | ok |
-| Hardware | Memory: RAM & ROM | 22 | ok |
+| Hardware | Input devices | 158 | ok |
+| Hardware | Output devices | 219 | ok |
+| Hardware | CPU: ALU, control unit, registers | 59 | ok |
+| Hardware | Memory: RAM & ROM | 23 | ok |
 | Hardware | Storage devices & units | 74 | ok |
-| Software | System software & operating systems | 25 | ok |
-| Software | Application software | 60 | ok |
-| Software | Utility programs & translators | 25 | ok |
-| Software | Word processing skills | 75 | ok |
+| Software | System software & operating systems | 26 | ok |
+| Software | Application software | 61 | ok |
+| Software | Utility programs & translators | 26 | ok |
+| Software | Word processing skills | 77 | ok |
 | Software | Spreadsheets | 69 | ok |
 | Programming & Logic | Algorithms & flowcharts | 21 | ok |
 | Programming & Logic | BASIC programming | 75 | ok |
-| Programming & Logic | Programming languages | 31 | ok |
+| Programming & Logic | Programming languages | 32 | ok |
 | Programming & Logic | Number systems (binary) | 39 | ok |
-| Data and Information | Data vs information; processing | 108 | ok |
-| Data and Information | Files & file management | 79 | ok |
-| Networking | Networks & topologies | 109 | ok |
+| Data and Information | Data vs information; processing | 111 | ok |
+| Data and Information | Files & file management | 81 | ok |
+| Networking | Networks & topologies | 110 | ok |
 | Networking | Internet & world wide web | 111 | ok |
 | Networking | Email & online communication | 30 | ok |
 | Networking | ICT in society & e-commerce | 10 | ok |
-| System & Security | Viruses & malware | 57 | ok |
+| System & Security | Viruses & malware | 53 | ok |
 | System & Security | Passwords, privacy & cyber safety | 73 | ok |
-| System & Security | Computer care, room & ergonomics | 29 | ok |
+| System & Security | Computer care, room & ergonomics | 30 | ok |
 | System & Security | Computer ethics | 17 | ok |
 | Basic Technology | Drawing & drawing instruments | 37 | ok |
-| Basic Technology | Materials: wood, metal, plastics | 49 | ok |
+| Basic Technology | Materials: wood, metal, plastics | 51 | ok |
 | Basic Technology | Tools & workshop safety | 54 | ok |
 | Basic Technology | Energy & simple machines | 45 | ok |
 
@@ -269,106 +269,106 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Visual Arts | Elements of art & design | 196 | ok |
+| Visual Arts | Elements of art & design | 195 | ok |
 | Visual Arts | Principles of design | 93 | ok |
 | Visual Arts | Colour & colour wheel | 57 | ok |
 | Visual Arts | Drawing, shading & perspective | 49 | ok |
-| Visual Arts | Painting & media | 92 | ok |
+| Visual Arts | Painting & media | 93 | ok |
 | Visual Arts | Sculpture, modelling & ceramics | 86 | ok |
 | Visual Arts | Crafts: weaving, beads, tie-dye, batik | 126 | ok |
 | Visual Arts | Lettering & graphic design | 19 | ok |
 | Visual Arts | Nigerian & African art and artists | 18 | ok |
 | Music | Staff, clefs & notes | 84 | ok |
-| Music | Rests, time & rhythm | 114 | ok |
+| Music | Rests, time & rhythm | 113 | ok |
 | Music | Scales, intervals & sol-fa | 69 | ok |
 | Music | Dynamics, tempo & expression | 115 | ok |
 | Music | Western instruments & orchestra | 61 | ok |
 | Music | African & Nigerian instruments | 32 | ok |
-| Music | Voices, singing & choir | 101 | ok |
+| Music | Voices, singing & choir | 102 | ok |
 | Music | Nigerian music styles & musicians | 21 | ok |
-| Drama | Elements of drama | 70 | ok |
-| Drama | Types of drama | 57 | ok |
-| Drama | Stage, stage areas & directions | 122 | ok |
-| Drama | Theatre personnel | 133 | ok |
+| Drama | Elements of drama | 69 | ok |
+| Drama | Types of drama | 58 | ok |
+| Drama | Stage, stage areas & directions | 123 | ok |
+| Drama | Theatre personnel | 132 | ok |
 | Drama | Costume, make-up, props & lighting | 104 | ok |
 | Drama | Traditional African drama | 58 | ok |
 | Drama | Nigerian playwrights & plays | 24 | ok |
 | Drama | Mime, improvisation & puppetry | 45 | ok |
 | Dance | Elements of dance | 107 | ok |
-| Dance | Types & functions of dance | 48 | ok |
+| Dance | Types & functions of dance | 49 | ok |
 | Dance | Nigerian traditional dances | 18 | ok |
 | Dance | Festivals & masquerades | 28 | ok |
-| Dance | Choreography & performance | 124 | ok |
+| Dance | Choreography & performance | 123 | ok |
 | Dance | Costume, props & safety in dance | 76 | ok |
 
 ## national-values-education — 843 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Civic Education | Citizenship & national identity | 140 | ok |
-| Civic Education | Rights & duties | 51 | ok |
-| Civic Education | Constitution & rule of law | 69 | ok |
-| Civic Education | Arms & tiers of government | 144 | ok |
+| Civic Education | Citizenship & national identity | 138 | ok |
+| Civic Education | Rights & duties | 50 | ok |
+| Civic Education | Constitution & rule of law | 72 | ok |
+| Civic Education | Arms & tiers of government | 147 | ok |
 | Civic Education | Democracy, elections & INEC | 52 | ok |
 | Civic Education | National symbols & unity | 46 | ok |
 | Civic Education | Values: honesty, integrity, discipline | 30 | ok |
-| Civic Education | Corruption & anti-corruption agencies | 20 | ok |
-| Civic Education | Drug abuse & NDLEA | 15 | ok |
+| Civic Education | Corruption & anti-corruption agencies | 19 | ok |
+| Civic Education | Drug abuse & NDLEA | 17 | ok |
 | Social Studies | Family, marriage & socialisation | 24 | ok |
 | Social Studies | Culture & customs | 50 | ok |
-| Social Studies | Population & migration | 34 | ok |
+| Social Studies | Population & migration | 36 | ok |
 | Social Studies | Environment & pollution | 19 | ok |
 | Social Studies | Maps, earth & solar system | 37 | ok |
-| Social Studies | Nigeria & world geography | 264 | ok |
+| Social Studies | Nigeria & world geography | 266 | ok |
 | Social Studies | Economy, money & banking | 112 | ok |
-| Social Studies | Transport & communication | 50 | ok |
-| Social Studies | Social problems: cultism, poverty, trafficking | 28 | ok |
-| Security Education | Security agencies | 98 | ok |
+| Social Studies | Transport & communication | 53 | ok |
+| Social Studies | Social problems: cultism, poverty, trafficking | 29 | ok |
+| Security Education | Security agencies | 96 | ok |
 | Security Education | Personal safety & strangers | 18 | ok |
 | Security Education | Road safety | 58 | ok |
 | Security Education | Fire & home safety | 43 | ok |
 | Security Education | First aid | 32 | ok |
 | Security Education | Disasters & emergencies | 69 | ok |
-| Security Education | Crime, cyber safety & reporting | 51 | ok |
+| Security Education | Crime, cyber safety & reporting | 53 | ok |
 | Islamic Religious Studies | Qur'an, suras & Hadith | 42 | ok |
 | Islamic Religious Studies | Pillars of Islam & worship | 59 | ok |
-| Islamic Religious Studies | Prophet Muhammad & Islamic history | 45 | ok |
+| Islamic Religious Studies | Prophet Muhammad & Islamic history | 47 | ok |
 
 ## physical-health-education — 978 questions — DONE
 
 | Section | Subtopic | Count | |
 |---|---|---|---|
-| Health Concepts & Hygiene | Meaning of health & healthy living | 51 | ok |
+| Health Concepts & Hygiene | Meaning of health & healthy living | 50 | ok |
 | Health Concepts & Hygiene | Personal hygiene: body, teeth, hair, clothes | 90 | ok |
-| Health Concepts & Hygiene | Communicable diseases & prevention | 123 | ok |
+| Health Concepts & Hygiene | Communicable diseases & prevention | 122 | ok |
 | Health Concepts & Hygiene | Health agencies & services | 59 | ok |
-| Environmental Health | Waste, sanitation & water | 149 | ok |
+| Environmental Health | Waste, sanitation & water | 148 | ok |
 | Environmental Health | Pollution & vectors | 110 | ok |
 | Nutrition | Classes of food & functions | 229 | ok |
 | Nutrition | Balanced diet & meal planning | 41 | ok |
 | Nutrition | Deficiency diseases | 27 | ok |
 | Nutrition | Food hygiene & preservation | 27 | ok |
-| Body Systems & Growth | Skeletal & muscular systems | 146 | ok |
+| Body Systems & Growth | Skeletal & muscular systems | 145 | ok |
 | Body Systems & Growth | Digestive system | 82 | ok |
 | Body Systems & Growth | Circulatory & respiratory systems | 166 | ok |
-| Body Systems & Growth | Nervous system, senses & glands | 235 | ok |
+| Body Systems & Growth | Nervous system, senses & glands | 234 | ok |
 | Body Systems & Growth | Growth & adolescence | 79 | ok |
 | Reproductive & Family Health | Puberty changes & reproductive organs | 38 | ok |
 | Reproductive & Family Health | STIs, HIV & AIDS | 43 | ok |
-| Reproductive & Family Health | Family life & family planning | 49 | ok |
+| Reproductive & Family Health | Family life & family planning | 48 | ok |
 | Drug & Substance Abuse | Drugs, effects & dependence | 72 | ok |
 | Drug & Substance Abuse | Alcohol & tobacco | 41 | ok |
-| Drug & Substance Abuse | Peer pressure, refusal & help | 88 | ok |
+| Drug & Substance Abuse | Peer pressure, refusal & help | 86 | ok |
 | First Aid & Safety | First aid box & principles | 33 | ok |
 | First Aid & Safety | Wounds, bleeding, burns & fractures | 72 | ok |
-| First Aid & Safety | Fainting, choking, bites & drowning | 50 | ok |
+| First Aid & Safety | Fainting, choking, bites & drowning | 49 | ok |
 | First Aid & Safety | Safety at home, school & road | 36 | ok |
-| Physical Fitness & Sports | Components of fitness | 73 | ok |
-| Physical Fitness & Sports | Exercise, warm-up & posture | 84 | ok |
+| Physical Fitness & Sports | Components of fitness | 72 | ok |
+| Physical Fitness & Sports | Exercise, warm-up & posture | 85 | ok |
 | Physical Fitness & Sports | Athletics (track & field) | 39 | ok |
 | Physical Fitness & Sports | Ball games: football, basketball, handball | 53 | ok |
 | Physical Fitness & Sports | Racket & other games | 39 | ok |
-| Physical Fitness & Sports | Sports organisations & Olympics | 14 | ok |
+| Physical Fitness & Sports | Sports organisations & Olympics | 13 | ok |
 
 ## pre-vocational-studies — 985 questions — DONE
 
@@ -376,7 +376,7 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 |---|---|---|---|
 | Agricultural Science | Meaning & importance of agriculture | 10 | ok |
 | Agricultural Science | Soil: types, properties & fertility | 122 | ok |
-| Agricultural Science | Crop production & farm operations | 150 | ok |
+| Agricultural Science | Crop production & farm operations | 151 | ok |
 | Agricultural Science | Crop pests & diseases | 28 | ok |
 | Agricultural Science | Farm tools & machinery | 38 | ok |
 | Agricultural Science | Livestock: types & management | 76 | ok |
@@ -391,16 +391,16 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Home Economics | Home management & the house | 130 | ok |
 | Home Economics | Personal grooming & etiquette | 12 | ok |
 | Home Economics | Consumer education | 72 | ok |
-| Technical Arts | Woodwork: wood & joints | 92 | ok |
+| Technical Arts | Woodwork: wood & joints | 93 | ok |
 | Technical Arts | Workshop tools & measuring | 145 | ok |
 | Technical Arts | Metalwork | 94 | ok |
 | Technical Arts | Building & construction | 66 | ok |
-| Technical Arts | Electricity & electronics | 77 | ok |
+| Technical Arts | Electricity & electronics | 78 | ok |
 | Technical Arts | Technical drawing | 79 | ok |
 | Technical Arts | Workshop safety & maintenance | 41 | ok |
 | Technical Arts | Simple machines & energy | 67 | ok |
-| Commercial Studies | Trade: home & foreign | 93 | ok |
-| Commercial Studies | Money, banking & payment | 118 | ok |
+| Commercial Studies | Trade: home & foreign | 94 | ok |
+| Commercial Studies | Money, banking & payment | 119 | ok |
 | Commercial Studies | Business documents | 49 | ok |
 | Commercial Studies | Aids to trade: transport, insurance, advertising | 39 | ok |
 | Commercial Studies | Business organisations & entrepreneurship | 75 | ok |
@@ -416,22 +416,22 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Language | Tones & tone marks | 14 | ok |
 | Language | Syllable structure | 10 | ok |
 | Language | Orthography & word division | 15 | ok |
-| Language | Parts of speech | 30 | ok |
+| Language | Parts of speech | 29 | ok |
 | Language | Noun formation | 10 | ok |
 | Language | Sentence types | 13 | ok |
 | Language | Comprehension | 11 | ok |
 | Language | Essay & letter writing | 15 | ok |
-| Literature | Oral literature & chants | 31 | ok |
+| Literature | Oral literature & chants | 32 | ok |
 | Literature | Proverbs (òwe) | 12 | ok |
 | Literature | Folktales & riddles (àlọ́) | 10 | ok |
-| Literature | Elements of literature | 16 | ok |
+| Literature | Elements of literature | 15 | ok |
 | Literature | Figures of speech | 11 | ok |
 | Culture | Numbers (ònkà) | 12 | ok |
 | Culture | Origin & spread of the Yoruba | 11 | ok |
 | Culture | Sub-groups | 13 | ok |
 | Culture | Marriage | 15 | ok |
 | Culture | Naming ceremony & names | 20 | ok |
-| Culture | Traditional religion & deities | 21 | ok |
+| Culture | Traditional religion & deities | 20 | ok |
 | Culture | War & peace | 20 | ok |
 | Culture | Mutual help (ẹ̀súsú, àjọ, ọ̀wẹ̀) | 11 | ok |
 | Culture | Trade & occupations | 27 | ok |
@@ -528,14 +528,14 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | Section | Subtopic | Count | |
 |---|---|---|---|
 | Old Testament | Who God is & names of God | 13 | ok |
-| Old Testament | Creation | 41 | ok |
+| Old Testament | Creation | 40 | ok |
 | Old Testament | Marriage | 12 | ok |
 | Old Testament | Disobedience & the fall | 10 | ok |
-| Old Testament | Reconciliation: Jacob & Esau | 10 | ok |
-| Old Testament | Call to obedience: Abraham | 19 | ok |
+| Old Testament | Reconciliation: Jacob & Esau | 11 | ok |
+| Old Testament | Call to obedience: Abraham | 20 | ok |
 | Old Testament | Call to freedom: Moses & Deborah | 32 | ok |
 | Old Testament | Call to service: Joseph & Ruth | 16 | ok |
-| Old Testament | Call to repentance: David & Nineveh | 28 | ok |
+| Old Testament | Call to repentance: David & Nineveh | 29 | ok |
 | Life and Ministry of Jesus | Birth & early life | 30 | ok |
 | Life and Ministry of Jesus | John the Baptist & baptism | 18 | ok |
 | Life and Ministry of Jesus | Temptation | 11 | ok |
@@ -548,10 +548,10 @@ Counts are by keyword match on question and options (rerun: `python3 scripts/cov
 | The Early Church | Holy Spirit & Pentecost | 26 | ok |
 | The Early Church | Fellowship & deacons | 10 | ok |
 | The Early Church | Opposition & persecution | 36 | ok |
-| The Early Church | Peter's ministry | 26 | ok |
-| The Early Church | Paul's teachings & trials | 38 | ok |
+| The Early Church | Peter's ministry | 27 | ok |
+| The Early Church | Paul's teachings & trials | 39 | ok |
 | Christian Living | Family & good name | 22 | ok |
 | Christian Living | Friendship & bad company | 12 | ok |
-| Christian Living | Community, church & worship | 47 | ok |
+| Christian Living | Community, church & worship | 46 | ok |
 | Christian Living | Unity, giving & humility | 39 | ok |
 | Christian Living | Peaceful co-existence & persecution | 18 | ok |

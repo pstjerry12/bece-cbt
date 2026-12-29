@@ -92,14 +92,14 @@
 509,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is nine in Igbo?,asatọ,itoolu,iri,ise,B,Nine is 'itoolu' in Igbo.,Easy
 510,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is ten in Igbo?,itoolu,ise,iri,anọ,C,Ten is 'iri' in Igbo.,Easy
 511,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is eleven in Igbo?,iri,ise,anọ,iri na otu,D,11 = 10 and 1.,Easy
-512,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is twelve in Igbo?,iri na abụọ,iri,ise,anọ,A,12 = 10 and 2.,Easy
+512,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is twelve in Igbo?,iri na abụọ,iri na otu,iri na ise,iri na anọ,A,12 = 10 and 2.,Easy
 513,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is thirteen in Igbo?,iri,iri na atọ,ise,anọ,B,13 = 10 and 3.,Easy
 514,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is fourteen in Igbo?,iri,ise,iri na anọ,anọ,C,14 = 10 and 4.,Easy
 515,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is fifteen in Igbo?,iri,ise,anọ,iri na ise,D,15 = 10 and 5.,Easy
-516,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is sixteen in Igbo?,iri na isii,iri,ise,anọ,A,16 = 10 and 6.,Easy
-517,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is seventeen in Igbo?,iri,iri na asaa,ise,anọ,B,17 = 10 and 7.,Easy
-518,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is eighteen in Igbo?,iri,ise,iri na asatọ,anọ,C,18 = 10 and 8.,Easy
-519,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is nineteen in Igbo?,iri,ise,anọ,iri na itoolu,D,19 = 10 and 9.,Easy
+516,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is sixteen in Igbo?,iri na isii,iri na otu,iri na ise,iri na anọ,A,16 = 10 and 6.,Easy
+517,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is seventeen in Igbo?,iri na otu,iri na asaa,iri na ise,iri na anọ,B,17 = 10 and 7.,Easy
+518,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is eighteen in Igbo?,iri na otu,iri na ise,iri na asatọ,iri na anọ,C,18 = 10 and 8.,Easy
+519,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is nineteen in Igbo?,iri na otu,iri na ise,iri na anọ,iri na itoolu,D,19 = 10 and 9.,Easy
 520,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is twenty in Igbo?,iri abụọ,iri,ise,anọ,A,Twenty is 'iri abụọ' in Igbo.,Easy
 521,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is first in Igbo?,nke abụọ,nke atọ,nke anọ,nke mbụ,D,First is 'nke mbụ' in Igbo.,Easy
 522,JSS3,Igbo Language,"Numbers, Days & Months",Which of the following is second in Igbo?,nke abụọ,nke mbụ,nke atọ,nke anọ,A,Second is 'nke abụọ' in Igbo.,Easy
@@ -201,7 +201,7 @@
 1046,JSS3,Igbo Language,Vocabulary,What is 'spoon' called in Igbo?,ngaji,mma,iko,ite,A,Ngaji is the Igbo word for spoon.,Easy
 1047,JSS3,Igbo Language,Vocabulary,Which Igbo word translates to 'cooking pot'?,iko,ngaji,mma,ite,D,Ite is the Igbo word for pot.,Easy
 1048,JSS3,Igbo Language,Vocabulary,What is 'key' called in Igbo?,igodo,oche,akwa,mma,A,Igodo is the Igbo word for key.,Medium
-1049,JSS3,Igbo Language,Vocabulary,Which Igbo term translates to 'shoe'?,okpu,akwa,akpụkpọ ụkwụ,oche,C,Akpụkpọ ụkwụ translates to leather for the feet (shoe).,Medium
+1049,JSS3,Igbo Language,Vocabulary,Which Igbo term translates to 'shoe'?,okpu isi,uwe elu,akpụkpọ ụkwụ,oche osisi,C,Akpụkpọ ụkwụ translates to leather for the feet (shoe).,Medium
 1050,JSS3,Igbo Language,Vocabulary,What is 'elephant' called in Igbo?,ọdụm,ehi,ezi,enyị,D,"Enyị (with a dot under the second i) is the Igbo word for elephant. Do not confuse it with enyi, which means friend.",Medium
 1051,JSS3,Igbo Language,Reading & Comprehension,"What does the Igbo sentence ""Ada na-aga ụlọ akwụkwọ"" mean in English?",Ada is cooking food,Ada is going to school,Ada is buying yam,Ada is sleeping at home,B,"Ada is a proper name, na-aga means is going to, and ụlọ akwụkwọ means school.",Easy
 1052,JSS3,Igbo Language,Reading & Comprehension,"What does the Igbo sentence ""Obi na-aṅụ mmiri"" mean in English?",Obi is eating rice,Obi is washing clothes,Obi is buying a book,Obi is drinking water,D,"Obi is a name, na-aṅụ means is drinking, and mmiri means water.",Easy
@@ -311,7 +311,7 @@
 1156,JSS3,Igbo Language,Vocabulary,Which digraph begins the Igbo word for 'female child' in 'nwanyị'?,ny,kw,nw,gh,C,'nw' is the double consonant starting words like nwa and nwanyị.,Medium
 1157,JSS3,Igbo Language,Vocabulary,Which digraph is present in the Igbo word 'nyere' (gave)?,nw,sh,ch,ny,D,'ny' is a palatal nasal digraph in words like nyere (gave).,Medium
 1158,JSS3,Igbo Language,Vocabulary,How many vowels (ụdaume) are in the Igbo language?,5,6,8,10,C,"There are 8 vowels in standard Igbo, divided into two harmony groups of 4 each.",Easy
-1159,JSS3,Igbo Language,Vocabulary,Into how many vowel harmony groups (ọdịdị ụdaume) are Igbo vowels divided?,2 groups (light and heavy),3 groups,4 groups,5 groups,A,Igbo vowels are divided into 2 groups: Udume mfe (light/non-ATR) and Udume mkpụchị (heavy/ATR).,Easy
+1159,JSS3,Igbo Language,Vocabulary,Into how many vowel harmony groups (ọdịdị ụdaume) are Igbo vowels divided?,2 groups,3 groups,4 groups,5 groups,A,Igbo vowels are divided into 2 groups: Udume mfe (light/non-ATR) and Udume mkpụchị (heavy/ATR).,Easy
 1160,JSS3,Igbo Language,Vocabulary,Which of the following vowels belongs to the light vowel group (ụdaume mfe / nwere ntụpo)?,o,e,ọ,u,C,"The light vowel group (ụdaume mfe) consists of a, ị, ọ, ụ.",Medium
 1161,JSS3,Igbo Language,Vocabulary,Which of the following vowels belongs to the heavy vowel group (ụdaume mkpụchị)?,ị,ọ,ụ,e,D,"The heavy vowel group (ụdaume mkpụchị) consists of e, i, o, u.",Medium
 1162,JSS3,Igbo Language,Vocabulary,"In Igbo vowel harmony rules, which group of vowels goes together with 'a' in word stems?","Light vowels (ị, ọ, ụ)","Heavy vowels (e, i, o)",All vowels randomly,Only consonants,A,"Vowel harmony requires vowels in a root to be from the same group; 'a' harmonizes with light vowels ị, ọ, ụ.",Hard
@@ -321,7 +321,7 @@
 1166,JSS3,Igbo Language,Vocabulary,What is the syllable structure of the word 'm' (I/me) when acting as a syllabic nasal?,Consonant-vowel pair,Vowel-consonant pair,Double vowel,Single syllabic nasal,D,'m' can function as a standalone syllabic nasal forming its own syllable beat.,Hard
 1167,JSS3,Igbo Language,Vocabulary,How many syllables are in the word 'ọbịa' (guest/visitor)?,2,4,3,1,C,Ọ-bị-a consists of 3 syllable beats.,Medium
 1168,JSS3,Igbo Language,Vocabulary,Which of the following words correctly demonstrates vowel harmony between light vowels?,akwụkwọ,eluọ,emepụ,eziọ,A,"A-kwụ-kwọ uses only light group vowels (a, ụ, ọ).",Hard
-1169,JSS3,Igbo Language,Vocabulary,What is the meaning of 'akwa' when pronounced with High-High tone (Ákwá)?,Cry / Weeping,Cloth,Egg,Bed,A,Ákwá (High-High tone) means crying or tears.,Medium
+1169,JSS3,Igbo Language,Vocabulary,What is the meaning of 'akwa' when pronounced with High-High tone (Ákwá)?,Cry,Cloth,Egg,Bed,A,Ákwá (High-High tone) means crying or tears.,Medium
 1170,JSS3,Igbo Language,Vocabulary,What is the meaning of 'akwa' when pronounced with High-Low tone (Ákwà)?,Egg,Cloth,Bed,Cry,B,Ákwà (High-Low tone) means cloth or fabric.,Medium
 1171,JSS3,Igbo Language,Vocabulary,What is the meaning of 'akwa' when pronounced with Low-High tone (Àkwá)?,Cloth,Bed,Cry,Egg,D,Àkwá (Low-High tone) means egg.,Medium
 1172,JSS3,Igbo Language,Vocabulary,What is the meaning of 'akwa' when pronounced with Low-Low tone (Àkwà)?,Egg,Cloth,Bed / Bridge,Cry,C,Àkwà (Low-Low tone) means bed or bridge.,Medium
@@ -329,7 +329,7 @@
 1174,JSS3,Igbo Language,Verbs & Tenses,"What does the question word 'onye' mean in ""Onye nwe nkịta a?""?",Who,Where,Why,How,A,Onye means 'who' or 'which person'.,Easy
 1175,JSS3,Igbo Language,Verbs & Tenses,"What does the question word 'ebee' mean in ""Ebee ka nne gị na-aga?""?",When,Where,What,How many,B,Ebee (or olee ebe) means 'where' or 'what place'.,Easy
 1176,JSS3,Igbo Language,Verbs & Tenses,"What does the question phrase 'mgbe ole' mean in ""Mgbe ole ka ị ga-alọ?""?",Where,How much,Why,When,D,Mgbe ole means 'when' or 'at what time'.,Medium
-1177,JSS3,Igbo Language,Verbs & Tenses,"What does the question word 'ole' ask for in ""Mkpụrụ osisi ole ka ị zụrụ?""?",Where,Who,How many / How much,Why,C,Ole asks for quantity (how many or how much).,Medium
+1177,JSS3,Igbo Language,Verbs & Tenses,"What does the question word 'ole' ask for in ""Mkpụrụ osisi ole ka ị zụrụ?""?",Where,Who,How many,Why,C,Ole asks for quantity (how many or how much).,Medium
 1178,JSS3,Igbo Language,"Numbers, Days & Months",How many days make up a traditional Igbo native week (izu)?,7 days,5 days,4 days,12 days,C,"The traditional Igbo week (izu) consists of 4 market days: Eke, Orie, Afọ, Nkwọ.",Easy
 1179,JSS3,Igbo Language,"Numbers, Days & Months",What is the correct chronological sequence of the 4 Igbo market days?,"Eke, Orie, Afọ, Nkwọ","Afọ, Nkwọ, Eke, Orie","Orie, Eke, Afọ, Nkwọ","Nkwọ, Afọ, Orie, Eke",A,"The four market days follow the strict order: Eke, Orie, Afọ, Nkwọ.",Medium
 1180,JSS3,Igbo Language,"Numbers, Days & Months",Which market day immediately follows 'Eke' in the Igbo traditional calendar?,Orie,Afọ,Nkwọ,Izu,A,Orie immediately succeeds Eke in the four-day cycle.,Easy
@@ -357,11 +357,11 @@
 1202,JSS3,Igbo Language,Reading & Comprehension,What traditional ritual item is split and shared to welcome guests at every Igbo gathering?,Ọjị,Ji,Azụ,Nnu,A,"Kola nut (ọjị) is sacredly blessed, broken, and served to welcome visitors.",Easy
 1203,JSS3,Igbo Language,Vocabulary,Which traditional noble title is taken by respected male elders in Igboland after fulfilling custom rites?,Emir,Oba,Ọzọ,Baale,C,Ọzọ is the prestigious title conferred upon distinguished male elders in Igboland.,Easy
 1204,JSS3,Igbo Language,Vocabulary,What is the traditional embroidered pattern shirt worn by titled Igbo men called?,Babbar riga,Dashiki,Agbada,Isiagụ,D,Isiagụ (meaning 'head of a leopard') is the iconic patterned top worn by Igbo men.,Easy
-1205,JSS3,Igbo Language,Vocabulary,What luxury fabric wrapper is traditionally worn by Igbo women for grand ceremonies?,Zani,George wrapper,Adire,Kente,B,George wrapper (akwa George) is a prized ceremonial fabric worn by Igbo women.,Medium
+1205,JSS3,Igbo Language,Vocabulary,What luxury fabric wrapper is traditionally worn by Igbo women for grand ceremonies?,Zani wrapper,George wrapper,Adire wrapper,Kente wrapper,B,George wrapper (akwa George) is a prized ceremonial fabric worn by Igbo women.,Medium
 1206,JSS3,Igbo Language,Reading & Comprehension,"What does the famous proverb ""Egbe bere, ugo bere"" emphasize?",Peaceful coexistence and equal rights,Birds of the same feather flock together,Might makes right,Sky is the limit for everyone,A,"""Egbe bere, ugo bere"" (Let the kite perch, let the eagle perch) teaches live and let live: everyone has a right to a place.",Easy
-1207,JSS3,Igbo Language,Reading & Comprehension,"What does the Igbo proverb ""Gidi gidi bụ ugwu eze"" mean?",Unity and a large population give strength and dignity to a leader,Noise destroys a peaceful village,Rulers should live in solitude,Royalty is measured in gold,A,"""Gidi gidi"" (the strength of numbers/community) constitutes a king's true glory.",Medium
+1207,JSS3,Igbo Language,Reading & Comprehension,"What does the Igbo proverb ""Gidi gidi bụ ugwu eze"" mean?","A large, united people give a leader dignity",Noise destroys a peaceful village,Rulers should live in solitude,Royalty is measured in gold,A,"""Gidi gidi"" (the strength of numbers/community) constitutes a king's true glory.",Medium
 1208,JSS3,Igbo Language,Reading & Comprehension,What traditional challenge phrase opens an Igbo riddle?,Akụkọ m ruru,"Gwa m, gwa m, gwa m",Nda ọnụ,Kedu ka ị mee,B,"""Gwa m, gwa m, gwa m"" (Tell me, tell me, tell me) introduces a riddle.",Easy
-1209,JSS3,Igbo Language,Reading & Comprehension,Which traditional opening formula introduces an Igbo folktale (akụkọ ifo)?,O nwere otu mgbe...,Gwa m gwa m,Ka chi bọọ,Daalụ nne,A,"Igbo folktales traditionally begin with ""O nwere otu mgbe..."" (Once upon a time...).",Easy
+1209,JSS3,Igbo Language,Reading & Comprehension,Which traditional opening formula introduces an Igbo folktale (akụkọ ifo)?,O nwere otu mgbe...,"Gwa m, gwa m...",Ka chi bọọ...,Daalụ nne m...,A,"Igbo folktales traditionally begin with ""O nwere otu mgbe..."" (Once upon a time...).",Easy
 1210,JSS3,Igbo Language,Reading & Comprehension,"Who is the clever, cunning trickster animal character central to most Igbo folktales?",Enyị,Agụ,Nwamba,Mbe,D,Mbe (Tortoise) is the classic trickster hero in Igbo oral lore.,Easy
 1211,JSS3,Igbo Language,Reading & Comprehension,What is the principal cultural purpose of telling folktales (akụkọ ifo) to children at night?,To teach moral lessons and wisdom,To teach commercial trading skills,To prepare children for war,To teach farming calculations,A,"Folktales communicate ethics, morality, and cultural values to youth.",Easy
 1212,JSS3,Igbo Language,Reading & Comprehension,What setting was traditionally used for narrating folktales to young children in Igboland?,Central market at noon,School classroom,Egwu ọnwa,Farm during planting,C,Folktales were shared during evening moonlight gatherings (egwu ọnwa).,Medium
@@ -372,15 +372,15 @@
 1217,JSS3,Igbo Language,Vocabulary,What musical instrument (gong) is traditionally beaten to rhythmically accompany Igbo praise songs?,Udu,Ekwe,Ichaka,Ọgene,D,Ọgene is the hollow iron double-gong used to beat musical rhythm.,Medium
 1218,JSS3,Igbo Language,Vocabulary,What is the meaning of 'oke' when pronounced with Low-High tone (òké)?,Share,Boundary,Rat,Egg,C,Òké (low-high tone) means rat. Òkè (low-low) means share and ókè (high-low) means boundary.,Medium
 1219,JSS3,Igbo Language,Vocabulary,What is the meaning of 'oke' when pronounced with Low-Low tone (òkè)?,Share / Portion,Rat,Boundary,Egg,A,Òkè (low-low tone) means a share or portion. Òké (low-high) means rat.,Medium
-1220,JSS3,Igbo Language,Vocabulary,What is the meaning of 'oke' when pronounced with High-Low tone (Ókè)?,Rat,Share,Egg,Boundary / Limit,D,Ókè (high-low tone) means boundary or limit.,Medium
-1221,JSS3,Igbo Language,Vocabulary,What is the meaning of 'egwu' when pronounced with High-High tone (Égwú)?,Song / Play / Dance,Fear,Danger,Mountain,A,"Égwú (High-High tone) means song, dance, or play.",Medium
+1220,JSS3,Igbo Language,Vocabulary,What is the meaning of 'oke' when pronounced with High-Low tone (Ókè)?,Rat,Share,Egg,Boundary,D,Ókè (high-low tone) means boundary or limit.,Medium
+1221,JSS3,Igbo Language,Vocabulary,What is the meaning of 'egwu' when pronounced with High-High tone (Égwú)?,Song or dance,Fear,Danger,Mountain,A,"Égwú (High-High tone) means song, dance, or play.",Medium
 1222,JSS3,Igbo Language,Vocabulary,What is the meaning of 'egwu' when pronounced with Low-High tone (Ègwú)?,Fear / Dread,Dance,Song,Game,A,Ègwú (Low-High tone) means fear or dread.,Medium
 1223,JSS3,Igbo Language,Vocabulary,What is the meaning of 'isi' when pronounced with High-High tone (Ísí)?,Smell,Origin,Head,Cooking,C,Ísí (high-high tone) means head.,Medium
 1224,JSS3,Igbo Language,Reading & Comprehension,What is the bride price paid during traditional Igbo marriage proceedings called?,Ego ahịa,Sadaki,Ego ụlọ akwụkwọ,Ego isi nwaanyị,D,Ego isi nwaanyị (also ego ịlụ nwaanyị) is the bride price paid to the bride's family.,Medium
 1225,JSS3,Igbo Language,Vocabulary,"What is the red cap worn by titled Igbo men (Ozo, Nze, Ichie) called?",Okpu uhie,Okpu agụ,Okpu ọcha,Okpu ojii,A,Okpu uhie (red cap) is a sign of title and authority among the Igbo.,Medium
 1226,JSS3,Igbo Language,Reading & Comprehension,"What does the Igbo proverb ""Onye fee eze, eze eruo ya"" teach?",Kings should never be served,Only the rich can serve a king,A servant must never rest,Faithful service is rewarded in its turn,D,"""Onye fee eze, eze eruo ya"" means whoever serves the king will have his own turn: service and respect are repaid in time.",Medium
 1227,JSS3,Igbo Language,Reading & Comprehension,"What does ""Uche anaghị abịa n'otu oge"" mean?",Ideas do not all come at once,Thinking too much causes headache,Brain power decreases with age,Wisdom is for elders alone,A,Uche anaghị abịa n'otu oge means thoughts or ideas do not all come at the same time.,Medium
-1228,JSS3,Igbo Language,Reading & Comprehension,"What does the saying ""Nwata anaghị akpọ nna ya aha"" teach?",Children should forget their fathers' names,A child does not call his father by his first name out of respect,Names are sacred,Fathers choose children's names,B,"""Nwata anaghị akpọ nna ya aha"" (a child does not call the father by name) teaches respect for parents and elders.",Easy
+1228,JSS3,Igbo Language,Reading & Comprehension,"What does the saying ""Nwata anaghị akpọ nna ya aha"" teach?",Children should forget their fathers' names,A child should respect his father,Names are sacred,Fathers choose children's names,B,"""Nwata anaghị akpọ nna ya aha"" (a child does not call the father by name) teaches respect for parents and elders.",Easy
 1229,JSS3,Igbo Language,Reading & Comprehension,"Solve the Igbo riddle: ""Gwa m ihe na-asọ n'anwụ ma ọ naghị enwe onyinyo.""",Nkịta,Nwoke,Mmiri,Osisi,C,Water (mmiri) flows in the sun yet has no shadow of its own.,Hard
 1230,JSS3,Igbo Language,Reading & Comprehension,"Which phrase can a storyteller use to say ""My story is finished""?",Gwa m gwa m,Ka chi bọọ,Igweee,Akụkọ m agwụla,D,Akụkọ m agwụla means 'My story has ended'. Endings vary from community to community.,Medium
 1231,JSS3,Igbo Language,Reading & Comprehension,"Solve the Igbo riddle: ""Gwa m ihe nwere eze ma o nweghị ọnụ.""",Mma,Ite,Oche,Mbo,D,"A comb (mbo) has teeth (eze) but no mouth. Note: mbọ, with a dotted ọ, means fingernail.",Hard

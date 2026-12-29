@@ -1,0 +1,316 @@
+#Basic_Tech_Computer_Studies
+1|A machine that processes data
+11|Weather forecasting
+71|Microprocessors|Vacuum tubes|Magnetic tapes|Metal relays
+73|Handling transactions
+75|Keeping records
+84|Ability to use a computer
+100|reflecting light
+109|Speed and accuracy
+113|security policy|computer virus|system software|network cable
+146|The arithmetic unit
+161|Graphics tablet|Laser printer|Loud speaker|Flat monitor
+165|Go on the internet
+314|Letters and symbols
+355|Avoiding important accounts
+374|One printer serves all
+389|Check the weather
+405|the main memory
+469|Easier to debug
+525|One theft opens only one
+546|Security expert|Data typist|Web designer|Computer seller
+549|Two-step login
+585|software piracy|data backup|file sharing|disk formatting
+589|It builds problem-solving skill
+590|Work survives a breakdown
+604|access control|disk cleanup|file backup|data entry
+629|spring balance|metre rule|claw hammer|hand saw
+630|authentication|installation|compilation|defragmentation
+634|pressure gauge|metre rule|claw hammer|hand saw
+636|One loss is not total
+638|monitor
+673|Presentation program|Spreadsheet program|Database program|Web browser
+689|Keeps goods records together
+711|Work out costs
+715|vernier caliper|metre rule|claw hammer|hand saw
+733|megabytes per second|gigahertz per hour|watts per minute|volts per metre
+832|ad-hoc network|wide area network|metropolitan network|satellite network
+884|update checker|word processor|media player|file manager
+946|Wheel and axle|Simple lever|Metal screw|Fixed pulley
+947|Inclined plane|Simple lever|Fixed pulley|Double wedge
+958|Circuit breaker|Three-pin plug|Wall socket|Light switch
+#Christian_Religious_Studies
+61|Father, Son and Holy Spirit|Abraham, Isaac and Jacob|Peter, James and John|Michael, Gabriel and Raphael
+1105|A young ass
+1116|Joseph of Arimathea|Barnabas of Cyprus|Jairus the ruler|Cornelius of Caesarea
+1144|James, John's brother|Peter, son of Jonah|Andrew, Peter's brother|Thomas, called Didymus
+1149|A sheet full of animals
+1206|Cherubim with a sword
+1207|To crawl on its belly
+1208|Sweat for his food
+1214|Do not tempt God
+1217|Laid hands on them
+#Cultural_Creative_Arts
+143|Imitate speech
+156|Sikiru Ayinde Barrister|Fela Anikulapo-Kuti|King Sunny Adé|Ebenezer Obey
+185|Call and response|Singing in unison|Singing in harmony|Singing a solo
+204|The speed of movement
+206|A steady pulse
+234|Prevent injury
+353|Carnival dance|Office work|Night sleep|Class study
+369|Gumboot dance|Tango dance|Waltz dance|Ballet dance
+372|Match the beat
+398|Sliding step|High jump|Full turn|Still pose
+530|Vanishing point|Focal length|Centre line|Picture edge
+593|Wire sculpture|Clay sculpture|Wood sculpture|Stone sculpture
+615|A serious play with a sad end.
+617|A play of exaggerated comedy.
+618|A play with exaggerated feelings
+620|A play of music and comedy.
+622|A short, simple drama.
+623|Events that build tension.
+626|A weakness that ruins a hero.
+642|A group that comments on events.
+644|One who helps the main action.
+667|Directions for action
+672|Choosing actors for roles.
+677|A character's feelings.
+678|A meaningful body movement.
+686|A clever figure who fools others.
+687|A story passed on by mouth.
+690|A figure moved to tell a story.
+696|An open village square.
+734|Funding and managing the show
+793|Characterisation|Stage blocking|Scene painting|Stage lighting
+880|Stage directions|Main dialogue|Play title|Opening prologue
+917|Sikiru Ayinde Barrister|King Sunny Ade|Chief Ebenezer Obey|Fela Anikulapo-Kuti
+939|Terracotta
+957|Call and response|Singing in unison|Singing in canon|Singing a solo
+#English_Language
+256|calm endurance|sudden anger|great speed|loud noise
+281|gentle
+283|arrogant
+527|you are welcome|please help me|I am sorry|goodbye for now
+585|Would you please help me?
+596|deeper meanings
+723|Coins fell through the lid
+724|He is strong though small
+980|keep the key words
+1138|Minor details
+1141|Writer's name and signature
+1260|a new school bag|Mama|Chidera, the child|bought for Chidera
+1262|his cocoa plantation|the old farmer|the visitor|showed the visitor
+1424|Minor details
+#French_Language
+1084|Quelle est la date ?
+1210|Bon anniversaire
+#Hausa
+1039|Using ba...ba round the verb
+1054|How many
+1093|Allah ya yi masa rahama|Allah ya raya shi|Barka da Sallah babba|Sannu da zuwa gida
+1137|Ga ta nan, ga ta nanku|Ka ce mini, ka ce mini|Ranka ya daɗe, sarki|Sannu da aiki, malam
+#History
+1156|They show early local skill in metal-working
+#Igbo_Language
+512|iri na abụọ|iri na otu|iri na ise|iri na anọ
+516|iri na isii|iri na otu|iri na ise|iri na anọ
+517|iri na asaa|iri na otu|iri na ise|iri na anọ
+518|iri na asatọ|iri na otu|iri na ise|iri na anọ
+519|iri na itoolu|iri na otu|iri na ise|iri na anọ
+1049|akpụkpọ ụkwụ|okpu isi|akwa ngwụgwụ|oche osisi
+1159|2 groups
+1169|Cry
+1177|How many
+1205|George wrapper|Zani wrapper|Adire wrapper|Kente wrapper
+1207|A large, united people give a leader dignity
+1209|O nwere otu mgbe...|Gwa m, gwa m...|Ka chi bọọ...|Daalụ nne m...
+1220|Boundary
+1221|Song or dance
+1228|A child should respect his father
+#Mathematics
+773|four lines and a crossing line
+#National_Values_Education
+74|Ages of the people
+104|Executive, legislature, judiciary|Police, army and navy|Court, police and army|Senate, House and court
+120|Write to officials
+131|Farming
+176|Keeping the nation safe
+179|Internal security|Commercial banking|Public education|Public health
+196|Disasters
+201|Legal membership of a nation
+214|Black crowned crane|White cattle egret|African grey parrot|African fish eagle
+215|Protection of the general public
+228|Respecting others' views
+232|Interpret the laws
+241|The growing together of the world
+250|The confession of faith
+251|Taking another's property unlawfully
+286|Unity, justice and freedom
+312|Executive Chairman|State Governor|Senate President|Chief Judge
+313|A people's way of life
+321|Prophet Muhammad|Prophet David|Prophet Adam|Prophet Joseph
+327|Parents and their children
+336|Immediate help
+356|Nigeria Customs Service|National Electoral Commission|Drug Law Enforcement Agency|Financial Crimes Commission
+381|Parents and other relatives
+482|Federal Fire Service|Nigerian Ports Authority|Drug Law Enforcement Agency|State Services Department
+504|House of Representatives|Senate of the Federation|House of Assembly|High Court of Justice
+508|Chief Justice of Nigeria|Governor of the FCT|Speaker of the House|Attorney General
+566|Leave the room calmly
+572|Nigeria Customs Service|Federal Road Safety Corps|National Electoral Commission|National Intelligence Agency
+583|National Security Council|National Electoral Commission|Federal Road Safety Corps|Drug Law Enforcement Agency
+588|Civil Aviation Authority|Federal Road Safety Corps|Nigeria Immigration Service|Emergency Management Agency
+601|Develop the nation
+606|Independent National Electoral Commission|Nigerian National Voting Commission|Federal Civil Service Commission|Electoral Council of the States
+614|Civic responsibility|Public indifference|Civic negligence|Willful abandonment
+628|Social stratification|Soil erosion|Water evaporation|Rock sedimentation
+631|Alternative Dispute Resolution|Civil litigation in court|Criminal prosecution|Arrest and detention
+632|Social responsibility|Personal selfishness|Public indifference|Civic negligence
+654|The Fire Service
+674|unauthorised access|income tax evasion|armed street robbery|shop lifting
+688|The Constitution
+780|A drawing of an area
+788|Declaration of faith|Fasting in Ramadan|Pilgrimage to Mecca|Giving of charity
+793|Nigeria Immigration Service|Identity Management Commission|Food and Drugs Agency|Nigerian Ports Authority
+829|Nigerian Meteorological Agency|Identity Management Commission|Nigerian Ports Authority|Food and Drugs Agency
+837|Identity Management Commission|Nigeria Immigration Service|Nigerian Ports Authority|State Land Registry
+855|A crime using computers
+863|Civil defence in Nigeria
+893|Declaration of faith|Five daily prayers|Fasting in Ramadan|Pilgrimage to Mecca
+903|Legislature, Executive, Judiciary|Army, Police and Navy|Church, Mosque and Temple|School, Market and Bank
+911|A country's basic law
+913|Isra and Mi'raj|Hajj and Umrah|Eid al-Fitr|Laylat al-Qadr
+922|Call for help
+940|Protect lives
+955|Exchange value|Selling price|Production cost|Trading loss
+987|peaceful dialogue
+#Physical_Health_Education
+1|Complete well-being
+29|An increase in body size
+32|Mouth, oesophagus, stomach
+36|Lay them down, legs raised
+66|A parasite
+69|Throwing waste in a bin
+78|Minerals do many body tasks
+112|Remove the sting
+130|cardiorespiratory endurance|joint flexibility|static body balance|running speed
+143|Cool the person
+145|The contents are harmful
+152|Remove lice and dirt
+153|Rice or yam
+166|Repair the tissues
+169|Adipose tissue|Bone tissue|Blood tissue|Nerve tissue
+177|To absorb water
+189|Sewage treatment|Landfill dumping|Open burning|Composting
+193|Faster recovery
+217|It gives energy
+243|They clean the air
+246|It keeps germs away
+261|It protects the hearing
+262|Exercise and good food
+293|It keeps the game clean
+304|It damages the lungs
+306|The family that cares
+311|a balanced diet|a long fast|a light snack|a liquid diet
+335|female Anopheles mosquito|common housefly|tsetse fly of the forest|river blackfly
+358|Teach healthy lifestyle habits
+380|Environmental Sanitation Days|Community Market Festivals|Inter-School Sports Days|Agricultural Exhibitions
+390|To stop the disease spreading
+416|Washing the hair regularly with shampoo
+417|Scrubbing all parts of the hands with soap and running water
+444|Anopheles mosquito|Common housefly|House cockroach|Cattle tick
+485|Pesticide residue|Human hair|Live bacteria|Bread mould
+519|Eating much sugar
+529|Vertebral column|Rib cage|Pelvic girdle|Collar bone
+542|Ball-and-socket joint|Simple hinge joint|Neck pivot joint|Wrist gliding joint
+562|Absorb the water
+576|Neck
+607|Prepare the body to fight it
+612|Supports organs
+613|The pancreas makes no insulin
+616|Removing old blood cells
+645|Frayed electric wire|Open glass window|Plain wooden chair|Heavy textbook
+650|Blood under the skin
+713|Heavy exercise|Cool shade|Drinking water|Enough rest
+755|Throw or hold|Punch or jab|Kick or trip|Slap or push
+781|Cardiovascular endurance|Muscular power|Static body balance|Shooting accuracy
+819|Changing direction fast
+820|Catching a fast ball
+842|Good character
+873|Helping them recover
+879|Giving good care
+881|Providing sports
+882|Building trust
+897|Premature birth
+907|Tooth decay
+931|Fallopian tube|Main uterus|Cervix canal|Vagina wall
+939|Uterine contractions
+940|Change pads regularly
+951|During birth or breastfeeding
+955|Prevents pregnancy
+983|Early detection of illness
+1003|The five continents
+#Pre-Vocational_Studies
+67|Sole proprietorship|General partnership|Limited company|Cooperative society
+96|Dovetail joint|Steel bolt|Metal weld|Wire nail
+113|Solvent washing
+164|Price comparison|Trade by barter|Buying on credit|Paying a debt
+634|Measuring tape|Harvest sickle|Hand hoe|Disc plough
+1120|Foot-and-mouth disease|Cattle rinderpest|Anthrax infection|Bovine brucellosis
+1220|Vitamins
+1383|Weights and Measures Department|Nigeria Police Force|Federal Fire Service|Nigerian Postal Service
+1385|Terms of payment
+1647|Light emitting diode|Heat thermistor|Paper capacitor|Coil inductor
+1648|Printed circuit|Wooden breadboard|Metal chassis|Wire mesh
+1736|Try square
+1744|PVC plastic
+#Yoruba_Language
+7|Destruction of farms and homes
+10|Ọ̀wẹ̀ is help from invited friends and in-laws, with food but no rotation
+12|Small daily savings from traders, with one day's share kept as a fee
+14|Ẹgbẹ́ aláfọwọ́sọwọ́pọ̀ (Cooperative)
+19|Advertising goods to buyers with melodic calls and praise phrases
+22|Ìkọ́ṣẹ́ ọwọ́ (Learning a trade)
+26|Genotype test
+28|Regular antenatal checkups, good food and immunization
+30|A system of sending messages with symbolic objects
+36|A system where a debtor worked to pay the interest on a loan
+37|An Ìwọ̀fà was freed once the debt was paid, unlike an Ẹrú
+39|Ìjínigbé
+40|Child trafficking
+41|Anti-slavery laws and the efforts of missionaries
+43|It could cost debtors their freedom for many years
+44|Ìwà Ọmọlúwàbí
+49|Vowel height (half-close or half-open)
+61|Consonant-Consonant-Vowel (KKF)|Consonant-Vowel (KF)|Single oral Vowel (F)|Single Syllabic Nasal (N)
+62|A syllabic nasal with a tone
+65|A primary noun
+68|Ọ̀rọ̀ ìṣe (Verb)
+70|Àbọ̀ (Object of the verb)
+76|Ẹ̀yán fún ọ̀rọ̀ òrúkọ "ilé"
+84|Ìgunlẹ̀
+85|Orí lẹ́tà
+86|A formal letter has two addresses and a heading
+138|Nísàlẹ̀ òkè Ọ̀pá (At the foot of Mount Opa).
+146|Àwítúnwí (Repetition).
+148|Ìfohùnpènìyàn (Apostrophe).
+151|Ogójì
+159|Yẹwá
+161|The suitor finds a lady and quietly asks about her character.
+163|The bride-price is paid and symbolic gifts are presented.
+166|Stressing the legal and spiritual bond of the couple.
+171|Peace and purity, because water has no enemies.
+172|The divinity who moulds human bodies out of clay.
+174|The guardian of crossroads who carries sacrifices.
+176|Aṣọ funfun àti ẹfun
+177|To enforce moral discipline and protect the community.
+179|Family members of different faiths celebrate together in peace.
+188|2
+190|2
+191|N (Syllabic Nasal)
+192|F-KF-KF
+193|5
+194|Ọbàtálá
+201|A hospital or health centre
+204|To send a secret message
+206|At night, by moonlight

@@ -19,13 +19,11 @@ export async function loadSubject(slug) {
 // Timed exam mix per subject (25 questions); see lib/subjects.js for the rules.
 export const MOCK_MIX = { Easy: 15, Medium: 6, Hard: 4 };
 
-// Grade estimate bands per subject (out of 100)
+// BECE grades (A, B, C, P, F) as a practice estimate, out of 100
 export function gradeFor(pct) {
-  if (pct >= 90) return { grade: "A", label: "Excellent", note: "Distinction level" };
-  if (pct >= 80) return { grade: "B", label: "Very Good", note: "High credit" };
-  if (pct >= 70) return { grade: "C", label: "Good", note: "Solid credit" };
-  if (pct >= 60) return { grade: "D", label: "Credit", note: "Above pass mark" };
-  if (pct >= 50) return { grade: "E", label: "Pass", note: "Above the 50% pass line" };
-  if (pct >= 40) return { grade: "F5–F6 equivalent", label: "Marginal", note: "Below pass — keep drilling weak topics" };
-  return { grade: "F7 equivalent", label: "Fail", note: "Below 40% — use Learn mode to rebuild basics" };
+  if (pct >= 80) return { grade: "A", label: "Distinction", note: "Excellent work" };
+  if (pct >= 60) return { grade: "B", label: "Upper Credit", note: "A few more marks for a Distinction" };
+  if (pct >= 50) return { grade: "C", label: "Lower Credit", note: "Practise your weak topics to go higher" };
+  if (pct >= 40) return { grade: "P", label: "Pass", note: "Use Topic Drill on your weak topics" };
+  return { grade: "F", label: "Fail", note: "Use Learn mode to build the basics" };
 }

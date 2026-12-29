@@ -1,0 +1,10 @@
+#Basic_Tech_Computer_Studies
+525|One theft exposes one account
+#English_Language
+1260|a school bag|Mama|Chidera|bought
+#Hausa
+1093|Allah ya yi masa rahama|Allah ya raya shi|Barka da Sallah|Sannu da zuwa
+#Igbo_Language
+1049|akpụkpọ ụkwụ|okpu isi|uwe elu|oche osisi
+#National_Values_Education
+674|unauthorised access|income tax evasion|armed street robbery|shoplifting
