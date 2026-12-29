@@ -69,6 +69,12 @@ def dart_string(text: str) -> str:
     return '"' + text + '"' if "'" in text else "'" + text + "'"
 
 
+def dart_entry(tag, name):
+    """One map line, broken after the colon past 80 columns, as dart format does."""
+    line = f"  '{tag}': {dart_string(name)},"
+    return line if len(line) <= 80 else f"  '{tag}':\n      {dart_string(name)},"
+
+
 def main() -> None:
     PACKS.mkdir(parents=True, exist_ok=True)
     SYLLABUS.mkdir(parents=True, exist_ok=True)
@@ -167,7 +173,7 @@ def main() -> None:
         "/// Topic names as written, by topic tag. Made by",
         "/// scripts/bece_to_packs.py in the question bank; never edit by hand.",
         "const beceTopicNames = {",
-        *(f"  '{k}': {dart_string(v)}," for k, v in sorted(names.items())),
+        *(dart_entry(k, v) for k, v in sorted(names.items())),
         "};",
     ]
     out = APP / "lib" / "features" / "exam" / "presentation" / "widgets" / "bece_topic_names.dart"
